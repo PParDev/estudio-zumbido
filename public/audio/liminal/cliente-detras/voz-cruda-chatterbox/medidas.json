@@ -1,0 +1,3900 @@
+{
+ "voz": "Chatterbox Multilingual (local), referencia voz_ejemplo_12s.wav, {'exaggeration': 0.35, 'cfg_weight': 0.3, 'temperature': 0.7}",
+ "nota": "palabras[].t estimado (tramos con voz + reparto por letras), no medido",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-11-30T01:00:19",
+ "medidas": [
+  {
+   "id": "n0",
+   "rate": 0,
+   "texto": "No voltees. Todavía no.",
+   "hueco": 2.6,
+   "total": 2.69,
+   "inicio": 0.09,
+   "voz": 2.45,
+   "sobra": 0.15,
+   "archivo": "rate-0/n0.wav",
+   "palabras": [
+    {
+     "texto": "No",
+     "t": 0.09,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "voltees",
+     "t": 0.3109,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "Todavía",
+     "t": 1.37,
+     "pos": 12,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 2.2209,
+     "pos": 20,
+     "largo": 2
+    }
+   ]
+  },
+  {
+   "id": "n0",
+   "rate": 1,
+   "texto": "No voltees. Todavía no.",
+   "hueco": 2.6,
+   "total": 2.41,
+   "inicio": 0.09,
+   "voz": 2.19,
+   "sobra": 0.41,
+   "archivo": "rate-1/n0.wav",
+   "palabras": [
+    {
+     "texto": "No",
+     "t": 0.09,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "voltees",
+     "t": 0.2877,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "Todavía",
+     "t": 1.235,
+     "pos": 12,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 1.995,
+     "pos": 20,
+     "largo": 2
+    }
+   ]
+  },
+  {
+   "id": "n0",
+   "rate": 2,
+   "texto": "No voltees. Todavía no.",
+   "hueco": 2.6,
+   "total": 2.1515,
+   "inicio": 0.075,
+   "voz": 1.96,
+   "sobra": 0.64,
+   "archivo": "rate-2/n0.wav",
+   "palabras": [
+    {
+     "texto": "No",
+     "t": 0.075,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "voltees",
+     "t": 0.2536,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "Todavía",
+     "t": 1.105,
+     "pos": 12,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 1.7814,
+     "pos": 20,
+     "largo": 2
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "Son las tres cuarenta y uno.",
+   "hueco": 2.25,
+   "total": 1.67,
+   "inicio": 0.115,
+   "voz": 1.405,
+   "sobra": 0.845,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Son",
+     "t": 0.115,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 0.3088,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "tres",
+     "t": 0.5026,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "cuarenta",
+     "t": 0.7448,
+     "pos": 13,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 1.1809,
+     "pos": 22,
+     "largo": 1
+    },
+    {
+     "texto": "uno",
+     "t": 1.3262,
+     "pos": 24,
+     "largo": 3
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "Son las tres cuarenta y uno.",
+   "hueco": 2.25,
+   "total": 1.5048,
+   "inicio": 0.115,
+   "voz": 1.255,
+   "sobra": 0.995,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Son",
+     "t": 0.115,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 0.2881,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "tres",
+     "t": 0.4612,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "cuarenta",
+     "t": 0.6776,
+     "pos": 13,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 1.0671,
+     "pos": 22,
+     "largo": 1
+    },
+    {
+     "texto": "uno",
+     "t": 1.1969,
+     "pos": 24,
+     "largo": 3
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "Son las tres cuarenta y uno.",
+   "hueco": 2.25,
+   "total": 1.3495,
+   "inicio": 0.1,
+   "voz": 1.125,
+   "sobra": 1.125,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Son",
+     "t": 0.1,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 0.2552,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "tres",
+     "t": 0.4103,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "cuarenta",
+     "t": 0.6043,
+     "pos": 13,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 0.9534,
+     "pos": 22,
+     "largo": 1
+    },
+    {
+     "texto": "uno",
+     "t": 1.0698,
+     "pos": 24,
+     "largo": 3
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "Solo vienes por agua.",
+   "hueco": 1.65,
+   "total": 1.155,
+   "inicio": 0.075,
+   "voz": 0.93,
+   "sobra": 0.72,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "Solo",
+     "t": 0.075,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "vienes",
+     "t": 0.2964,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "por",
+     "t": 0.6064,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "agua",
+     "t": 0.7836,
+     "pos": 16,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "Solo vienes por agua.",
+   "hueco": 1.65,
+   "total": 1.0354,
+   "inicio": 0.075,
+   "voz": 0.835,
+   "sobra": 0.815,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "Solo",
+     "t": 0.075,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "vienes",
+     "t": 0.2738,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "por",
+     "t": 0.5521,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "agua",
+     "t": 0.7112,
+     "pos": 16,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "Solo vienes por agua.",
+   "hueco": 1.65,
+   "total": 0.9349,
+   "inicio": 0.065,
+   "voz": 0.745,
+   "sobra": 0.905,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "Solo",
+     "t": 0.065,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "vienes",
+     "t": 0.2424,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "por",
+     "t": 0.4907,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "agua",
+     "t": 0.6326,
+     "pos": 16,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "La tienda lleva tres días cerrada.",
+   "hueco": 2.45,
+   "total": 1.965,
+   "inicio": 0.165,
+   "voz": 1.65,
+   "sobra": 0.8,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.165,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "tienda",
+     "t": 0.3106,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "lleva",
+     "t": 0.6503,
+     "pos": 10,
+     "largo": 5
+    },
+    {
+     "texto": "tres",
+     "t": 0.9415,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "días",
+     "t": 1.1841,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "cerrada",
+     "t": 1.4268,
+     "pos": 26,
+     "largo": 7
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "La tienda lleva tres días cerrada.",
+   "hueco": 2.45,
+   "total": 1.7698,
+   "inicio": 0.155,
+   "voz": 1.47,
+   "sobra": 0.98,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.155,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "tienda",
+     "t": 0.2847,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "lleva",
+     "t": 0.5874,
+     "pos": 10,
+     "largo": 5
+    },
+    {
+     "texto": "tres",
+     "t": 0.8468,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "días",
+     "t": 1.0629,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "cerrada",
+     "t": 1.2791,
+     "pos": 26,
+     "largo": 7
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "La tienda lleva tres días cerrada.",
+   "hueco": 2.45,
+   "total": 1.5768,
+   "inicio": 0.145,
+   "voz": 1.31,
+   "sobra": 1.14,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.145,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "tienda",
+     "t": 0.2606,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "lleva",
+     "t": 0.5303,
+     "pos": 10,
+     "largo": 5
+    },
+    {
+     "texto": "tres",
+     "t": 0.7615,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "días",
+     "t": 0.9541,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "cerrada",
+     "t": 1.1468,
+     "pos": 26,
+     "largo": 7
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "Pero las luces siguen prendidas.",
+   "hueco": 2.45,
+   "total": 1.745,
+   "inicio": 0.105,
+   "voz": 1.49,
+   "sobra": 0.96,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.105,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "las",
+     "t": 0.3378,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "luces",
+     "t": 0.5241,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "siguen",
+     "t": 0.8034,
+     "pos": 15,
+     "largo": 6
+    },
+    {
+     "texto": "prendidas",
+     "t": 1.1294,
+     "pos": 22,
+     "largo": 9
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "Pero las luces siguen prendidas.",
+   "hueco": 2.45,
+   "total": 1.5612,
+   "inicio": 0.1,
+   "voz": 1.335,
+   "sobra": 1.115,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.1,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "las",
+     "t": 0.3086,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "luces",
+     "t": 0.4755,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "siguen",
+     "t": 0.7258,
+     "pos": 15,
+     "largo": 6
+    },
+    {
+     "texto": "prendidas",
+     "t": 1.0178,
+     "pos": 22,
+     "largo": 9
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "Pero las luces siguen prendidas.",
+   "hueco": 2.45,
+   "total": 1.3991,
+   "inicio": 0.08,
+   "voz": 1.205,
+   "sobra": 1.245,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.08,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "las",
+     "t": 0.2683,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "luces",
+     "t": 0.4189,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "siguen",
+     "t": 0.6448,
+     "pos": 15,
+     "largo": 6
+    },
+    {
+     "texto": "prendidas",
+     "t": 0.9084,
+     "pos": 22,
+     "largo": 9
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "Y no hay nadie en la caja.",
+   "hueco": 1.85,
+   "total": 1.77,
+   "inicio": 0.035,
+   "voz": 1.585,
+   "sobra": 0.265,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.035,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "no",
+     "t": 0.2111,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.3872,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "nadie",
+     "t": 0.622,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 0.9743,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.1504,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "caja",
+     "t": 1.3265,
+     "pos": 21,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "Y no hay nadie en la caja.",
+   "hueco": 1.85,
+   "total": 1.5877,
+   "inicio": 0.035,
+   "voz": 1.42,
+   "sobra": 0.43,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.035,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "no",
+     "t": 0.1928,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.3506,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "nadie",
+     "t": 0.5609,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 0.8765,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.0343,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "caja",
+     "t": 1.192,
+     "pos": 21,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "Y no hay nadie en la caja.",
+   "hueco": 1.85,
+   "total": 1.4145,
+   "inicio": 0.015,
+   "voz": 1.295,
+   "sobra": 0.555,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.015,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "no",
+     "t": 0.1589,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.3028,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "nadie",
+     "t": 0.4946,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 0.7824,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.9263,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "caja",
+     "t": 1.0702,
+     "pos": 21,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "Lo grabas. Para que te crean.",
+   "hueco": 2.05,
+   "total": 2.205,
+   "inicio": 0.12,
+   "voz": 1.935,
+   "sobra": 0.115,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.12,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "grabas",
+     "t": 0.297,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "Para",
+     "t": 1.3,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 1.5097,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "te",
+     "t": 1.6775,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "crean",
+     "t": 1.8033,
+     "pos": 23,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "Lo grabas. Para que te crean.",
+   "hueco": 2.05,
+   "total": 1.9777,
+   "inicio": 0.12,
+   "voz": 1.725,
+   "sobra": 0.325,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.12,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "grabas",
+     "t": 0.279,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "Para",
+     "t": 1.16,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 1.3503,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "te",
+     "t": 1.5025,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "crean",
+     "t": 1.6167,
+     "pos": 23,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "Lo grabas. Para que te crean.",
+   "hueco": 2.05,
+   "total": 1.7703,
+   "inicio": 0.095,
+   "voz": 1.565,
+   "sobra": 0.485,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "grabas",
+     "t": 0.2405,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "Para",
+     "t": 1.035,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 1.2086,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "te",
+     "t": 1.3475,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "crean",
+     "t": 1.4517,
+     "pos": 23,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "Uno. Si no hay cajero, deje el dinero exacto.",
+   "hueco": 3.45,
+   "total": 3.855,
+   "inicio": 0.105,
+   "voz": 3.6,
+   "sobra": -0.15,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "Uno",
+     "t": 0.105,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "Si",
+     "t": 0.93,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "no",
+     "t": 0.9476,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.9653,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "cajero",
+     "t": 0.9888,
+     "pos": 15,
+     "largo": 6
+    },
+    {
+     "texto": "deje",
+     "t": 1.365,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.8968,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "dinero",
+     "t": 2.2159,
+     "pos": 31,
+     "largo": 6
+    },
+    {
+     "texto": "exacto",
+     "t": 2.9605,
+     "pos": 38,
+     "largo": 6
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "Uno. Si no hay cajero, deje el dinero exacto.",
+   "hueco": 3.45,
+   "total": 3.4585,
+   "inicio": 0.085,
+   "voz": 3.23,
+   "sobra": 0.22,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "Uno",
+     "t": 0.085,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "Si",
+     "t": 0.84,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "no",
+     "t": 0.8568,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.8735,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "cajero",
+     "t": 0.8959,
+     "pos": 15,
+     "largo": 6
+    },
+    {
+     "texto": "deje",
+     "t": 1.23,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.7039,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "dinero",
+     "t": 1.9882,
+     "pos": 31,
+     "largo": 6
+    },
+    {
+     "texto": "exacto",
+     "t": 2.6516,
+     "pos": 38,
+     "largo": 6
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "Uno. Si no hay cajero, deje el dinero exacto.",
+   "hueco": 3.45,
+   "total": 3.0992,
+   "inicio": 0.08,
+   "voz": 2.89,
+   "sobra": 0.56,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "Uno",
+     "t": 0.08,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "Si",
+     "t": 0.74,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "no",
+     "t": 0.7559,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.7718,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "cajero",
+     "t": 0.7929,
+     "pos": 15,
+     "largo": 6
+    },
+    {
+     "texto": "deje",
+     "t": 1.095,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.5211,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "dinero",
+     "t": 1.7768,
+     "pos": 31,
+     "largo": 6
+    },
+    {
+     "texto": "exacto",
+     "t": 2.3734,
+     "pos": 38,
+     "largo": 6
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "Dos. No use el baño.",
+   "hueco": 2.05,
+   "total": 1.3,
+   "inicio": 0.025,
+   "voz": 1.125,
+   "sobra": 0.925,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "Dos",
+     "t": 0.025,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "No",
+     "t": 0.485,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "use",
+     "t": 0.618,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.7953,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "baño",
+     "t": 0.9283,
+     "pos": 15,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "Dos. No use el baño.",
+   "hueco": 2.05,
+   "total": 1.164,
+   "inicio": 0.025,
+   "voz": 1.015,
+   "sobra": 1.035,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "Dos",
+     "t": 0.025,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "No",
+     "t": 0.435,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "use",
+     "t": 0.556,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.7173,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "baño",
+     "t": 0.8383,
+     "pos": 15,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "Dos. No use el baño.",
+   "hueco": 2.05,
+   "total": 1.0469,
+   "inicio": 0.005,
+   "voz": 0.92,
+   "sobra": 1.13,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "Dos",
+     "t": 0.005,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "No",
+     "t": 0.39,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "use",
+     "t": 0.497,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.6397,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "baño",
+     "t": 0.7467,
+     "pos": 15,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "Tres. Si en el monitor aparece alguien detrás de usted,",
+   "hueco": 3.45,
+   "total": 3.885,
+   "inicio": 0.025,
+   "voz": 3.71,
+   "sobra": -0.26,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "Tres",
+     "t": 0.025,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "Si",
+     "t": 1.47,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "en",
+     "t": 1.6087,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 1.7473,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "monitor",
+     "t": 1.886,
+     "pos": 15,
+     "largo": 7
+    },
+    {
+     "texto": "aparece",
+     "t": 2.2558,
+     "pos": 23,
+     "largo": 7
+    },
+    {
+     "texto": "alguien",
+     "t": 2.6256,
+     "pos": 31,
+     "largo": 7
+    },
+    {
+     "texto": "detrás",
+     "t": 2.9954,
+     "pos": 39,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 3.319,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "usted",
+     "t": 3.4577,
+     "pos": 49,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "Tres. Si en el monitor aparece alguien detrás de usted,",
+   "hueco": 3.45,
+   "total": 3.4771,
+   "inicio": 0.01,
+   "voz": 3.325,
+   "sobra": 0.125,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "Tres",
+     "t": 0.01,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "Si",
+     "t": 1.315,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "en",
+     "t": 1.4387,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 1.5623,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "monitor",
+     "t": 1.686,
+     "pos": 15,
+     "largo": 7
+    },
+    {
+     "texto": "aparece",
+     "t": 2.0158,
+     "pos": 23,
+     "largo": 7
+    },
+    {
+     "texto": "alguien",
+     "t": 2.3456,
+     "pos": 31,
+     "largo": 7
+    },
+    {
+     "texto": "detrás",
+     "t": 2.6754,
+     "pos": 39,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 2.964,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "usted",
+     "t": 3.0877,
+     "pos": 49,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "Tres. Si en el monitor aparece alguien detrás de usted,",
+   "hueco": 3.45,
+   "total": 3.122,
+   "inicio": 0.01,
+   "voz": 2.98,
+   "sobra": 0.47,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "Tres",
+     "t": 0.01,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "Si",
+     "t": 1.165,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "en",
+     "t": 1.2767,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 1.3885,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "monitor",
+     "t": 1.5002,
+     "pos": 15,
+     "largo": 7
+    },
+    {
+     "texto": "aparece",
+     "t": 1.7982,
+     "pos": 23,
+     "largo": 7
+    },
+    {
+     "texto": "alguien",
+     "t": 2.0961,
+     "pos": 31,
+     "largo": 7
+    },
+    {
+     "texto": "detrás",
+     "t": 2.3941,
+     "pos": 39,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 2.6548,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "usted",
+     "t": 2.7665,
+     "pos": 49,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "no voltee. Pague y salga.",
+   "hueco": 2.45,
+   "total": 2.145,
+   "inicio": 0.115,
+   "voz": 1.88,
+   "sobra": 0.57,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "no",
+     "t": 0.115,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "voltee",
+     "t": 0.2935,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "Pague",
+     "t": 1.195,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.515,
+     "pos": 17,
+     "largo": 1
+    },
+    {
+     "texto": "salga",
+     "t": 1.675,
+     "pos": 19,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "no voltee. Pague y salga.",
+   "hueco": 2.45,
+   "total": 1.93,
+   "inicio": 0.11,
+   "voz": 1.68,
+   "sobra": 0.77,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "no",
+     "t": 0.11,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "voltee",
+     "t": 0.272,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "Pague",
+     "t": 1.06,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.352,
+     "pos": 17,
+     "largo": 1
+    },
+    {
+     "texto": "salga",
+     "t": 1.498,
+     "pos": 19,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "no voltee. Pague y salga.",
+   "hueco": 2.45,
+   "total": 1.7226,
+   "inicio": 0.095,
+   "voz": 1.51,
+   "sobra": 0.94,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "no",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "voltee",
+     "t": 0.239,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "Pague",
+     "t": 0.955,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.215,
+     "pos": 17,
+     "largo": 1
+    },
+    {
+     "texto": "salga",
+     "t": 1.345,
+     "pos": 19,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "El monitor cambia de cámara.",
+   "hueco": 2.25,
+   "total": 1.515,
+   "inicio": 0.1,
+   "voz": 1.265,
+   "sobra": 0.985,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.1,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "monitor",
+     "t": 0.2355,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "cambia",
+     "t": 0.597,
+     "pos": 11,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.9132,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "cámara",
+     "t": 1.0488,
+     "pos": 21,
+     "largo": 6
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "El monitor cambia de cámara.",
+   "hueco": 2.25,
+   "total": 1.3579,
+   "inicio": 0.095,
+   "voz": 1.13,
+   "sobra": 1.12,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "monitor",
+     "t": 0.2161,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "cambia",
+     "t": 0.5389,
+     "pos": 11,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.8214,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "cámara",
+     "t": 0.9425,
+     "pos": 21,
+     "largo": 6
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "El monitor cambia de cámara.",
+   "hueco": 2.25,
+   "total": 1.225,
+   "inicio": 0.075,
+   "voz": 1.02,
+   "sobra": 1.23,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.075,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "monitor",
+     "t": 0.1843,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "cambia",
+     "t": 0.4757,
+     "pos": 11,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.7307,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "cámara",
+     "t": 0.84,
+     "pos": 21,
+     "largo": 6
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "rate": 0,
+   "texto": "En todas estás tú.",
+   "hueco": 1.65,
+   "total": 1.615,
+   "inicio": 0.1,
+   "voz": 1.365,
+   "sobra": 0.285,
+   "archivo": "rate-0/n12.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.1,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "todas",
+     "t": 0.3275,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "estás",
+     "t": 0.7825,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "tú",
+     "t": 1.2375,
+     "pos": 15,
+     "largo": 2
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "rate": 1,
+   "texto": "En todas estás tú.",
+   "hueco": 1.65,
+   "total": 1.4589,
+   "inicio": 0.1,
+   "voz": 1.225,
+   "sobra": 0.425,
+   "archivo": "rate-1/n12.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.1,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "todas",
+     "t": 0.3042,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "estás",
+     "t": 0.7125,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "tú",
+     "t": 1.1208,
+     "pos": 15,
+     "largo": 2
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "rate": 2,
+   "texto": "En todas estás tú.",
+   "hueco": 1.65,
+   "total": 1.2943,
+   "inicio": 0.08,
+   "voz": 1.1,
+   "sobra": 0.55,
+   "archivo": "rate-2/n12.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.08,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "todas",
+     "t": 0.2633,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "estás",
+     "t": 0.63,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "tú",
+     "t": 0.9967,
+     "pos": 15,
+     "largo": 2
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "rate": 0,
+   "texto": "Solo.",
+   "hueco": 3.65,
+   "total": 0.58,
+   "inicio": 0.095,
+   "voz": 0.335,
+   "sobra": 3.315,
+   "archivo": "rate-0/n13.wav",
+   "palabras": [
+    {
+     "texto": "Solo",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "rate": 1,
+   "texto": "Solo.",
+   "hueco": 3.65,
+   "total": 0.5194,
+   "inicio": 0.095,
+   "voz": 0.305,
+   "sobra": 3.345,
+   "archivo": "rate-1/n13.wav",
+   "palabras": [
+    {
+     "texto": "Solo",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "rate": 2,
+   "texto": "Solo.",
+   "hueco": 3.65,
+   "total": 0.4622,
+   "inicio": 0.08,
+   "voz": 0.27,
+   "sobra": 3.38,
+   "archivo": "rate-2/n13.wav",
+   "palabras": [
+    {
+     "texto": "Solo",
+     "t": 0.08,
+     "pos": 0,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "rate": 0,
+   "texto": "Vas por el agua.",
+   "hueco": 3.35,
+   "total": 1.185,
+   "inicio": 0.125,
+   "voz": 0.91,
+   "sobra": 2.44,
+   "archivo": "rate-0/n14.wav",
+   "palabras": [
+    {
+     "texto": "Vas",
+     "t": 0.125,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "por",
+     "t": 0.3525,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.58,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.7506,
+     "pos": 11,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "rate": 1,
+   "texto": "Vas por el agua.",
+   "hueco": 3.35,
+   "total": 1.0742,
+   "inicio": 0.1,
+   "voz": 0.84,
+   "sobra": 2.51,
+   "archivo": "rate-1/n14.wav",
+   "palabras": [
+    {
+     "texto": "Vas",
+     "t": 0.1,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "por",
+     "t": 0.31,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.52,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.6775,
+     "pos": 11,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "rate": 2,
+   "texto": "Vas por el agua.",
+   "hueco": 3.35,
+   "total": 0.9567,
+   "inicio": 0.1,
+   "voz": 0.73,
+   "sobra": 2.62,
+   "archivo": "rate-2/n14.wav",
+   "palabras": [
+    {
+     "texto": "Vas",
+     "t": 0.1,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "por",
+     "t": 0.2825,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.465,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.6019,
+     "pos": 11,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "rate": 0,
+   "texto": "Tomas la botella. Está helada.",
+   "hueco": 4.35,
+   "total": 2.265,
+   "inicio": 0.095,
+   "voz": 2.02,
+   "sobra": 2.33,
+   "archivo": "rate-0/n15.wav",
+   "palabras": [
+    {
+     "texto": "Tomas",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 0.3844,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "botella",
+     "t": 0.5291,
+     "pos": 9,
+     "largo": 7
+    },
+    {
+     "texto": "Está",
+     "t": 1.455,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "helada",
+     "t": 1.73,
+     "pos": 23,
+     "largo": 6
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "rate": 1,
+   "texto": "Tomas la botella. Está helada.",
+   "hueco": 4.35,
+   "total": 2.036,
+   "inicio": 0.08,
+   "voz": 1.825,
+   "sobra": 2.525,
+   "archivo": "rate-1/n15.wav",
+   "palabras": [
+    {
+     "texto": "Tomas",
+     "t": 0.08,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 0.3447,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "botella",
+     "t": 0.4771,
+     "pos": 9,
+     "largo": 7
+    },
+    {
+     "texto": "Está",
+     "t": 1.295,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "helada",
+     "t": 1.5492,
+     "pos": 23,
+     "largo": 6
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "rate": 2,
+   "texto": "Tomas la botella. Está helada.",
+   "hueco": 4.35,
+   "total": 1.8245,
+   "inicio": 0.08,
+   "voz": 1.62,
+   "sobra": 2.73,
+   "archivo": "rate-2/n15.wav",
+   "palabras": [
+    {
+     "texto": "Tomas",
+     "t": 0.08,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 0.3129,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "botella",
+     "t": 0.4294,
+     "pos": 9,
+     "largo": 7
+    },
+    {
+     "texto": "Está",
+     "t": 1.165,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "helada",
+     "t": 1.3879,
+     "pos": 23,
+     "largo": 6
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "rate": 0,
+   "texto": "Cámara dos.",
+   "hueco": 1.65,
+   "total": 0.89,
+   "inicio": 0.105,
+   "voz": 0.635,
+   "sobra": 1.015,
+   "archivo": "rate-0/n16.wav",
+   "palabras": [
+    {
+     "texto": "Cámara",
+     "t": 0.105,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "dos",
+     "t": 0.5091,
+     "pos": 7,
+     "largo": 3
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "rate": 1,
+   "texto": "Cámara dos.",
+   "hueco": 1.65,
+   "total": 0.8085,
+   "inicio": 0.1,
+   "voz": 0.575,
+   "sobra": 1.075,
+   "archivo": "rate-1/n16.wav",
+   "palabras": [
+    {
+     "texto": "Cámara",
+     "t": 0.1,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "dos",
+     "t": 0.4659,
+     "pos": 7,
+     "largo": 3
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "rate": 2,
+   "texto": "Cámara dos.",
+   "hueco": 1.65,
+   "total": 0.7144,
+   "inicio": 0.08,
+   "voz": 0.52,
+   "sobra": 1.13,
+   "archivo": "rate-2/n16.wav",
+   "palabras": [
+    {
+     "texto": "Cámara",
+     "t": 0.08,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "dos",
+     "t": 0.4109,
+     "pos": 7,
+     "largo": 3
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "rate": 0,
+   "texto": "Al fondo del pasillo hay alguien.",
+   "hueco": 2.65,
+   "total": 2.225,
+   "inicio": 0.1,
+   "voz": 1.975,
+   "sobra": 0.675,
+   "archivo": "rate-0/n17.wav",
+   "palabras": [
+    {
+     "texto": "Al",
+     "t": 0.1,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "fondo",
+     "t": 0.2795,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "del",
+     "t": 0.6386,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "pasillo",
+     "t": 0.878,
+     "pos": 13,
+     "largo": 7
+    },
+    {
+     "texto": "hay",
+     "t": 1.3568,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "alguien",
+     "t": 1.5962,
+     "pos": 25,
+     "largo": 7
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "rate": 1,
+   "texto": "Al fondo del pasillo hay alguien.",
+   "hueco": 2.65,
+   "total": 1.995,
+   "inicio": 0.09,
+   "voz": 1.775,
+   "sobra": 0.875,
+   "archivo": "rate-1/n17.wav",
+   "palabras": [
+    {
+     "texto": "Al",
+     "t": 0.09,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "fondo",
+     "t": 0.2514,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "del",
+     "t": 0.5741,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "pasillo",
+     "t": 0.7892,
+     "pos": 13,
+     "largo": 7
+    },
+    {
+     "texto": "hay",
+     "t": 1.2195,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "alguien",
+     "t": 1.4347,
+     "pos": 25,
+     "largo": 7
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "rate": 2,
+   "texto": "Al fondo del pasillo hay alguien.",
+   "hueco": 2.65,
+   "total": 1.7856,
+   "inicio": 0.085,
+   "voz": 1.575,
+   "sobra": 1.075,
+   "archivo": "rate-2/n17.wav",
+   "palabras": [
+    {
+     "texto": "Al",
+     "t": 0.085,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "fondo",
+     "t": 0.2282,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "del",
+     "t": 0.5145,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "pasillo",
+     "t": 0.7055,
+     "pos": 13,
+     "largo": 7
+    },
+    {
+     "texto": "hay",
+     "t": 1.0873,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "alguien",
+     "t": 1.2782,
+     "pos": 25,
+     "largo": 7
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "rate": 0,
+   "texto": "Con tus ojos, no hay nadie.",
+   "hueco": 2.25,
+   "total": 1.8,
+   "inicio": 0.03,
+   "voz": 1.62,
+   "sobra": 0.63,
+   "archivo": "rate-0/n18.wav",
+   "palabras": [
+    {
+     "texto": "Con",
+     "t": 0.03,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "tus",
+     "t": 0.2623,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "ojos",
+     "t": 0.4946,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 1.035,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 1.1769,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "nadie",
+     "t": 1.3662,
+     "pos": 21,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "rate": 1,
+   "texto": "Con tus ojos, no hay nadie.",
+   "hueco": 2.25,
+   "total": 1.6204,
+   "inicio": 0.015,
+   "voz": 1.465,
+   "sobra": 0.785,
+   "archivo": "rate-1/n18.wav",
+   "palabras": [
+    {
+     "texto": "Con",
+     "t": 0.015,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "tus",
+     "t": 0.2288,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "ojos",
+     "t": 0.4427,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 0.93,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 1.0569,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "nadie",
+     "t": 1.2262,
+     "pos": 21,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "rate": 2,
+   "texto": "Con tus ojos, no hay nadie.",
+   "hueco": 2.25,
+   "total": 1.4396,
+   "inicio": 0.015,
+   "voz": 1.31,
+   "sobra": 0.94,
+   "archivo": "rate-2/n18.wav",
+   "palabras": [
+    {
+     "texto": "Con",
+     "t": 0.015,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "tus",
+     "t": 0.2058,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "ojos",
+     "t": 0.3965,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 0.83,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.9442,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "nadie",
+     "t": 1.0965,
+     "pos": 21,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n19",
+   "rate": 0,
+   "texto": "Cámara tres. Más cerca.",
+   "hueco": 2.35,
+   "total": 2.16,
+   "inicio": 0.11,
+   "voz": 1.9,
+   "sobra": 0.45,
+   "archivo": "rate-0/n19.wav",
+   "palabras": [
+    {
+     "texto": "Cámara",
+     "t": 0.11,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "tres",
+     "t": 0.5213,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "Más",
+     "t": 1.385,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "cerca",
+     "t": 1.635,
+     "pos": 17,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n19",
+   "rate": 1,
+   "texto": "Cámara tres. Más cerca.",
+   "hueco": 2.35,
+   "total": 1.9207,
+   "inicio": 0.095,
+   "voz": 1.705,
+   "sobra": 0.645,
+   "archivo": "rate-1/n19.wav",
+   "palabras": [
+    {
+     "texto": "Cámara",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "tres",
+     "t": 0.4683,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "Más",
+     "t": 1.245,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "cerca",
+     "t": 1.467,
+     "pos": 17,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n19",
+   "rate": 2,
+   "texto": "Cámara tres. Más cerca.",
+   "hueco": 2.35,
+   "total": 1.7311,
+   "inicio": 0.095,
+   "voz": 1.525,
+   "sobra": 0.825,
+   "archivo": "rate-2/n19.wav",
+   "palabras": [
+    {
+     "texto": "Cámara",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "tres",
+     "t": 0.4246,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "Más",
+     "t": 1.115,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "cerca",
+     "t": 1.317,
+     "pos": 17,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n20",
+   "rate": 0,
+   "texto": "La puerta del refri se empaña.",
+   "hueco": 2.15,
+   "total": 1.905,
+   "inicio": 0.1,
+   "voz": 1.655,
+   "sobra": 0.495,
+   "archivo": "rate-0/n20.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.1,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "puerta",
+     "t": 0.2655,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "del",
+     "t": 0.6517,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "refri",
+     "t": 0.8723,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 1.2033,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "empaña",
+     "t": 1.3688,
+     "pos": 23,
+     "largo": 6
+    }
+   ]
+  },
+  {
+   "id": "n20",
+   "rate": 1,
+   "texto": "La puerta del refri se empaña.",
+   "hueco": 2.15,
+   "total": 1.7115,
+   "inicio": 0.095,
+   "voz": 1.485,
+   "sobra": 0.665,
+   "archivo": "rate-1/n20.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "puerta",
+     "t": 0.2435,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "del",
+     "t": 0.59,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "refri",
+     "t": 0.788,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 1.085,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "empaña",
+     "t": 1.2335,
+     "pos": 23,
+     "largo": 6
+    }
+   ]
+  },
+  {
+   "id": "n20",
+   "rate": 2,
+   "texto": "La puerta del refri se empaña.",
+   "hueco": 2.15,
+   "total": 1.5348,
+   "inicio": 0.08,
+   "voz": 1.33,
+   "sobra": 0.82,
+   "archivo": "rate-2/n20.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.08,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "puerta",
+     "t": 0.213,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "del",
+     "t": 0.5233,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "refri",
+     "t": 0.7007,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 0.9667,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "empaña",
+     "t": 1.0997,
+     "pos": 23,
+     "largo": 6
+    }
+   ]
+  },
+  {
+   "id": "n21",
+   "rate": 0,
+   "texto": "Como si alguien respirara.",
+   "hueco": 2.05,
+   "total": 1.37,
+   "inicio": 0.11,
+   "voz": 1.11,
+   "sobra": 0.94,
+   "archivo": "rate-0/n21.wav",
+   "palabras": [
+    {
+     "texto": "Como",
+     "t": 0.11,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "si",
+     "t": 0.3235,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "alguien",
+     "t": 0.4515,
+     "pos": 8,
+     "largo": 7
+    },
+    {
+     "texto": "respirara",
+     "t": 0.7931,
+     "pos": 16,
+     "largo": 9
+    }
+   ]
+  },
+  {
+   "id": "n21",
+   "rate": 1,
+   "texto": "Como si alguien respirara.",
+   "hueco": 2.05,
+   "total": 1.2371,
+   "inicio": 0.095,
+   "voz": 1.01,
+   "sobra": 1.04,
+   "archivo": "rate-1/n21.wav",
+   "palabras": [
+    {
+     "texto": "Como",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "si",
+     "t": 0.2892,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "alguien",
+     "t": 0.4058,
+     "pos": 8,
+     "largo": 7
+    },
+    {
+     "texto": "respirara",
+     "t": 0.7165,
+     "pos": 16,
+     "largo": 9
+    }
+   ]
+  },
+  {
+   "id": "n21",
+   "rate": 2,
+   "texto": "Como si alguien respirara.",
+   "hueco": 2.05,
+   "total": 1.107,
+   "inicio": 0.075,
+   "voz": 0.905,
+   "sobra": 1.145,
+   "archivo": "rate-2/n21.wav",
+   "palabras": [
+    {
+     "texto": "Como",
+     "t": 0.075,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "si",
+     "t": 0.249,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "alguien",
+     "t": 0.3535,
+     "pos": 8,
+     "largo": 7
+    },
+    {
+     "texto": "respirara",
+     "t": 0.6319,
+     "pos": 16,
+     "largo": 9
+    }
+   ]
+  },
+  {
+   "id": "n22",
+   "rate": 0,
+   "texto": "Dinero exacto. Doce pesos.",
+   "hueco": 2.15,
+   "total": 2.635,
+   "inicio": 0.095,
+   "voz": 2.39,
+   "sobra": -0.24,
+   "archivo": "rate-0/n22.wav",
+   "palabras": [
+    {
+     "texto": "Dinero",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "exacto",
+     "t": 0.605,
+     "pos": 7,
+     "largo": 6
+    },
+    {
+     "texto": "Doce",
+     "t": 1.545,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "pesos",
+     "t": 1.9723,
+     "pos": 20,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n22",
+   "rate": 1,
+   "texto": "Dinero exacto. Doce pesos.",
+   "hueco": 2.15,
+   "total": 2.3686,
+   "inicio": 0.09,
+   "voz": 2.14,
+   "sobra": 0.01,
+   "archivo": "rate-1/n22.wav",
+   "palabras": [
+    {
+     "texto": "Dinero",
+     "t": 0.09,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "exacto",
+     "t": 0.545,
+     "pos": 7,
+     "largo": 6
+    },
+    {
+     "texto": "Doce",
+     "t": 1.39,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "pesos",
+     "t": 1.7718,
+     "pos": 20,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n22",
+   "rate": 2,
+   "texto": "Dinero exacto. Doce pesos.",
+   "hueco": 2.15,
+   "total": 2.1229,
+   "inicio": 0.075,
+   "voz": 1.92,
+   "sobra": 0.23,
+   "archivo": "rate-2/n22.wav",
+   "palabras": [
+    {
+     "texto": "Dinero",
+     "t": 0.075,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "exacto",
+     "t": 0.48,
+     "pos": 7,
+     "largo": 6
+    },
+    {
+     "texto": "Doce",
+     "t": 1.235,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "pesos",
+     "t": 1.5805,
+     "pos": 20,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n23",
+   "rate": 0,
+   "texto": "Te tiemblan las manos.",
+   "hueco": 1.7,
+   "total": 1.37,
+   "inicio": 0.105,
+   "voz": 1.115,
+   "sobra": 0.585,
+   "archivo": "rate-0/n23.wav",
+   "palabras": [
+    {
+     "texto": "Te",
+     "t": 0.105,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "tiemblan",
+     "t": 0.257,
+     "pos": 3,
+     "largo": 8
+    },
+    {
+     "texto": "las",
+     "t": 0.7132,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "manos",
+     "t": 0.9159,
+     "pos": 16,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n23",
+   "rate": 1,
+   "texto": "Te tiemblan las manos.",
+   "hueco": 1.7,
+   "total": 1.2366,
+   "inicio": 0.1,
+   "voz": 1.0,
+   "sobra": 0.7,
+   "archivo": "rate-1/n23.wav",
+   "palabras": [
+    {
+     "texto": "Te",
+     "t": 0.1,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "tiemblan",
+     "t": 0.2364,
+     "pos": 3,
+     "largo": 8
+    },
+    {
+     "texto": "las",
+     "t": 0.6455,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "manos",
+     "t": 0.8273,
+     "pos": 16,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n23",
+   "rate": 2,
+   "texto": "Te tiemblan las manos.",
+   "hueco": 1.7,
+   "total": 1.1002,
+   "inicio": 0.09,
+   "voz": 0.89,
+   "sobra": 0.81,
+   "archivo": "rate-2/n23.wav",
+   "palabras": [
+    {
+     "texto": "Te",
+     "t": 0.09,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "tiemblan",
+     "t": 0.2114,
+     "pos": 3,
+     "largo": 8
+    },
+    {
+     "texto": "las",
+     "t": 0.5755,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "manos",
+     "t": 0.7373,
+     "pos": 16,
+     "largo": 5
+    }
+   ]
+  },
+  {
+   "id": "n24",
+   "rate": 0,
+   "texto": "No voltees.",
+   "hueco": 3.05,
+   "total": 0.95,
+   "inicio": 0.095,
+   "voz": 0.705,
+   "sobra": 2.345,
+   "archivo": "rate-0/n24.wav",
+   "palabras": [
+    {
+     "texto": "No",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "voltees",
+     "t": 0.2873,
+     "pos": 3,
+     "largo": 7
+    }
+   ]
+  },
+  {
+   "id": "n24",
+   "rate": 1,
+   "texto": "No voltees.",
+   "hueco": 3.05,
+   "total": 0.8587,
+   "inicio": 0.095,
+   "voz": 0.63,
+   "sobra": 2.42,
+   "archivo": "rate-1/n24.wav",
+   "palabras": [
+    {
+     "texto": "No",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "voltees",
+     "t": 0.2668,
+     "pos": 3,
+     "largo": 7
+    }
+   ]
+  },
+  {
+   "id": "n24",
+   "rate": 2,
+   "texto": "No voltees.",
+   "hueco": 3.05,
+   "total": 0.766,
+   "inicio": 0.075,
+   "voz": 0.57,
+   "sobra": 2.48,
+   "archivo": "rate-2/n24.wav",
+   "palabras": [
+    {
+     "texto": "No",
+     "t": 0.075,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "voltees",
+     "t": 0.2305,
+     "pos": 3,
+     "largo": 7
+    }
+   ]
+  },
+  {
+   "id": "n25",
+   "rate": 0,
+   "texto": "La puerta no se abre.",
+   "hueco": 1.4,
+   "total": 1.34,
+   "inicio": 0.1,
+   "voz": 1.09,
+   "sobra": 0.31,
+   "archivo": "rate-0/n25.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.1,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "puerta",
+     "t": 0.2557,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "no",
+     "t": 0.619,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.7748,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "abre",
+     "t": 0.9305,
+     "pos": 16,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n25",
+   "rate": 1,
+   "texto": "La puerta no se abre.",
+   "hueco": 1.4,
+   "total": 1.2078,
+   "inicio": 0.095,
+   "voz": 0.98,
+   "sobra": 0.42,
+   "archivo": "rate-1/n25.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "puerta",
+     "t": 0.235,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "no",
+     "t": 0.5617,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.7017,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "abre",
+     "t": 0.8417,
+     "pos": 16,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n25",
+   "rate": 2,
+   "texto": "La puerta no se abre.",
+   "hueco": 1.4,
+   "total": 1.0688,
+   "inicio": 0.085,
+   "voz": 0.88,
+   "sobra": 0.52,
+   "archivo": "rate-2/n25.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.085,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "puerta",
+     "t": 0.2107,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "no",
+     "t": 0.504,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.6298,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "abre",
+     "t": 0.7555,
+     "pos": 16,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n26",
+   "rate": 0,
+   "texto": "Se abre.",
+   "hueco": 0.85,
+   "total": 0.77,
+   "inicio": 0.04,
+   "voz": 0.58,
+   "sobra": 0.27,
+   "archivo": "rate-0/n26.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.04,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "abre",
+     "t": 0.2575,
+     "pos": 3,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n26",
+   "rate": 1,
+   "texto": "Se abre.",
+   "hueco": 0.85,
+   "total": 0.6919,
+   "inicio": 0.035,
+   "voz": 0.525,
+   "sobra": 0.325,
+   "archivo": "rate-1/n26.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.035,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "abre",
+     "t": 0.2319,
+     "pos": 3,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n26",
+   "rate": 2,
+   "texto": "Se abre.",
+   "hueco": 0.85,
+   "total": 0.6068,
+   "inicio": 0.035,
+   "voz": 0.465,
+   "sobra": 0.385,
+   "archivo": "rate-2/n26.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.035,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "abre",
+     "t": 0.2094,
+     "pos": 3,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n27",
+   "rate": 0,
+   "texto": "Pero tú no te moviste.",
+   "hueco": 2.65,
+   "total": 1.94,
+   "inicio": 0.1,
+   "voz": 1.69,
+   "sobra": 0.96,
+   "archivo": "rate-0/n27.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.1,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "tú",
+     "t": 0.4841,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "no",
+     "t": 0.7145,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 0.945,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "moviste",
+     "t": 1.1755,
+     "pos": 14,
+     "largo": 7
+    }
+   ]
+  },
+  {
+   "id": "n27",
+   "rate": 1,
+   "texto": "Pero tú no te moviste.",
+   "hueco": 2.65,
+   "total": 1.7392,
+   "inicio": 0.095,
+   "voz": 1.51,
+   "sobra": 1.14,
+   "archivo": "rate-1/n27.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "tú",
+     "t": 0.4382,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "no",
+     "t": 0.6441,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 0.85,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "moviste",
+     "t": 1.0559,
+     "pos": 14,
+     "largo": 7
+    }
+   ]
+  },
+  {
+   "id": "n27",
+   "rate": 2,
+   "texto": "Pero tú no te moviste.",
+   "hueco": 2.65,
+   "total": 1.5642,
+   "inicio": 0.09,
+   "voz": 1.345,
+   "sobra": 1.305,
+   "archivo": "rate-2/n27.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.09,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "tú",
+     "t": 0.3957,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "no",
+     "t": 0.5791,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 0.7625,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "moviste",
+     "t": 0.9459,
+     "pos": 14,
+     "largo": 7
+    }
+   ]
+  },
+  {
+   "id": "n28",
+   "rate": 0,
+   "texto": "En la cámara uno, alguien sale.",
+   "hueco": 2.25,
+   "total": 2.4,
+   "inicio": 0.095,
+   "voz": 2.155,
+   "sobra": 0.095,
+   "archivo": "rate-0/n28.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.095,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.2503,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "cámara",
+     "t": 0.4056,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "uno",
+     "t": 0.7679,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "alguien",
+     "t": 1.55,
+     "pos": 18,
+     "largo": 7
+    },
+    {
+     "texto": "sale",
+     "t": 1.9808,
+     "pos": 26,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n28",
+   "rate": 1,
+   "texto": "En la cámara uno, alguien sale.",
+   "hueco": 2.25,
+   "total": 2.1448,
+   "inicio": 0.08,
+   "voz": 1.93,
+   "sobra": 0.32,
+   "archivo": "rate-1/n28.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.08,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.2212,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "cámara",
+     "t": 0.3624,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "uno",
+     "t": 0.6918,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "alguien",
+     "t": 1.385,
+     "pos": 18,
+     "largo": 7
+    },
+    {
+     "texto": "sale",
+     "t": 1.7696,
+     "pos": 26,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n28",
+   "rate": 2,
+   "texto": "En la cámara uno, alguien sale.",
+   "hueco": 2.25,
+   "total": 1.9364,
+   "inicio": 0.08,
+   "voz": 1.72,
+   "sobra": 0.53,
+   "archivo": "rate-2/n28.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.08,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.2026,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "cámara",
+     "t": 0.3253,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "uno",
+     "t": 0.6115,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "alguien",
+     "t": 1.24,
+     "pos": 18,
+     "largo": 7
+    },
+    {
+     "texto": "sale",
+     "t": 1.5846,
+     "pos": 26,
+     "largo": 4
+    }
+   ]
+  },
+  {
+   "id": "n29",
+   "rate": 0,
+   "texto": "Trae tu chamarra.",
+   "hueco": 1.45,
+   "total": 1.135,
+   "inicio": 0.11,
+   "voz": 0.875,
+   "sobra": 0.575,
+   "archivo": "rate-0/n29.wav",
+   "palabras": [
+    {
+     "texto": "Trae",
+     "t": 0.11,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "tu",
+     "t": 0.3674,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "chamarra",
+     "t": 0.5218,
+     "pos": 8,
+     "largo": 8
+    }
+   ]
+  },
+  {
+   "id": "n29",
+   "rate": 1,
+   "texto": "Trae tu chamarra.",
+   "hueco": 1.45,
+   "total": 1.0197,
+   "inicio": 0.09,
+   "voz": 0.795,
+   "sobra": 0.655,
+   "archivo": "rate-1/n29.wav",
+   "palabras": [
+    {
+     "texto": "Trae",
+     "t": 0.09,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "tu",
+     "t": 0.3238,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "chamarra",
+     "t": 0.4641,
+     "pos": 8,
+     "largo": 8
+    }
+   ]
+  },
+  {
+   "id": "n29",
+   "rate": 2,
+   "texto": "Trae tu chamarra.",
+   "hueco": 1.45,
+   "total": 0.9183,
+   "inicio": 0.09,
+   "voz": 0.705,
+   "sobra": 0.745,
+   "archivo": "rate-2/n29.wav",
+   "palabras": [
+    {
+     "texto": "Trae",
+     "t": 0.09,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "tu",
+     "t": 0.2974,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "chamarra",
+     "t": 0.4218,
+     "pos": 8,
+     "largo": 8
+    }
+   ]
+  },
+  {
+   "id": "n30",
+   "rate": 0,
+   "texto": "Y tú sigues adentro.",
+   "hueco": 1.9,
+   "total": 1.55,
+   "inicio": 0.035,
+   "voz": 1.365,
+   "sobra": 0.535,
+   "archivo": "rate-0/n30.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.035,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "tú",
+     "t": 0.23,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "sigues",
+     "t": 0.425,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "adentro",
+     "t": 0.88,
+     "pos": 12,
+     "largo": 7
+    }
+   ]
+  },
+  {
+   "id": "n30",
+   "rate": 1,
+   "texto": "Y tú sigues adentro.",
+   "hueco": 1.9,
+   "total": 1.398,
+   "inicio": 0.02,
+   "voz": 1.24,
+   "sobra": 0.66,
+   "archivo": "rate-1/n30.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.02,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "tú",
+     "t": 0.1971,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "sigues",
+     "t": 0.3743,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "adentro",
+     "t": 0.7876,
+     "pos": 12,
+     "largo": 7
+    }
+   ]
+  },
+  {
+   "id": "n30",
+   "rate": 2,
+   "texto": "Y tú sigues adentro.",
+   "hueco": 1.9,
+   "total": 1.2585,
+   "inicio": 0.02,
+   "voz": 1.105,
+   "sobra": 0.795,
+   "archivo": "rate-2/n30.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.02,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "tú",
+     "t": 0.1779,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "sigues",
+     "t": 0.3357,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "adentro",
+     "t": 0.704,
+     "pos": 12,
+     "largo": 7
+    }
+   ]
+  }
+ ]
+}

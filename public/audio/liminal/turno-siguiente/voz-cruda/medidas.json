@@ -1,0 +1,93 @@
+{
+    "voz":  "Microsoft Sabina Desktop",
+    "sampleRate":  22050,
+    "umbralDb":  -40,
+    "generado":  "2026-11-27 02:54",
+    "nota":  "voz = primer a último sample sobre el umbral; total incluye el silencio de SAPI; sobra = hueco - voz (negativo = no cabe)",
+    "medidas":  [
+                    {
+                        "id":  "pa-00",
+                        "texto":  "Ventanilla dos.",
+                        "rate":  3,
+                        "hueco":  0.8,
+                        "total":  1.298,
+                        "inicio":  0.073,
+                        "voz":  0.668,
+                        "cola":  0.557,
+                        "sobra":  0.132,
+                        "cabe":  true,
+                        "picoDb":  -4.7,
+                        "archivo":  "pa-00.wav"
+                    },
+                    {
+                        "id":  "pa-01",
+                        "texto":  "Turno A, cero cuarenta y ocho. Ventanilla tres.",
+                        "rate":  3,
+                        "hueco":  2.8,
+                        "total":  3.368,
+                        "inicio":  0.091,
+                        "voz":  2.709,
+                        "cola":  0.568,
+                        "sobra":  0.091,
+                        "cabe":  true,
+                        "picoDb":  -4.7,
+                        "archivo":  "pa-01.wav"
+                    },
+                    {
+                        "id":  "pa-02",
+                        "texto":  "Turno A, cero cincuenta y uno. Ventanilla tres.",
+                        "rate":  3,
+                        "hueco":  2.8,
+                        "total":  3.379,
+                        "inicio":  0.091,
+                        "voz":  2.72,
+                        "cola":  0.568,
+                        "sobra":  0.08,
+                        "cabe":  true,
+                        "picoDb":  -4.7,
+                        "archivo":  "pa-02.wav"
+                    },
+                    {
+                        "id":  "pa-03",
+                        "texto":  "Turno A, cero cuarenta y nueve. Ventanilla tres.",
+                        "rate":  3,
+                        "hueco":  2.8,
+                        "total":  3.401,
+                        "inicio":  0.091,
+                        "voz":  2.743,
+                        "cola":  0.568,
+                        "sobra":  0.057,
+                        "cabe":  true,
+                        "picoDb":  -4.7,
+                        "archivo":  "pa-03.wav"
+                    },
+                    {
+                        "id":  "pa-04",
+                        "texto":  "Turno A, cero cincuenta y dos. Ventanilla tres.",
+                        "rate":  3,
+                        "hueco":  2.8,
+                        "total":  3.436,
+                        "inicio":  0.091,
+                        "voz":  2.777,
+                        "cola":  0.568,
+                        "sobra":  0.023,
+                        "cabe":  true,
+                        "picoDb":  -4.7,
+                        "archivo":  "pa-04.wav"
+                    },
+                    {
+                        "id":  "pa-05",
+                        "texto":  "Turno A, cero cincuenta y tres. Ventanilla tres.",
+                        "rate":  3,
+                        "hueco":  2.8,
+                        "total":  3.474,
+                        "inicio":  0.091,
+                        "voz":  2.816,
+                        "cola":  0.568,
+                        "sobra":  -0.016,
+                        "cabe":  false,
+                        "picoDb":  -4.7,
+                        "archivo":  "pa-05.wav"
+                    }
+                ]
+}

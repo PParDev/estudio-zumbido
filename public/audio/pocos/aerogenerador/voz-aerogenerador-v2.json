@@ -1,0 +1,140 @@
+{
+  "voz": "Microsoft Sabina Desktop",
+  "rates": [
+    0,
+    1,
+    2
+  ],
+  "lineas": [
+    {
+      "id": "n1",
+      "texto": "A más de cien metros… afuera.",
+      "hueco": 2.2
+    },
+    {
+      "id": "n2",
+      "texto": "Pero todo empieza aquí abajo, dentro de la torre.",
+      "hueco": 3.2
+    },
+    {
+      "id": "n3",
+      "texto": "Para arriba. Sin elevador.",
+      "hueco": 1.7
+    },
+    {
+      "id": "n4",
+      "texto": "Freno del pecho al cable. Lo jalas…",
+      "hueco": 2.8
+    },
+    {
+      "id": "n5",
+      "texto": "Se traba solo. Primer peldaño.",
+      "hueco": 2.1
+    },
+    {
+      "id": "n6",
+      "texto": "Si resbalas a medio camino… clac. Y te detiene.",
+      "hueco": 3.8
+    },
+    {
+      "id": "n7",
+      "texto": "Primera plataforma. La torre va por tramos, y cada uno acaba en un descanso como este.",
+      "hueco": 6
+    },
+    {
+      "id": "n8",
+      "texto": "Tapa. Gancho a la pared. Aire.",
+      "hueco": 2.7
+    },
+    {
+      "id": "n9",
+      "texto": "Y arriba, otro igual. Y otro.",
+      "hueco": 2.5
+    },
+    {
+      "id": "n10",
+      "texto": "Último tramo. Los brazos ya pesan.",
+      "hueco": 2.3
+    },
+    {
+      "id": "n11",
+      "texto": "Subir a mano puede tomar de veinte minutos a una hora.",
+      "hueco": 3.8
+    },
+    {
+      "id": "n12",
+      "texto": "Por fin: la góndola. Aquí adentro va el generador.",
+      "hueco": 3.5
+    },
+    {
+      "id": "n13",
+      "texto": "Todo esto… encima de la torre.",
+      "hueco": 2.4
+    },
+    {
+      "id": "n14",
+      "texto": "Puede pasar de cien toneladas. Y la subieron con grúa.",
+      "hueco": 3.6
+    },
+    {
+      "id": "n15",
+      "texto": "Ahora sí. Último gancho… pestillo… y empujas.",
+      "hueco": 3.3
+    },
+    {
+      "id": "n16",
+      "texto": "Y de golpe: viento.",
+      "hueco": 1.7
+    },
+    {
+      "id": "n17",
+      "texto": "Aquí arriba sopla más fuerte que abajo. Por eso las torres son tan altas.",
+      "hueco": 5.1
+    },
+    {
+      "id": "n18",
+      "texto": "Gancho al techo. Y te paras… despacio.",
+      "hueco": 2.9
+    },
+    {
+      "id": "n19",
+      "texto": "Esta vista… la tienen muy pocos.",
+      "hueco": 2.3
+    },
+    {
+      "id": "n20",
+      "texto": "El aspa no se acaba. Más de sesenta metros.",
+      "hueco": 3.4
+    },
+    {
+      "id": "n21",
+      "texto": "Y están quietas. A propósito.",
+      "hueco": 2.2
+    },
+    {
+      "id": "n22",
+      "texto": "Para trabajar aquí, el rotor se frena… y se traba.",
+      "hueco": 3.7
+    },
+    {
+      "id": "n23",
+      "texto": "Ahora imagínala girando.",
+      "hueco": 1.3
+    },
+    {
+      "id": "n24",
+      "texto": "Esa punta, allá arriba, pasa de doscientos cincuenta kilómetros por hora.",
+      "hueco": 5.1
+    },
+    {
+      "id": "n25",
+      "texto": "Las de allá, igual de rápido.",
+      "hueco": 2.1
+    },
+    {
+      "id": "n26",
+      "texto": "Desde la carretera… se ven lentas.",
+      "hueco": 2.8
+    }
+  ]
+}

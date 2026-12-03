@@ -1,0 +1,18 @@
+{
+  "cinta": "turno-siguiente (piloto 90 s)",
+  "voz": "Microsoft Sabina Desktop",
+  "nota": "Texto para la voz de guion-90.md, tal cual. PA = megafonía (Rate 3, D1). E1–E6 = expediente (P5: lo más lento que quepa, objetivo Rate 0–1, nunca más rápido que Rate 2). hueco = 'Voz, tope' del guion (lo más que puede durar el habla sin pisar lo que sigue); previsto = la ventana de voz de la tabla. Rate por línea = la propuesta de guion-90 (E2 en Rate 1, las demás en Rate 0); las pruebas de Rate 0/1/2 de todo el expediente están en voz-cruda/rate-0, rate-1 y rate-2.",
+  "lineas": [
+    { "id": "pa-1", "guion": "PA-1", "inicio": 17.0, "texto": "Turno A, cero cuarenta y ocho. Ventanilla tres.", "previsto": 2.8, "hueco": 2.8, "rate": 3 },
+    { "id": "pa-2", "guion": "PA-2", "inicio": 22.4, "texto": "Turno A, cero cincuenta y uno. Ventanilla tres.", "previsto": 2.8, "hueco": 2.8, "rate": 3 },
+    { "id": "pa-3", "guion": "PA-3", "inicio": 26.6, "texto": "Turno A, cero cuarenta y nueve. Ventanilla tres.", "previsto": 2.8, "hueco": 2.8, "rate": 3 },
+    { "id": "pa-4", "guion": "PA-4", "inicio": 42.8, "texto": "Turno A, cero cincuenta. Ventanilla tres.", "previsto": 2.4, "hueco": 2.8, "rate": 3, "nota": "La pantalla sigue en 049. Tope 45.6." },
+    { "id": "pa-5", "guion": "PA-5", "inicio": 72.0, "texto": "Turno A, cero cincuenta y dos. Ventanilla tres.", "previsto": 2.8, "hueco": 2.8, "rate": 3, "nota": "Desafinada 1 semitono en el procesado, no aquí." },
+    { "id": "e1", "guion": "E1", "inicio": 0.2, "texto": "Grabación para el turno siguiente.", "previsto": 2.8, "hueco": 3.0, "rate": 0 },
+    { "id": "e2", "guion": "E2", "inicio": 5.9, "texto": "Folio ce erre, cero cero uno. Turno A, cero cincuenta y dos.", "previsto": 4.4, "hueco": 4.4, "rate": 1, "recortePausa": 0.24, "nota": "En Rate 1 el habla mide 4.59 s y el tope es 4.4: se quitan 0.24 s de la pausa del punto (0.79 → 0.55 s) al procesar, como PA-5 en la de 55 s. La voz no se acelera." },
+    { "id": "e3", "guion": "E3", "inicio": 38.4, "texto": "No había otros usuarios.", "previsto": 2.0, "hueco": 2.2, "rate": 0 },
+    { "id": "e4", "guion": "E4", "inicio": 58.8, "texto": "Cuatro horas sin registro. Sin incidentes.", "previsto": 3.4, "hueco": 3.8, "rate": 0 },
+    { "id": "e5", "guion": "E5", "inicio": 81.6, "texto": "Turno A, cero cincuenta y tres.", "previsto": 2.5, "hueco": 2.8, "rate": 0, "nota": "Por la bocina, sin desafinar." },
+    { "id": "e6", "guion": "E6", "inicio": 85.4, "texto": "Primera cinta recuperada. Espere su turno.", "previsto": 3.4, "hueco": 3.5, "rate": 0 }
+  ]
+}

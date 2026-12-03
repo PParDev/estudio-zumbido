@@ -1,0 +1,3078 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de plancton_ref.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-02T02:06:02",
+ "medidas": [
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "Clic... ¡y adiós luz!",
+   "hueco": 3,
+   "total": 1.735,
+   "inicio": 0.03,
+   "voz": 1.695,
+   "sobra": 1.305,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Clic",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 0.3,
+     "pos": 8,
+     "largo": 1
+    },
+    {
+     "texto": "adiós",
+     "t": 0.78,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "luz",
+     "t": 1.22,
+     "pos": 17,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Clic y adiós luz."
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "Clic... ¡y adiós luz!",
+   "hueco": 3,
+   "total": 1.5641,
+   "inicio": 0.03,
+   "voz": 1.525,
+   "sobra": 1.475,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Clic",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 0.2679,
+     "pos": 8,
+     "largo": 1
+    },
+    {
+     "texto": "adiós",
+     "t": 0.6964,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "luz",
+     "t": 1.0893,
+     "pos": 17,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Clic y adiós luz."
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "Clic... ¡y adiós luz!",
+   "hueco": 3,
+   "total": 1.3966,
+   "inicio": 0.02,
+   "voz": 1.365,
+   "sobra": 1.635,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Clic",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 0.24,
+     "pos": 8,
+     "largo": 1
+    },
+    {
+     "texto": "adiós",
+     "t": 0.624,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "luz",
+     "t": 0.976,
+     "pos": 17,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Clic y adiós luz."
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "Pero, ¿a dónde se fue? ¿Se salió por la ventana? ¿Se regresó al foco?",
+   "hueco": 7,
+   "total": 4.24,
+   "inicio": 0.025,
+   "voz": 4.175,
+   "sobra": 2.825,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 0.4,
+     "pos": 6,
+     "largo": 1
+    },
+    {
+     "texto": "dónde",
+     "t": 0.64,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 0.8,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "fue",
+     "t": 0.98,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "Se",
+     "t": 1.34,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "salió",
+     "t": 1.6,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 1.9,
+     "pos": 33,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 2.02,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "ventana",
+     "t": 2.12,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "Se",
+     "t": 2.64,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "regresó",
+     "t": 3.08,
+     "pos": 53,
+     "largo": 7
+    },
+    {
+     "texto": "al",
+     "t": 3.52,
+     "pos": 61,
+     "largo": 2
+    },
+    {
+     "texto": "foco",
+     "t": 3.62,
+     "pos": 64,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero, ¿a dónde se fue? ¿Se salió por la ventana? ¿Se regresó al foco?"
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "Pero, ¿a dónde se fue? ¿Se salió por la ventana? ¿Se regresó al foco?",
+   "hueco": 7,
+   "total": 3.7925,
+   "inicio": 0.025,
+   "voz": 3.73,
+   "sobra": 3.27,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 0.3571,
+     "pos": 6,
+     "largo": 1
+    },
+    {
+     "texto": "dónde",
+     "t": 0.5714,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 0.7143,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "fue",
+     "t": 0.875,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "Se",
+     "t": 1.1964,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "salió",
+     "t": 1.4286,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 1.6964,
+     "pos": 33,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 1.8036,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "ventana",
+     "t": 1.8929,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "Se",
+     "t": 2.3571,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "regresó",
+     "t": 2.75,
+     "pos": 53,
+     "largo": 7
+    },
+    {
+     "texto": "al",
+     "t": 3.1429,
+     "pos": 61,
+     "largo": 2
+    },
+    {
+     "texto": "foco",
+     "t": 3.2321,
+     "pos": 64,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero, ¿a dónde se fue? ¿Se salió por la ventana? ¿Se regresó al foco?"
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "Pero, ¿a dónde se fue? ¿Se salió por la ventana? ¿Se regresó al foco?",
+   "hueco": 7,
+   "total": 3.4021,
+   "inicio": 0.025,
+   "voz": 3.335,
+   "sobra": 3.665,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 0.32,
+     "pos": 6,
+     "largo": 1
+    },
+    {
+     "texto": "dónde",
+     "t": 0.512,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 0.64,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "fue",
+     "t": 0.784,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "Se",
+     "t": 1.072,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "salió",
+     "t": 1.28,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 1.52,
+     "pos": 33,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 1.616,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "ventana",
+     "t": 1.696,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "Se",
+     "t": 2.112,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "regresó",
+     "t": 2.464,
+     "pos": 53,
+     "largo": 7
+    },
+    {
+     "texto": "al",
+     "t": 2.816,
+     "pos": 61,
+     "largo": 2
+    },
+    {
+     "texto": "foco",
+     "t": 2.896,
+     "pos": 64,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero, ¿a dónde se fue? ¿Se salió por la ventana? ¿Se regresó al foco?"
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "Congelemos justo el clic. ¡Mira! Esta es la luz que ya iba en camino.",
+   "hueco": 6,
+   "total": 4.16,
+   "inicio": 0.02,
+   "voz": 4.085,
+   "sobra": 1.915,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "Congelemos",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 10
+    },
+    {
+     "texto": "justo",
+     "t": 0.54,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.86,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "clic",
+     "t": 1.0,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "Mira",
+     "t": 1.58,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "Esta",
+     "t": 2.28,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 2.64,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 2.76,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "luz",
+     "t": 2.86,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 3.06,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "ya",
+     "t": 3.2,
+     "pos": 52,
+     "largo": 2
+    },
+    {
+     "texto": "iba",
+     "t": 3.36,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 3.56,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "camino",
+     "t": 3.7,
+     "pos": 62,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "congelemos justo el clic. ¡Mira! Esta es la luz que ya iba en camino."
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "Congelemos justo el clic. ¡Mira! Esta es la luz que ya iba en camino.",
+   "hueco": 6,
+   "total": 3.7181,
+   "inicio": 0.01,
+   "voz": 3.665,
+   "sobra": 2.335,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "Congelemos",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 10
+    },
+    {
+     "texto": "justo",
+     "t": 0.4821,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.7679,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "clic",
+     "t": 0.8929,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "Mira",
+     "t": 1.4107,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "Esta",
+     "t": 2.0357,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 2.3571,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 2.4643,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "luz",
+     "t": 2.5536,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.7321,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "ya",
+     "t": 2.8571,
+     "pos": 52,
+     "largo": 2
+    },
+    {
+     "texto": "iba",
+     "t": 3.0,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 3.1786,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "camino",
+     "t": 3.3036,
+     "pos": 62,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "congelemos justo el clic. ¡Mira! Esta es la luz que ya iba en camino."
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "Congelemos justo el clic. ¡Mira! Esta es la luz que ya iba en camino.",
+   "hueco": 6,
+   "total": 3.3247,
+   "inicio": 0.01,
+   "voz": 3.28,
+   "sobra": 2.72,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "Congelemos",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 10
+    },
+    {
+     "texto": "justo",
+     "t": 0.432,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.688,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "clic",
+     "t": 0.8,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "Mira",
+     "t": 1.264,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "Esta",
+     "t": 1.824,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 2.112,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 2.208,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "luz",
+     "t": 2.288,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.448,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "ya",
+     "t": 2.56,
+     "pos": 52,
+     "largo": 2
+    },
+    {
+     "texto": "iba",
+     "t": 2.688,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 2.848,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "camino",
+     "t": 2.96,
+     "pos": 62,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "congelemos justo el clic. ¡Mira! Esta es la luz que ya iba en camino."
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "No se escapa: rebota. De la pared al techo, del techo al piso, ¡y otra vez!",
+   "hueco": 7,
+   "total": 5.425,
+   "inicio": 0.03,
+   "voz": 5.36,
+   "sobra": 1.64,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "No",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "escapa",
+     "t": 0.3,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "rebota",
+     "t": 0.9,
+     "pos": 14,
+     "largo": 6
+    },
+    {
+     "texto": "De",
+     "t": 2.0,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 2.12,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "pared",
+     "t": 2.24,
+     "pos": 28,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 2.52,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "techo",
+     "t": 2.68,
+     "pos": 37,
+     "largo": 5
+    },
+    {
+     "texto": "del",
+     "t": 3.22,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "techo",
+     "t": 3.42,
+     "pos": 48,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 3.78,
+     "pos": 54,
+     "largo": 2
+    },
+    {
+     "texto": "piso",
+     "t": 3.88,
+     "pos": 57,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 4.2,
+     "pos": 63,
+     "largo": 1
+    },
+    {
+     "texto": "otra",
+     "t": 4.62,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "vez",
+     "t": 4.88,
+     "pos": 71,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "No se escapa, rebota. De la pared al techo, del techo al piso y otra vez."
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "No se escapa: rebota. De la pared al techo, del techo al piso, ¡y otra vez!",
+   "hueco": 7,
+   "total": 4.8378,
+   "inicio": 0.01,
+   "voz": 4.805,
+   "sobra": 2.195,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "No",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "escapa",
+     "t": 0.2679,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "rebota",
+     "t": 0.8036,
+     "pos": 14,
+     "largo": 6
+    },
+    {
+     "texto": "De",
+     "t": 1.7857,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.8929,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "pared",
+     "t": 2.0,
+     "pos": 28,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 2.25,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "techo",
+     "t": 2.3929,
+     "pos": 37,
+     "largo": 5
+    },
+    {
+     "texto": "del",
+     "t": 2.875,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "techo",
+     "t": 3.0536,
+     "pos": 48,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 3.375,
+     "pos": 54,
+     "largo": 2
+    },
+    {
+     "texto": "piso",
+     "t": 3.4643,
+     "pos": 57,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 3.75,
+     "pos": 63,
+     "largo": 1
+    },
+    {
+     "texto": "otra",
+     "t": 4.125,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "vez",
+     "t": 4.3571,
+     "pos": 71,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "No se escapa, rebota. De la pared al techo, del techo al piso y otra vez."
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "No se escapa: rebota. De la pared al techo, del techo al piso, ¡y otra vez!",
+   "hueco": 7,
+   "total": 4.3445,
+   "inicio": 0.01,
+   "voz": 4.31,
+   "sobra": 2.69,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "No",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "escapa",
+     "t": 0.24,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "rebota",
+     "t": 0.72,
+     "pos": 14,
+     "largo": 6
+    },
+    {
+     "texto": "De",
+     "t": 1.6,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.696,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "pared",
+     "t": 1.792,
+     "pos": 28,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 2.016,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "techo",
+     "t": 2.144,
+     "pos": 37,
+     "largo": 5
+    },
+    {
+     "texto": "del",
+     "t": 2.576,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "techo",
+     "t": 2.736,
+     "pos": 48,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 3.024,
+     "pos": 54,
+     "largo": 2
+    },
+    {
+     "texto": "piso",
+     "t": 3.104,
+     "pos": 57,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 3.36,
+     "pos": 63,
+     "largo": 1
+    },
+    {
+     "texto": "otra",
+     "t": 3.696,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "vez",
+     "t": 3.904,
+     "pos": 71,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "No se escapa, rebota. De la pared al techo, del techo al piso y otra vez."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "Pero en cada rebote, la pared se queda con un poquito. Hasta una pared blanca: de cada cien partes, rebota unas ochenta y cinco.",
+   "hueco": 9,
+   "total": 7.375,
+   "inicio": 0.03,
+   "voz": 7.275,
+   "sobra": 1.725,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.18,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 0.3,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "rebote",
+     "t": 0.56,
+     "pos": 13,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 1.28,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "pared",
+     "t": 1.34,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 1.64,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "queda",
+     "t": 1.82,
+     "pos": 33,
+     "largo": 5
+    },
+    {
+     "texto": "con",
+     "t": 2.06,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "un",
+     "t": 2.24,
+     "pos": 43,
+     "largo": 2
+    },
+    {
+     "texto": "poquito",
+     "t": 2.36,
+     "pos": 46,
+     "largo": 7
+    },
+    {
+     "texto": "Hasta",
+     "t": 3.04,
+     "pos": 55,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 3.38,
+     "pos": 61,
+     "largo": 3
+    },
+    {
+     "texto": "pared",
+     "t": 3.58,
+     "pos": 65,
+     "largo": 5
+    },
+    {
+     "texto": "blanca",
+     "t": 3.86,
+     "pos": 71,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 4.56,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 4.68,
+     "pos": 82,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 4.94,
+     "pos": 87,
+     "largo": 4
+    },
+    {
+     "texto": "partes",
+     "t": 5.12,
+     "pos": 92,
+     "largo": 6
+    },
+    {
+     "texto": "rebota",
+     "t": 6.04,
+     "pos": 100,
+     "largo": 6
+    },
+    {
+     "texto": "unas",
+     "t": 6.32,
+     "pos": 107,
+     "largo": 4
+    },
+    {
+     "texto": "ochenta",
+     "t": 6.56,
+     "pos": 112,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 6.9325,
+     "pos": 120,
+     "largo": 1
+    },
+    {
+     "texto": "cinco",
+     "t": 7.0256,
+     "pos": 122,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero en cada rebote, la pared se queda con un poquito, hasta una pared blanca. De cada 100 partes, rebota unas 85."
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "Pero en cada rebote, la pared se queda con un poquito. Hasta una pared blanca: de cada cien partes, rebota unas ochenta y cinco.",
+   "hueco": 9,
+   "total": 6.5557,
+   "inicio": 0.015,
+   "voz": 6.52,
+   "sobra": 2.48,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.1607,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 0.2679,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "rebote",
+     "t": 0.5,
+     "pos": 13,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 1.1429,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "pared",
+     "t": 1.1964,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 1.4643,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "queda",
+     "t": 1.625,
+     "pos": 33,
+     "largo": 5
+    },
+    {
+     "texto": "con",
+     "t": 1.8393,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "un",
+     "t": 2.0,
+     "pos": 43,
+     "largo": 2
+    },
+    {
+     "texto": "poquito",
+     "t": 2.1071,
+     "pos": 46,
+     "largo": 7
+    },
+    {
+     "texto": "Hasta",
+     "t": 2.7143,
+     "pos": 55,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 3.0179,
+     "pos": 61,
+     "largo": 3
+    },
+    {
+     "texto": "pared",
+     "t": 3.1964,
+     "pos": 65,
+     "largo": 5
+    },
+    {
+     "texto": "blanca",
+     "t": 3.4464,
+     "pos": 71,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 4.0714,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 4.1786,
+     "pos": 82,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 4.4107,
+     "pos": 87,
+     "largo": 4
+    },
+    {
+     "texto": "partes",
+     "t": 4.5714,
+     "pos": 92,
+     "largo": 6
+    },
+    {
+     "texto": "rebota",
+     "t": 5.3929,
+     "pos": 100,
+     "largo": 6
+    },
+    {
+     "texto": "unas",
+     "t": 5.6429,
+     "pos": 107,
+     "largo": 4
+    },
+    {
+     "texto": "ochenta",
+     "t": 5.8571,
+     "pos": 112,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 6.1897,
+     "pos": 120,
+     "largo": 1
+    },
+    {
+     "texto": "cinco",
+     "t": 6.2729,
+     "pos": 122,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero en cada rebote, la pared se queda con un poquito, hasta una pared blanca. De cada 100 partes, rebota unas 85."
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "Pero en cada rebote, la pared se queda con un poquito. Hasta una pared blanca: de cada cien partes, rebota unas ochenta y cinco.",
+   "hueco": 9,
+   "total": 5.888,
+   "inicio": 0.015,
+   "voz": 5.835,
+   "sobra": 3.165,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.144,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 0.24,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "rebote",
+     "t": 0.448,
+     "pos": 13,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 1.024,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "pared",
+     "t": 1.072,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 1.312,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "queda",
+     "t": 1.456,
+     "pos": 33,
+     "largo": 5
+    },
+    {
+     "texto": "con",
+     "t": 1.648,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "un",
+     "t": 1.792,
+     "pos": 43,
+     "largo": 2
+    },
+    {
+     "texto": "poquito",
+     "t": 1.888,
+     "pos": 46,
+     "largo": 7
+    },
+    {
+     "texto": "Hasta",
+     "t": 2.432,
+     "pos": 55,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 2.704,
+     "pos": 61,
+     "largo": 3
+    },
+    {
+     "texto": "pared",
+     "t": 2.864,
+     "pos": 65,
+     "largo": 5
+    },
+    {
+     "texto": "blanca",
+     "t": 3.088,
+     "pos": 71,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 3.648,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 3.744,
+     "pos": 82,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 3.952,
+     "pos": 87,
+     "largo": 4
+    },
+    {
+     "texto": "partes",
+     "t": 4.096,
+     "pos": 92,
+     "largo": 6
+    },
+    {
+     "texto": "rebota",
+     "t": 4.832,
+     "pos": 100,
+     "largo": 6
+    },
+    {
+     "texto": "unas",
+     "t": 5.056,
+     "pos": 107,
+     "largo": 4
+    },
+    {
+     "texto": "ochenta",
+     "t": 5.248,
+     "pos": 112,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 5.546,
+     "pos": 120,
+     "largo": 1
+    },
+    {
+     "texto": "cinco",
+     "t": 5.6205,
+     "pos": 122,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero en cada rebote, la pared se queda con un poquito, hasta una pared blanca. De cada 100 partes, rebota unas 85."
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "¿Y si pones puros espejos? ¡Tampoco! Después de unos doscientos rebotes, quedan como dos de cada mil.",
+   "hueco": 8,
+   "total": 6.235,
+   "inicio": 0.03,
+   "voz": 6.18,
+   "sobra": 1.82,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "si",
+     "t": 0.12,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "pones",
+     "t": 0.22,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "puros",
+     "t": 0.52,
+     "pos": 12,
+     "largo": 5
+    },
+    {
+     "texto": "espejos",
+     "t": 0.84,
+     "pos": 18,
+     "largo": 7
+    },
+    {
+     "texto": "Tampoco",
+     "t": 1.84,
+     "pos": 27,
+     "largo": 7
+    },
+    {
+     "texto": "Después",
+     "t": 2.84,
+     "pos": 37,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 3.18,
+     "pos": 45,
+     "largo": 2
+    },
+    {
+     "texto": "unos",
+     "t": 3.34,
+     "pos": 48,
+     "largo": 4
+    },
+    {
+     "texto": "doscientos",
+     "t": 3.56,
+     "pos": 53,
+     "largo": 10
+    },
+    {
+     "texto": "rebotes",
+     "t": 3.98,
+     "pos": 64,
+     "largo": 7
+    },
+    {
+     "texto": "quedan",
+     "t": 4.74,
+     "pos": 73,
+     "largo": 6
+    },
+    {
+     "texto": "como",
+     "t": 5.16,
+     "pos": 80,
+     "largo": 4
+    },
+    {
+     "texto": "dos",
+     "t": 5.36,
+     "pos": 85,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 5.6,
+     "pos": 89,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 5.74,
+     "pos": 92,
+     "largo": 4
+    },
+    {
+     "texto": "mil",
+     "t": 5.96,
+     "pos": 97,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Y si pones puros espejos? Tampoco. Después de unos 200 rebotes, quedan como 2 de cada 1,000."
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "¿Y si pones puros espejos? ¡Tampoco! Después de unos doscientos rebotes, quedan como dos de cada mil.",
+   "hueco": 8,
+   "total": 5.5704,
+   "inicio": 0.01,
+   "voz": 5.545,
+   "sobra": 2.455,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "si",
+     "t": 0.1071,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "pones",
+     "t": 0.1964,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "puros",
+     "t": 0.4643,
+     "pos": 12,
+     "largo": 5
+    },
+    {
+     "texto": "espejos",
+     "t": 0.75,
+     "pos": 18,
+     "largo": 7
+    },
+    {
+     "texto": "Tampoco",
+     "t": 1.6429,
+     "pos": 27,
+     "largo": 7
+    },
+    {
+     "texto": "Después",
+     "t": 2.5357,
+     "pos": 37,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 2.8393,
+     "pos": 45,
+     "largo": 2
+    },
+    {
+     "texto": "unos",
+     "t": 2.9821,
+     "pos": 48,
+     "largo": 4
+    },
+    {
+     "texto": "doscientos",
+     "t": 3.1786,
+     "pos": 53,
+     "largo": 10
+    },
+    {
+     "texto": "rebotes",
+     "t": 3.5536,
+     "pos": 64,
+     "largo": 7
+    },
+    {
+     "texto": "quedan",
+     "t": 4.2321,
+     "pos": 73,
+     "largo": 6
+    },
+    {
+     "texto": "como",
+     "t": 4.6071,
+     "pos": 80,
+     "largo": 4
+    },
+    {
+     "texto": "dos",
+     "t": 4.7857,
+     "pos": 85,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 5.0,
+     "pos": 89,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 5.125,
+     "pos": 92,
+     "largo": 4
+    },
+    {
+     "texto": "mil",
+     "t": 5.3214,
+     "pos": 97,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Y si pones puros espejos? Tampoco. Después de unos 200 rebotes, quedan como 2 de cada 1,000."
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "¿Y si pones puros espejos? ¡Tampoco! Después de unos doscientos rebotes, quedan como dos de cada mil.",
+   "hueco": 8,
+   "total": 4.9783,
+   "inicio": 0.01,
+   "voz": 4.96,
+   "sobra": 3.04,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "si",
+     "t": 0.096,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "pones",
+     "t": 0.176,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "puros",
+     "t": 0.416,
+     "pos": 12,
+     "largo": 5
+    },
+    {
+     "texto": "espejos",
+     "t": 0.672,
+     "pos": 18,
+     "largo": 7
+    },
+    {
+     "texto": "Tampoco",
+     "t": 1.472,
+     "pos": 27,
+     "largo": 7
+    },
+    {
+     "texto": "Después",
+     "t": 2.272,
+     "pos": 37,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 2.544,
+     "pos": 45,
+     "largo": 2
+    },
+    {
+     "texto": "unos",
+     "t": 2.672,
+     "pos": 48,
+     "largo": 4
+    },
+    {
+     "texto": "doscientos",
+     "t": 2.848,
+     "pos": 53,
+     "largo": 10
+    },
+    {
+     "texto": "rebotes",
+     "t": 3.184,
+     "pos": 64,
+     "largo": 7
+    },
+    {
+     "texto": "quedan",
+     "t": 3.792,
+     "pos": 73,
+     "largo": 6
+    },
+    {
+     "texto": "como",
+     "t": 4.128,
+     "pos": 80,
+     "largo": 4
+    },
+    {
+     "texto": "dos",
+     "t": 4.288,
+     "pos": 85,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 4.48,
+     "pos": 89,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 4.592,
+     "pos": 92,
+     "largo": 4
+    },
+    {
+     "texto": "mil",
+     "t": 4.768,
+     "pos": 97,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Y si pones puros espejos? Tampoco. Después de unos 200 rebotes, quedan como 2 de cada 1,000."
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "Y todo eso pasa en unas cuatro millonésimas de segundo. Mientras parpadeas, ¡podría pasar más de veinte mil veces!",
+   "hueco": 8,
+   "total": 6.88,
+   "inicio": 0.025,
+   "voz": 6.775,
+   "sobra": 1.225,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "todo",
+     "t": 0.12,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "eso",
+     "t": 0.36,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "pasa",
+     "t": 0.58,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.92,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "unas",
+     "t": 1.16,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "cuatro",
+     "t": 1.42,
+     "pos": 24,
+     "largo": 6
+    },
+    {
+     "texto": "millonésimas",
+     "t": 1.74,
+     "pos": 31,
+     "largo": 12
+    },
+    {
+     "texto": "de",
+     "t": 2.38,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "segundo",
+     "t": 2.48,
+     "pos": 47,
+     "largo": 7
+    },
+    {
+     "texto": "Mientras",
+     "t": 3.48,
+     "pos": 56,
+     "largo": 8
+    },
+    {
+     "texto": "parpadeas",
+     "t": 3.82,
+     "pos": 65,
+     "largo": 9
+    },
+    {
+     "texto": "podría",
+     "t": 4.7,
+     "pos": 76,
+     "largo": 6
+    },
+    {
+     "texto": "pasar",
+     "t": 5.14,
+     "pos": 84,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 5.52,
+     "pos": 90,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 5.76,
+     "pos": 94,
+     "largo": 2
+    },
+    {
+     "texto": "veinte",
+     "t": 5.88,
+     "pos": 97,
+     "largo": 6
+    },
+    {
+     "texto": "mil",
+     "t": 6.12,
+     "pos": 104,
+     "largo": 3
+    },
+    {
+     "texto": "veces",
+     "t": 6.32,
+     "pos": 108,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y todo eso pasa en unas 4 millonésimas de segundo. Mientras parpadeas, podría pasar más de 20 mil veces."
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "Y todo eso pasa en unas cuatro millonésimas de segundo. Mientras parpadeas, ¡podría pasar más de veinte mil veces!",
+   "hueco": 8,
+   "total": 6.1532,
+   "inicio": 0.01,
+   "voz": 6.08,
+   "sobra": 1.92,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "todo",
+     "t": 0.1071,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "eso",
+     "t": 0.3214,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "pasa",
+     "t": 0.5179,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.8214,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "unas",
+     "t": 1.0357,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "cuatro",
+     "t": 1.2679,
+     "pos": 24,
+     "largo": 6
+    },
+    {
+     "texto": "millonésimas",
+     "t": 1.5536,
+     "pos": 31,
+     "largo": 12
+    },
+    {
+     "texto": "de",
+     "t": 2.125,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "segundo",
+     "t": 2.2143,
+     "pos": 47,
+     "largo": 7
+    },
+    {
+     "texto": "Mientras",
+     "t": 3.1071,
+     "pos": 56,
+     "largo": 8
+    },
+    {
+     "texto": "parpadeas",
+     "t": 3.4107,
+     "pos": 65,
+     "largo": 9
+    },
+    {
+     "texto": "podría",
+     "t": 4.1964,
+     "pos": 76,
+     "largo": 6
+    },
+    {
+     "texto": "pasar",
+     "t": 4.5893,
+     "pos": 84,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 4.9286,
+     "pos": 90,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 5.1429,
+     "pos": 94,
+     "largo": 2
+    },
+    {
+     "texto": "veinte",
+     "t": 5.25,
+     "pos": 97,
+     "largo": 6
+    },
+    {
+     "texto": "mil",
+     "t": 5.4643,
+     "pos": 104,
+     "largo": 3
+    },
+    {
+     "texto": "veces",
+     "t": 5.6429,
+     "pos": 108,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y todo eso pasa en unas 4 millonésimas de segundo. Mientras parpadeas, podría pasar más de 20 mil veces."
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "Y todo eso pasa en unas cuatro millonésimas de segundo. Mientras parpadeas, ¡podría pasar más de veinte mil veces!",
+   "hueco": 8,
+   "total": 5.5154,
+   "inicio": 0.01,
+   "voz": 5.44,
+   "sobra": 2.56,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "todo",
+     "t": 0.096,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "eso",
+     "t": 0.288,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "pasa",
+     "t": 0.464,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.736,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "unas",
+     "t": 0.928,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "cuatro",
+     "t": 1.136,
+     "pos": 24,
+     "largo": 6
+    },
+    {
+     "texto": "millonésimas",
+     "t": 1.392,
+     "pos": 31,
+     "largo": 12
+    },
+    {
+     "texto": "de",
+     "t": 1.904,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "segundo",
+     "t": 1.984,
+     "pos": 47,
+     "largo": 7
+    },
+    {
+     "texto": "Mientras",
+     "t": 2.784,
+     "pos": 56,
+     "largo": 8
+    },
+    {
+     "texto": "parpadeas",
+     "t": 3.056,
+     "pos": 65,
+     "largo": 9
+    },
+    {
+     "texto": "podría",
+     "t": 3.76,
+     "pos": 76,
+     "largo": 6
+    },
+    {
+     "texto": "pasar",
+     "t": 4.112,
+     "pos": 84,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 4.416,
+     "pos": 90,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 4.608,
+     "pos": 94,
+     "largo": 2
+    },
+    {
+     "texto": "veinte",
+     "t": 4.704,
+     "pos": 97,
+     "largo": 6
+    },
+    {
+     "texto": "mil",
+     "t": 4.896,
+     "pos": 104,
+     "largo": 3
+    },
+    {
+     "texto": "veces",
+     "t": 5.056,
+     "pos": 108,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y todo eso pasa en unas 4 millonésimas de segundo. Mientras parpadeas, podría pasar más de 20 mil veces."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "Entonces, ¿a dónde se fue? ¡A las paredes! Ahí se volvió calor, tan poquito que ni se nota.",
+   "hueco": 8,
+   "total": 5.2,
+   "inicio": 0.005,
+   "voz": 5.17,
+   "sobra": 2.83,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "Entonces",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 8
+    },
+    {
+     "texto": "a",
+     "t": 0.72,
+     "pos": 10,
+     "largo": 1
+    },
+    {
+     "texto": "dónde",
+     "t": 0.84,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 1.02,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "fue",
+     "t": 1.18,
+     "pos": 22,
+     "largo": 3
+    },
+    {
+     "texto": "A",
+     "t": 1.8,
+     "pos": 27,
+     "largo": 1
+    },
+    {
+     "texto": "las",
+     "t": 2.02,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "paredes",
+     "t": 2.18,
+     "pos": 34,
+     "largo": 7
+    },
+    {
+     "texto": "Ahí",
+     "t": 2.96,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 3.06,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "volvió",
+     "t": 3.2,
+     "pos": 50,
+     "largo": 6
+    },
+    {
+     "texto": "calor",
+     "t": 3.48,
+     "pos": 57,
+     "largo": 5
+    },
+    {
+     "texto": "tan",
+     "t": 3.8,
+     "pos": 64,
+     "largo": 3
+    },
+    {
+     "texto": "poquito",
+     "t": 4.06,
+     "pos": 68,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 4.42,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "ni",
+     "t": 4.6,
+     "pos": 80,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 4.7,
+     "pos": 83,
+     "largo": 2
+    },
+    {
+     "texto": "nota",
+     "t": 4.84,
+     "pos": 86,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Entonces, ¿a dónde se fue? A las paredes. Ahí se volvió calor tan poquito que ni se nota."
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "Entonces, ¿a dónde se fue? ¡A las paredes! Ahí se volvió calor, tan poquito que ni se nota.",
+   "hueco": 8,
+   "total": 4.6536,
+   "inicio": 0.005,
+   "voz": 4.63,
+   "sobra": 3.37,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "Entonces",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 8
+    },
+    {
+     "texto": "a",
+     "t": 0.6429,
+     "pos": 10,
+     "largo": 1
+    },
+    {
+     "texto": "dónde",
+     "t": 0.75,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 0.9107,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "fue",
+     "t": 1.0536,
+     "pos": 22,
+     "largo": 3
+    },
+    {
+     "texto": "A",
+     "t": 1.6071,
+     "pos": 27,
+     "largo": 1
+    },
+    {
+     "texto": "las",
+     "t": 1.8036,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "paredes",
+     "t": 1.9464,
+     "pos": 34,
+     "largo": 7
+    },
+    {
+     "texto": "Ahí",
+     "t": 2.6429,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 2.7321,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "volvió",
+     "t": 2.8571,
+     "pos": 50,
+     "largo": 6
+    },
+    {
+     "texto": "calor",
+     "t": 3.1071,
+     "pos": 57,
+     "largo": 5
+    },
+    {
+     "texto": "tan",
+     "t": 3.3929,
+     "pos": 64,
+     "largo": 3
+    },
+    {
+     "texto": "poquito",
+     "t": 3.625,
+     "pos": 68,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 3.9464,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "ni",
+     "t": 4.1071,
+     "pos": 80,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 4.1964,
+     "pos": 83,
+     "largo": 2
+    },
+    {
+     "texto": "nota",
+     "t": 4.3214,
+     "pos": 86,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Entonces, ¿a dónde se fue? A las paredes. Ahí se volvió calor tan poquito que ni se nota."
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "Entonces, ¿a dónde se fue? ¡A las paredes! Ahí se volvió calor, tan poquito que ni se nota.",
+   "hueco": 8,
+   "total": 4.1723,
+   "inicio": 0.005,
+   "voz": 4.145,
+   "sobra": 3.855,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "Entonces",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 8
+    },
+    {
+     "texto": "a",
+     "t": 0.576,
+     "pos": 10,
+     "largo": 1
+    },
+    {
+     "texto": "dónde",
+     "t": 0.672,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 0.816,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "fue",
+     "t": 0.944,
+     "pos": 22,
+     "largo": 3
+    },
+    {
+     "texto": "A",
+     "t": 1.44,
+     "pos": 27,
+     "largo": 1
+    },
+    {
+     "texto": "las",
+     "t": 1.616,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "paredes",
+     "t": 1.744,
+     "pos": 34,
+     "largo": 7
+    },
+    {
+     "texto": "Ahí",
+     "t": 2.368,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 2.448,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "volvió",
+     "t": 2.56,
+     "pos": 50,
+     "largo": 6
+    },
+    {
+     "texto": "calor",
+     "t": 2.784,
+     "pos": 57,
+     "largo": 5
+    },
+    {
+     "texto": "tan",
+     "t": 3.04,
+     "pos": 64,
+     "largo": 3
+    },
+    {
+     "texto": "poquito",
+     "t": 3.248,
+     "pos": 68,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 3.536,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "ni",
+     "t": 3.68,
+     "pos": 80,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 3.76,
+     "pos": 83,
+     "largo": 2
+    },
+    {
+     "texto": "nota",
+     "t": 3.872,
+     "pos": 86,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Entonces, ¿a dónde se fue? A las paredes. Ahí se volvió calor tan poquito que ni se nota."
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "Pero Tilo quiere guardar tantita para la noche.",
+   "hueco": 3.5,
+   "total": 2.595,
+   "inicio": 0.03,
+   "voz": 2.555,
+   "sobra": 0.945,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.24,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "quiere",
+     "t": 0.6,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "guardar",
+     "t": 0.8,
+     "pos": 17,
+     "largo": 7
+    },
+    {
+     "texto": "tantita",
+     "t": 1.26,
+     "pos": 25,
+     "largo": 7
+    },
+    {
+     "texto": "para",
+     "t": 1.82,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 2.04,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "noche",
+     "t": 2.2,
+     "pos": 41,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero Tilo quiere guardar tantita para la noche."
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "Pero Tilo quiere guardar tantita para la noche.",
+   "hueco": 3.5,
+   "total": 2.3336,
+   "inicio": 0.02,
+   "voz": 2.305,
+   "sobra": 1.195,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.2143,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "quiere",
+     "t": 0.5357,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "guardar",
+     "t": 0.7143,
+     "pos": 17,
+     "largo": 7
+    },
+    {
+     "texto": "tantita",
+     "t": 1.125,
+     "pos": 25,
+     "largo": 7
+    },
+    {
+     "texto": "para",
+     "t": 1.625,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 1.8214,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "noche",
+     "t": 1.9643,
+     "pos": 41,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero Tilo quiere guardar tantita para la noche."
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "Pero Tilo quiere guardar tantita para la noche.",
+   "hueco": 3.5,
+   "total": 2.0784,
+   "inicio": 0.02,
+   "voz": 2.055,
+   "sobra": 1.445,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.192,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "quiere",
+     "t": 0.48,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "guardar",
+     "t": 0.64,
+     "pos": 17,
+     "largo": 7
+    },
+    {
+     "texto": "tantita",
+     "t": 1.008,
+     "pos": 25,
+     "largo": 7
+    },
+    {
+     "texto": "para",
+     "t": 1.456,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 1.632,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "noche",
+     "t": 1.76,
+     "pos": 41,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero Tilo quiere guardar tantita para la noche."
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "Y... nada.",
+   "hueco": 2,
+   "total": 0.955,
+   "inicio": 0.03,
+   "voz": 0.9,
+   "sobra": 1.1,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "nada",
+     "t": 0.24,
+     "pos": 5,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y nada."
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "Y... nada.",
+   "hueco": 2,
+   "total": 0.8574,
+   "inicio": 0.015,
+   "voz": 0.83,
+   "sobra": 1.17,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "nada",
+     "t": 0.2143,
+     "pos": 5,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y nada."
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "Y... nada.",
+   "hueco": 2,
+   "total": 0.751,
+   "inicio": 0.015,
+   "voz": 0.735,
+   "sobra": 1.265,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "nada",
+     "t": 0.192,
+     "pos": 5,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y nada."
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "Bueno, por lo menos encontró la lámpara.",
+   "hueco": 3,
+   "total": 2.32,
+   "inicio": 0.01,
+   "voz": 2.29,
+   "sobra": 0.71,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "Bueno",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 0.62,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "lo",
+     "t": 0.82,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "menos",
+     "t": 0.96,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "encontró",
+     "t": 1.2,
+     "pos": 20,
+     "largo": 8
+    },
+    {
+     "texto": "la",
+     "t": 1.66,
+     "pos": 29,
+     "largo": 2
+    },
+    {
+     "texto": "lámpara",
+     "t": 1.8,
+     "pos": 32,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Bueno, por lo menos encontró la lámpara."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "Bueno, por lo menos encontró la lámpara.",
+   "hueco": 3,
+   "total": 2.0896,
+   "inicio": 0.01,
+   "voz": 2.06,
+   "sobra": 0.94,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "Bueno",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 0.5536,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "lo",
+     "t": 0.7321,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "menos",
+     "t": 0.8571,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "encontró",
+     "t": 1.0714,
+     "pos": 20,
+     "largo": 8
+    },
+    {
+     "texto": "la",
+     "t": 1.4821,
+     "pos": 29,
+     "largo": 2
+    },
+    {
+     "texto": "lámpara",
+     "t": 1.6071,
+     "pos": 32,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Bueno, por lo menos encontró la lámpara."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "Bueno, por lo menos encontró la lámpara.",
+   "hueco": 3,
+   "total": 1.8537,
+   "inicio": 0.01,
+   "voz": 1.835,
+   "sobra": 1.165,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "Bueno",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 0.496,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "lo",
+     "t": 0.656,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "menos",
+     "t": 0.768,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "encontró",
+     "t": 0.96,
+     "pos": 20,
+     "largo": 8
+    },
+    {
+     "texto": "la",
+     "t": 1.328,
+     "pos": 29,
+     "largo": 2
+    },
+    {
+     "texto": "lámpara",
+     "t": 1.44,
+     "pos": 32,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Bueno, por lo menos encontró la lámpara."
+  }
+ ]
+}

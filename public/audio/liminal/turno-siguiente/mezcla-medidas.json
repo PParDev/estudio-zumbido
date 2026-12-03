@@ -1,0 +1,413 @@
+{
+  "generado": "2026-11-28T07:34:54.912Z",
+  "archivo": "mezcla.wav",
+  "formato": {
+    "sr": 48000,
+    "canales": 2,
+    "bits": 16,
+    "muestras": 2640000,
+    "segundos": 55
+  },
+  "propio": {
+    "lufs": -14.18,
+    "dbtp": -1.3
+  },
+  "ffmpeg": {
+    "lufs": -14.03,
+    "dbtp": -1.3,
+    "lra": 7.2
+  },
+  "limitador": {
+    "maxDb": 3.04,
+    "porcentajeMasDe3dB": 0.051,
+    "techoDbtp": -1.3
+  },
+  "gananciaMaster": 7.01,
+  "ceros": {
+    "49.2-51.0": {
+      "muestras": 86400,
+      "noCero": 0,
+      "totalArchivo": 2640000
+    },
+    "54.4-55.0": {
+      "muestras": 28800,
+      "noCero": 0,
+      "totalArchivo": 2640000
+    }
+  },
+  "curvaLuz": {
+    "origen": "curva-luz.json",
+    "provisional": false,
+    "clave": "curva.valores",
+    "valores": 1650,
+    "parpadeos": [
+      1.4,
+      1.667,
+      1.933,
+      4.133,
+      7.633,
+      9.333,
+      11.733,
+      12.8,
+      14.367,
+      16.967,
+      17.767,
+      22.467,
+      23.233,
+      24.067,
+      27.933,
+      29.233,
+      32.033,
+      32.067,
+      33.967,
+      36.333,
+      40.133,
+      41.6,
+      41.767,
+      44.067,
+      46.733,
+      48.667,
+      48.833,
+      54.1,
+      54.233
+    ],
+    "apagones": [
+      [
+        49.2,
+        51
+      ]
+    ]
+  },
+  "megafonia": [
+    {
+      "id": "pa-00",
+      "guion": 0,
+      "inicioHabla": 0,
+      "finHabla": 0.531,
+      "habla": 0.531,
+      "desafinada": false,
+      "pausaInternaOriginal": null
+    },
+    {
+      "id": "pa-01",
+      "guion": 9.3,
+      "inicioHabla": 9.3,
+      "finHabla": 12.009,
+      "habla": 2.709,
+      "desafinada": false,
+      "pausaInternaOriginal": null
+    },
+    {
+      "id": "pa-02",
+      "guion": 14.2,
+      "inicioHabla": 14.2,
+      "finHabla": 16.92,
+      "habla": 2.72,
+      "desafinada": false,
+      "pausaInternaOriginal": null
+    },
+    {
+      "id": "pa-03",
+      "guion": 18.2,
+      "inicioHabla": 18.2,
+      "finHabla": 20.943,
+      "habla": 2.743,
+      "desafinada": false,
+      "pausaInternaOriginal": null
+    },
+    {
+      "id": "pa-04",
+      "guion": 44,
+      "inicioHabla": 44,
+      "finHabla": 46.777,
+      "habla": 2.777,
+      "desafinada": true,
+      "pausaInternaOriginal": null
+    },
+    {
+      "id": "pa-05",
+      "guion": 51.6,
+      "inicioHabla": 51.6,
+      "finHabla": 54.266,
+      "habla": 2.666,
+      "desafinada": true,
+      "pausaInternaOriginal": 0.6514739229024943
+    }
+  ],
+  "campanas": [
+    {
+      "t": 8.7,
+      "desafinada": false
+    },
+    {
+      "t": 13.6,
+      "desafinada": false
+    },
+    {
+      "t": 17.6,
+      "desafinada": false
+    },
+    {
+      "t": 43.4,
+      "desafinada": true
+    },
+    {
+      "t": 51,
+      "desafinada": true
+    }
+  ],
+  "respiracion": [
+    {
+      "tipo": "out",
+      "t": -0.662,
+      "dur": 1.741,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 1.413,
+      "dur": 1.519,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "out",
+      "t": 3.042,
+      "dur": 1.741,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 5.117,
+      "dur": 1.519,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "out",
+      "t": 6.747,
+      "dur": 1.741,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 8.818,
+      "dur": 1.508,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "out",
+      "t": 10.433,
+      "dur": 1.667,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 12.9,
+      "dur": 0.898,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "out",
+      "t": 13.895,
+      "dur": 1.526,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 15.704,
+      "dur": 1.285,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "out",
+      "t": 17.08,
+      "dur": 1.426,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 18.774,
+      "dur": 1.222,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "out",
+      "t": 20.084,
+      "dur": 1.383,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 21.723,
+      "dur": 1.169,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "out",
+      "t": 22.974,
+      "dur": 1.293,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 24.507,
+      "dur": 1.09,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 25.62,
+      "dur": 0.18,
+      "modo": "boca",
+      "lejos": false
+    },
+    {
+      "tipo": "out",
+      "t": 27.2,
+      "dur": 1.2,
+      "modo": "boca",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 29.322,
+      "dur": 1.095,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "out",
+      "t": 30.501,
+      "dur": 1.308,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 32.061,
+      "dur": 1.147,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "out",
+      "t": 33.292,
+      "dur": 1.314,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 34.853,
+      "dur": 1.123,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "out",
+      "t": 36.046,
+      "dur": 1.094,
+      "modo": "nariz",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 37.325,
+      "dur": 0.84,
+      "modo": "boca",
+      "lejos": false
+    },
+    {
+      "tipo": "out",
+      "t": 38.225,
+      "dur": 0.942,
+      "modo": "boca",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 39.347,
+      "dur": 0.818,
+      "modo": "boca",
+      "lejos": false
+    },
+    {
+      "tipo": "out",
+      "t": 40.224,
+      "dur": 0.932,
+      "modo": "boca",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 41.333,
+      "dur": 0.809,
+      "modo": "boca",
+      "lejos": false
+    },
+    {
+      "tipo": "out",
+      "t": 42.201,
+      "dur": 0.925,
+      "modo": "boca",
+      "lejos": false
+    },
+    {
+      "tipo": "in",
+      "t": 43.298,
+      "dur": 0.784,
+      "modo": "boca",
+      "lejos": true
+    },
+    {
+      "tipo": "out",
+      "t": 44.139,
+      "dur": 0.883,
+      "modo": "boca",
+      "lejos": true
+    },
+    {
+      "tipo": "in",
+      "t": 45.19,
+      "dur": 0.77,
+      "modo": "boca",
+      "lejos": true
+    },
+    {
+      "tipo": "out",
+      "t": 46.017,
+      "dur": 0.883,
+      "modo": "boca",
+      "lejos": true
+    }
+  ],
+  "pasos": 25,
+  "ticsAF": [
+    0.9,
+    1.4,
+    2.1,
+    8.95,
+    9.35,
+    9.8,
+    28.15,
+    28.8,
+    42.7,
+    43.1
+  ],
+  "chisporroteos": 35
+}

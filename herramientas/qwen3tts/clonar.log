@@ -1,0 +1,54 @@
+﻿python.exe : "sox" no se reconoce como un comando interno o externo,
+En línea: 1 Carácter: 818
++ ... DE -eq 0) { & "$q\py311\python.exe" -W ignore "$q\clonar_qwen.py" "$r ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ("sox" no se rec...erno o externo,:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 173.95it/s]
+modelo cargado en 17 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+mem (con-texto): 15.8 s en 217 s
+python.exe : "sox" no se reconoce como un comando interno o externo,
+En línea: 1 Carácter: 926
++ ... lonar.log"; & "$q\py311\python.exe" -W ignore "$q\clonar_qwen.py" "$r ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ("sox" no se rec...erno o externo,:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 444.34it/s]
+modelo cargado en 12 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+plancton (con-texto): 15.9 s en 243 s

@@ -1,0 +1,85 @@
+{
+  "voz": "Microsoft Sabina Desktop",
+  "rates": [
+    0,
+    1,
+    2
+  ],
+  "lineas": [
+    {
+      "id": "n1",
+      "texto": "A más de cien metros.",
+      "hueco": 2.2
+    },
+    {
+      "id": "n2",
+      "texto": "Esto es el interior de la torre de un aerogenerador.",
+      "hueco": 4
+    },
+    {
+      "id": "n3",
+      "texto": "La escalera sube pegada a la pared, y tu arnés va enganchado a un cable.",
+      "hueco": 6.2
+    },
+    {
+      "id": "n4",
+      "texto": "Si resbalas, un freno se traba solo y te detiene.",
+      "hueco": 4.7
+    },
+    {
+      "id": "n5",
+      "texto": "La torre va por tramos; cada uno termina en una plataforma para descansar.",
+      "hueco": 5.9
+    },
+    {
+      "id": "n6",
+      "texto": "Cierras la trampilla, pasas el gancho a la pared y respiras.",
+      "hueco": 4.9
+    },
+    {
+      "id": "n7",
+      "texto": "A mano, esta subida puede tomar de veinte minutos a una hora.",
+      "hueco": 5.3
+    },
+    {
+      "id": "n8",
+      "texto": "Arriba está la góndola: la caja que guarda el generador.",
+      "hueco": 4.5
+    },
+    {
+      "id": "n9",
+      "texto": "Puede pesar más de cien toneladas, y la subieron con grúa.",
+      "hueco": 5.1
+    },
+    {
+      "id": "n10",
+      "texto": "Te enganchas otra vez y empujas la trampilla del techo.",
+      "hueco": 5.7
+    },
+    {
+      "id": "n11",
+      "texto": "Aquí arriba el viento es más fuerte que abajo: por eso las torres son tan altas.",
+      "hueco": 6.1
+    },
+    {
+      "id": "n12",
+      "texto": "Cada aspa mide más de sesenta metros.",
+      "hueco": 3.5
+    },
+    {
+      "id": "n13",
+      "texto": "Están quietas a propósito: para trabajar aquí, el rotor se frena y se traba.",
+      "hueco": 6.3
+    },
+    {
+      "id": "n14",
+      "texto": "Girando, la punta de cada aspa pasa a más de doscientos cincuenta kilómetros por hora.",
+      "hueco": 7.3
+    },
+    {
+      "id": "n15",
+      "texto": "Desde la carretera se ven lentas.",
+      "hueco": 2.6
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+﻿python.exe : "sox" no se reconoce como un comando interno o externo,
+En línea: 1 Carácter: 406
++ ... NG="utf-8"; & "$q\py311\python.exe" -W ignore "$q\comparar_qwen.py" " ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ("sox" no se rec...erno o externo,:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 443.50it/s]
+modelo cargado en 12 s; idiomas: ['auto', 'chinese', 'english', 'french', 'german', 'italian', 'japanese', 'korean', 'portuguese', 'russian', 'spanish']
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+a-hombre-grave: 25.8 s en 212 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+b-mujer-serena: 27.1 s en 228 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+c-hombre-joven-tenso: 21.6 s en 254 s

@@ -1,0 +1,82 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 425.60it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 96 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 145 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 96 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 54 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 42 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 19 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 31 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 30 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 56 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 49 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 40 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 34 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 22 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n14 generada en 38 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n15 generada en 27 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n16 generada en 34 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n17 generada en 33 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n18 generada en 42 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n19 generada en 35 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n20 generada en 21 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n21 generada en 20 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n1 voz 1.27 s (hueco 2.2) [whisper] oído: ¡Estás a más de 100 metros!
+  n2 voz 4.91 s (hueco 5) [whisper] oído: Pero para llegar hasta allá hay que empezar aquí abajo y subir todo eso por una escalera.
+  n3 voz 2.82 s (hueco 2.8) [whisper] oído: Primero enganchas el freno al cable. Lo jalas.
+  n4 voz 5.74 s (hueco 4.8) [whisper] oído: Y listo, agarró. Si te resbalas, se traba solito y te detiene. Así que, a subir.
+  n5 voz 5.38 s (hueco 5) [whisper] oído: La torre va por tramos, subes uno y al final te espera una plataforma para descansar.
+  n6 voz 1.34 s (hueco 1.6) [whisper] oído: ¡Uf! ¡Ya va la primera!
+  n7 voz 3.66 s (hueco 3.6) [whisper] oído: Cierras la tapa, pasas el gancho a la pared y respiras.
+  n8 voz 2.38 s (hueco 2) [whisper] oído: ¡Pero todavía falta otro! ¡Y otro!
+  n9 voz 6.44 s (hueco 6.4) [whisper] oído: Último tramo y los brazos ya te tiemblan. Es que subir a mano puede tomar de 20 minutos a una hora.
+ n10 voz 5.17 s (hueco 5.4) [whisper] oído: Y llegas a la góndola. Aquí vive el generador y todo esto está montado hasta arriba de la torre
+ n11 voz 4.22 s (hueco 4) [whisper] oído: ¿Cuánto pesa? Puede pasar de 100 toneladas y la subieron con grúa.
+ n12 voz 3.85 s (hueco 3.5) [whisper] oído: Ahora enganchas el mosquetón, sueltas el pestillo, empujas la tapa.
+ n13 voz 2.25 s (hueco 2.6) [estimado] oído: Quizás el viento te pega de frente.
+ n14 voz 4.54 s (hueco 5) [whisper] oído: Aquí arriba sopla más fuerte que allá abajo y justo por eso las torres son tan altas.
+ n15 voz 2.88 s (hueco 2.8) [whisper] oído: Te enganchas al techo, te paras despacito y...
+ n16 voz 3.06 s (hueco 2.9) [whisper] oído: ¡Mira nada más! Esta vista la tienen muy pocos.
+ n17 voz 3.14 s (hueco 2.9) [whisper] oído: Y esa aspa mide más de 60 metros.
+ n18 voz 5.40 s (hueco 5.8) [whisper] oído: Y está quieta a propósito, para que puedas trabajar aquí arriba, el rotor se frena y se traba.
+ n19 voz 4.94 s (hueco 5.2) [estimado] oído: Porque ahora imagínala girando, la punta pasa de 250 kilómetros por hora.
+ n20 voz 2.38 s (hueco 2.7) [whisper] oído: ¿Y ves las de allá? ¡Van igual de rápido!
+ n21 voz 2.35 s (hueco 2.8) [whisper] oído: pero desde la carretera. Se ven lentas,
+listo en 1242 s -> ..\..\public\audio\pocos\aerogenerador\voz-cruda-v3\medidas.json

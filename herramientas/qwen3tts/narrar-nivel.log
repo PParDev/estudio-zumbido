@@ -1,0 +1,121 @@
+﻿python.exe : "sox" no se reconoce como un comando interno o externo,
+En línea: 1 Carácter: 470
++ ... NG="utf-8"; & "$q\py311\python.exe" -W ignore "$q\narrar_cinta_qwen.p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ("sox" no se rec...erno o externo,:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 166.72it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n0 generada en 90 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 68 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 54 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 65 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 71 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 64 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 87 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 168 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 211 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 118 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 142 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 57 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 76 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 46 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n14 generada en 68 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n15 generada en 58 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n16 generada en 45 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n17 generada en 113 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n18 generada en 95 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n19 generada en 85 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n20 generada en 68 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n21 generada en 114 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n22 generada en 109 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n23 generada en 92 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n24 generada en 95 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n25 generada en 51 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n26 generada en 51 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n27 generada en 75 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n28 generada en 61 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n29 generada en 49 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n30 generada en 69 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use 
+`return_attention_mask` instead, as the number of frames can be inferred from it.
+  n0 voz 1.44 s (hueco 2.6) [whisper] oído: Las llaves están en tu bolsillo.
+  n1 voz 1.61 s (hueco 2.45) [whisper] oído: Son las once con tres de la noche.
+  n2 voz 1.00 s (hueco 1.75) [whisper] oído: bajas por tu coche.
+  n3 voz 1.12 s (hueco 2.25) [whisper] oído: No queda nadie más.
+  n4 voz 1.10 s (hueco 1.85) [whisper] oído: Metes el boleto.
+  n5 voz 1.66 s (hueco 2.55) [whisper] oído: «Usted ya pagó», dice la pantalla.
+  n6 voz 1.12 s (hueco 2.15) [whisper] oído: Tú no has pagado nada.
+  n7 voz 2.66 s (hueco 2.6) [estimado] oído: Salida 2306
+  n8 voz 1.91 s (hueco 2.45) [whisper] oído: 1. Conserve su boleto.
+  n9 voz 2.39 s (hueco 2.65) [whisper] oído: 2. Siga siempre las flechas.
+ n10 voz 2.59 s (hueco 2.75) [whisper] oído: 3. Si encuentra su vehículo dos veces.
+ n11 voz 1.19 s (hueco 2.2) [whisper] oído: no se acerque al segundo.
+ n12 voz 1.38 s (hueco 2.35) [whisper] oído: Sigues la flecha de salida.
+ n13 voz 0.99 s (hueco 3.6) [whisper] oído: Apunta hacia abajo
+ n14 voz 2.07 s (hueco 2.85) [whisper] oído: Menos dos. Ahí está tu coche.
+ n15 voz 0.98 s (hueco 1.75) [whisper] oído: Metes la llave.
+ n16 voz 0.45 s (hueco 1.15) [whisper] oído: No entra.
+ n17 voz 1.53 s (hueco 2.3) [whisper] oído: y la flecha sigue hacia abajo.
+ n18 voz 0.69 s (hueco 1.65) [estimado] oído: Menos 3.
+ n19 voz 1.72 s (hueco 2.25) [whisper] oído: Tu coche. Otra vez.
+ n20 voz 1.37 s (hueco 2.25) [whisper] oído: con años de polvo encima.
+ n21 voz 2.40 s (hueco 2.7) [whisper] oído: tus placas, tu golpe en la puerta.
+ n22 voz 0.66 s (hueco 1.85) [estimado] oído: Menos 4.
+ n23 voz 1.12 s (hueco 2.45) [whisper] oído: Aquí ya no hay flechas.
+ n24 voz 1.80 s (hueco 2.2) [whisper] oído: Solo tu coche al fondo.
+ n25 voz 1.08 s (hueco 2.45) [whisper] oído: Hay alguien al volante.
+ n26 voz 0.61 s (hueco 1.85) [whisper] oído: No te mira.
+ n27 voz 1.67 s (hueco 2.7) [whisper] oído: Las llaves están en tu bolsillo.
+ n28 voz 1.37 s (hueco 2.45) [estimado] oído: Son las 23.06.
+ n29 voz 1.26 s (hueco 2.05) [whisper] oído: tu coche ya va a salir.
+ n30 voz 1.30 s (hueco 1.7) [whisper] oído: y alguien ya pagó por ti.
+listo en 3605 s -> C:\dev\estudio-zumbido\public\audio\liminal\nivel-menos-4\voz-cruda-qwen\medidas.json

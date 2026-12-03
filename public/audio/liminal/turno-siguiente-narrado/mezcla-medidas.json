@@ -1,0 +1,626 @@
+{
+  "generado": "2026-11-29T19:47:16.902Z",
+  "archivo": "mezcla.wav",
+  "formato": {
+    "sr": 48000,
+    "canales": 2,
+    "bits": 16,
+    "muestras": 4464000,
+    "segundos": 93
+  },
+  "propio": {
+    "lufs": -13.97,
+    "dbtp": -1.3
+  },
+  "ffmpeg": {
+    "lufs": -14.02,
+    "dbtp": -1.3,
+    "lra": 4.3
+  },
+  "limitador": {
+    "maxDb": 3.17,
+    "porcentajeMasDe3dB": 0.044,
+    "techoDbtp": -1.3
+  },
+  "gananciaMaster": 3.84,
+  "ceros": [
+    {
+      "desde": 2.003,
+      "hasta": 2.5,
+      "dura": 0.497,
+      "muestras": 23862,
+      "noCero": 0,
+      "totalArchivo": 4464000
+    },
+    {
+      "desde": 3.44,
+      "hasta": 3.5,
+      "dura": 0.06,
+      "muestras": 2880,
+      "noCero": 0,
+      "totalArchivo": 4464000
+    },
+    {
+      "desde": 82.5,
+      "hasta": 84.5,
+      "dura": 2,
+      "muestras": 96000,
+      "noCero": 0,
+      "totalArchivo": 4464000
+    },
+    {
+      "desde": 88.5,
+      "hasta": 89.088,
+      "dura": 0.588,
+      "muestras": 28224,
+      "noCero": 0,
+      "totalArchivo": 4464000
+    },
+    {
+      "desde": 92.187,
+      "hasta": 93,
+      "dura": 0.813,
+      "muestras": 39021,
+      "noCero": 0,
+      "totalArchivo": 4464000
+    }
+  ],
+  "comparacionConPiloto": {
+    "tramo": [
+      0.002,
+      79
+    ],
+    "gananciaPilotoDb": 6.52,
+    "gananciaMedidaDb": 6.519,
+    "residuoDb": -146.7
+  },
+  "narrador": [
+    {
+      "id": "N1",
+      "rate": 0,
+      "cabe": true,
+      "motivo": "Rate 0",
+      "inicioHabla": 0.15,
+      "finHabla": 1.943,
+      "tope": 2.45,
+      "sobra": 0.507,
+      "habla": 1.793,
+      "compuerta": [
+        0.138,
+        2.003
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N2",
+      "rate": 0,
+      "cabe": true,
+      "motivo": "Rate 0",
+      "inicioHabla": 3.9,
+      "finHabla": 5.163,
+      "tope": 5.8,
+      "sobra": 0.637,
+      "habla": 1.263,
+      "compuerta": [
+        3.888,
+        5.223
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N3",
+      "rate": 0,
+      "cabe": true,
+      "motivo": "Rate 0",
+      "inicioHabla": 5.9,
+      "finHabla": 8.395,
+      "tope": 8.7,
+      "sobra": 0.305,
+      "habla": 2.495,
+      "compuerta": [
+        5.888,
+        8.455
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N4",
+      "rate": 0,
+      "cabe": true,
+      "motivo": "Rate 0",
+      "inicioHabla": 8.8,
+      "finHabla": 11.285,
+      "tope": 11.5,
+      "sobra": 0.215,
+      "habla": 2.485,
+      "compuerta": [
+        8.788,
+        11.345
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N5",
+      "rate": 0,
+      "cabe": true,
+      "motivo": "Rate 0",
+      "inicioHabla": 11.6,
+      "finHabla": 12.838,
+      "tope": 13.4,
+      "sobra": 0.562,
+      "habla": 1.238,
+      "compuerta": [
+        11.588,
+        12.898
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N6",
+      "rate": 2,
+      "cabe": true,
+      "motivo": "Rate 2 y pausa recortada 0.35 s (0.70 → 0.35 s)",
+      "inicioHabla": 13.5,
+      "finHabla": 14.86,
+      "tope": 14.9,
+      "sobra": 0.04,
+      "habla": 1.36,
+      "compuerta": [
+        13.488,
+        14.92
+      ],
+      "pausaRecortada": {
+        "quitado": 0.354,
+        "pausa": 0.702,
+        "queda": 0.348
+      },
+      "noCabia": 0.314
+    },
+    {
+      "id": "N7",
+      "rate": 2,
+      "cabe": true,
+      "motivo": "Rate 2 (la hoja no cabe más lenta)",
+      "inicioHabla": 14.95,
+      "finHabla": 17.302,
+      "tope": 17.6,
+      "sobra": 0.298,
+      "habla": 2.352,
+      "compuerta": [
+        14.938,
+        17.362
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N8",
+      "rate": 2,
+      "cabe": true,
+      "motivo": "Rate 2 (la hoja no cabe más lenta)",
+      "inicioHabla": 17.65,
+      "finHabla": 18.449,
+      "tope": 19.4,
+      "sobra": 0.951,
+      "habla": 0.799,
+      "compuerta": [
+        17.638,
+        18.509
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N9",
+      "rate": 0,
+      "cabe": true,
+      "motivo": "Rate 0",
+      "inicioHabla": 23.9,
+      "finHabla": 24.653,
+      "tope": 25.1,
+      "sobra": 0.447,
+      "habla": 0.753,
+      "compuerta": [
+        23.888,
+        24.713
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N10",
+      "rate": 1,
+      "cabe": true,
+      "motivo": "Rate 1 para toda la hoja",
+      "inicioHabla": 33.9,
+      "finHabla": 37.142,
+      "tope": 37.3,
+      "sobra": 0.158,
+      "habla": 3.242,
+      "compuerta": [
+        33.888,
+        37.202
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N11",
+      "rate": 1,
+      "cabe": true,
+      "motivo": "Rate 1 para toda la hoja",
+      "inicioHabla": 37.35,
+      "finHabla": 38.083,
+      "tope": 38.4,
+      "sobra": 0.317,
+      "habla": 0.733,
+      "compuerta": [
+        37.338,
+        38.143
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N12",
+      "rate": 1,
+      "cabe": true,
+      "motivo": "Rate 1 para toda la hoja",
+      "inicioHabla": 41.4,
+      "finHabla": 44.05,
+      "tope": 44.2,
+      "sobra": 0.15,
+      "habla": 2.65,
+      "compuerta": [
+        41.388,
+        44.11
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N13",
+      "rate": 0,
+      "cabe": true,
+      "motivo": "Rate 0",
+      "inicioHabla": 44.3,
+      "finHabla": 45.101,
+      "tope": 45.6,
+      "sobra": 0.499,
+      "habla": 0.801,
+      "compuerta": [
+        44.288,
+        45.161
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N14",
+      "rate": 0,
+      "cabe": true,
+      "motivo": "Rate 0",
+      "inicioHabla": 49.3,
+      "finHabla": 50.451,
+      "tope": 51.1,
+      "sobra": 0.649,
+      "habla": 1.151,
+      "compuerta": [
+        49.288,
+        50.511
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N15",
+      "rate": 2,
+      "cabe": true,
+      "motivo": "Rate 2 (la hoja no cabe más lenta)",
+      "inicioHabla": 51.2,
+      "finHabla": 53.36,
+      "tope": 53.5,
+      "sobra": 0.14,
+      "habla": 2.16,
+      "compuerta": [
+        51.188,
+        53.42
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N16",
+      "rate": 2,
+      "cabe": true,
+      "motivo": "Rate 2 (la hoja no cabe más lenta)",
+      "inicioHabla": 53.55,
+      "finHabla": 55.586,
+      "tope": 55.6,
+      "sobra": 0.014,
+      "habla": 2.036,
+      "compuerta": [
+        53.538,
+        55.646
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N17",
+      "rate": 2,
+      "cabe": true,
+      "motivo": "Rate 2 y pausa recortada 0.09 s (0.74 → 0.65 s)",
+      "inicioHabla": 55.7,
+      "finHabla": 58.26,
+      "tope": 58.3,
+      "sobra": 0.04,
+      "habla": 2.56,
+      "compuerta": [
+        55.688,
+        58.32
+      ],
+      "pausaRecortada": {
+        "quitado": 0.092,
+        "pausa": 0.742,
+        "queda": 0.65
+      },
+      "noCabia": 0.051
+    },
+    {
+      "id": "N18",
+      "rate": 0,
+      "cabe": true,
+      "motivo": "Rate 0",
+      "inicioHabla": 61.5,
+      "finHabla": 62.637,
+      "tope": 63.2,
+      "sobra": 0.563,
+      "habla": 1.137,
+      "compuerta": [
+        61.488,
+        62.697
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N19",
+      "rate": 0,
+      "cabe": true,
+      "motivo": "Rate 0",
+      "inicioHabla": 63.3,
+      "finHabla": 64.801,
+      "tope": 65.4,
+      "sobra": 0.599,
+      "habla": 1.501,
+      "compuerta": [
+        63.288,
+        64.861
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N20",
+      "rate": 0,
+      "cabe": true,
+      "motivo": "Rate 0",
+      "inicioHabla": 65.5,
+      "finHabla": 67.29,
+      "tope": 67.9,
+      "sobra": 0.61,
+      "habla": 1.79,
+      "compuerta": [
+        65.488,
+        67.35
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N21",
+      "rate": 2,
+      "cabe": true,
+      "motivo": "Rate 2 para toda la hoja",
+      "inicioHabla": 68,
+      "finHabla": 70.269,
+      "tope": 70.45,
+      "sobra": 0.181,
+      "habla": 2.269,
+      "compuerta": [
+        67.988,
+        70.329
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N22",
+      "rate": 2,
+      "cabe": true,
+      "motivo": "Rate 2 para toda la hoja",
+      "inicioHabla": 70.5,
+      "finHabla": 71.843,
+      "tope": 73,
+      "sobra": 1.157,
+      "habla": 1.343,
+      "compuerta": [
+        70.488,
+        71.903
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N23",
+      "rate": 0,
+      "cabe": true,
+      "motivo": "Rate 0",
+      "inicioHabla": 73.1,
+      "finHabla": 74.167,
+      "tope": 74.7,
+      "sobra": 0.533,
+      "habla": 1.067,
+      "compuerta": [
+        73.088,
+        74.227
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N24",
+      "rate": 0,
+      "cabe": true,
+      "motivo": "Rate 0",
+      "inicioHabla": 79.9,
+      "finHabla": 81.273,
+      "tope": 82.1,
+      "sobra": 0.827,
+      "habla": 1.373,
+      "compuerta": [
+        79.888,
+        81.333
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    },
+    {
+      "id": "N25",
+      "rate": 0,
+      "cabe": true,
+      "motivo": "Rate 0",
+      "inicioHabla": 89.1,
+      "finHabla": 92.127,
+      "tope": 92.5,
+      "sobra": 0.373,
+      "habla": 3.027,
+      "compuerta": [
+        89.088,
+        92.187
+      ],
+      "pausaRecortada": null,
+      "noCabia": 0
+    }
+  ],
+  "megafonia": [
+    {
+      "id": "pa-1",
+      "rate": 3,
+      "inicioHabla": 17,
+      "finHabla": 19.709,
+      "habla": 2.709,
+      "desafinada": false,
+      "inicioVideo": 20.5,
+      "finVideo": 23.209
+    },
+    {
+      "id": "pa-2",
+      "rate": 3,
+      "inicioHabla": 22.4,
+      "finHabla": 25.12,
+      "habla": 2.72,
+      "desafinada": false,
+      "inicioVideo": 25.9,
+      "finVideo": 28.62
+    },
+    {
+      "id": "pa-3",
+      "rate": 3,
+      "inicioHabla": 26.6,
+      "finHabla": 29.343,
+      "habla": 2.743,
+      "desafinada": false,
+      "inicioVideo": 30.1,
+      "finVideo": 32.843
+    },
+    {
+      "id": "pa-4",
+      "rate": 3,
+      "inicioHabla": 42.8,
+      "finHabla": 45.313,
+      "habla": 2.513,
+      "desafinada": false,
+      "inicioVideo": 46.3,
+      "finVideo": 48.813
+    },
+    {
+      "id": "pa-5",
+      "rate": 3,
+      "inicioHabla": 72,
+      "finHabla": 74.777,
+      "habla": 2.777,
+      "desafinada": true,
+      "inicioVideo": 75.5,
+      "finVideo": 78.277
+    },
+    {
+      "id": "pa-6",
+      "rate": 3,
+      "inicioHabla": 81.6,
+      "finHabla": 83.078,
+      "habla": 1.478,
+      "desafinada": true,
+      "inicioVideo": 85.1,
+      "finVideo": 86.578
+    }
+  ],
+  "campanas": [
+    {
+      "t": 19.9,
+      "desafinada": false
+    },
+    {
+      "t": 25.3,
+      "desafinada": false
+    },
+    {
+      "t": 29.5,
+      "desafinada": false
+    },
+    {
+      "t": 45.7,
+      "desafinada": false
+    },
+    {
+      "t": 74.9,
+      "desafinada": true
+    },
+    {
+      "t": 84.5,
+      "desafinada": true
+    }
+  ],
+  "rebobinado": {
+    "desde": 2.5,
+    "hasta": 3.5,
+    "clacFinal": 3.38,
+    "cero": [
+      3.44,
+      3.5
+    ],
+    "niveles": {
+      "motor": -7,
+      "chirrido": -15,
+      "clacBoton": -9,
+      "clacFinal": -6
+    }
+  },
+  "pruebaN3PA1": {
+    "n3": {
+      "graves": -6.3,
+      "agudos": -19.6
+    },
+    "pa1": {
+      "graves": -11.6,
+      "agudos": -28
+    },
+    "nota": "dB de energía bajo 300 Hz y sobre 3.5 kHz respecto del total: el narrador tiene banda completa, la bocina no"
+  }
+}

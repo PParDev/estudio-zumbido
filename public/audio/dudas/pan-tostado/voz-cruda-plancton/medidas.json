@@ -1,0 +1,2259 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de plancton_ref.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-01T23:57:05",
+ "medidas": [
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "Otra vez del lado de la mantequilla.",
+   "hueco": 3.3,
+   "total": 1.65,
+   "inicio": 0.03,
+   "voz": 1.595,
+   "sobra": 1.705,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Otra",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "vez",
+     "t": 0.28,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "del",
+     "t": 0.46,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "lado",
+     "t": 0.62,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 0.82,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.96,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "mantequilla",
+     "t": 1.06,
+     "pos": 24,
+     "largo": 11
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Otra vez del lado de la mantequilla."
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "Otra vez del lado de la mantequilla.",
+   "hueco": 3.3,
+   "total": 1.4763,
+   "inicio": 0.01,
+   "voz": 1.445,
+   "sobra": 1.855,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Otra",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "vez",
+     "t": 0.25,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "del",
+     "t": 0.4107,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "lado",
+     "t": 0.5536,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 0.7321,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.8571,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "mantequilla",
+     "t": 0.9464,
+     "pos": 24,
+     "largo": 11
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Otra vez del lado de la mantequilla."
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "Otra vez del lado de la mantequilla.",
+   "hueco": 3.3,
+   "total": 1.3268,
+   "inicio": 0.01,
+   "voz": 1.295,
+   "sobra": 2.005,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Otra",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "vez",
+     "t": 0.224,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "del",
+     "t": 0.368,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "lado",
+     "t": 0.496,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 0.656,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.768,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "mantequilla",
+     "t": 0.848,
+     "pos": 24,
+     "largo": 11
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Otra vez del lado de la mantequilla."
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "¿Pura mala suerte? Regresemos el tiempo.",
+   "hueco": 2.5,
+   "total": 2.32,
+   "inicio": 0.025,
+   "voz": 2.25,
+   "sobra": 0.25,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "Pura",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "mala",
+     "t": 0.18,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "suerte",
+     "t": 0.34,
+     "pos": 11,
+     "largo": 6
+    },
+    {
+     "texto": "Regresemos",
+     "t": 1.2,
+     "pos": 19,
+     "largo": 10
+    },
+    {
+     "texto": "el",
+     "t": 1.78,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "tiempo",
+     "t": 1.92,
+     "pos": 33,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Pura mala suerte, regresemos el tiempo."
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "¿Pura mala suerte? Regresemos el tiempo.",
+   "hueco": 2.5,
+   "total": 2.0563,
+   "inicio": 0.015,
+   "voz": 2.02,
+   "sobra": 0.48,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "Pura",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "mala",
+     "t": 0.1607,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "suerte",
+     "t": 0.3036,
+     "pos": 11,
+     "largo": 6
+    },
+    {
+     "texto": "Regresemos",
+     "t": 1.0714,
+     "pos": 19,
+     "largo": 10
+    },
+    {
+     "texto": "el",
+     "t": 1.5893,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "tiempo",
+     "t": 1.7143,
+     "pos": 33,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Pura mala suerte, regresemos el tiempo."
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "¿Pura mala suerte? Regresemos el tiempo.",
+   "hueco": 2.5,
+   "total": 1.8413,
+   "inicio": 0.015,
+   "voz": 1.81,
+   "sobra": 0.69,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "Pura",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "mala",
+     "t": 0.144,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "suerte",
+     "t": 0.272,
+     "pos": 11,
+     "largo": 6
+    },
+    {
+     "texto": "Regresemos",
+     "t": 0.96,
+     "pos": 19,
+     "largo": 10
+    },
+    {
+     "texto": "el",
+     "t": 1.424,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "tiempo",
+     "t": 1.536,
+     "pos": 33,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Pura mala suerte, regresemos el tiempo."
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "Nadie avienta el pan: se asoma por la orilla,",
+   "hueco": 4.1,
+   "total": 2.4,
+   "inicio": 0.01,
+   "voz": 2.375,
+   "sobra": 1.725,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "Nadie",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "avienta",
+     "t": 0.38,
+     "pos": 6,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 0.72,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "pan",
+     "t": 0.8,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 1.2,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "asoma",
+     "t": 1.38,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 1.66,
+     "pos": 31,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 1.84,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "orilla",
+     "t": 1.96,
+     "pos": 38,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Nadie avienta el pan, se asoma por la orilla"
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "Nadie avienta el pan: se asoma por la orilla,",
+   "hueco": 4.1,
+   "total": 2.1352,
+   "inicio": 0.01,
+   "voz": 2.11,
+   "sobra": 1.99,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "Nadie",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "avienta",
+     "t": 0.3393,
+     "pos": 6,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 0.6429,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "pan",
+     "t": 0.7143,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 1.0714,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "asoma",
+     "t": 1.2321,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 1.4821,
+     "pos": 31,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 1.6429,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "orilla",
+     "t": 1.75,
+     "pos": 38,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Nadie avienta el pan, se asoma por la orilla"
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "Nadie avienta el pan: se asoma por la orilla,",
+   "hueco": 4.1,
+   "total": 1.9143,
+   "inicio": 0.01,
+   "voz": 1.895,
+   "sobra": 2.205,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "Nadie",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "avienta",
+     "t": 0.304,
+     "pos": 6,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 0.576,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "pan",
+     "t": 0.64,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.96,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "asoma",
+     "t": 1.104,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 1.328,
+     "pos": 31,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 1.472,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "orilla",
+     "t": 1.568,
+     "pos": 38,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Nadie avienta el pan, se asoma por la orilla"
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "se inclina, y empieza a girar.",
+   "hueco": 3.1,
+   "total": 1.665,
+   "inicio": 0.03,
+   "voz": 1.605,
+   "sobra": 1.495,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "inclina",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 0.62,
+     "pos": 12,
+     "largo": 1
+    },
+    {
+     "texto": "empieza",
+     "t": 0.88,
+     "pos": 14,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 1.2,
+     "pos": 22,
+     "largo": 1
+    },
+    {
+     "texto": "girar",
+     "t": 1.32,
+     "pos": 24,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se inclina y empieza a girar."
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "se inclina, y empieza a girar.",
+   "hueco": 3.1,
+   "total": 1.4991,
+   "inicio": 0.03,
+   "voz": 1.44,
+   "sobra": 1.66,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "inclina",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 0.5536,
+     "pos": 12,
+     "largo": 1
+    },
+    {
+     "texto": "empieza",
+     "t": 0.7857,
+     "pos": 14,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 1.0714,
+     "pos": 22,
+     "largo": 1
+    },
+    {
+     "texto": "girar",
+     "t": 1.1786,
+     "pos": 24,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se inclina y empieza a girar."
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "se inclina, y empieza a girar.",
+   "hueco": 3.1,
+   "total": 1.3432,
+   "inicio": 0.03,
+   "voz": 1.285,
+   "sobra": 1.815,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "inclina",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 0.496,
+     "pos": 12,
+     "largo": 1
+    },
+    {
+     "texto": "empieza",
+     "t": 0.704,
+     "pos": 14,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 0.96,
+     "pos": 22,
+     "largo": 1
+    },
+    {
+     "texto": "girar",
+     "t": 1.056,
+     "pos": 24,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se inclina y empieza a girar."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "La mesa mide unos setenta y cinco centímetros.",
+   "hueco": 3.9,
+   "total": 2.875,
+   "inicio": 0.03,
+   "voz": 2.835,
+   "sobra": 1.065,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.03,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "mesa",
+     "t": 0.211,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "mide",
+     "t": 0.5126,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "unos",
+     "t": 0.8141,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "setenta",
+     "t": 1.1157,
+     "pos": 18,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 1.5983,
+     "pos": 26,
+     "largo": 1
+    },
+    {
+     "texto": "cinco",
+     "t": 1.7793,
+     "pos": 28,
+     "largo": 5
+    },
+    {
+     "texto": "centímetros",
+     "t": 2.1412,
+     "pos": 34,
+     "largo": 11
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "La mesa mide unos 75 centímetros."
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "La mesa mide unos setenta y cinco centímetros.",
+   "hueco": 3.9,
+   "total": 2.5684,
+   "inicio": 0.03,
+   "voz": 2.525,
+   "sobra": 1.375,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0268,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "mesa",
+     "t": 0.1884,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "mide",
+     "t": 0.4577,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "unos",
+     "t": 0.7269,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "setenta",
+     "t": 0.9962,
+     "pos": 18,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 1.4271,
+     "pos": 26,
+     "largo": 1
+    },
+    {
+     "texto": "cinco",
+     "t": 1.5887,
+     "pos": 28,
+     "largo": 5
+    },
+    {
+     "texto": "centímetros",
+     "t": 1.9118,
+     "pos": 34,
+     "largo": 11
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "La mesa mide unos 75 centímetros."
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "La mesa mide unos setenta y cinco centímetros.",
+   "hueco": 3.9,
+   "total": 2.3131,
+   "inicio": 0.015,
+   "voz": 2.285,
+   "sobra": 1.615,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.024,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "mesa",
+     "t": 0.1688,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "mide",
+     "t": 0.4101,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "unos",
+     "t": 0.6513,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "setenta",
+     "t": 0.8926,
+     "pos": 18,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 1.2786,
+     "pos": 26,
+     "largo": 1
+    },
+    {
+     "texto": "cinco",
+     "t": 1.4234,
+     "pos": 28,
+     "largo": 5
+    },
+    {
+     "texto": "centímetros",
+     "t": 1.713,
+     "pos": 34,
+     "largo": 11
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "La mesa mide unos 75 centímetros."
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "Cae en menos de medio segundo.",
+   "hueco": 2.9,
+   "total": 1.495,
+   "inicio": 0.03,
+   "voz": 1.38,
+   "sobra": 1.52,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "Cae",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 0.26,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "menos",
+     "t": 0.42,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.62,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "medio",
+     "t": 0.74,
+     "pos": 16,
+     "largo": 5
+    },
+    {
+     "texto": "segundo",
+     "t": 0.94,
+     "pos": 22,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "cae en menos de medio segundo."
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "Cae en menos de medio segundo.",
+   "hueco": 2.9,
+   "total": 1.3352,
+   "inicio": 0.03,
+   "voz": 1.245,
+   "sobra": 1.655,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "Cae",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 0.2321,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "menos",
+     "t": 0.375,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.5536,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "medio",
+     "t": 0.6607,
+     "pos": 16,
+     "largo": 5
+    },
+    {
+     "texto": "segundo",
+     "t": 0.8393,
+     "pos": 22,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "cae en menos de medio segundo."
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "Cae en menos de medio segundo.",
+   "hueco": 2.9,
+   "total": 1.2,
+   "inicio": 0.025,
+   "voz": 1.12,
+   "sobra": 1.78,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "Cae",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 0.208,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "menos",
+     "t": 0.336,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.496,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "medio",
+     "t": 0.592,
+     "pos": 16,
+     "largo": 5
+    },
+    {
+     "texto": "segundo",
+     "t": 0.752,
+     "pos": 22,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "cae en menos de medio segundo."
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "Solo le da tiempo de dar media vuelta.",
+   "hueco": 3.9,
+   "total": 1.955,
+   "inicio": 0.03,
+   "voz": 1.915,
+   "sobra": 1.985,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "Solo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "le",
+     "t": 0.32,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "da",
+     "t": 0.48,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "tiempo",
+     "t": 0.6,
+     "pos": 11,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.9,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "dar",
+     "t": 1.06,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "media",
+     "t": 1.24,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "vuelta",
+     "t": 1.54,
+     "pos": 31,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "solo le da tiempo de dar media vuelta."
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "Solo le da tiempo de dar media vuelta.",
+   "hueco": 3.9,
+   "total": 1.7549,
+   "inicio": 0.03,
+   "voz": 1.715,
+   "sobra": 2.185,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "Solo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "le",
+     "t": 0.2857,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "da",
+     "t": 0.4286,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "tiempo",
+     "t": 0.5357,
+     "pos": 11,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.8036,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "dar",
+     "t": 0.9464,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "media",
+     "t": 1.1071,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "vuelta",
+     "t": 1.375,
+     "pos": 31,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "solo le da tiempo de dar media vuelta."
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "Solo le da tiempo de dar media vuelta.",
+   "hueco": 3.9,
+   "total": 1.574,
+   "inicio": 0.03,
+   "voz": 1.535,
+   "sobra": 2.365,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "Solo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "le",
+     "t": 0.256,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "da",
+     "t": 0.384,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "tiempo",
+     "t": 0.48,
+     "pos": 11,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.72,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "dar",
+     "t": 0.848,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "media",
+     "t": 0.992,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "vuelta",
+     "t": 1.232,
+     "pos": 31,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "solo le da tiempo de dar media vuelta."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "Empezó con la mantequilla arriba... y acaba abajo.",
+   "hueco": 3.8,
+   "total": 2.8,
+   "inicio": 0.005,
+   "voz": 2.765,
+   "sobra": 1.035,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "Empezó",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "con",
+     "t": 0.44,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.6,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "mantequilla",
+     "t": 0.7,
+     "pos": 14,
+     "largo": 11
+    },
+    {
+     "texto": "arriba",
+     "t": 1.2,
+     "pos": 26,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.5,
+     "pos": 36,
+     "largo": 1
+    },
+    {
+     "texto": "acaba",
+     "t": 2.08,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "abajo",
+     "t": 2.38,
+     "pos": 44,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Empezó con la mantequilla arriba y acaba abajo."
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "Empezó con la mantequilla arriba... y acaba abajo.",
+   "hueco": 3.8,
+   "total": 2.5065,
+   "inicio": 0.005,
+   "voz": 2.47,
+   "sobra": 1.33,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "Empezó",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "con",
+     "t": 0.3929,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.5357,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "mantequilla",
+     "t": 0.625,
+     "pos": 14,
+     "largo": 11
+    },
+    {
+     "texto": "arriba",
+     "t": 1.0714,
+     "pos": 26,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.3393,
+     "pos": 36,
+     "largo": 1
+    },
+    {
+     "texto": "acaba",
+     "t": 1.8571,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "abajo",
+     "t": 2.125,
+     "pos": 44,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Empezó con la mantequilla arriba y acaba abajo."
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "Empezó con la mantequilla arriba... y acaba abajo.",
+   "hueco": 3.8,
+   "total": 2.2433,
+   "inicio": 0.005,
+   "voz": 2.22,
+   "sobra": 1.58,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "Empezó",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "con",
+     "t": 0.352,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.48,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "mantequilla",
+     "t": 0.56,
+     "pos": 14,
+     "largo": 11
+    },
+    {
+     "texto": "arriba",
+     "t": 0.96,
+     "pos": 26,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.2,
+     "pos": 36,
+     "largo": 1
+    },
+    {
+     "texto": "acaba",
+     "t": 1.664,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "abajo",
+     "t": 1.904,
+     "pos": 44,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Empezó con la mantequilla arriba y acaba abajo."
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "Para caer bien, la mesa tendría que medir unos tres metros.",
+   "hueco": 5.2,
+   "total": 3.8,
+   "inicio": 0.03,
+   "voz": 3.705,
+   "sobra": 1.495,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "Para",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "caer",
+     "t": 0.4,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "bien",
+     "t": 0.68,
+     "pos": 10,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 1.2,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "mesa",
+     "t": 1.44,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "tendría",
+     "t": 1.72,
+     "pos": 24,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 2.06,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "medir",
+     "t": 2.2,
+     "pos": 36,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 2.5,
+     "pos": 42,
+     "largo": 4
+    },
+    {
+     "texto": "tres",
+     "t": 2.86,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "metros",
+     "t": 3.14,
+     "pos": 52,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Para caer bien, la mesa tendría que medir unos 3 metros."
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "Para caer bien, la mesa tendría que medir unos tres metros.",
+   "hueco": 5.2,
+   "total": 3.3745,
+   "inicio": 0.015,
+   "voz": 3.33,
+   "sobra": 1.87,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "Para",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "caer",
+     "t": 0.3571,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "bien",
+     "t": 0.6071,
+     "pos": 10,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 1.0714,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "mesa",
+     "t": 1.2857,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "tendría",
+     "t": 1.5357,
+     "pos": 24,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 1.8393,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "medir",
+     "t": 1.9643,
+     "pos": 36,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 2.2321,
+     "pos": 42,
+     "largo": 4
+    },
+    {
+     "texto": "tres",
+     "t": 2.5536,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "metros",
+     "t": 2.8036,
+     "pos": 52,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Para caer bien, la mesa tendría que medir unos 3 metros."
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "Para caer bien, la mesa tendría que medir unos tres metros.",
+   "hueco": 5.2,
+   "total": 3.0145,
+   "inicio": 0.015,
+   "voz": 2.98,
+   "sobra": 2.22,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "Para",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "caer",
+     "t": 0.32,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "bien",
+     "t": 0.544,
+     "pos": 10,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 0.96,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "mesa",
+     "t": 1.152,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "tendría",
+     "t": 1.376,
+     "pos": 24,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 1.648,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "medir",
+     "t": 1.76,
+     "pos": 36,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 2.0,
+     "pos": 42,
+     "largo": 4
+    },
+    {
+     "texto": "tres",
+     "t": 2.288,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "metros",
+     "t": 2.512,
+     "pos": 52,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Para caer bien, la mesa tendría que medir unos 3 metros."
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "Y lo probaron niños de muchas escuelas, con miles de panes.",
+   "hueco": 5.2,
+   "total": 3.19,
+   "inicio": 0.03,
+   "voz": 3.14,
+   "sobra": 2.06,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "lo",
+     "t": 0.1,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "probaron",
+     "t": 0.2,
+     "pos": 5,
+     "largo": 8
+    },
+    {
+     "texto": "niños",
+     "t": 0.58,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.88,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "muchas",
+     "t": 1.06,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "escuelas",
+     "t": 1.38,
+     "pos": 30,
+     "largo": 8
+    },
+    {
+     "texto": "con",
+     "t": 1.94,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "miles",
+     "t": 2.16,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.52,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "panes",
+     "t": 2.74,
+     "pos": 53,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y lo probaron niños de muchas escuelas con miles de panes."
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "Y lo probaron niños de muchas escuelas, con miles de panes.",
+   "hueco": 5.2,
+   "total": 2.8545,
+   "inicio": 0.015,
+   "voz": 2.83,
+   "sobra": 2.37,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "lo",
+     "t": 0.0893,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "probaron",
+     "t": 0.1786,
+     "pos": 5,
+     "largo": 8
+    },
+    {
+     "texto": "niños",
+     "t": 0.5179,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.7857,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "muchas",
+     "t": 0.9464,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "escuelas",
+     "t": 1.2321,
+     "pos": 30,
+     "largo": 8
+    },
+    {
+     "texto": "con",
+     "t": 1.7321,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "miles",
+     "t": 1.9286,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.25,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "panes",
+     "t": 2.4464,
+     "pos": 53,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y lo probaron niños de muchas escuelas con miles de panes."
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "Y lo probaron niños de muchas escuelas, con miles de panes.",
+   "hueco": 5.2,
+   "total": 2.5562,
+   "inicio": 0.015,
+   "voz": 2.535,
+   "sobra": 2.665,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "lo",
+     "t": 0.08,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "probaron",
+     "t": 0.16,
+     "pos": 5,
+     "largo": 8
+    },
+    {
+     "texto": "niños",
+     "t": 0.464,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.704,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "muchas",
+     "t": 0.848,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "escuelas",
+     "t": 1.104,
+     "pos": 30,
+     "largo": 8
+    },
+    {
+     "texto": "con",
+     "t": 1.552,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "miles",
+     "t": 1.728,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.016,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "panes",
+     "t": 2.192,
+     "pos": 53,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y lo probaron niños de muchas escuelas con miles de panes."
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "Sesenta y dos de cada cien cayeron con la mantequilla abajo.",
+   "hueco": 5.4,
+   "total": 3.52,
+   "inicio": 0.03,
+   "voz": 3.435,
+   "sobra": 1.965,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "Sesenta",
+     "t": 0.03,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 0.4805,
+     "pos": 8,
+     "largo": 1
+    },
+    {
+     "texto": "dos",
+     "t": 0.6494,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 0.8747,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 1.0436,
+     "pos": 17,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 1.3252,
+     "pos": 22,
+     "largo": 4
+    },
+    {
+     "texto": "cayeron",
+     "t": 1.6067,
+     "pos": 27,
+     "largo": 7
+    },
+    {
+     "texto": "con",
+     "t": 2.0572,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 2.2825,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "mantequilla",
+     "t": 2.4514,
+     "pos": 42,
+     "largo": 11
+    },
+    {
+     "texto": "abajo",
+     "t": 3.1271,
+     "pos": 54,
+     "largo": 5
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "62 de cada 100 cayeron con la mantequilla abajo."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "Sesenta y dos de cada cien cayeron con la mantequilla abajo.",
+   "hueco": 5.4,
+   "total": 3.1286,
+   "inicio": 0.03,
+   "voz": 3.07,
+   "sobra": 2.33,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "Sesenta",
+     "t": 0.0268,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 0.429,
+     "pos": 8,
+     "largo": 1
+    },
+    {
+     "texto": "dos",
+     "t": 0.5798,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 0.781,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 0.9318,
+     "pos": 17,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 1.1832,
+     "pos": 22,
+     "largo": 4
+    },
+    {
+     "texto": "cayeron",
+     "t": 1.4346,
+     "pos": 27,
+     "largo": 7
+    },
+    {
+     "texto": "con",
+     "t": 1.8368,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 2.0379,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "mantequilla",
+     "t": 2.1887,
+     "pos": 42,
+     "largo": 11
+    },
+    {
+     "texto": "abajo",
+     "t": 2.7921,
+     "pos": 54,
+     "largo": 5
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "62 de cada 100 cayeron con la mantequilla abajo."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "Sesenta y dos de cada cien cayeron con la mantequilla abajo.",
+   "hueco": 5.4,
+   "total": 2.7985,
+   "inicio": 0.03,
+   "voz": 2.74,
+   "sobra": 2.66,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "Sesenta",
+     "t": 0.024,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 0.3844,
+     "pos": 8,
+     "largo": 1
+    },
+    {
+     "texto": "dos",
+     "t": 0.5195,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 0.6998,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 0.8349,
+     "pos": 17,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 1.0602,
+     "pos": 22,
+     "largo": 4
+    },
+    {
+     "texto": "cayeron",
+     "t": 1.2854,
+     "pos": 27,
+     "largo": 7
+    },
+    {
+     "texto": "con",
+     "t": 1.6458,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 1.826,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "mantequilla",
+     "t": 1.9611,
+     "pos": 42,
+     "largo": 11
+    },
+    {
+     "texto": "abajo",
+     "t": 2.5017,
+     "pos": 54,
+     "largo": 5
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "62 de cada 100 cayeron con la mantequilla abajo."
+  },
+  {
+   "id": "n12",
+   "rate": 0,
+   "texto": "Tilo tiene un plan.",
+   "hueco": 2.9,
+   "total": 0.915,
+   "inicio": 0.03,
+   "voz": 0.835,
+   "sobra": 2.065,
+   "archivo": "rate-0/n12.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "tiene",
+     "t": 0.24,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "un",
+     "t": 0.46,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "plan",
+     "t": 0.6,
+     "pos": 14,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo tiene un plan."
+  },
+  {
+   "id": "n12",
+   "rate": 1,
+   "texto": "Tilo tiene un plan.",
+   "hueco": 2.9,
+   "total": 0.8202,
+   "inicio": 0.015,
+   "voz": 0.77,
+   "sobra": 2.13,
+   "archivo": "rate-1/n12.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "tiene",
+     "t": 0.2143,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "un",
+     "t": 0.4107,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "plan",
+     "t": 0.5357,
+     "pos": 14,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo tiene un plan."
+  },
+  {
+   "id": "n12",
+   "rate": 2,
+   "texto": "Tilo tiene un plan.",
+   "hueco": 2.9,
+   "total": 0.7307,
+   "inicio": 0.015,
+   "voz": 0.68,
+   "sobra": 2.22,
+   "archivo": "rate-2/n12.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "tiene",
+     "t": 0.192,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "un",
+     "t": 0.368,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "plan",
+     "t": 0.48,
+     "pos": 14,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo tiene un plan."
+  }
+ ]
+}

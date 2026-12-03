@@ -1,0 +1,15 @@
+﻿python.exe : 
+En línea: 1 Carácter: 604
++ ... NG="utf-8"; & "$q\py311\python.exe" -W ignore -c "from huggingface_hu ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Xet Storage is enabled for this repo, but the 'hf_xet' 
+package is not installed. Falling back to regular HTTP download. For better performance, install the package with: 
+`pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+
+Fetching 13 files:  92%|█████████▏| 12/13 [00:10<00:00,  1.20it/s]
+Fetching 13 files: 100%|██████████| 13/13 [17:21<00:00, 80.11s/it]
+Fetching 13 files: 100%|██████████| 13/13 [17:21<00:00, 80.11s/it]
+C:\dev\estudio-zumbido\herramientas\qwen3tts\hf\hub\models--Qwen--Qwen3-TTS-12Hz-1.7B-Base\snapshots\fd4b254389122332181a7c3db7f27e918eec64e3

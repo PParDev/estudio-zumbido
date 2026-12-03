@@ -1,0 +1,1503 @@
+{
+  "video": "pan-tostado (prueba, versión 3, 62.6 s)",
+  "generado": "2026-12-02T08:24:21.479Z",
+  "tiempo": "segundos del video (62.6 s = 1878 cuadros a 30 fps)",
+  "nota": "inicio = Whisper sobre la toma (o estimado, ver voz-cruda-v3/medidas.json), colocado donde el guion pone el inicio de la frase. cuadro = floor(t × 30).",
+  "voz": "plancton, Qwen3-TTS local (corte de prueba)",
+  "frases": [
+    {
+      "id": "N1",
+      "texto": "Tilo solo quería desayunar.",
+      "renglones": [
+        "Tilo solo quería desayunar."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 0.069,
+      "fin": 1.463,
+      "tope": 1.5,
+      "palabras": [
+        {
+          "texto": "Tilo",
+          "renglon": 0,
+          "inicio": 0.069,
+          "fin": 0.309,
+          "cuadroInicio": 2,
+          "cuadroFin": 9,
+          "dice": "Tilo"
+        },
+        {
+          "texto": "solo",
+          "renglon": 0,
+          "inicio": 0.309,
+          "fin": 0.549,
+          "cuadroInicio": 9,
+          "cuadroFin": 16,
+          "dice": "solo"
+        },
+        {
+          "texto": "quería",
+          "renglon": 0,
+          "inicio": 0.549,
+          "fin": 0.869,
+          "cuadroInicio": 16,
+          "cuadroFin": 26,
+          "dice": "quería"
+        },
+        {
+          "texto": "desayunar.",
+          "renglon": 0,
+          "inicio": 0.869,
+          "fin": 1.463,
+          "cuadroInicio": 26,
+          "cuadroFin": 43,
+          "dice": "desayunar"
+        }
+      ]
+    },
+    {
+      "id": "N2",
+      "texto": "Y claro... ¡del lado de la mantequilla! ¿Pura mala suerte? A ver, ¡regresemos el tiempo!",
+      "renglones": [
+        "Y claro... ¡del lado de la mantequilla! ¿Pura mala suerte? A ver, ¡regresemos el tiempo!"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 2.97,
+      "fin": 8.958,
+      "tope": 9,
+      "palabras": [
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 2.97,
+          "fin": 3.09,
+          "cuadroInicio": 89,
+          "cuadroFin": 92,
+          "dice": "Y"
+        },
+        {
+          "texto": "claro...",
+          "renglon": 0,
+          "inicio": 3.09,
+          "fin": 3.83,
+          "cuadroInicio": 92,
+          "cuadroFin": 114,
+          "dice": "claro"
+        },
+        {
+          "texto": "¡del",
+          "renglon": 0,
+          "inicio": 3.83,
+          "fin": 4.03,
+          "cuadroInicio": 114,
+          "cuadroFin": 120,
+          "dice": "del"
+        },
+        {
+          "texto": "lado",
+          "renglon": 0,
+          "inicio": 4.03,
+          "fin": 4.33,
+          "cuadroInicio": 120,
+          "cuadroFin": 129,
+          "dice": "lado"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 4.33,
+          "fin": 4.47,
+          "cuadroInicio": 129,
+          "cuadroFin": 134,
+          "dice": "de"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 4.47,
+          "fin": 4.57,
+          "cuadroInicio": 134,
+          "cuadroFin": 137,
+          "dice": "la"
+        },
+        {
+          "texto": "mantequilla!",
+          "renglon": 0,
+          "inicio": 4.57,
+          "fin": 5.63,
+          "cuadroInicio": 137,
+          "cuadroFin": 168,
+          "dice": "mantequilla"
+        },
+        {
+          "texto": "¿Pura",
+          "renglon": 0,
+          "inicio": 5.63,
+          "fin": 5.91,
+          "cuadroInicio": 168,
+          "cuadroFin": 177,
+          "dice": "Pura"
+        },
+        {
+          "texto": "mala",
+          "renglon": 0,
+          "inicio": 5.91,
+          "fin": 6.13,
+          "cuadroInicio": 177,
+          "cuadroFin": 183,
+          "dice": "mala"
+        },
+        {
+          "texto": "suerte?",
+          "renglon": 0,
+          "inicio": 6.13,
+          "fin": 7.09,
+          "cuadroInicio": 183,
+          "cuadroFin": 212,
+          "dice": "suerte"
+        },
+        {
+          "texto": "A",
+          "renglon": 0,
+          "inicio": 7.09,
+          "fin": 7.15,
+          "cuadroInicio": 212,
+          "cuadroFin": 214,
+          "dice": "A"
+        },
+        {
+          "texto": "ver,",
+          "renglon": 0,
+          "inicio": 7.15,
+          "fin": 7.4,
+          "cuadroInicio": 214,
+          "cuadroFin": 221,
+          "dice": "ver"
+        },
+        {
+          "texto": "¡regresemos",
+          "renglon": 0,
+          "inicio": 7.69,
+          "fin": 8.35,
+          "cuadroInicio": 230,
+          "cuadroFin": 250,
+          "dice": "regresemos"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 8.35,
+          "fin": 8.51,
+          "cuadroInicio": 250,
+          "cuadroFin": 255,
+          "dice": "el"
+        },
+        {
+          "texto": "tiempo!",
+          "renglon": 0,
+          "inicio": 8.51,
+          "fin": 8.958,
+          "cuadroInicio": 255,
+          "cuadroFin": 268,
+          "dice": "tiempo"
+        }
+      ]
+    },
+    {
+      "id": "N3",
+      "texto": "Fíjate: nadie lo aventó. Se asoma por la orilla, se inclina, ¡y empieza a girar!",
+      "renglones": [
+        "Fíjate: nadie lo aventó. Se asoma por la orilla, se inclina, ¡y empieza a girar!"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 9.717,
+      "fin": 14.699,
+      "tope": 14.9,
+      "palabras": [
+        {
+          "texto": "Fíjate:",
+          "renglon": 0,
+          "inicio": 9.717,
+          "fin": 10.417,
+          "cuadroInicio": 291,
+          "cuadroFin": 312,
+          "dice": "Fíjate"
+        },
+        {
+          "texto": "nadie",
+          "renglon": 0,
+          "inicio": 10.417,
+          "fin": 10.717,
+          "cuadroInicio": 312,
+          "cuadroFin": 321,
+          "dice": "nadie"
+        },
+        {
+          "texto": "lo",
+          "renglon": 0,
+          "inicio": 10.717,
+          "fin": 10.917,
+          "cuadroInicio": 321,
+          "cuadroFin": 327,
+          "dice": "lo"
+        },
+        {
+          "texto": "aventó.",
+          "renglon": 0,
+          "inicio": 10.917,
+          "fin": 11.507,
+          "cuadroInicio": 327,
+          "cuadroFin": 345,
+          "dice": "aventó"
+        },
+        {
+          "texto": "Se",
+          "renglon": 0,
+          "inicio": 11.557,
+          "fin": 11.897,
+          "cuadroInicio": 346,
+          "cuadroFin": 356,
+          "dice": "Se"
+        },
+        {
+          "texto": "asoma",
+          "renglon": 0,
+          "inicio": 11.897,
+          "fin": 12.197,
+          "cuadroInicio": 356,
+          "cuadroFin": 365,
+          "dice": "asoma"
+        },
+        {
+          "texto": "por",
+          "renglon": 0,
+          "inicio": 12.197,
+          "fin": 12.397,
+          "cuadroInicio": 365,
+          "cuadroFin": 371,
+          "dice": "por"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 12.397,
+          "fin": 12.517,
+          "cuadroInicio": 371,
+          "cuadroFin": 375,
+          "dice": "la"
+        },
+        {
+          "texto": "orilla,",
+          "renglon": 0,
+          "inicio": 12.517,
+          "fin": 13.052,
+          "cuadroInicio": 375,
+          "cuadroFin": 391,
+          "dice": "orilla"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 13.057,
+          "fin": 13.197,
+          "cuadroInicio": 391,
+          "cuadroFin": 395,
+          "dice": "se"
+        },
+        {
+          "texto": "inclina,",
+          "renglon": 0,
+          "inicio": 13.197,
+          "fin": 13.617,
+          "cuadroInicio": 395,
+          "cuadroFin": 408,
+          "dice": "inclina"
+        },
+        {
+          "texto": "¡y",
+          "renglon": 0,
+          "inicio": 13.617,
+          "fin": 13.857,
+          "cuadroInicio": 408,
+          "cuadroFin": 415,
+          "dice": "y"
+        },
+        {
+          "texto": "empieza",
+          "renglon": 0,
+          "inicio": 13.857,
+          "fin": 14.257,
+          "cuadroInicio": 415,
+          "cuadroFin": 427,
+          "dice": "empieza"
+        },
+        {
+          "texto": "a",
+          "renglon": 0,
+          "inicio": 14.257,
+          "fin": 14.377,
+          "cuadroInicio": 427,
+          "cuadroFin": 431,
+          "dice": "a"
+        },
+        {
+          "texto": "girar!",
+          "renglon": 0,
+          "inicio": 14.377,
+          "fin": 14.699,
+          "cuadroInicio": 431,
+          "cuadroFin": 440,
+          "dice": "girar"
+        }
+      ]
+    },
+    {
+      "id": "N11",
+      "texto": "¿Será que la mantequilla pesa más? ¡No! Ese peso casi no cuenta.",
+      "renglones": [
+        "¿Será que la mantequilla pesa más? ¡No! Ese peso casi no cuenta."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 15.277,
+      "fin": 19.22,
+      "tope": 19.6,
+      "palabras": [
+        {
+          "texto": "¿Será",
+          "renglon": 0,
+          "inicio": 15.277,
+          "fin": 15.637,
+          "cuadroInicio": 458,
+          "cuadroFin": 469,
+          "dice": "Será"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 15.637,
+          "fin": 15.737,
+          "cuadroInicio": 469,
+          "cuadroFin": 472,
+          "dice": "que"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 15.737,
+          "fin": 15.817,
+          "cuadroInicio": 472,
+          "cuadroFin": 474,
+          "dice": "la"
+        },
+        {
+          "texto": "mantequilla",
+          "renglon": 0,
+          "inicio": 15.817,
+          "fin": 16.297,
+          "cuadroInicio": 474,
+          "cuadroFin": 488,
+          "dice": "mantequilla"
+        },
+        {
+          "texto": "pesa",
+          "renglon": 0,
+          "inicio": 16.297,
+          "fin": 16.657,
+          "cuadroInicio": 488,
+          "cuadroFin": 499,
+          "dice": "pesa"
+        },
+        {
+          "texto": "más?",
+          "renglon": 0,
+          "inicio": 16.657,
+          "fin": 17.337,
+          "cuadroInicio": 499,
+          "cuadroFin": 520,
+          "dice": "más"
+        },
+        {
+          "texto": "¡No!",
+          "renglon": 0,
+          "inicio": 17.357,
+          "fin": 17.777,
+          "cuadroInicio": 520,
+          "cuadroFin": 533,
+          "dice": "No"
+        },
+        {
+          "texto": "Ese",
+          "renglon": 0,
+          "inicio": 17.797,
+          "fin": 18.057,
+          "cuadroInicio": 533,
+          "cuadroFin": 541,
+          "dice": "Ese"
+        },
+        {
+          "texto": "peso",
+          "renglon": 0,
+          "inicio": 18.057,
+          "fin": 18.297,
+          "cuadroInicio": 541,
+          "cuadroFin": 548,
+          "dice": "peso"
+        },
+        {
+          "texto": "casi",
+          "renglon": 0,
+          "inicio": 18.297,
+          "fin": 18.557,
+          "cuadroInicio": 548,
+          "cuadroFin": 556,
+          "dice": "casi"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 18.557,
+          "fin": 18.737,
+          "cuadroInicio": 556,
+          "cuadroFin": 562,
+          "dice": "no"
+        },
+        {
+          "texto": "cuenta.",
+          "renglon": 0,
+          "inicio": 18.737,
+          "fin": 19.22,
+          "cuadroInicio": 562,
+          "cuadroFin": 576,
+          "dice": "cuenta"
+        }
+      ]
+    },
+    {
+      "id": "N4",
+      "texto": "Pero la mesa mide unos setenta y cinco centímetros, ¡así que cae en menos de medio segundo!",
+      "renglones": [
+        "Pero la mesa mide unos setenta y cinco centímetros, ¡así que cae en menos de medio segundo!"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 20.165,
+      "fin": 24.706,
+      "tope": 24.9,
+      "palabras": [
+        {
+          "texto": "Pero",
+          "renglon": 0,
+          "inicio": 20.165,
+          "fin": 20.485,
+          "cuadroInicio": 604,
+          "cuadroFin": 614,
+          "dice": "Pero"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 20.485,
+          "fin": 20.605,
+          "cuadroInicio": 614,
+          "cuadroFin": 618,
+          "dice": "la"
+        },
+        {
+          "texto": "mesa",
+          "renglon": 0,
+          "inicio": 20.605,
+          "fin": 20.845,
+          "cuadroInicio": 618,
+          "cuadroFin": 625,
+          "dice": "mesa"
+        },
+        {
+          "texto": "mide",
+          "renglon": 0,
+          "inicio": 20.845,
+          "fin": 21.105,
+          "cuadroInicio": 625,
+          "cuadroFin": 633,
+          "dice": "mide"
+        },
+        {
+          "texto": "unos",
+          "renglon": 0,
+          "inicio": 21.105,
+          "fin": 21.305,
+          "cuadroInicio": 633,
+          "cuadroFin": 639,
+          "dice": "unos"
+        },
+        {
+          "texto": "setenta",
+          "renglon": 0,
+          "inicio": 21.305,
+          "fin": 21.625,
+          "cuadroInicio": 639,
+          "cuadroFin": 648,
+          "dice": "setenta"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 21.625,
+          "fin": 21.705,
+          "cuadroInicio": 648,
+          "cuadroFin": 651,
+          "dice": "y"
+        },
+        {
+          "texto": "cinco",
+          "renglon": 0,
+          "inicio": 21.705,
+          "fin": 21.945,
+          "cuadroInicio": 651,
+          "cuadroFin": 658,
+          "dice": "cinco"
+        },
+        {
+          "texto": "centímetros,",
+          "renglon": 0,
+          "inicio": 21.945,
+          "fin": 22.825,
+          "cuadroInicio": 658,
+          "cuadroFin": 684,
+          "dice": "centímetros"
+        },
+        {
+          "texto": "¡así",
+          "renglon": 0,
+          "inicio": 22.825,
+          "fin": 23.085,
+          "cuadroInicio": 684,
+          "cuadroFin": 692,
+          "dice": "así"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 23.085,
+          "fin": 23.285,
+          "cuadroInicio": 692,
+          "cuadroFin": 698,
+          "dice": "que"
+        },
+        {
+          "texto": "cae",
+          "renglon": 0,
+          "inicio": 23.285,
+          "fin": 23.605,
+          "cuadroInicio": 698,
+          "cuadroFin": 708,
+          "dice": "cae"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 23.605,
+          "fin": 23.665,
+          "cuadroInicio": 708,
+          "cuadroFin": 709,
+          "dice": "en"
+        },
+        {
+          "texto": "menos",
+          "renglon": 0,
+          "inicio": 23.665,
+          "fin": 23.905,
+          "cuadroInicio": 709,
+          "cuadroFin": 717,
+          "dice": "menos"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 23.905,
+          "fin": 24.025,
+          "cuadroInicio": 717,
+          "cuadroFin": 720,
+          "dice": "de"
+        },
+        {
+          "texto": "medio",
+          "renglon": 0,
+          "inicio": 24.025,
+          "fin": 24.205,
+          "cuadroInicio": 720,
+          "cuadroFin": 726,
+          "dice": "medio"
+        },
+        {
+          "texto": "segundo!",
+          "renglon": 0,
+          "inicio": 24.205,
+          "fin": 24.706,
+          "cuadroInicio": 726,
+          "cuadroFin": 741,
+          "dice": "segundo"
+        }
+      ]
+    },
+    {
+      "id": "N5",
+      "texto": "¿Y qué le da tiempo de hacer? ¡Media vuelta, nada más! Si empezó con la mantequilla arriba... ¡acaba abajo!",
+      "renglones": [
+        "¿Y qué le da tiempo de hacer? ¡Media vuelta, nada más! Si empezó con la mantequilla arriba... ¡acaba abajo!"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 25.166,
+      "fin": 31.55,
+      "tope": 31.7,
+      "palabras": [
+        {
+          "texto": "¿Y",
+          "renglon": 0,
+          "inicio": 25.166,
+          "fin": 25.306,
+          "cuadroInicio": 754,
+          "cuadroFin": 759,
+          "dice": "Y"
+        },
+        {
+          "texto": "qué",
+          "renglon": 0,
+          "inicio": 25.306,
+          "fin": 25.486,
+          "cuadroInicio": 759,
+          "cuadroFin": 764,
+          "dice": "qué"
+        },
+        {
+          "texto": "le",
+          "renglon": 0,
+          "inicio": 25.486,
+          "fin": 25.606,
+          "cuadroInicio": 764,
+          "cuadroFin": 768,
+          "dice": "le"
+        },
+        {
+          "texto": "da",
+          "renglon": 0,
+          "inicio": 25.606,
+          "fin": 25.745,
+          "cuadroInicio": 768,
+          "cuadroFin": 772,
+          "dice": "da"
+        },
+        {
+          "texto": "tiempo",
+          "renglon": 0,
+          "inicio": 25.746,
+          "fin": 26.026,
+          "cuadroInicio": 772,
+          "cuadroFin": 780,
+          "dice": "tiempo"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 26.026,
+          "fin": 26.166,
+          "cuadroInicio": 780,
+          "cuadroFin": 784,
+          "dice": "de"
+        },
+        {
+          "texto": "hacer?",
+          "renglon": 0,
+          "inicio": 26.166,
+          "fin": 26.986,
+          "cuadroInicio": 784,
+          "cuadroFin": 809,
+          "dice": "hacer"
+        },
+        {
+          "texto": "¡Media",
+          "renglon": 0,
+          "inicio": 26.986,
+          "fin": 27.186,
+          "cuadroInicio": 809,
+          "cuadroFin": 815,
+          "dice": "Media"
+        },
+        {
+          "texto": "vuelta,",
+          "renglon": 0,
+          "inicio": 27.186,
+          "fin": 27.711,
+          "cuadroInicio": 815,
+          "cuadroFin": 831,
+          "dice": "vuelta"
+        },
+        {
+          "texto": "nada",
+          "renglon": 0,
+          "inicio": 27.806,
+          "fin": 28.126,
+          "cuadroInicio": 834,
+          "cuadroFin": 843,
+          "dice": "nada"
+        },
+        {
+          "texto": "más!",
+          "renglon": 0,
+          "inicio": 28.126,
+          "fin": 28.511,
+          "cuadroInicio": 843,
+          "cuadroFin": 855,
+          "dice": "más"
+        },
+        {
+          "texto": "Si",
+          "renglon": 0,
+          "inicio": 28.886,
+          "fin": 29.066,
+          "cuadroInicio": 866,
+          "cuadroFin": 871,
+          "dice": "Si"
+        },
+        {
+          "texto": "empezó",
+          "renglon": 0,
+          "inicio": 29.066,
+          "fin": 29.386,
+          "cuadroInicio": 871,
+          "cuadroFin": 881,
+          "dice": "empezó"
+        },
+        {
+          "texto": "con",
+          "renglon": 0,
+          "inicio": 29.386,
+          "fin": 29.526,
+          "cuadroInicio": 881,
+          "cuadroFin": 885,
+          "dice": "con"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 29.526,
+          "fin": 29.626,
+          "cuadroInicio": 885,
+          "cuadroFin": 888,
+          "dice": "la"
+        },
+        {
+          "texto": "mantequilla",
+          "renglon": 0,
+          "inicio": 29.626,
+          "fin": 30.086,
+          "cuadroInicio": 888,
+          "cuadroFin": 902,
+          "dice": "mantequilla"
+        },
+        {
+          "texto": "arriba...",
+          "renglon": 0,
+          "inicio": 30.086,
+          "fin": 30.446,
+          "cuadroInicio": 902,
+          "cuadroFin": 913,
+          "dice": "arriba"
+        },
+        {
+          "texto": "¡acaba",
+          "renglon": 0,
+          "inicio": 30.566,
+          "fin": 31.046,
+          "cuadroInicio": 916,
+          "cuadroFin": 931,
+          "dice": "acaba"
+        },
+        {
+          "texto": "abajo!",
+          "renglon": 0,
+          "inicio": 31.046,
+          "fin": 31.55,
+          "cuadroInicio": 931,
+          "cuadroFin": 946,
+          "dice": "abajo"
+        }
+      ]
+    },
+    {
+      "id": "N6",
+      "texto": "Para que cayera bien, la mesa tendría que medir unos tres metros. ¡Suerte alcanzando el desayuno!",
+      "renglones": [
+        "Para que cayera bien, la mesa tendría que medir unos tres metros. ¡Suerte alcanzando el desayuno!"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 32.965,
+      "fin": 38.272,
+      "tope": 38.5,
+      "palabras": [
+        {
+          "texto": "Para",
+          "renglon": 0,
+          "inicio": 32.965,
+          "fin": 33.305,
+          "cuadroInicio": 988,
+          "cuadroFin": 999,
+          "dice": "Para"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 33.305,
+          "fin": 33.425,
+          "cuadroInicio": 999,
+          "cuadroFin": 1002,
+          "dice": "que"
+        },
+        {
+          "texto": "cayera",
+          "renglon": 0,
+          "inicio": 33.425,
+          "fin": 33.745,
+          "cuadroInicio": 1002,
+          "cuadroFin": 1012,
+          "dice": "cayera"
+        },
+        {
+          "texto": "bien,",
+          "renglon": 0,
+          "inicio": 33.745,
+          "fin": 34.265,
+          "cuadroInicio": 1012,
+          "cuadroFin": 1027,
+          "dice": "bien"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 34.265,
+          "fin": 34.345,
+          "cuadroInicio": 1027,
+          "cuadroFin": 1030,
+          "dice": "la"
+        },
+        {
+          "texto": "mesa",
+          "renglon": 0,
+          "inicio": 34.345,
+          "fin": 34.585,
+          "cuadroInicio": 1030,
+          "cuadroFin": 1037,
+          "dice": "mesa"
+        },
+        {
+          "texto": "tendría",
+          "renglon": 0,
+          "inicio": 34.585,
+          "fin": 34.985,
+          "cuadroInicio": 1037,
+          "cuadroFin": 1049,
+          "dice": "tendría"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 34.985,
+          "fin": 35.125,
+          "cuadroInicio": 1049,
+          "cuadroFin": 1053,
+          "dice": "que"
+        },
+        {
+          "texto": "medir",
+          "renglon": 0,
+          "inicio": 35.125,
+          "fin": 35.385,
+          "cuadroInicio": 1053,
+          "cuadroFin": 1061,
+          "dice": "medir"
+        },
+        {
+          "texto": "unos",
+          "renglon": 0,
+          "inicio": 35.385,
+          "fin": 35.605,
+          "cuadroInicio": 1061,
+          "cuadroFin": 1068,
+          "dice": "unos"
+        },
+        {
+          "texto": "tres",
+          "renglon": 0,
+          "inicio": 35.605,
+          "fin": 35.865,
+          "cuadroInicio": 1068,
+          "cuadroFin": 1075,
+          "dice": "tres"
+        },
+        {
+          "texto": "metros.",
+          "renglon": 0,
+          "inicio": 35.865,
+          "fin": 36.565,
+          "cuadroInicio": 1075,
+          "cuadroFin": 1096,
+          "dice": "metros"
+        },
+        {
+          "texto": "¡Suerte",
+          "renglon": 0,
+          "inicio": 36.565,
+          "fin": 37.065,
+          "cuadroInicio": 1096,
+          "cuadroFin": 1111,
+          "dice": "Suerte"
+        },
+        {
+          "texto": "alcanzando",
+          "renglon": 0,
+          "inicio": 37.065,
+          "fin": 37.605,
+          "cuadroInicio": 1111,
+          "cuadroFin": 1128,
+          "dice": "alcanzando"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 37.605,
+          "fin": 37.725,
+          "cuadroInicio": 1128,
+          "cuadroFin": 1131,
+          "dice": "el"
+        },
+        {
+          "texto": "desayuno!",
+          "renglon": 0,
+          "inicio": 37.725,
+          "fin": 38.272,
+          "cuadroInicio": 1131,
+          "cuadroFin": 1148,
+          "dice": "desayuno"
+        }
+      ]
+    },
+    {
+      "id": "N7",
+      "texto": "Y sí lo probaron: niños de muchas escuelas tiraron miles de panes, ¡y sesenta y dos de cada cien cayeron con la mantequilla abajo!",
+      "renglones": [
+        "Y sí lo probaron: niños de muchas escuelas tiraron miles de panes, ¡y sesenta y dos de cada cien cayeron con la mantequilla abajo!"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 38.867,
+      "fin": 46.53,
+      "tope": 46.7,
+      "palabras": [
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 38.867,
+          "fin": 39.007,
+          "cuadroInicio": 1166,
+          "cuadroFin": 1170,
+          "dice": "Y"
+        },
+        {
+          "texto": "sí",
+          "renglon": 0,
+          "inicio": 39.007,
+          "fin": 39.167,
+          "cuadroInicio": 1170,
+          "cuadroFin": 1175,
+          "dice": "sí"
+        },
+        {
+          "texto": "lo",
+          "renglon": 0,
+          "inicio": 39.167,
+          "fin": 39.307,
+          "cuadroInicio": 1175,
+          "cuadroFin": 1179,
+          "dice": "lo"
+        },
+        {
+          "texto": "probaron:",
+          "renglon": 0,
+          "inicio": 39.307,
+          "fin": 39.812,
+          "cuadroInicio": 1179,
+          "cuadroFin": 1194,
+          "dice": "probaron"
+        },
+        {
+          "texto": "niños",
+          "renglon": 0,
+          "inicio": 40.307,
+          "fin": 40.667,
+          "cuadroInicio": 1209,
+          "cuadroFin": 1220,
+          "dice": "niños"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 40.667,
+          "fin": 40.767,
+          "cuadroInicio": 1220,
+          "cuadroFin": 1223,
+          "dice": "de"
+        },
+        {
+          "texto": "muchas",
+          "renglon": 0,
+          "inicio": 40.767,
+          "fin": 41.047,
+          "cuadroInicio": 1223,
+          "cuadroFin": 1231,
+          "dice": "muchas"
+        },
+        {
+          "texto": "escuelas",
+          "renglon": 0,
+          "inicio": 41.047,
+          "fin": 41.547,
+          "cuadroInicio": 1231,
+          "cuadroFin": 1246,
+          "dice": "escuelas"
+        },
+        {
+          "texto": "tiraron",
+          "renglon": 0,
+          "inicio": 41.547,
+          "fin": 41.987,
+          "cuadroInicio": 1246,
+          "cuadroFin": 1259,
+          "dice": "tiraron"
+        },
+        {
+          "texto": "miles",
+          "renglon": 0,
+          "inicio": 41.987,
+          "fin": 42.487,
+          "cuadroInicio": 1259,
+          "cuadroFin": 1274,
+          "dice": "miles"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 42.487,
+          "fin": 42.687,
+          "cuadroInicio": 1274,
+          "cuadroFin": 1280,
+          "dice": "de"
+        },
+        {
+          "texto": "panes,",
+          "renglon": 0,
+          "inicio": 42.687,
+          "fin": 43.112,
+          "cuadroInicio": 1280,
+          "cuadroFin": 1293,
+          "dice": "panes"
+        },
+        {
+          "texto": "¡y",
+          "renglon": 0,
+          "inicio": 43.167,
+          "fin": 43.467,
+          "cuadroInicio": 1295,
+          "cuadroFin": 1304,
+          "dice": "y"
+        },
+        {
+          "texto": "sesenta",
+          "renglon": 0,
+          "inicio": 43.467,
+          "fin": 43.753,
+          "cuadroInicio": 1304,
+          "cuadroFin": 1312,
+          "dice": "sesenta"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 43.753,
+          "fin": 43.824,
+          "cuadroInicio": 1312,
+          "cuadroFin": 1314,
+          "dice": "y"
+        },
+        {
+          "texto": "dos",
+          "renglon": 0,
+          "inicio": 43.824,
+          "fin": 43.967,
+          "cuadroInicio": 1314,
+          "cuadroFin": 1319,
+          "dice": "dos"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 43.967,
+          "fin": 44.167,
+          "cuadroInicio": 1319,
+          "cuadroFin": 1325,
+          "dice": "de"
+        },
+        {
+          "texto": "cada",
+          "renglon": 0,
+          "inicio": 44.167,
+          "fin": 44.367,
+          "cuadroInicio": 1325,
+          "cuadroFin": 1331,
+          "dice": "cada"
+        },
+        {
+          "texto": "cien",
+          "renglon": 0,
+          "inicio": 44.367,
+          "fin": 44.627,
+          "cuadroInicio": 1331,
+          "cuadroFin": 1338,
+          "dice": "cien"
+        },
+        {
+          "texto": "cayeron",
+          "renglon": 0,
+          "inicio": 44.627,
+          "fin": 45.367,
+          "cuadroInicio": 1338,
+          "cuadroFin": 1361,
+          "dice": "cayeron"
+        },
+        {
+          "texto": "con",
+          "renglon": 0,
+          "inicio": 45.367,
+          "fin": 45.547,
+          "cuadroInicio": 1361,
+          "cuadroFin": 1366,
+          "dice": "con"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 45.547,
+          "fin": 45.667,
+          "cuadroInicio": 1366,
+          "cuadroFin": 1370,
+          "dice": "la"
+        },
+        {
+          "texto": "mantequilla",
+          "renglon": 0,
+          "inicio": 45.667,
+          "fin": 46.147,
+          "cuadroInicio": 1370,
+          "cuadroFin": 1384,
+          "dice": "mantequilla"
+        },
+        {
+          "texto": "abajo!",
+          "renglon": 0,
+          "inicio": 46.147,
+          "fin": 46.53,
+          "cuadroInicio": 1384,
+          "cuadroFin": 1395,
+          "dice": "abajo"
+        }
+      ]
+    },
+    {
+      "id": "N12",
+      "texto": "O sea que no es siempre... ¡pero sí casi dos de cada tres veces!",
+      "renglones": [
+        "O sea que no es siempre... ¡pero sí casi dos de cada tres veces!"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 46.868,
+      "fin": 50.655,
+      "tope": 50.9,
+      "palabras": [
+        {
+          "texto": "O",
+          "renglon": 0,
+          "inicio": 46.868,
+          "fin": 47.048,
+          "cuadroInicio": 1406,
+          "cuadroFin": 1411,
+          "dice": "O"
+        },
+        {
+          "texto": "sea",
+          "renglon": 0,
+          "inicio": 47.048,
+          "fin": 47.208,
+          "cuadroInicio": 1411,
+          "cuadroFin": 1416,
+          "dice": "sea"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 47.208,
+          "fin": 47.388,
+          "cuadroInicio": 1416,
+          "cuadroFin": 1421,
+          "dice": "que"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 47.388,
+          "fin": 47.548,
+          "cuadroInicio": 1421,
+          "cuadroFin": 1426,
+          "dice": "no"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 47.548,
+          "fin": 47.688,
+          "cuadroInicio": 1426,
+          "cuadroFin": 1430,
+          "dice": "es"
+        },
+        {
+          "texto": "siempre...",
+          "renglon": 0,
+          "inicio": 47.688,
+          "fin": 48.033,
+          "cuadroInicio": 1430,
+          "cuadroFin": 1440,
+          "dice": "siempre"
+        },
+        {
+          "texto": "¡pero",
+          "renglon": 0,
+          "inicio": 48.148,
+          "fin": 48.668,
+          "cuadroInicio": 1444,
+          "cuadroFin": 1460,
+          "dice": "pero"
+        },
+        {
+          "texto": "sí",
+          "renglon": 0,
+          "inicio": 48.668,
+          "fin": 48.888,
+          "cuadroInicio": 1460,
+          "cuadroFin": 1466,
+          "dice": "sí"
+        },
+        {
+          "texto": "casi",
+          "renglon": 0,
+          "inicio": 48.888,
+          "fin": 49.248,
+          "cuadroInicio": 1466,
+          "cuadroFin": 1477,
+          "dice": "casi"
+        },
+        {
+          "texto": "dos",
+          "renglon": 0,
+          "inicio": 49.248,
+          "fin": 49.488,
+          "cuadroInicio": 1477,
+          "cuadroFin": 1484,
+          "dice": "dos"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 49.488,
+          "fin": 49.648,
+          "cuadroInicio": 1484,
+          "cuadroFin": 1489,
+          "dice": "de"
+        },
+        {
+          "texto": "cada",
+          "renglon": 0,
+          "inicio": 49.648,
+          "fin": 49.908,
+          "cuadroInicio": 1489,
+          "cuadroFin": 1497,
+          "dice": "cada"
+        },
+        {
+          "texto": "tres",
+          "renglon": 0,
+          "inicio": 49.908,
+          "fin": 50.228,
+          "cuadroInicio": 1497,
+          "cuadroFin": 1506,
+          "dice": "tres"
+        },
+        {
+          "texto": "veces!",
+          "renglon": 0,
+          "inicio": 50.228,
+          "fin": 50.655,
+          "cuadroInicio": 1506,
+          "cuadroFin": 1519,
+          "dice": "veces"
+        }
+      ]
+    },
+    {
+      "id": "N8",
+      "texto": "Pero ahora, ¡Tilo tiene un plan!",
+      "renglones": [
+        "Pero ahora, ¡Tilo tiene un plan!"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 51.79,
+      "fin": 53.617,
+      "tope": 53.8,
+      "palabras": [
+        {
+          "texto": "Pero",
+          "renglon": 0,
+          "inicio": 51.79,
+          "fin": 52.01,
+          "cuadroInicio": 1553,
+          "cuadroFin": 1560,
+          "dice": "Pero"
+        },
+        {
+          "texto": "ahora,",
+          "renglon": 0,
+          "inicio": 52.01,
+          "fin": 52.47,
+          "cuadroInicio": 1560,
+          "cuadroFin": 1574,
+          "dice": "ahora"
+        },
+        {
+          "texto": "¡Tilo",
+          "renglon": 0,
+          "inicio": 52.47,
+          "fin": 52.87,
+          "cuadroInicio": 1574,
+          "cuadroFin": 1586,
+          "dice": "Tilo"
+        },
+        {
+          "texto": "tiene",
+          "renglon": 0,
+          "inicio": 52.87,
+          "fin": 53.13,
+          "cuadroInicio": 1586,
+          "cuadroFin": 1593,
+          "dice": "tiene"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 53.13,
+          "fin": 53.31,
+          "cuadroInicio": 1593,
+          "cuadroFin": 1599,
+          "dice": "un"
+        },
+        {
+          "texto": "plan!",
+          "renglon": 0,
+          "inicio": 53.31,
+          "fin": 53.617,
+          "cuadroInicio": 1599,
+          "cuadroFin": 1608,
+          "dice": "plan"
+        }
+      ]
+    },
+    {
+      "id": "N9",
+      "texto": "¡Y funciona!",
+      "renglones": [
+        "¡Y funciona!"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 55.917,
+      "fin": 56.744,
+      "tope": 56.9,
+      "palabras": [
+        {
+          "texto": "¡Y",
+          "renglon": 0,
+          "inicio": 55.917,
+          "fin": 56.097,
+          "cuadroInicio": 1677,
+          "cuadroFin": 1682,
+          "dice": "Y"
+        },
+        {
+          "texto": "funciona!",
+          "renglon": 0,
+          "inicio": 56.097,
+          "fin": 56.744,
+          "cuadroInicio": 1682,
+          "cuadroFin": 1702,
+          "dice": "funciona"
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "texto": "Bueno... casi.",
+      "renglones": [
+        "Bueno... casi."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 60.167,
+      "fin": 61.325,
+      "tope": 61.5,
+      "palabras": [
+        {
+          "texto": "Bueno...",
+          "renglon": 0,
+          "inicio": 60.167,
+          "fin": 60.917,
+          "cuadroInicio": 1805,
+          "cuadroFin": 1827,
+          "dice": "Bueno"
+        },
+        {
+          "texto": "casi.",
+          "renglon": 0,
+          "inicio": 60.927,
+          "fin": 61.325,
+          "cuadroInicio": 1827,
+          "cuadroFin": 1839,
+          "dice": "casi"
+        }
+      ]
+    }
+  ]
+}

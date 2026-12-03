@@ -1,0 +1,93 @@
+{
+    "voz":  "Microsoft Sabina Desktop",
+    "sampleRate":  22050,
+    "umbralDb":  -40,
+    "generado":  "2026-11-28 11:02",
+    "nota":  "voz = primer a último sample sobre el umbral; total incluye el silencio de SAPI; sobra = hueco - voz (negativo = no cabe)",
+    "medidas":  [
+                    {
+                        "id":  "e1",
+                        "texto":  "Grabación para el turno siguiente.",
+                        "rate":  2,
+                        "hueco":  3.0,
+                        "total":  2.155,
+                        "inicio":  0.08,
+                        "voz":  1.465,
+                        "cola":  0.61,
+                        "sobra":  1.535,
+                        "cabe":  true,
+                        "picoDb":  -4.2,
+                        "archivo":  "e1.wav"
+                    },
+                    {
+                        "id":  "e2",
+                        "texto":  "Folio ce erre, cero cero uno. Turno A, cero cincuenta y dos.",
+                        "rate":  2,
+                        "hueco":  4.4,
+                        "total":  4.833,
+                        "inicio":  0.115,
+                        "voz":  4.098,
+                        "cola":  0.62,
+                        "sobra":  0.302,
+                        "cabe":  true,
+                        "picoDb":  -5.2,
+                        "archivo":  "e2.wav"
+                    },
+                    {
+                        "id":  "e3",
+                        "texto":  "No había otros usuarios.",
+                        "rate":  2,
+                        "hueco":  2.2,
+                        "total":  1.886,
+                        "inicio":  0.08,
+                        "voz":  1.183,
+                        "cola":  0.623,
+                        "sobra":  1.017,
+                        "cabe":  true,
+                        "picoDb":  -3.5,
+                        "archivo":  "e3.wav"
+                    },
+                    {
+                        "id":  "e4",
+                        "texto":  "Cuatro horas sin registro. Sin incidentes.",
+                        "rate":  2,
+                        "hueco":  3.8,
+                        "total":  3.319,
+                        "inicio":  0.105,
+                        "voz":  2.574,
+                        "cola":  0.64,
+                        "sobra":  1.226,
+                        "cabe":  true,
+                        "picoDb":  -4,
+                        "archivo":  "e4.wav"
+                    },
+                    {
+                        "id":  "e5",
+                        "texto":  "Turno A, cero cincuenta y tres.",
+                        "rate":  2,
+                        "hueco":  2.8,
+                        "total":  2.379,
+                        "inicio":  0.096,
+                        "voz":  1.65,
+                        "cola":  0.633,
+                        "sobra":  1.15,
+                        "cabe":  true,
+                        "picoDb":  -5.2,
+                        "archivo":  "e5.wav"
+                    },
+                    {
+                        "id":  "e6",
+                        "texto":  "Primera cinta recuperada. Espere su turno.",
+                        "rate":  2,
+                        "hueco":  3.5,
+                        "total":  3.317,
+                        "inicio":  0.105,
+                        "voz":  2.596,
+                        "cola":  0.616,
+                        "sobra":  0.904,
+                        "cabe":  true,
+                        "picoDb":  -5.4,
+                        "archivo":  "e6.wav"
+                    }
+                ]
+}

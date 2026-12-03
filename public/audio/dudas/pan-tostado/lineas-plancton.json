@@ -1,0 +1,70 @@
+{
+  "voz": "Microsoft Sabina Desktop",
+  "rates": [
+    0,
+    1,
+    2
+  ],
+  "lineas": [
+    {
+      "id": "n1",
+      "texto": "Otra vez del lado de la mantequilla.",
+      "hueco": 3.3
+    },
+    {
+      "id": "n2",
+      "texto": "¿Pura mala suerte? Regresemos el tiempo.",
+      "hueco": 2.5
+    },
+    {
+      "id": "n3",
+      "texto": "Nadie avienta el pan: se asoma por la orilla,",
+      "hueco": 4.1
+    },
+    {
+      "id": "n4",
+      "texto": "se inclina, y empieza a girar.",
+      "hueco": 3.1
+    },
+    {
+      "id": "n5",
+      "texto": "La mesa mide unos setenta y cinco centímetros.",
+      "hueco": 3.9
+    },
+    {
+      "id": "n6",
+      "texto": "Cae en menos de medio segundo.",
+      "hueco": 2.9
+    },
+    {
+      "id": "n7",
+      "texto": "Solo le da tiempo de dar media vuelta.",
+      "hueco": 3.9
+    },
+    {
+      "id": "n8",
+      "texto": "Empezó con la mantequilla arriba... y acaba abajo.",
+      "hueco": 3.8
+    },
+    {
+      "id": "n9",
+      "texto": "Para caer bien, la mesa tendría que medir unos tres metros.",
+      "hueco": 5.2
+    },
+    {
+      "id": "n10",
+      "texto": "Y lo probaron niños de muchas escuelas, con miles de panes.",
+      "hueco": 5.2
+    },
+    {
+      "id": "n11",
+      "texto": "Sesenta y dos de cada cien cayeron con la mantequilla abajo.",
+      "hueco": 5.4
+    },
+    {
+      "id": "n12",
+      "texto": "Tilo tiene un plan.",
+      "hueco": 2.9
+    }
+  ]
+}

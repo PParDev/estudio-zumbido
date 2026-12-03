@@ -1,0 +1,12 @@
+# Fuentes: ¿A dónde se va la luz cuando apagas el foco?
+
+Cada dato que se dice o aparece en un sello sale de aquí. Consultado el 2026-12-02.
+
+| # | Dato tal como se dice | Fuente | Segunda fuente | Nota |
+|---|---|---|---|---|
+| D1 | La luz no se escapa: rebota, y en cada rebote la superficie absorbe una parte, que termina sobre todo como **calor**. | Física de la West Texas A&M University (C. S. Baird, 2014), leída completa: https://wtamu.edu/~cbaird/sq/2014/01/23/why-does-my-room-get-dark-when-i-turn-the-lights-off-even-if-my-window-is-shut/ | https://www.energyencyclopedia.com/en/physics-mysteries?itemId=22 y https://www.scienceabc.com/eyeopeners/where-does-light-go-when-switch-it-off-lamp-room.html (solo vistas en el resumen de búsqueda) | La fuente aclara que el calor es lo más común, no lo único. Cuarto cerrado; por una ventana abierta sí sale luz mientras el foco está prendido. |
+| D2 | Una pared blanca rebota unas ochenta y cinco de cada cien partes. Sello **85 %**. | Promedio de superficies blancas, 85 %: https://warehouse-lighting.com/blogs/lighting-resources-education/light-reflectance-values | Blancos de 82 a 94: https://www.kylieminteriors.ca/paint-colors-and-lrv-the-ultimate-guide-to-choosing-the-right-color/ (leída: "82–94"; el promedio de 85 solo se vio en el resumen de búsqueda) | 85 cae dentro del rango; por eso "unas". |
+| D3 | Con paredes de muy buenos espejos, tras unos doscientos rebotes quedan como dos de cada mil. Sello **200 rebotes**. | WTAMU (D1): cuarto de 5 m, espejos de 97 %, ~200 rebotes, queda 0.2 % | Cálculo propio: 0.97^200 = 0.0023 | |
+| D4 | Recorre como un kilómetro en unas cuatro millonésimas de segundo. Sello **0.000004 s**. | WTAMU (D1): 1 000 m y unos 4 microsegundos | Cálculo propio con c = 299 792 458 m/s (https://physics.nist.gov/cuu/Constants/Value/c.html): 3.3 µs | La Universidad de Illinois (https://van.physics.illinois.edu/ask/listing/64234) también dice "unos microsegundos", pero con otros espejos (99.9 %) y sus números no cuadran entre sí: no se usa para cifras. |
+| D5 | En un parpadeo eso podría pasar más de veinte mil veces. | Parpadeo de 0.1 a 0.4 s (leída): https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100706 | Cálculo propio: 0.1 s ÷ 4 µs = 25 000 | Se usa el parpadeo más corto. |
+| D6 | El calor es tan poquito que ni se nota. | Cálculo propio: un foco de 10 W emite en 4 µs como 0.00004 J | — | Sin sello. |

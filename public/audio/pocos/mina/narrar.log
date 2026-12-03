@@ -1,0 +1,70 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|##########| 4/4 [00:00<00:00, 235.28it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 61 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 43 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 60 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 58 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 59 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 46 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 67 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 66 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 61 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 83 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 60 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 47 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 65 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n14 generada en 46 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n15 generada en 64 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n16 generada en 30 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n17 generada en 67 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n1 voz 3.92 s (hueco None) [whisper] oído: Estás casi a 4 kilómetros bajo tierra y aquí la roca está caliente.
+  n2 voz 3.65 s (hueco None) [whisper] oído: Pero vamos desde arriba. Esta jaula de metal es tu elevador.
+  n3 voz 3.47 s (hueco None) [whisper] oído: Cierran la reja, suena la campana y se te va el estómago.
+  n4 voz 4.81 s (hueco None) [whisper] oído: Bajas a más de 40 kilómetros por hora por un hoyo de roca que no ves dónde termina.
+  n5 voz 5.40 s (hueco None) [whisper] oído: ¿Ves esas luces que pasan? Son otros niveles de la mina, como un edificio de cabeza.
+  n6 voz 4.00 s (hueco None) [whisper] oído: Y los oídos se te tapan como en el avión, pero aquí es de bajada.
+  n7 voz 6.69 s (hueco None) [whisper] oído: Y fíjate, mientras más bajas, más caliente se pone el aire. Nomás de bajar, se aprieta y se calienta.
+  n8 voz 4.27 s (hueco None) [whisper] oído: ¡Ya llegaste! ¡Abren la reja y ahora toca caminar! ¡Y caminar!
+  n9 voz 3.67 s (hueco None) [whisper] oído: Aquí no hay día ni noche, solo tu lámpara y los focos del túnel.
+ n10 voz 4.97 s (hueco None) [whisper] oído: Ese tubo del techo te trae aire y por estos rieles sale la roca con el oro.
+ n11 voz 5.66 s (hueco None) [whisper] oído: Y conforme te acercas al frente, el techo baja, todo se aprieta y el calor te pega de lleno.
+ n12 voz 3.08 s (hueco None) [whisper] oído: Pon la mano, esta roca está a más de 50 grados,
+ n13 voz 5.45 s (hueco None) [whisper] oído: Y no es ninguna máquina, es el calor de la Tierra. Mientras más hondo, más caliente.
+ n14 voz 3.49 s (hueco None) [whisper] oído: ¿Y cómo aguanta alguien aquí? Siente eso, ese aire frío.
+ n15 voz 6.35 s (hueco None) [whisper] oído: Viene de hielo. Lo hacen allá arriba, en la superficie, y lo dejan caer por tubos hasta acá abajo.
+ n16 voz 2.17 s (hueco None) [whisper] oído: unas 5 mil toneladas de hielo al día.
+ n17 voz 6.62 s (hueco None) [whisper] oído: O sea que, para que tú trabajes en el lugar más caliente de tu vida, allá arriba alguien está haciendo hielo todo el día.
+listo en 1291 s -> ..\..\public\audio\pocos\mina\voz-cruda\medidas.json

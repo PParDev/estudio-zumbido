@@ -1,0 +1,2508 @@
+{
+    "voz":  "Microsoft Sabina Desktop",
+    "sampleRate":  22050,
+    "umbralDb":  -40,
+    "generado":  "2026-11-30 01:05",
+    "nota":  "voz = primer a último sample sobre el umbral; palabras.t = AudioPosition de SpeakProgress corregido a la frecuencia real (× 16000 / sampleRate); tSapi = crudo; sobra = hueco - voz",
+    "medidas":  [
+                    {
+                        "id":  "n1",
+                        "rate":  0,
+                        "texto":  "Otra vez del lado de la mantequilla.",
+                        "hueco":  3.3,
+                        "total":  2.574,
+                        "inicio":  0.1012,
+                        "voz":  1.6967,
+                        "cola":  0.7761,
+                        "sobra":  1.603,
+                        "archivo":  "rate-0/n1.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Otra",
+                                             "t":  0.0995,
+                                             "tSapi":  0.1371,
+                                             "pos":  0,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "vez",
+                                             "t":  0.3694,
+                                             "tSapi":  0.5091,
+                                             "pos":  5,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "del",
+                                             "t":  0.5493,
+                                             "tSapi":  0.757,
+                                             "pos":  9,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "lado",
+                                             "t":  0.6793,
+                                             "tSapi":  0.9361,
+                                             "pos":  13,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  0.9242,
+                                             "tSapi":  1.2737,
+                                             "pos":  18,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "la",
+                                             "t":  1.0242,
+                                             "tSapi":  1.4114,
+                                             "pos":  21,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "mantequilla",
+                                             "t":  1.1391,
+                                             "tSapi":  1.5699,
+                                             "pos":  24,
+                                             "largo":  11
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n1",
+                        "rate":  1,
+                        "texto":  "Otra vez del lado de la mantequilla.",
+                        "hueco":  3.3,
+                        "total":  2.3161,
+                        "inicio":  0.0851,
+                        "voz":  1.5297,
+                        "cola":  0.7014,
+                        "sobra":  1.77,
+                        "archivo":  "rate-1/n1.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Otra",
+                                             "t":  0.0804,
+                                             "tSapi":  0.1108,
+                                             "pos":  0,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "vez",
+                                             "t":  0.3113,
+                                             "tSapi":  0.429,
+                                             "pos":  5,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "del",
+                                             "t":  0.4756,
+                                             "tSapi":  0.6554,
+                                             "pos":  9,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "lado",
+                                             "t":  0.591,
+                                             "tSapi":  0.8145,
+                                             "pos":  13,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  0.8137,
+                                             "tSapi":  1.1213,
+                                             "pos":  18,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "la",
+                                             "t":  0.9044,
+                                             "tSapi":  1.2464,
+                                             "pos":  21,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "mantequilla",
+                                             "t":  1.008,
+                                             "tSapi":  1.3892,
+                                             "pos":  24,
+                                             "largo":  11
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n1",
+                        "rate":  2,
+                        "texto":  "Otra vez del lado de la mantequilla.",
+                        "hueco":  3.3,
+                        "total":  2.0741,
+                        "inicio":  0.0799,
+                        "voz":  1.3644,
+                        "cola":  0.6299,
+                        "sobra":  1.936,
+                        "archivo":  "rate-2/n1.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Otra",
+                                             "t":  0.0709,
+                                             "tSapi":  0.0977,
+                                             "pos":  0,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "vez",
+                                             "t":  0.2821,
+                                             "tSapi":  0.3888,
+                                             "pos":  5,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "del",
+                                             "t":  0.4256,
+                                             "tSapi":  0.5866,
+                                             "pos":  9,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "lado",
+                                             "t":  0.5317,
+                                             "tSapi":  0.7327,
+                                             "pos":  13,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  0.7289,
+                                             "tSapi":  1.0045,
+                                             "pos":  18,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "la",
+                                             "t":  0.81,
+                                             "tSapi":  1.1163,
+                                             "pos":  21,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "mantequilla",
+                                             "t":  0.9029,
+                                             "tSapi":  1.2443,
+                                             "pos":  24,
+                                             "largo":  11
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n2",
+                        "rate":  0,
+                        "texto":  "¿Pura mala suerte? Regresemos el tiempo.",
+                        "hueco":  2.5,
+                        "total":  3.949,
+                        "inicio":  0.1418,
+                        "voz":  3.0584,
+                        "cola":  0.7489,
+                        "sobra":  -0.558,
+                        "archivo":  "rate-0/n2.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Pura",
+                                             "t":  0.0995,
+                                             "tSapi":  0.1371,
+                                             "pos":  1,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "mala",
+                                             "t":  0.3294,
+                                             "tSapi":  0.454,
+                                             "pos":  6,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "suerte",
+                                             "t":  0.6044,
+                                             "tSapi":  0.8329,
+                                             "pos":  11,
+                                             "largo":  6
+                                         },
+                                         {
+                                             "texto":  "Regresemos",
+                                             "t":  1.9343,
+                                             "tSapi":  2.6657,
+                                             "pos":  19,
+                                             "largo":  10
+                                         },
+                                         {
+                                             "texto":  "el",
+                                             "t":  2.6341,
+                                             "tSapi":  3.6302,
+                                             "pos":  30,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "tiempo",
+                                             "t":  2.7541,
+                                             "tSapi":  3.7955,
+                                             "pos":  33,
+                                             "largo":  6
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n2",
+                        "rate":  1,
+                        "texto":  "¿Pura mala suerte? Regresemos el tiempo.",
+                        "hueco":  2.5,
+                        "total":  3.5538,
+                        "inicio":  0.1225,
+                        "voz":  2.7511,
+                        "cola":  0.6802,
+                        "sobra":  -0.251,
+                        "archivo":  "rate-1/n2.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Pura",
+                                             "t":  0.0795,
+                                             "tSapi":  0.1095,
+                                             "pos":  1,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "mala",
+                                             "t":  0.2747,
+                                             "tSapi":  0.3786,
+                                             "pos":  6,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "suerte",
+                                             "t":  0.5237,
+                                             "tSapi":  0.7218,
+                                             "pos":  11,
+                                             "largo":  6
+                                         },
+                                         {
+                                             "texto":  "Regresemos",
+                                             "t":  1.7297,
+                                             "tSapi":  2.3837,
+                                             "pos":  19,
+                                             "largo":  10
+                                         },
+                                         {
+                                             "texto":  "el",
+                                             "t":  2.349,
+                                             "tSapi":  3.2372,
+                                             "pos":  30,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "tiempo",
+                                             "t":  2.4563,
+                                             "tSapi":  3.3851,
+                                             "pos":  33,
+                                             "largo":  6
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n2",
+                        "rate":  2,
+                        "texto":  "¿Pura mala suerte? Regresemos el tiempo.",
+                        "hueco":  2.5,
+                        "total":  3.1834,
+                        "inicio":  0.1124,
+                        "voz":  2.4624,
+                        "cola":  0.6085,
+                        "sobra":  0.038,
+                        "archivo":  "rate-2/n2.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Pura",
+                                             "t":  0.0662,
+                                             "tSapi":  0.0912,
+                                             "pos":  1,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "mala",
+                                             "t":  0.2477,
+                                             "tSapi":  0.3413,
+                                             "pos":  6,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "suerte",
+                                             "t":  0.4682,
+                                             "tSapi":  0.6452,
+                                             "pos":  11,
+                                             "largo":  6
+                                         },
+                                         {
+                                             "texto":  "Regresemos",
+                                             "t":  1.552,
+                                             "tSapi":  2.1388,
+                                             "pos":  19,
+                                             "largo":  10
+                                         },
+                                         {
+                                             "texto":  "el",
+                                             "t":  2.102,
+                                             "tSapi":  2.8969,
+                                             "pos":  30,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "tiempo",
+                                             "t":  2.198,
+                                             "tSapi":  3.0291,
+                                             "pos":  33,
+                                             "largo":  6
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n3",
+                        "rate":  0,
+                        "texto":  "Nadie avienta el pan: se asoma por la orilla,",
+                        "hueco":  4.1,
+                        "total":  3.5587,
+                        "inicio":  0.1015,
+                        "voz":  2.7005,
+                        "cola":  0.7567,
+                        "sobra":  1.399,
+                        "archivo":  "rate-0/n3.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Nadie",
+                                             "t":  0.0995,
+                                             "tSapi":  0.1371,
+                                             "pos":  0,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "avienta",
+                                             "t":  0.4343,
+                                             "tSapi":  0.5986,
+                                             "pos":  6,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "el",
+                                             "t":  0.8241,
+                                             "tSapi":  1.1358,
+                                             "pos":  14,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "pan",
+                                             "t":  0.9441,
+                                             "tSapi":  1.3011,
+                                             "pos":  17,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "se",
+                                             "t":  1.559,
+                                             "tSapi":  2.1485,
+                                             "pos":  22,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "asoma",
+                                             "t":  1.719,
+                                             "tSapi":  2.3689,
+                                             "pos":  25,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "por",
+                                             "t":  2.0989,
+                                             "tSapi":  2.8926,
+                                             "pos":  31,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "la",
+                                             "t":  2.2789,
+                                             "tSapi":  3.1406,
+                                             "pos":  35,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "orilla",
+                                             "t":  2.3888,
+                                             "tSapi":  3.2921,
+                                             "pos":  38,
+                                             "largo":  6
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n3",
+                        "rate":  1,
+                        "texto":  "Nadie avienta el pan: se asoma por la orilla,",
+                        "hueco":  4.1,
+                        "total":  3.201,
+                        "inicio":  0.0854,
+                        "voz":  2.4327,
+                        "cola":  0.6829,
+                        "sobra":  1.667,
+                        "archivo":  "rate-1/n3.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Nadie",
+                                             "t":  0.0804,
+                                             "tSapi":  0.1108,
+                                             "pos":  0,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "avienta",
+                                             "t":  0.3726,
+                                             "tSapi":  0.5135,
+                                             "pos":  6,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "el",
+                                             "t":  0.719,
+                                             "tSapi":  0.9908,
+                                             "pos":  14,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "pan",
+                                             "t":  0.8307,
+                                             "tSapi":  1.1448,
+                                             "pos":  17,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "se",
+                                             "t":  1.3795,
+                                             "tSapi":  1.9012,
+                                             "pos":  22,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "asoma",
+                                             "t":  1.5237,
+                                             "tSapi":  2.0998,
+                                             "pos":  25,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "por",
+                                             "t":  1.8653,
+                                             "tSapi":  2.5706,
+                                             "pos":  31,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "la",
+                                             "t":  2.0255,
+                                             "tSapi":  2.7914,
+                                             "pos":  35,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "orilla",
+                                             "t":  2.1258,
+                                             "tSapi":  2.9296,
+                                             "pos":  38,
+                                             "largo":  6
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n3",
+                        "rate":  2,
+                        "texto":  "Nadie avienta el pan: se asoma por la orilla,",
+                        "hueco":  4.1,
+                        "total":  2.8641,
+                        "inicio":  0.0802,
+                        "voz":  2.1685,
+                        "cola":  0.6154,
+                        "sobra":  1.931,
+                        "archivo":  "rate-2/n3.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Nadie",
+                                             "t":  0.0709,
+                                             "tSapi":  0.0977,
+                                             "pos":  0,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "avienta",
+                                             "t":  0.3327,
+                                             "tSapi":  0.4585,
+                                             "pos":  6,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "el",
+                                             "t":  0.6488,
+                                             "tSapi":  0.8941,
+                                             "pos":  14,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "pan",
+                                             "t":  0.7438,
+                                             "tSapi":  1.0251,
+                                             "pos":  17,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "se",
+                                             "t":  1.24,
+                                             "tSapi":  1.7089,
+                                             "pos":  22,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "asoma",
+                                             "t":  1.3684,
+                                             "tSapi":  1.8858,
+                                             "pos":  25,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "por",
+                                             "t":  1.671,
+                                             "tSapi":  2.3028,
+                                             "pos":  31,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "la",
+                                             "t":  1.8149,
+                                             "tSapi":  2.5012,
+                                             "pos":  35,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "orilla",
+                                             "t":  1.9029,
+                                             "tSapi":  2.6224,
+                                             "pos":  38,
+                                             "largo":  6
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n4",
+                        "rate":  0,
+                        "texto":  "se inclina, y empieza a girar.",
+                        "hueco":  3.1,
+                        "total":  2.914,
+                        "inicio":  0.118,
+                        "voz":  2.0317,
+                        "cola":  0.7643,
+                        "sobra":  1.068,
+                        "archivo":  "rate-0/n4.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "se",
+                                             "t":  0.0995,
+                                             "tSapi":  0.1371,
+                                             "pos":  0,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "inclina",
+                                             "t":  0.2744,
+                                             "tSapi":  0.3782,
+                                             "pos":  3,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "y",
+                                             "t":  1.1043,
+                                             "tSapi":  1.5218,
+                                             "pos":  12,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "empieza",
+                                             "t":  1.2142,
+                                             "tSapi":  1.6734,
+                                             "pos":  14,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "a",
+                                             "t":  1.6842,
+                                             "tSapi":  2.321,
+                                             "pos":  22,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "girar",
+                                             "t":  1.7541,
+                                             "tSapi":  2.4174,
+                                             "pos":  24,
+                                             "largo":  5
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n4",
+                        "rate":  1,
+                        "texto":  "se inclina, y empieza a girar.",
+                        "hueco":  3.1,
+                        "total":  2.6215,
+                        "inicio":  0.1049,
+                        "voz":  1.8238,
+                        "cola":  0.6928,
+                        "sobra":  1.276,
+                        "archivo":  "rate-1/n4.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "se",
+                                             "t":  0.0813,
+                                             "tSapi":  0.112,
+                                             "pos":  0,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "inclina",
+                                             "t":  0.2298,
+                                             "tSapi":  0.3166,
+                                             "pos":  3,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "y",
+                                             "t":  0.9701,
+                                             "tSapi":  1.3369,
+                                             "pos":  12,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "empieza",
+                                             "t":  1.0693,
+                                             "tSapi":  1.4736,
+                                             "pos":  14,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "a",
+                                             "t":  1.4892,
+                                             "tSapi":  2.0522,
+                                             "pos":  22,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "girar",
+                                             "t":  1.5548,
+                                             "tSapi":  2.1427,
+                                             "pos":  24,
+                                             "largo":  5
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n4",
+                        "rate":  2,
+                        "texto":  "se inclina, y empieza a girar.",
+                        "hueco":  3.1,
+                        "total":  2.3459,
+                        "inicio":  0.0957,
+                        "voz":  1.6322,
+                        "cola":  0.618,
+                        "sobra":  1.468,
+                        "archivo":  "rate-2/n4.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "se",
+                                             "t":  0.0722,
+                                             "tSapi":  0.0996,
+                                             "pos":  0,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "inclina",
+                                             "t":  0.2034,
+                                             "tSapi":  0.2804,
+                                             "pos":  3,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "y",
+                                             "t":  0.8707,
+                                             "tSapi":  1.1999,
+                                             "pos":  12,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "empieza",
+                                             "t":  0.9592,
+                                             "tSapi":  1.3219,
+                                             "pos":  14,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "a",
+                                             "t":  1.339,
+                                             "tSapi":  1.8454,
+                                             "pos":  22,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "girar",
+                                             "t":  1.3959,
+                                             "tSapi":  1.9238,
+                                             "pos":  24,
+                                             "largo":  5
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n5",
+                        "rate":  0,
+                        "texto":  "La mesa mide unos setenta y cinco centímetros.",
+                        "hueco":  3.9,
+                        "total":  3.6737,
+                        "inicio":  0.1056,
+                        "voz":  2.8084,
+                        "cola":  0.7596,
+                        "sobra":  1.092,
+                        "archivo":  "rate-0/n5.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "La",
+                                             "t":  0.0995,
+                                             "tSapi":  0.1371,
+                                             "pos":  0,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "mesa",
+                                             "t":  0.2494,
+                                             "tSapi":  0.3438,
+                                             "pos":  3,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "mide",
+                                             "t":  0.5493,
+                                             "tSapi":  0.7571,
+                                             "pos":  8,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "unos",
+                                             "t":  0.8242,
+                                             "tSapi":  1.1359,
+                                             "pos":  13,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "setenta",
+                                             "t":  1.0941,
+                                             "tSapi":  1.5079,
+                                             "pos":  18,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "y",
+                                             "t":  1.5839,
+                                             "tSapi":  2.1829,
+                                             "pos":  26,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "cinco",
+                                             "t":  1.6889,
+                                             "tSapi":  2.3276,
+                                             "pos":  28,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "centímetros",
+                                             "t":  2.0839,
+                                             "tSapi":  2.8718,
+                                             "pos":  34,
+                                             "largo":  11
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n5",
+                        "rate":  1,
+                        "texto":  "La mesa mide unos setenta y cinco centímetros.",
+                        "hueco":  3.9,
+                        "total":  3.3044,
+                        "inicio":  0.0895,
+                        "voz":  2.5291,
+                        "cola":  0.6858,
+                        "sobra":  1.371,
+                        "archivo":  "rate-1/n5.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "La",
+                                             "t":  0.0772,
+                                             "tSapi":  0.1064,
+                                             "pos":  0,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "mesa",
+                                             "t":  0.2094,
+                                             "tSapi":  0.2886,
+                                             "pos":  3,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "mide",
+                                             "t":  0.4741,
+                                             "tSapi":  0.6534,
+                                             "pos":  8,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "unos",
+                                             "t":  0.7168,
+                                             "tSapi":  0.9878,
+                                             "pos":  13,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "setenta",
+                                             "t":  0.9599,
+                                             "tSapi":  1.3229,
+                                             "pos":  18,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "y",
+                                             "t":  1.4043,
+                                             "tSapi":  1.9352,
+                                             "pos":  26,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "cinco",
+                                             "t":  1.4989,
+                                             "tSapi":  2.0657,
+                                             "pos":  28,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "centímetros",
+                                             "t":  1.8503,
+                                             "tSapi":  2.5499,
+                                             "pos":  34,
+                                             "largo":  11
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n5",
+                        "rate":  2,
+                        "texto":  "La mesa mide unos setenta y cinco centímetros.",
+                        "hueco":  3.9,
+                        "total":  2.9569,
+                        "inicio":  0.0838,
+                        "voz":  2.2572,
+                        "cola":  0.6159,
+                        "sobra":  1.643,
+                        "archivo":  "rate-2/n5.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "La",
+                                             "t":  0.0717,
+                                             "tSapi":  0.0989,
+                                             "pos":  0,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "mesa",
+                                             "t":  0.1795,
+                                             "tSapi":  0.2473,
+                                             "pos":  3,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "mide",
+                                             "t":  0.4274,
+                                             "tSapi":  0.589,
+                                             "pos":  8,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "unos",
+                                             "t":  0.6487,
+                                             "tSapi":  0.894,
+                                             "pos":  13,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "setenta",
+                                             "t":  0.8626,
+                                             "tSapi":  1.1888,
+                                             "pos":  18,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "y",
+                                             "t":  1.2565,
+                                             "tSapi":  1.7316,
+                                             "pos":  26,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "cinco",
+                                             "t":  1.3389,
+                                             "tSapi":  1.8451,
+                                             "pos":  28,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "centímetros",
+                                             "t":  1.6564,
+                                             "tSapi":  2.2828,
+                                             "pos":  34,
+                                             "largo":  11
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n6",
+                        "rate":  0,
+                        "texto":  "Cae en menos de medio segundo.",
+                        "hueco":  2.9,
+                        "total":  2.394,
+                        "inicio":  0.1252,
+                        "voz":  1.513,
+                        "cola":  0.7559,
+                        "sobra":  1.387,
+                        "archivo":  "rate-0/n6.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Cae",
+                                             "t":  0.0995,
+                                             "tSapi":  0.1371,
+                                             "pos":  0,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "en",
+                                             "t":  0.2894,
+                                             "tSapi":  0.3989,
+                                             "pos":  4,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "menos",
+                                             "t":  0.4144,
+                                             "tSapi":  0.5711,
+                                             "pos":  7,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  0.7293,
+                                             "tSapi":  1.0051,
+                                             "pos":  13,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "medio",
+                                             "t":  0.8193,
+                                             "tSapi":  1.1291,
+                                             "pos":  16,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "segundo",
+                                             "t":  1.1192,
+                                             "tSapi":  1.5424,
+                                             "pos":  22,
+                                             "largo":  7
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n6",
+                        "rate":  1,
+                        "texto":  "Cae en menos de medio segundo.",
+                        "hueco":  2.9,
+                        "total":  2.1543,
+                        "inicio":  0.1083,
+                        "voz":  1.3586,
+                        "cola":  0.6874,
+                        "sobra":  1.541,
+                        "archivo":  "rate-1/n6.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Cae",
+                                             "t":  0.0795,
+                                             "tSapi":  0.1095,
+                                             "pos":  0,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "en",
+                                             "t":  0.2424,
+                                             "tSapi":  0.3341,
+                                             "pos":  4,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "menos",
+                                             "t":  0.3522,
+                                             "tSapi":  0.4854,
+                                             "pos":  7,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  0.6353,
+                                             "tSapi":  0.8755,
+                                             "pos":  13,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "medio",
+                                             "t":  0.7138,
+                                             "tSapi":  0.9837,
+                                             "pos":  16,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "segundo",
+                                             "t":  0.9835,
+                                             "tSapi":  1.3554,
+                                             "pos":  22,
+                                             "largo":  7
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n6",
+                        "rate":  2,
+                        "texto":  "Cae en menos de medio segundo.",
+                        "hueco":  2.9,
+                        "total":  1.9283,
+                        "inicio":  0.1005,
+                        "voz":  1.2146,
+                        "cola":  0.6132,
+                        "sobra":  1.685,
+                        "archivo":  "rate-2/n6.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Cae",
+                                             "t":  0.0662,
+                                             "tSapi":  0.0912,
+                                             "pos":  0,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "en",
+                                             "t":  0.214,
+                                             "tSapi":  0.2949,
+                                             "pos":  4,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "menos",
+                                             "t":  0.3161,
+                                             "tSapi":  0.4357,
+                                             "pos":  7,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  0.5672,
+                                             "tSapi":  0.7817,
+                                             "pos":  13,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "medio",
+                                             "t":  0.6392,
+                                             "tSapi":  0.8809,
+                                             "pos":  16,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "segundo",
+                                             "t":  0.8844,
+                                             "tSapi":  1.2189,
+                                             "pos":  22,
+                                             "largo":  7
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n7",
+                        "rate":  0,
+                        "texto":  "Solo le da tiempo de dar media vuelta.",
+                        "hueco":  3.9,
+                        "total":  2.8639,
+                        "inicio":  0.1155,
+                        "voz":  1.992,
+                        "cola":  0.7565,
+                        "sobra":  1.908,
+                        "archivo":  "rate-0/n7.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Solo",
+                                             "t":  0.0995,
+                                             "tSapi":  0.1371,
+                                             "pos":  0,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "le",
+                                             "t":  0.4394,
+                                             "tSapi":  0.6056,
+                                             "pos":  5,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "da",
+                                             "t":  0.5644,
+                                             "tSapi":  0.7778,
+                                             "pos":  8,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "tiempo",
+                                             "t":  0.6994,
+                                             "tSapi":  0.9638,
+                                             "pos":  11,
+                                             "largo":  6
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  1.0493,
+                                             "tSapi":  1.446,
+                                             "pos":  18,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "dar",
+                                             "t":  1.1592,
+                                             "tSapi":  1.5976,
+                                             "pos":  21,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "media",
+                                             "t":  1.3442,
+                                             "tSapi":  1.8524,
+                                             "pos":  25,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "vuelta",
+                                             "t":  1.6641,
+                                             "tSapi":  2.2933,
+                                             "pos":  31,
+                                             "largo":  6
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n7",
+                        "rate":  1,
+                        "texto":  "Solo le da tiempo de dar media vuelta.",
+                        "hueco":  3.9,
+                        "total":  2.5757,
+                        "inicio":  0.0998,
+                        "voz":  1.7922,
+                        "cola":  0.6838,
+                        "sobra":  2.108,
+                        "archivo":  "rate-1/n7.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Solo",
+                                             "t":  0.0828,
+                                             "tSapi":  0.1141,
+                                             "pos":  0,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "le",
+                                             "t":  0.3737,
+                                             "tSapi":  0.5151,
+                                             "pos":  5,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "da",
+                                             "t":  0.487,
+                                             "tSapi":  0.6711,
+                                             "pos":  8,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "tiempo",
+                                             "t":  0.6093,
+                                             "tSapi":  0.8396,
+                                             "pos":  11,
+                                             "largo":  6
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  0.9237,
+                                             "tSapi":  1.273,
+                                             "pos":  18,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "dar",
+                                             "t":  1.0229,
+                                             "tSapi":  1.4096,
+                                             "pos":  21,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "media",
+                                             "t":  1.1884,
+                                             "tSapi":  1.6377,
+                                             "pos":  25,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "vuelta",
+                                             "t":  1.478,
+                                             "tSapi":  2.0368,
+                                             "pos":  31,
+                                             "largo":  6
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n7",
+                        "rate":  2,
+                        "texto":  "Solo le da tiempo de dar media vuelta.",
+                        "hueco":  3.9,
+                        "total":  2.3056,
+                        "inicio":  0.0944,
+                        "voz":  1.5985,
+                        "cola":  0.6127,
+                        "sobra":  2.302,
+                        "archivo":  "rate-2/n7.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Solo",
+                                             "t":  0.0745,
+                                             "tSapi":  0.1026,
+                                             "pos":  0,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "le",
+                                             "t":  0.3381,
+                                             "tSapi":  0.466,
+                                             "pos":  5,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "da",
+                                             "t":  0.4396,
+                                             "tSapi":  0.6059,
+                                             "pos":  8,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "tiempo",
+                                             "t":  0.5493,
+                                             "tSapi":  0.7569,
+                                             "pos":  11,
+                                             "largo":  6
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  0.8282,
+                                             "tSapi":  1.1413,
+                                             "pos":  18,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "dar",
+                                             "t":  0.9174,
+                                             "tSapi":  1.2643,
+                                             "pos":  21,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "media",
+                                             "t":  1.0664,
+                                             "tSapi":  1.4696,
+                                             "pos":  25,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "vuelta",
+                                             "t":  1.3189,
+                                             "tSapi":  1.8176,
+                                             "pos":  31,
+                                             "largo":  6
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n8",
+                        "rate":  0,
+                        "texto":  "Empezó con la mantequilla arriba... y acaba abajo.",
+                        "hueco":  3.8,
+                        "total":  3.7638,
+                        "inicio":  0.1053,
+                        "voz":  2.9079,
+                        "cola":  0.7505,
+                        "sobra":  0.892,
+                        "archivo":  "rate-0/n8.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Empezó",
+                                             "t":  0.0995,
+                                             "tSapi":  0.1371,
+                                             "pos":  0,
+                                             "largo":  6
+                                         },
+                                         {
+                                             "texto":  "con",
+                                             "t":  0.5344,
+                                             "tSapi":  0.7364,
+                                             "pos":  7,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "la",
+                                             "t":  0.7093,
+                                             "tSapi":  0.9776,
+                                             "pos":  11,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "mantequilla",
+                                             "t":  0.8093,
+                                             "tSapi":  1.1153,
+                                             "pos":  14,
+                                             "largo":  11
+                                         },
+                                         {
+                                             "texto":  "arriba",
+                                             "t":  1.4391,
+                                             "tSapi":  1.9832,
+                                             "pos":  26,
+                                             "largo":  6
+                                         },
+                                         {
+                                             "texto":  "y",
+                                             "t":  2.139,
+                                             "tSapi":  2.9478,
+                                             "pos":  36,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "acaba",
+                                             "t":  2.249,
+                                             "tSapi":  3.0994,
+                                             "pos":  38,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "abajo",
+                                             "t":  2.5989,
+                                             "tSapi":  3.5816,
+                                             "pos":  44,
+                                             "largo":  5
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n8",
+                        "rate":  1,
+                        "texto":  "Empezó con la mantequilla arriba... y acaba abajo.",
+                        "hueco":  3.8,
+                        "total":  3.3856,
+                        "inicio":  0.0861,
+                        "voz":  2.6182,
+                        "cola":  0.6812,
+                        "sobra":  1.182,
+                        "archivo":  "rate-1/n8.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Empezó",
+                                             "t":  0.0795,
+                                             "tSapi":  0.1095,
+                                             "pos":  0,
+                                             "largo":  6
+                                         },
+                                         {
+                                             "texto":  "con",
+                                             "t":  0.4593,
+                                             "tSapi":  0.633,
+                                             "pos":  7,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "la",
+                                             "t":  0.6202,
+                                             "tSapi":  0.8547,
+                                             "pos":  11,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "mantequilla",
+                                             "t":  0.7086,
+                                             "tSapi":  0.9766,
+                                             "pos":  14,
+                                             "largo":  11
+                                         },
+                                         {
+                                             "texto":  "arriba",
+                                             "t":  1.2724,
+                                             "tSapi":  1.7536,
+                                             "pos":  26,
+                                             "largo":  6
+                                         },
+                                         {
+                                             "texto":  "y",
+                                             "t":  1.8996,
+                                             "tSapi":  2.6179,
+                                             "pos":  36,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "acaba",
+                                             "t":  1.9988,
+                                             "tSapi":  2.7546,
+                                             "pos":  38,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "abajo",
+                                             "t":  2.314,
+                                             "tSapi":  3.1889,
+                                             "pos":  44,
+                                             "largo":  5
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n8",
+                        "rate":  2,
+                        "texto":  "Empezó con la mantequilla arriba... y acaba abajo.",
+                        "hueco":  3.8,
+                        "total":  3.0299,
+                        "inicio":  0.0839,
+                        "voz":  2.3373,
+                        "cola":  0.6088,
+                        "sobra":  1.463,
+                        "archivo":  "rate-2/n8.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Empezó",
+                                             "t":  0.068,
+                                             "tSapi":  0.0938,
+                                             "pos":  0,
+                                             "largo":  6
+                                         },
+                                         {
+                                             "texto":  "con",
+                                             "t":  0.4093,
+                                             "tSapi":  0.5641,
+                                             "pos":  7,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "la",
+                                             "t":  0.5562,
+                                             "tSapi":  0.7665,
+                                             "pos":  11,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "mantequilla",
+                                             "t":  0.6331,
+                                             "tSapi":  0.8724,
+                                             "pos":  14,
+                                             "largo":  11
+                                         },
+                                         {
+                                             "texto":  "arriba",
+                                             "t":  1.1367,
+                                             "tSapi":  1.5665,
+                                             "pos":  26,
+                                             "largo":  6
+                                         },
+                                         {
+                                             "texto":  "y",
+                                             "t":  1.7003,
+                                             "tSapi":  2.3432,
+                                             "pos":  36,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "acaba",
+                                             "t":  1.7888,
+                                             "tSapi":  2.4652,
+                                             "pos":  38,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "abajo",
+                                             "t":  2.0719,
+                                             "tSapi":  2.8554,
+                                             "pos":  44,
+                                             "largo":  5
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n9",
+                        "rate":  0,
+                        "texto":  "Para caer bien, la mesa tendría que medir unos tres metros.",
+                        "hueco":  5.2,
+                        "total":  4.4036,
+                        "inicio":  0.1359,
+                        "voz":  3.5082,
+                        "cola":  0.7595,
+                        "sobra":  1.692,
+                        "archivo":  "rate-0/n9.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Para",
+                                             "t":  0.0995,
+                                             "tSapi":  0.1371,
+                                             "pos":  0,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "caer",
+                                             "t":  0.3194,
+                                             "tSapi":  0.4401,
+                                             "pos":  5,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "bien",
+                                             "t":  0.6343,
+                                             "tSapi":  0.8742,
+                                             "pos":  10,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "la",
+                                             "t":  1.2493,
+                                             "tSapi":  1.7216,
+                                             "pos":  16,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "mesa",
+                                             "t":  1.3942,
+                                             "tSapi":  1.9214,
+                                             "pos":  19,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "tendría",
+                                             "t":  1.7141,
+                                             "tSapi":  2.3622,
+                                             "pos":  24,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "que",
+                                             "t":  2.1439,
+                                             "tSapi":  2.9546,
+                                             "pos":  32,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "medir",
+                                             "t":  2.2939,
+                                             "tSapi":  3.1613,
+                                             "pos":  36,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "unos",
+                                             "t":  2.5989,
+                                             "tSapi":  3.5816,
+                                             "pos":  42,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "tres",
+                                             "t":  2.8538,
+                                             "tSapi":  3.9329,
+                                             "pos":  47,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "metros",
+                                             "t":  3.1337,
+                                             "tSapi":  4.3187,
+                                             "pos":  52,
+                                             "largo":  6
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n9",
+                        "rate":  1,
+                        "texto":  "Para caer bien, la mesa tendría que medir unos tres metros.",
+                        "hueco":  5.2,
+                        "total":  3.96,
+                        "inicio":  0.1166,
+                        "voz":  3.1521,
+                        "cola":  0.6913,
+                        "sobra":  2.048,
+                        "archivo":  "rate-1/n9.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Para",
+                                             "t":  0.0795,
+                                             "tSapi":  0.1095,
+                                             "pos":  0,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "caer",
+                                             "t":  0.269,
+                                             "tSapi":  0.3707,
+                                             "pos":  5,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "bien",
+                                             "t":  0.551,
+                                             "tSapi":  0.7594,
+                                             "pos":  10,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "la",
+                                             "t":  1.0992,
+                                             "tSapi":  1.5148,
+                                             "pos":  16,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "mesa",
+                                             "t":  1.2301,
+                                             "tSapi":  1.6952,
+                                             "pos":  19,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "tendría",
+                                             "t":  1.519,
+                                             "tSapi":  2.0934,
+                                             "pos":  24,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "que",
+                                             "t":  1.9101,
+                                             "tSapi":  2.6324,
+                                             "pos":  32,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "medir",
+                                             "t":  2.0426,
+                                             "tSapi":  2.815,
+                                             "pos":  36,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "unos",
+                                             "t":  2.316,
+                                             "tSapi":  3.1917,
+                                             "pos":  42,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "tres",
+                                             "t":  2.5417,
+                                             "tSapi":  3.5028,
+                                             "pos":  47,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "metros",
+                                             "t":  2.7941,
+                                             "tSapi":  3.8507,
+                                             "pos":  52,
+                                             "largo":  6
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n9",
+                        "rate":  2,
+                        "texto":  "Para caer bien, la mesa tendría que medir unos tres metros.",
+                        "hueco":  5.2,
+                        "total":  3.5453,
+                        "inicio":  0.1109,
+                        "voz":  2.8168,
+                        "cola":  0.6176,
+                        "sobra":  2.383,
+                        "archivo":  "rate-2/n9.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Para",
+                                             "t":  0.0662,
+                                             "tSapi":  0.0912,
+                                             "pos":  0,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "caer",
+                                             "t":  0.2354,
+                                             "tSapi":  0.3244,
+                                             "pos":  5,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "bien",
+                                             "t":  0.4939,
+                                             "tSapi":  0.6806,
+                                             "pos":  10,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "la",
+                                             "t":  0.9893,
+                                             "tSapi":  1.3633,
+                                             "pos":  16,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "mesa",
+                                             "t":  1.1046,
+                                             "tSapi":  1.5222,
+                                             "pos":  19,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "tendría",
+                                             "t":  1.3591,
+                                             "tSapi":  1.873,
+                                             "pos":  24,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "que",
+                                             "t":  1.7058,
+                                             "tSapi":  2.3507,
+                                             "pos":  32,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "medir",
+                                             "t":  1.8271,
+                                             "tSapi":  2.5179,
+                                             "pos":  36,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "unos",
+                                             "t":  2.0724,
+                                             "tSapi":  2.856,
+                                             "pos":  42,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "tres",
+                                             "t":  2.2748,
+                                             "tSapi":  3.135,
+                                             "pos":  47,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "metros",
+                                             "t":  2.4999,
+                                             "tSapi":  3.4451,
+                                             "pos":  52,
+                                             "largo":  6
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n10",
+                        "rate":  0,
+                        "texto":  "Y lo probaron niños de muchas escuelas, con miles de panes.",
+                        "hueco":  5.2,
+                        "total":  4.4038,
+                        "inicio":  0.1055,
+                        "voz":  3.5168,
+                        "cola":  0.7815,
+                        "sobra":  1.683,
+                        "archivo":  "rate-0/n10.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Y",
+                                             "t":  0.0995,
+                                             "tSapi":  0.1371,
+                                             "pos":  0,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "lo",
+                                             "t":  0.1844,
+                                             "tSapi":  0.2542,
+                                             "pos":  2,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "probaron",
+                                             "t":  0.3044,
+                                             "tSapi":  0.4196,
+                                             "pos":  5,
+                                             "largo":  8
+                                         },
+                                         {
+                                             "texto":  "niños",
+                                             "t":  0.7344,
+                                             "tSapi":  1.0121,
+                                             "pos":  14,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  1.0742,
+                                             "tSapi":  1.4804,
+                                             "pos":  20,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "muchas",
+                                             "t":  1.1592,
+                                             "tSapi":  1.5975,
+                                             "pos":  23,
+                                             "largo":  6
+                                         },
+                                         {
+                                             "texto":  "escuelas",
+                                             "t":  1.5791,
+                                             "tSapi":  2.1762,
+                                             "pos":  30,
+                                             "largo":  8
+                                         },
+                                         {
+                                             "texto":  "con",
+                                             "t":  2.509,
+                                             "tSapi":  3.4577,
+                                             "pos":  40,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "miles",
+                                             "t":  2.714,
+                                             "tSapi":  3.7402,
+                                             "pos":  44,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  3.0539,
+                                             "tSapi":  4.2087,
+                                             "pos":  50,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "panes",
+                                             "t":  3.1439,
+                                             "tSapi":  4.3327,
+                                             "pos":  53,
+                                             "largo":  5
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n10",
+                        "rate":  1,
+                        "texto":  "Y lo probaron niños de muchas escuelas, con miles de panes.",
+                        "hueco":  5.2,
+                        "total":  3.9602,
+                        "inicio":  0.0896,
+                        "voz":  3.1655,
+                        "cola":  0.7051,
+                        "sobra":  2.034,
+                        "archivo":  "rate-1/n10.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Y",
+                                             "t":  0.0805,
+                                             "tSapi":  0.111,
+                                             "pos":  0,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "lo",
+                                             "t":  0.1495,
+                                             "tSapi":  0.206,
+                                             "pos":  2,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "probaron",
+                                             "t":  0.2522,
+                                             "tSapi":  0.3476,
+                                             "pos":  5,
+                                             "largo":  8
+                                         },
+                                         {
+                                             "texto":  "niños",
+                                             "t":  0.6366,
+                                             "tSapi":  0.8772,
+                                             "pos":  14,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  0.9452,
+                                             "tSapi":  1.3026,
+                                             "pos":  20,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "muchas",
+                                             "t":  1.0194,
+                                             "tSapi":  1.4048,
+                                             "pos":  23,
+                                             "largo":  6
+                                         },
+                                         {
+                                             "texto":  "escuelas",
+                                             "t":  1.4036,
+                                             "tSapi":  1.9343,
+                                             "pos":  30,
+                                             "largo":  8
+                                         },
+                                         {
+                                             "texto":  "con",
+                                             "t":  2.2373,
+                                             "tSapi":  3.0832,
+                                             "pos":  40,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "miles",
+                                             "t":  2.4185,
+                                             "tSapi":  3.333,
+                                             "pos":  44,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  2.7239,
+                                             "tSapi":  3.7539,
+                                             "pos":  50,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "panes",
+                                             "t":  2.8062,
+                                             "tSapi":  3.8673,
+                                             "pos":  53,
+                                             "largo":  5
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n10",
+                        "rate":  2,
+                        "texto":  "Y lo probaron niños de muchas escuelas, con miles de panes.",
+                        "hueco":  5.2,
+                        "total":  3.5454,
+                        "inicio":  0.0841,
+                        "voz":  2.8284,
+                        "cola":  0.6329,
+                        "sobra":  2.372,
+                        "archivo":  "rate-2/n10.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Y",
+                                             "t":  0.0697,
+                                             "tSapi":  0.0961,
+                                             "pos":  0,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "lo",
+                                             "t":  0.1294,
+                                             "tSapi":  0.1784,
+                                             "pos":  2,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "probaron",
+                                             "t":  0.2274,
+                                             "tSapi":  0.3134,
+                                             "pos":  5,
+                                             "largo":  8
+                                         },
+                                         {
+                                             "texto":  "niños",
+                                             "t":  0.5729,
+                                             "tSapi":  0.7895,
+                                             "pos":  14,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  0.8471,
+                                             "tSapi":  1.1674,
+                                             "pos":  20,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "muchas",
+                                             "t":  0.9151,
+                                             "tSapi":  1.2611,
+                                             "pos":  23,
+                                             "largo":  6
+                                         },
+                                         {
+                                             "texto":  "escuelas",
+                                             "t":  1.2531,
+                                             "tSapi":  1.7269,
+                                             "pos":  30,
+                                             "largo":  8
+                                         },
+                                         {
+                                             "texto":  "con",
+                                             "t":  2.0035,
+                                             "tSapi":  2.7611,
+                                             "pos":  40,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "miles",
+                                             "t":  2.1663,
+                                             "tSapi":  2.9854,
+                                             "pos":  44,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  2.4382,
+                                             "tSapi":  3.3602,
+                                             "pos":  50,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "panes",
+                                             "t":  2.5083,
+                                             "tSapi":  3.4568,
+                                             "pos":  53,
+                                             "largo":  5
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n11",
+                        "rate":  0,
+                        "texto":  "Sesenta y dos de cada cien cayeron con la mantequilla abajo.",
+                        "hueco":  5.4,
+                        "total":  4.1836,
+                        "inicio":  0.118,
+                        "voz":  3.3063,
+                        "cola":  0.7593,
+                        "sobra":  2.094,
+                        "archivo":  "rate-0/n11.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Sesenta",
+                                             "t":  0.0995,
+                                             "tSapi":  0.1371,
+                                             "pos":  0,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "y",
+                                             "t":  0.6643,
+                                             "tSapi":  0.9155,
+                                             "pos":  8,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "dos",
+                                             "t":  0.7693,
+                                             "tSapi":  1.0602,
+                                             "pos":  10,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  0.9992,
+                                             "tSapi":  1.3771,
+                                             "pos":  14,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "cada",
+                                             "t":  1.0892,
+                                             "tSapi":  1.501,
+                                             "pos":  17,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "cien",
+                                             "t":  1.3891,
+                                             "tSapi":  1.9144,
+                                             "pos":  22,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "cayeron",
+                                             "t":  1.6641,
+                                             "tSapi":  2.2933,
+                                             "pos":  27,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "con",
+                                             "t":  2.119,
+                                             "tSapi":  2.9202,
+                                             "pos":  35,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "la",
+                                             "t":  2.2889,
+                                             "tSapi":  3.1544,
+                                             "pos":  39,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "mantequilla",
+                                             "t":  2.3889,
+                                             "tSapi":  3.2922,
+                                             "pos":  42,
+                                             "largo":  11
+                                         },
+                                         {
+                                             "texto":  "abajo",
+                                             "t":  3.0187,
+                                             "tSapi":  4.1602,
+                                             "pos":  54,
+                                             "largo":  5
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n11",
+                        "rate":  1,
+                        "texto":  "Sesenta y dos de cada cien cayeron con la mantequilla abajo.",
+                        "hueco":  5.4,
+                        "total":  3.7627,
+                        "inicio":  0.1049,
+                        "voz":  2.9731,
+                        "cola":  0.6848,
+                        "sobra":  2.427,
+                        "archivo":  "rate-1/n11.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Sesenta",
+                                             "t":  0.0813,
+                                             "tSapi":  0.112,
+                                             "pos":  0,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "y",
+                                             "t":  0.5757,
+                                             "tSapi":  0.7934,
+                                             "pos":  8,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "dos",
+                                             "t":  0.6711,
+                                             "tSapi":  0.9249,
+                                             "pos":  10,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  0.8792,
+                                             "tSapi":  1.2117,
+                                             "pos":  14,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "cada",
+                                             "t":  0.9576,
+                                             "tSapi":  1.3198,
+                                             "pos":  17,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "cien",
+                                             "t":  1.2272,
+                                             "tSapi":  1.6912,
+                                             "pos":  22,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "cayeron",
+                                             "t":  1.4726,
+                                             "tSapi":  2.0294,
+                                             "pos":  27,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "con",
+                                             "t":  1.883,
+                                             "tSapi":  2.5951,
+                                             "pos":  35,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "la",
+                                             "t":  2.0382,
+                                             "tSapi":  2.8089,
+                                             "pos":  39,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "mantequilla",
+                                             "t":  2.1294,
+                                             "tSapi":  2.9346,
+                                             "pos":  42,
+                                             "largo":  11
+                                         },
+                                         {
+                                             "texto":  "abajo",
+                                             "t":  2.696,
+                                             "tSapi":  3.7154,
+                                             "pos":  54,
+                                             "largo":  5
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n11",
+                        "rate":  2,
+                        "texto":  "Sesenta y dos de cada cien cayeron con la mantequilla abajo.",
+                        "hueco":  5.4,
+                        "total":  3.3668,
+                        "inicio":  0.0957,
+                        "voz":  2.6575,
+                        "cola":  0.6136,
+                        "sobra":  2.742,
+                        "archivo":  "rate-2/n11.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Sesenta",
+                                             "t":  0.0722,
+                                             "tSapi":  0.0996,
+                                             "pos":  0,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "y",
+                                             "t":  0.5175,
+                                             "tSapi":  0.7131,
+                                             "pos":  8,
+                                             "largo":  1
+                                         },
+                                         {
+                                             "texto":  "dos",
+                                             "t":  0.6002,
+                                             "tSapi":  0.8271,
+                                             "pos":  10,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "de",
+                                             "t":  0.7892,
+                                             "tSapi":  1.0876,
+                                             "pos":  14,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "cada",
+                                             "t":  0.8584,
+                                             "tSapi":  1.1829,
+                                             "pos":  17,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "cien",
+                                             "t":  1.1013,
+                                             "tSapi":  1.5177,
+                                             "pos":  22,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "cayeron",
+                                             "t":  1.3221,
+                                             "tSapi":  1.822,
+                                             "pos":  27,
+                                             "largo":  7
+                                         },
+                                         {
+                                             "texto":  "con",
+                                             "t":  1.6893,
+                                             "tSapi":  2.3281,
+                                             "pos":  35,
+                                             "largo":  3
+                                         },
+                                         {
+                                             "texto":  "la",
+                                             "t":  1.8259,
+                                             "tSapi":  2.5164,
+                                             "pos":  39,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "mantequilla",
+                                             "t":  1.9063,
+                                             "tSapi":  2.6271,
+                                             "pos":  42,
+                                             "largo":  11
+                                         },
+                                         {
+                                             "texto":  "abajo",
+                                             "t":  2.4081,
+                                             "tSapi":  3.3187,
+                                             "pos":  54,
+                                             "largo":  5
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n12",
+                        "rate":  0,
+                        "texto":  "Tilo tiene un plan.",
+                        "hueco":  2.9,
+                        "total":  1.8841,
+                        "inicio":  0.1351,
+                        "voz":  0.9917,
+                        "cola":  0.7574,
+                        "sobra":  1.908,
+                        "archivo":  "rate-0/n12.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Tilo",
+                                             "t":  0.0995,
+                                             "tSapi":  0.1371,
+                                             "pos":  0,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "tiene",
+                                             "t":  0.3444,
+                                             "tSapi":  0.4746,
+                                             "pos":  5,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "un",
+                                             "t":  0.6443,
+                                             "tSapi":  0.8879,
+                                             "pos":  11,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "plan",
+                                             "t":  0.8042,
+                                             "tSapi":  1.1083,
+                                             "pos":  14,
+                                             "largo":  4
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n12",
+                        "rate":  1,
+                        "texto":  "Tilo tiene un plan.",
+                        "hueco":  2.9,
+                        "total":  1.6962,
+                        "inicio":  0.1161,
+                        "voz":  0.8911,
+                        "cola":  0.689,
+                        "sobra":  2.009,
+                        "archivo":  "rate-1/n12.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Tilo",
+                                             "t":  0.0795,
+                                             "tSapi":  0.1095,
+                                             "pos":  0,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "tiene",
+                                             "t":  0.2894,
+                                             "tSapi":  0.3988,
+                                             "pos":  5,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "un",
+                                             "t":  0.5571,
+                                             "tSapi":  0.7678,
+                                             "pos":  11,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "plan",
+                                             "t":  0.7015,
+                                             "tSapi":  0.9667,
+                                             "pos":  14,
+                                             "largo":  4
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "n12",
+                        "rate":  2,
+                        "texto":  "Tilo tiene un plan.",
+                        "hueco":  2.9,
+                        "total":  1.5185,
+                        "inicio":  0.1058,
+                        "voz":  0.801,
+                        "cola":  0.6118,
+                        "sobra":  2.099,
+                        "archivo":  "rate-2/n12.wav",
+                        "palabras":  [
+                                         {
+                                             "texto":  "Tilo",
+                                             "t":  0.0662,
+                                             "tSapi":  0.0912,
+                                             "pos":  0,
+                                             "largo":  4
+                                         },
+                                         {
+                                             "texto":  "tiene",
+                                             "t":  0.2594,
+                                             "tSapi":  0.3575,
+                                             "pos":  5,
+                                             "largo":  5
+                                         },
+                                         {
+                                             "texto":  "un",
+                                             "t":  0.5014,
+                                             "tSapi":  0.691,
+                                             "pos":  11,
+                                             "largo":  2
+                                         },
+                                         {
+                                             "texto":  "plan",
+                                             "t":  0.6312,
+                                             "tSapi":  0.8699,
+                                             "pos":  14,
+                                             "largo":  4
+                                         }
+                                     ]
+                    }
+                ]
+}

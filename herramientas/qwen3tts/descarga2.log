@@ -1,0 +1,40 @@
+﻿python.exe : 
+En línea: 1 Carácter: 448
++ ... NG="utf-8"; & "$q\py311\python.exe" -W ignore -c "from huggingface_hu ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Xet Storage is enabled for this repo, but the 'hf_xet' 
+package is not installed. Falling back to regular HTTP download. For better performance, install the package with: 
+`pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+
+Fetching 11 files:  73%|███████▎  | 8/11 [00:01<00:00,  6.32it/s]
+Fetching 11 files:  91%|█████████ | 10/11 [00:20<00:02,  2.00s/it]
+Fetching 11 files: 100%|██████████| 11/11 [01:27<00:00,  7.91s/it]
+Fetching 11 files: 100%|██████████| 11/11 [01:27<00:00,  7.91s/it]
+C:\dev\estudio-zumbido\herramientas\qwen3tts\hf\hub\models--openai--whisper-large-v3-turbo\snapshots\41f01f3fe87f28c78e2fbf8b568835947dd65ed9
+
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Xet Storage is enabled for this repo, but the 'hf_xet' 
+package is not installed. Falling back to regular HTTP download. For better performance, install the package with: 
+`pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP 
+download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install 
+hf_xet`
+
+Fetching 13 files:  62%|██████▏   | 8/13 [00:01<00:00,  6.94it/s]
+Fetching 13 files:  85%|████████▍ | 11/13 [00:12<00:02,  1.17s/it]Error while downloading from https://huggingface.co/Q
+wen/Qwen3-TTS-12Hz-1.7B-Base/resolve/fd4b254389122332181a7c3db7f27e918eec64e3/speech_tokenizer/model.safetensors: 
+HTTPSConnectionPool(host='us.aws.cdn.hf.co', port=443): Read timed out.
+Trying to resume download...
+Error while downloading from https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base/resolve/fd4b254389122332181a7c3db7f27
+e918eec64e3/model.safetensors: HTTPSConnectionPool(host='us.aws.cdn.hf.co', port=443): Read timed out.
+Trying to resume download...
+
+Fetching 13 files:  92%|█████████▏| 12/13 [04:38<00:23, 23.18s/it]Error while downloading from https://huggingface.co/Q
+wen/Qwen3-TTS-12Hz-1.7B-Base/resolve/fd4b254389122332181a7c3db7f27e918eec64e3/model.safetensors: 
+HTTPSConnectionPool(host='us.aws.cdn.hf.co', port=443): Read timed out.
+Trying to resume download...
+Error while downloading from https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base/resolve/fd4b254389122332181a7c3db7f27
+e918eec64e3/model.safetensors: HTTPSConnectionPool(host='us.aws.cdn.hf.co', port=443): Read timed out.
+Trying to resume download...

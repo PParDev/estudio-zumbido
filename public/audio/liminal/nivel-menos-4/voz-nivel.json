@@ -1,0 +1,191 @@
+{
+  "voz": "Mem con Qwen3-TTS",
+  "lineas": [
+    {
+      "id": "n0",
+      "inicio": 0.3,
+      "texto": "Las llaves están en tu bolsillo.",
+      "hueco": 2.6
+    },
+    {
+      "id": "n1",
+      "inicio": 4.4,
+      "texto": "Son las once con tres de la noche.",
+      "hueco": 2.45
+    },
+    {
+      "id": "n2",
+      "inicio": 7,
+      "texto": "Bajas por tu coche.",
+      "hueco": 1.75
+    },
+    {
+      "id": "n3",
+      "inicio": 8.9,
+      "texto": "No queda nadie más.",
+      "hueco": 2.25
+    },
+    {
+      "id": "n4",
+      "inicio": 11.3,
+      "texto": "Metes el boleto.",
+      "hueco": 1.85
+    },
+    {
+      "id": "n5",
+      "inicio": 13.3,
+      "texto": "Usted ya pagó, dice la pantalla.",
+      "hueco": 2.55
+    },
+    {
+      "id": "n6",
+      "inicio": 16,
+      "texto": "Tú no has pagado nada.",
+      "hueco": 2.15
+    },
+    {
+      "id": "n7",
+      "inicio": 18.3,
+      "texto": "Salida: veintitrés cero seis.",
+      "hueco": 2.6
+    },
+    {
+      "id": "n8",
+      "inicio": 21.4,
+      "texto": "Uno. Conserve su boleto.",
+      "hueco": 2.45
+    },
+    {
+      "id": "n9",
+      "inicio": 24,
+      "texto": "Dos. Siga siempre las flechas.",
+      "hueco": 2.65
+    },
+    {
+      "id": "n10",
+      "inicio": 26.8,
+      "texto": "Tres. Si encuentra su vehículo dos veces,",
+      "hueco": 2.75
+    },
+    {
+      "id": "n11",
+      "inicio": 29.7,
+      "texto": "no se acerque al segundo.",
+      "hueco": 2.2
+    },
+    {
+      "id": "n12",
+      "inicio": 32.4,
+      "texto": "Sigues la flecha de salida.",
+      "hueco": 2.35
+    },
+    {
+      "id": "n13",
+      "inicio": 34.9,
+      "texto": "Apunta hacia abajo.",
+      "hueco": 3.6
+    },
+    {
+      "id": "n14",
+      "inicio": 39.4,
+      "texto": "Menos dos. Ahí está tu coche.",
+      "hueco": 2.85
+    },
+    {
+      "id": "n15",
+      "inicio": 42.4,
+      "texto": "Metes la llave.",
+      "hueco": 1.75
+    },
+    {
+      "id": "n16",
+      "inicio": 44.3,
+      "texto": "No entra.",
+      "hueco": 1.15
+    },
+    {
+      "id": "n17",
+      "inicio": 45.6,
+      "texto": "Y la flecha sigue hacia abajo.",
+      "hueco": 2.3
+    },
+    {
+      "id": "n18",
+      "inicio": 48.8,
+      "texto": "Menos tres.",
+      "hueco": 1.65
+    },
+    {
+      "id": "n19",
+      "inicio": 50.6,
+      "texto": "Tu coche. Otra vez.",
+      "hueco": 2.25
+    },
+    {
+      "id": "n20",
+      "inicio": 53,
+      "texto": "Con años de polvo encima.",
+      "hueco": 2.25
+    },
+    {
+      "id": "n21",
+      "inicio": 55.4,
+      "texto": "Tus placas. Tu golpe en la puerta.",
+      "hueco": 2.7
+    },
+    {
+      "id": "n22",
+      "inicio": 59,
+      "texto": "Menos cuatro.",
+      "hueco": 1.85
+    },
+    {
+      "id": "n23",
+      "inicio": 61,
+      "texto": "Aquí ya no hay flechas.",
+      "hueco": 2.45
+    },
+    {
+      "id": "n24",
+      "inicio": 63.6,
+      "texto": "Solo tu coche, al fondo.",
+      "hueco": 2.2
+    },
+    {
+      "id": "n25",
+      "inicio": 69,
+      "texto": "Hay alguien al volante.",
+      "hueco": 2.45
+    },
+    {
+      "id": "n26",
+      "inicio": 71.6,
+      "texto": "No te mira.",
+      "hueco": 1.85
+    },
+    {
+      "id": "n27",
+      "inicio": 73.6,
+      "texto": "Las llaves están en tu bolsillo.",
+      "hueco": 2.7
+    },
+    {
+      "id": "n28",
+      "inicio": 80.6,
+      "texto": "Son las veintitrés cero seis.",
+      "hueco": 2.45
+    },
+    {
+      "id": "n29",
+      "inicio": 83.2,
+      "texto": "Tu coche ya va a salir.",
+      "hueco": 2.05
+    },
+    {
+      "id": "n30",
+      "inicio": 85.4,
+      "texto": "Y alguien ya pagó por ti.",
+      "hueco": 1.7
+    }
+  ]
+}

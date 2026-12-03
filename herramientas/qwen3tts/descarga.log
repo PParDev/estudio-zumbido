@@ -1,0 +1,20 @@
+﻿python.exe : 
+En línea: 1 Carácter: 448
++ ... NG="utf-8"; & "$q\py311\python.exe" -W ignore -c "from huggingface_hu ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Xet Storage is enabled for this repo, but the 'hf_xet' 
+package is not installed. Falling back to regular HTTP download. For better performance, install the package with: 
+`pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP 
+download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install 
+hf_xet`
+
+Fetching 13 files:  62%|██████▏   | 8/13 [00:01<00:00,  5.88it/s]
+Fetching 13 files:  85%|████████▍ | 11/13 [00:20<00:03,  1.82s/it]
+Fetching 13 files:  92%|█████████▏| 12/13 [01:04<00:05,  5.36s/it]
+Fetching 13 files: 100%|██████████| 13/13 [03:50<00:00, 17.76s/it]
+Fetching 13 files: 100%|██████████| 13/13 [03:50<00:00, 17.76s/it]
+C:\dev\estudio-zumbido\herramientas\qwen3tts\hf\hub\models--Qwen--Qwen3-TTS-12Hz-1.7B-VoiceDesign\snapshots\5ecdb67327fd37bb2e042aab12ff7391903235d3

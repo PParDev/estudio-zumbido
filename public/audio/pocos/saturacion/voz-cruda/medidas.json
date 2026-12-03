@@ -1,0 +1,5814 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de plancton_ref.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-02T03:11:22",
+ "medidas": [
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "¡Estás a ciento veinte metros bajo el mar!",
+   "hueco": 2.3,
+   "total": 2.335,
+   "inicio": 0.03,
+   "voz": 2.245,
+   "sobra": 0.055,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Estás",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 0.32,
+     "pos": 7,
+     "largo": 1
+    },
+    {
+     "texto": "ciento",
+     "t": 0.48,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "veinte",
+     "t": 0.71,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "metros",
+     "t": 0.94,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "bajo",
+     "t": 1.46,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.82,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 1.98,
+     "pos": 38,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Estás a 120 metros bajo el mar."
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "¡Estás a ciento veinte metros bajo el mar!",
+   "hueco": 2.3,
+   "total": 2.073,
+   "inicio": 0.02,
+   "voz": 2.02,
+   "sobra": 0.28,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Estás",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 0.2857,
+     "pos": 7,
+     "largo": 1
+    },
+    {
+     "texto": "ciento",
+     "t": 0.4286,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "veinte",
+     "t": 0.6339,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "metros",
+     "t": 0.8393,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "bajo",
+     "t": 1.3036,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.625,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 1.7679,
+     "pos": 38,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Estás a 120 metros bajo el mar."
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "¡Estás a ciento veinte metros bajo el mar!",
+   "hueco": 2.3,
+   "total": 1.847,
+   "inicio": 0.02,
+   "voz": 1.805,
+   "sobra": 0.495,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Estás",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 0.256,
+     "pos": 7,
+     "largo": 1
+    },
+    {
+     "texto": "ciento",
+     "t": 0.384,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "veinte",
+     "t": 0.568,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "metros",
+     "t": 0.752,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "bajo",
+     "t": 1.168,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.456,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 1.584,
+     "pos": 38,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Estás a 120 metros bajo el mar."
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "Pero para entender cómo llegaste, hay que volver al barco: ¡llevas días viviendo en este tubo de metal!",
+   "hueco": 6,
+   "total": 5.585,
+   "inicio": 0.03,
+   "voz": 5.43,
+   "sobra": 0.57,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "para",
+     "t": 0.18,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "entender",
+     "t": 0.38,
+     "pos": 10,
+     "largo": 8
+    },
+    {
+     "texto": "cómo",
+     "t": 0.74,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "llegaste",
+     "t": 1.12,
+     "pos": 24,
+     "largo": 8
+    },
+    {
+     "texto": "hay",
+     "t": 1.86,
+     "pos": 34,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.02,
+     "pos": 38,
+     "largo": 3
+    },
+    {
+     "texto": "volver",
+     "t": 2.16,
+     "pos": 42,
+     "largo": 6
+    },
+    {
+     "texto": "al",
+     "t": 2.44,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "barco",
+     "t": 2.64,
+     "pos": 52,
+     "largo": 5
+    },
+    {
+     "texto": "llevas",
+     "t": 3.32,
+     "pos": 59,
+     "largo": 6
+    },
+    {
+     "texto": "días",
+     "t": 3.68,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "viviendo",
+     "t": 3.9,
+     "pos": 72,
+     "largo": 8
+    },
+    {
+     "texto": "en",
+     "t": 4.38,
+     "pos": 81,
+     "largo": 2
+    },
+    {
+     "texto": "este",
+     "t": 4.5,
+     "pos": 84,
+     "largo": 4
+    },
+    {
+     "texto": "tubo",
+     "t": 4.68,
+     "pos": 89,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 4.96,
+     "pos": 94,
+     "largo": 2
+    },
+    {
+     "texto": "metal",
+     "t": 5.04,
+     "pos": 97,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero para entender cómo llegaste, hay que volver al barco. Llevas días viviendo en este tubo de metal."
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "Pero para entender cómo llegaste, hay que volver al barco: ¡llevas días viviendo en este tubo de metal!",
+   "hueco": 6,
+   "total": 4.9618,
+   "inicio": 0.01,
+   "voz": 4.87,
+   "sobra": 1.13,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "para",
+     "t": 0.1607,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "entender",
+     "t": 0.3393,
+     "pos": 10,
+     "largo": 8
+    },
+    {
+     "texto": "cómo",
+     "t": 0.6607,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "llegaste",
+     "t": 1.0,
+     "pos": 24,
+     "largo": 8
+    },
+    {
+     "texto": "hay",
+     "t": 1.6607,
+     "pos": 34,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.8036,
+     "pos": 38,
+     "largo": 3
+    },
+    {
+     "texto": "volver",
+     "t": 1.9286,
+     "pos": 42,
+     "largo": 6
+    },
+    {
+     "texto": "al",
+     "t": 2.1786,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "barco",
+     "t": 2.3571,
+     "pos": 52,
+     "largo": 5
+    },
+    {
+     "texto": "llevas",
+     "t": 2.9643,
+     "pos": 59,
+     "largo": 6
+    },
+    {
+     "texto": "días",
+     "t": 3.2857,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "viviendo",
+     "t": 3.4821,
+     "pos": 72,
+     "largo": 8
+    },
+    {
+     "texto": "en",
+     "t": 3.9107,
+     "pos": 81,
+     "largo": 2
+    },
+    {
+     "texto": "este",
+     "t": 4.0179,
+     "pos": 84,
+     "largo": 4
+    },
+    {
+     "texto": "tubo",
+     "t": 4.1786,
+     "pos": 89,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 4.4286,
+     "pos": 94,
+     "largo": 2
+    },
+    {
+     "texto": "metal",
+     "t": 4.5,
+     "pos": 97,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero para entender cómo llegaste, hay que volver al barco. Llevas días viviendo en este tubo de metal."
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "Pero para entender cómo llegaste, hay que volver al barco: ¡llevas días viviendo en este tubo de metal!",
+   "hueco": 6,
+   "total": 4.4559,
+   "inicio": 0.01,
+   "voz": 4.37,
+   "sobra": 1.63,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "para",
+     "t": 0.144,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "entender",
+     "t": 0.304,
+     "pos": 10,
+     "largo": 8
+    },
+    {
+     "texto": "cómo",
+     "t": 0.592,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "llegaste",
+     "t": 0.896,
+     "pos": 24,
+     "largo": 8
+    },
+    {
+     "texto": "hay",
+     "t": 1.488,
+     "pos": 34,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.616,
+     "pos": 38,
+     "largo": 3
+    },
+    {
+     "texto": "volver",
+     "t": 1.728,
+     "pos": 42,
+     "largo": 6
+    },
+    {
+     "texto": "al",
+     "t": 1.952,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "barco",
+     "t": 2.112,
+     "pos": 52,
+     "largo": 5
+    },
+    {
+     "texto": "llevas",
+     "t": 2.656,
+     "pos": 59,
+     "largo": 6
+    },
+    {
+     "texto": "días",
+     "t": 2.944,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "viviendo",
+     "t": 3.12,
+     "pos": 72,
+     "largo": 8
+    },
+    {
+     "texto": "en",
+     "t": 3.504,
+     "pos": 81,
+     "largo": 2
+    },
+    {
+     "texto": "este",
+     "t": 3.6,
+     "pos": 84,
+     "largo": 4
+    },
+    {
+     "texto": "tubo",
+     "t": 3.744,
+     "pos": 89,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 3.968,
+     "pos": 94,
+     "largo": 2
+    },
+    {
+     "texto": "metal",
+     "t": 4.032,
+     "pos": 97,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero para entender cómo llegaste, hay que volver al barco. Llevas días viviendo en este tubo de metal."
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "Y no es castigo. Es que aquí adentro ya tienes la presión del fondo: ¡trece veces la de la calle!",
+   "hueco": 6,
+   "total": 6.0,
+   "inicio": 0.025,
+   "voz": 5.925,
+   "sobra": 0.075,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "no",
+     "t": 0.14,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "es",
+     "t": 0.28,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "castigo",
+     "t": 0.46,
+     "pos": 8,
+     "largo": 7
+    },
+    {
+     "texto": "Es",
+     "t": 1.16,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 1.48,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "aquí",
+     "t": 1.58,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "adentro",
+     "t": 1.76,
+     "pos": 29,
+     "largo": 7
+    },
+    {
+     "texto": "ya",
+     "t": 2.16,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "tienes",
+     "t": 2.32,
+     "pos": 40,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 2.64,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "presión",
+     "t": 2.78,
+     "pos": 50,
+     "largo": 7
+    },
+    {
+     "texto": "del",
+     "t": 3.12,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "fondo",
+     "t": 3.26,
+     "pos": 62,
+     "largo": 5
+    },
+    {
+     "texto": "trece",
+     "t": 4.12,
+     "pos": 69,
+     "largo": 5
+    },
+    {
+     "texto": "veces",
+     "t": 4.5,
+     "pos": 76,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 4.88,
+     "pos": 82,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 5.12,
+     "pos": 85,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 5.24,
+     "pos": 88,
+     "largo": 2
+    },
+    {
+     "texto": "calle",
+     "t": 5.36,
+     "pos": 91,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y no es castigo, es que aquí adentro ya tienes la presión del fondo, 13 veces la de la calle."
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "Y no es castigo. Es que aquí adentro ya tienes la presión del fondo: ¡trece veces la de la calle!",
+   "hueco": 6,
+   "total": 5.3665,
+   "inicio": 0.015,
+   "voz": 5.23,
+   "sobra": 0.77,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "no",
+     "t": 0.125,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "es",
+     "t": 0.25,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "castigo",
+     "t": 0.4107,
+     "pos": 8,
+     "largo": 7
+    },
+    {
+     "texto": "Es",
+     "t": 1.0357,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 1.3214,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "aquí",
+     "t": 1.4107,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "adentro",
+     "t": 1.5714,
+     "pos": 29,
+     "largo": 7
+    },
+    {
+     "texto": "ya",
+     "t": 1.9286,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "tienes",
+     "t": 2.0714,
+     "pos": 40,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 2.3571,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "presión",
+     "t": 2.4821,
+     "pos": 50,
+     "largo": 7
+    },
+    {
+     "texto": "del",
+     "t": 2.7857,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "fondo",
+     "t": 2.9107,
+     "pos": 62,
+     "largo": 5
+    },
+    {
+     "texto": "trece",
+     "t": 3.6786,
+     "pos": 69,
+     "largo": 5
+    },
+    {
+     "texto": "veces",
+     "t": 4.0179,
+     "pos": 76,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 4.3571,
+     "pos": 82,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 4.5714,
+     "pos": 85,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 4.6786,
+     "pos": 88,
+     "largo": 2
+    },
+    {
+     "texto": "calle",
+     "t": 4.7857,
+     "pos": 91,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y no es castigo, es que aquí adentro ya tienes la presión del fondo, 13 veces la de la calle."
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "Y no es castigo. Es que aquí adentro ya tienes la presión del fondo: ¡trece veces la de la calle!",
+   "hueco": 6,
+   "total": 4.8141,
+   "inicio": 0.015,
+   "voz": 4.68,
+   "sobra": 1.32,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "no",
+     "t": 0.112,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "es",
+     "t": 0.224,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "castigo",
+     "t": 0.368,
+     "pos": 8,
+     "largo": 7
+    },
+    {
+     "texto": "Es",
+     "t": 0.928,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 1.184,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "aquí",
+     "t": 1.264,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "adentro",
+     "t": 1.408,
+     "pos": 29,
+     "largo": 7
+    },
+    {
+     "texto": "ya",
+     "t": 1.728,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "tienes",
+     "t": 1.856,
+     "pos": 40,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 2.112,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "presión",
+     "t": 2.224,
+     "pos": 50,
+     "largo": 7
+    },
+    {
+     "texto": "del",
+     "t": 2.496,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "fondo",
+     "t": 2.608,
+     "pos": 62,
+     "largo": 5
+    },
+    {
+     "texto": "trece",
+     "t": 3.296,
+     "pos": 69,
+     "largo": 5
+    },
+    {
+     "texto": "veces",
+     "t": 3.6,
+     "pos": 76,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 3.904,
+     "pos": 82,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 4.096,
+     "pos": 85,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 4.192,
+     "pos": 88,
+     "largo": 2
+    },
+    {
+     "texto": "calle",
+     "t": 4.288,
+     "pos": 91,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y no es castigo, es que aquí adentro ya tienes la presión del fondo, 13 veces la de la calle."
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "Así te descomprimes una sola vez, hasta el final. Mientras, vives aquí... ¡hasta veintiocho días!",
+   "hueco": 6,
+   "total": 6.395,
+   "inicio": 0.03,
+   "voz": 6.335,
+   "sobra": -0.335,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "Así",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "te",
+     "t": 0.28,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "descomprimes",
+     "t": 0.42,
+     "pos": 7,
+     "largo": 12
+    },
+    {
+     "texto": "una",
+     "t": 1.04,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "sola",
+     "t": 1.32,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "vez",
+     "t": 1.56,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "hasta",
+     "t": 1.82,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 2.44,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "final",
+     "t": 2.54,
+     "pos": 43,
+     "largo": 5
+    },
+    {
+     "texto": "Mientras",
+     "t": 3.14,
+     "pos": 50,
+     "largo": 8
+    },
+    {
+     "texto": "vives",
+     "t": 3.72,
+     "pos": 60,
+     "largo": 5
+    },
+    {
+     "texto": "aquí",
+     "t": 4.18,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "hasta",
+     "t": 4.46,
+     "pos": 74,
+     "largo": 5
+    },
+    {
+     "texto": "veintiocho",
+     "t": 5.28,
+     "pos": 81,
+     "largo": 10
+    },
+    {
+     "texto": "días",
+     "t": 5.8,
+     "pos": 92,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Así te descomprimes una sola vez hasta el final, mientras vives aquí hasta 28 días."
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "Así te descomprimes una sola vez, hasta el final. Mientras, vives aquí... ¡hasta veintiocho días!",
+   "hueco": 6,
+   "total": 5.7105,
+   "inicio": 0.015,
+   "voz": 5.675,
+   "sobra": 0.325,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "Así",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "te",
+     "t": 0.25,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "descomprimes",
+     "t": 0.375,
+     "pos": 7,
+     "largo": 12
+    },
+    {
+     "texto": "una",
+     "t": 0.9286,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "sola",
+     "t": 1.1786,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "vez",
+     "t": 1.3929,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "hasta",
+     "t": 1.625,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 2.1786,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "final",
+     "t": 2.2679,
+     "pos": 43,
+     "largo": 5
+    },
+    {
+     "texto": "Mientras",
+     "t": 2.8036,
+     "pos": 50,
+     "largo": 8
+    },
+    {
+     "texto": "vives",
+     "t": 3.3214,
+     "pos": 60,
+     "largo": 5
+    },
+    {
+     "texto": "aquí",
+     "t": 3.7321,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "hasta",
+     "t": 3.9821,
+     "pos": 74,
+     "largo": 5
+    },
+    {
+     "texto": "veintiocho",
+     "t": 4.7143,
+     "pos": 81,
+     "largo": 10
+    },
+    {
+     "texto": "días",
+     "t": 5.1786,
+     "pos": 92,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Así te descomprimes una sola vez hasta el final, mientras vives aquí hasta 28 días."
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "Así te descomprimes una sola vez, hasta el final. Mientras, vives aquí... ¡hasta veintiocho días!",
+   "hueco": 6,
+   "total": 5.1219,
+   "inicio": 0.015,
+   "voz": 5.08,
+   "sobra": 0.92,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "Así",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "te",
+     "t": 0.224,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "descomprimes",
+     "t": 0.336,
+     "pos": 7,
+     "largo": 12
+    },
+    {
+     "texto": "una",
+     "t": 0.832,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "sola",
+     "t": 1.056,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "vez",
+     "t": 1.248,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "hasta",
+     "t": 1.456,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 1.952,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "final",
+     "t": 2.032,
+     "pos": 43,
+     "largo": 5
+    },
+    {
+     "texto": "Mientras",
+     "t": 2.512,
+     "pos": 50,
+     "largo": 8
+    },
+    {
+     "texto": "vives",
+     "t": 2.976,
+     "pos": 60,
+     "largo": 5
+    },
+    {
+     "texto": "aquí",
+     "t": 3.344,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "hasta",
+     "t": 3.568,
+     "pos": 74,
+     "largo": 5
+    },
+    {
+     "texto": "veintiocho",
+     "t": 4.224,
+     "pos": 81,
+     "largo": 10
+    },
+    {
+     "texto": "días",
+     "t": 4.64,
+     "pos": 92,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Así te descomprimes una sola vez hasta el final, mientras vives aquí hasta 28 días."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "¿La comida? Te la pasan por esa puertita. ¡Y hay buzos que dicen que no sabe a nada!",
+   "hueco": 5,
+   "total": 5.36,
+   "inicio": 0.03,
+   "voz": 5.3,
+   "sobra": -0.3,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "comida",
+     "t": 0.2,
+     "pos": 4,
+     "largo": 6
+    },
+    {
+     "texto": "Te",
+     "t": 0.94,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.32,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "pasan",
+     "t": 1.46,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 1.84,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "esa",
+     "t": 1.98,
+     "pos": 28,
+     "largo": 3
+    },
+    {
+     "texto": "puertita",
+     "t": 2.16,
+     "pos": 32,
+     "largo": 8
+    },
+    {
+     "texto": "Y",
+     "t": 2.66,
+     "pos": 42,
+     "largo": 1
+    },
+    {
+     "texto": "hay",
+     "t": 3.1,
+     "pos": 45,
+     "largo": 3
+    },
+    {
+     "texto": "buzos",
+     "t": 3.26,
+     "pos": 49,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 3.54,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "dicen",
+     "t": 3.74,
+     "pos": 59,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 4.08,
+     "pos": 65,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 4.38,
+     "pos": 69,
+     "largo": 2
+    },
+    {
+     "texto": "sabe",
+     "t": 4.58,
+     "pos": 72,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 4.88,
+     "pos": 77,
+     "largo": 1
+    },
+    {
+     "texto": "nada",
+     "t": 5.0,
+     "pos": 79,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿La comida? Te la pasan por esa puertita y hay buzos que dicen que no sabe a nada."
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "¿La comida? Te la pasan por esa puertita. ¡Y hay buzos que dicen que no sabe a nada!",
+   "hueco": 5,
+   "total": 4.7983,
+   "inicio": 0.02,
+   "voz": 4.75,
+   "sobra": 0.25,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "comida",
+     "t": 0.1786,
+     "pos": 4,
+     "largo": 6
+    },
+    {
+     "texto": "Te",
+     "t": 0.8393,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.1786,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "pasan",
+     "t": 1.3036,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 1.6429,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "esa",
+     "t": 1.7679,
+     "pos": 28,
+     "largo": 3
+    },
+    {
+     "texto": "puertita",
+     "t": 1.9286,
+     "pos": 32,
+     "largo": 8
+    },
+    {
+     "texto": "Y",
+     "t": 2.375,
+     "pos": 42,
+     "largo": 1
+    },
+    {
+     "texto": "hay",
+     "t": 2.7679,
+     "pos": 45,
+     "largo": 3
+    },
+    {
+     "texto": "buzos",
+     "t": 2.9107,
+     "pos": 49,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 3.1607,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "dicen",
+     "t": 3.3393,
+     "pos": 59,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 3.6429,
+     "pos": 65,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 3.9107,
+     "pos": 69,
+     "largo": 2
+    },
+    {
+     "texto": "sabe",
+     "t": 4.0893,
+     "pos": 72,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 4.3571,
+     "pos": 77,
+     "largo": 1
+    },
+    {
+     "texto": "nada",
+     "t": 4.4643,
+     "pos": 79,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿La comida? Te la pasan por esa puertita y hay buzos que dicen que no sabe a nada."
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "¿La comida? Te la pasan por esa puertita. ¡Y hay buzos que dicen que no sabe a nada!",
+   "hueco": 5,
+   "total": 4.2683,
+   "inicio": 0.02,
+   "voz": 4.245,
+   "sobra": 0.755,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "comida",
+     "t": 0.16,
+     "pos": 4,
+     "largo": 6
+    },
+    {
+     "texto": "Te",
+     "t": 0.752,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.056,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "pasan",
+     "t": 1.168,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 1.472,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "esa",
+     "t": 1.584,
+     "pos": 28,
+     "largo": 3
+    },
+    {
+     "texto": "puertita",
+     "t": 1.728,
+     "pos": 32,
+     "largo": 8
+    },
+    {
+     "texto": "Y",
+     "t": 2.128,
+     "pos": 42,
+     "largo": 1
+    },
+    {
+     "texto": "hay",
+     "t": 2.48,
+     "pos": 45,
+     "largo": 3
+    },
+    {
+     "texto": "buzos",
+     "t": 2.608,
+     "pos": 49,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 2.832,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "dicen",
+     "t": 2.992,
+     "pos": 59,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 3.264,
+     "pos": 65,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 3.504,
+     "pos": 69,
+     "largo": 2
+    },
+    {
+     "texto": "sabe",
+     "t": 3.664,
+     "pos": 72,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 3.904,
+     "pos": 77,
+     "largo": 1
+    },
+    {
+     "texto": "nada",
+     "t": 4.0,
+     "pos": 79,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿La comida? Te la pasan por esa puertita y hay buzos que dicen que no sabe a nada."
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "Ah, y como respiras helio... ¡hablas como caricatura!",
+   "hueco": 3.5,
+   "total": 3.52,
+   "inicio": 0.025,
+   "voz": 3.35,
+   "sobra": 0.15,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "Ah",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "y",
+     "t": 0.5,
+     "pos": 4,
+     "largo": 1
+    },
+    {
+     "texto": "como",
+     "t": 0.72,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "respiras",
+     "t": 0.92,
+     "pos": 11,
+     "largo": 8
+    },
+    {
+     "texto": "helio",
+     "t": 1.4,
+     "pos": 20,
+     "largo": 5
+    },
+    {
+     "texto": "hablas",
+     "t": 2.1,
+     "pos": 29,
+     "largo": 6
+    },
+    {
+     "texto": "como",
+     "t": 2.54,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "caricatura",
+     "t": 2.74,
+     "pos": 42,
+     "largo": 10
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¡Ah! ¿Y cómo respiras Helio? ¡Hablas como caricatura!"
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "Ah, y como respiras helio... ¡hablas como caricatura!",
+   "hueco": 3.5,
+   "total": 3.136,
+   "inicio": 0.015,
+   "voz": 3.01,
+   "sobra": 0.49,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "Ah",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "y",
+     "t": 0.4464,
+     "pos": 4,
+     "largo": 1
+    },
+    {
+     "texto": "como",
+     "t": 0.6429,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "respiras",
+     "t": 0.8214,
+     "pos": 11,
+     "largo": 8
+    },
+    {
+     "texto": "helio",
+     "t": 1.25,
+     "pos": 20,
+     "largo": 5
+    },
+    {
+     "texto": "hablas",
+     "t": 1.875,
+     "pos": 29,
+     "largo": 6
+    },
+    {
+     "texto": "como",
+     "t": 2.2679,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "caricatura",
+     "t": 2.4464,
+     "pos": 42,
+     "largo": 10
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¡Ah! ¿Y cómo respiras Helio? ¡Hablas como caricatura!"
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "Ah, y como respiras helio... ¡hablas como caricatura!",
+   "hueco": 3.5,
+   "total": 2.819,
+   "inicio": 0.015,
+   "voz": 2.7,
+   "sobra": 0.8,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "Ah",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "y",
+     "t": 0.4,
+     "pos": 4,
+     "largo": 1
+    },
+    {
+     "texto": "como",
+     "t": 0.576,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "respiras",
+     "t": 0.736,
+     "pos": 11,
+     "largo": 8
+    },
+    {
+     "texto": "helio",
+     "t": 1.12,
+     "pos": 20,
+     "largo": 5
+    },
+    {
+     "texto": "hablas",
+     "t": 1.68,
+     "pos": 29,
+     "largo": 6
+    },
+    {
+     "texto": "como",
+     "t": 2.032,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "caricatura",
+     "t": 2.192,
+     "pos": 42,
+     "largo": 10
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¡Ah! ¿Y cómo respiras Helio? ¡Hablas como caricatura!"
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "Pero ya te toca: cruzas la escotilla, te metes a la campana, te pones el casco, ¡y para abajo!",
+   "hueco": 5.5,
+   "total": 5.72,
+   "inicio": 0.03,
+   "voz": 5.675,
+   "sobra": -0.175,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "ya",
+     "t": 0.18,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 0.32,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "toca",
+     "t": 0.46,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "cruzas",
+     "t": 1.22,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 1.54,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "escotilla",
+     "t": 1.68,
+     "pos": 27,
+     "largo": 9
+    },
+    {
+     "texto": "te",
+     "t": 2.44,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "metes",
+     "t": 2.58,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 2.9,
+     "pos": 47,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 2.96,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "campana",
+     "t": 3.04,
+     "pos": 52,
+     "largo": 7
+    },
+    {
+     "texto": "te",
+     "t": 3.74,
+     "pos": 61,
+     "largo": 2
+    },
+    {
+     "texto": "pones",
+     "t": 3.86,
+     "pos": 64,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 4.16,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "casco",
+     "t": 4.3,
+     "pos": 73,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 4.68,
+     "pos": 80,
+     "largo": 1
+    },
+    {
+     "texto": "para",
+     "t": 5.06,
+     "pos": 83,
+     "largo": 4
+    },
+    {
+     "texto": "abajo",
+     "t": 5.28,
+     "pos": 88,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero ya te toca, cruzas la escotilla, te metes a la campana, te pones el casco y para abajo."
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "Pero ya te toca: cruzas la escotilla, te metes a la campana, te pones el casco, ¡y para abajo!",
+   "hueco": 5.5,
+   "total": 5.1166,
+   "inicio": 0.015,
+   "voz": 5.09,
+   "sobra": 0.41,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "ya",
+     "t": 0.1607,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 0.2857,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "toca",
+     "t": 0.4107,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "cruzas",
+     "t": 1.0893,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 1.375,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "escotilla",
+     "t": 1.5,
+     "pos": 27,
+     "largo": 9
+    },
+    {
+     "texto": "te",
+     "t": 2.1786,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "metes",
+     "t": 2.3036,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 2.5893,
+     "pos": 47,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 2.6429,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "campana",
+     "t": 2.7143,
+     "pos": 52,
+     "largo": 7
+    },
+    {
+     "texto": "te",
+     "t": 3.3393,
+     "pos": 61,
+     "largo": 2
+    },
+    {
+     "texto": "pones",
+     "t": 3.4464,
+     "pos": 64,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 3.7143,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "casco",
+     "t": 3.8393,
+     "pos": 73,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 4.1786,
+     "pos": 80,
+     "largo": 1
+    },
+    {
+     "texto": "para",
+     "t": 4.5179,
+     "pos": 83,
+     "largo": 4
+    },
+    {
+     "texto": "abajo",
+     "t": 4.7143,
+     "pos": 88,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero ya te toca, cruzas la escotilla, te metes a la campana, te pones el casco y para abajo."
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "Pero ya te toca: cruzas la escotilla, te metes a la campana, te pones el casco, ¡y para abajo!",
+   "hueco": 5.5,
+   "total": 4.5811,
+   "inicio": 0.015,
+   "voz": 4.555,
+   "sobra": 0.945,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "ya",
+     "t": 0.144,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 0.256,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "toca",
+     "t": 0.368,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "cruzas",
+     "t": 0.976,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 1.232,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "escotilla",
+     "t": 1.344,
+     "pos": 27,
+     "largo": 9
+    },
+    {
+     "texto": "te",
+     "t": 1.952,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "metes",
+     "t": 2.064,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 2.32,
+     "pos": 47,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 2.368,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "campana",
+     "t": 2.432,
+     "pos": 52,
+     "largo": 7
+    },
+    {
+     "texto": "te",
+     "t": 2.992,
+     "pos": 61,
+     "largo": 2
+    },
+    {
+     "texto": "pones",
+     "t": 3.088,
+     "pos": 64,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 3.328,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "casco",
+     "t": 3.44,
+     "pos": 73,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 3.744,
+     "pos": 80,
+     "largo": 1
+    },
+    {
+     "texto": "para",
+     "t": 4.048,
+     "pos": 83,
+     "largo": 4
+    },
+    {
+     "texto": "abajo",
+     "t": 4.224,
+     "pos": 88,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero ya te toca, cruzas la escotilla, te metes a la campana, te pones el casco y para abajo."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "Por la ventana, el mar se va poniendo azul... azul oscuro... ¡y negro!",
+   "hueco": 5,
+   "total": 4.435,
+   "inicio": 0.03,
+   "voz": 4.33,
+   "sobra": 0.67,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.14,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "ventana",
+     "t": 0.26,
+     "pos": 7,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 0.88,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 1.04,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 1.24,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "va",
+     "t": 1.38,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "poniendo",
+     "t": 1.5,
+     "pos": 29,
+     "largo": 8
+    },
+    {
+     "texto": "azul",
+     "t": 1.88,
+     "pos": 38,
+     "largo": 4
+    },
+    {
+     "texto": "azul",
+     "t": 2.46,
+     "pos": 46,
+     "largo": 4
+    },
+    {
+     "texto": "oscuro",
+     "t": 2.96,
+     "pos": 51,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 3.52,
+     "pos": 61,
+     "largo": 1
+    },
+    {
+     "texto": "negro",
+     "t": 3.92,
+     "pos": 64,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Por la ventana, el mar se va poniendo azul, azul oscuro y negro."
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "Por la ventana, el mar se va poniendo azul... azul oscuro... ¡y negro!",
+   "hueco": 5,
+   "total": 3.9718,
+   "inicio": 0.015,
+   "voz": 3.885,
+   "sobra": 1.115,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.125,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "ventana",
+     "t": 0.2321,
+     "pos": 7,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 0.7857,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 0.9286,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 1.1071,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "va",
+     "t": 1.2321,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "poniendo",
+     "t": 1.3393,
+     "pos": 29,
+     "largo": 8
+    },
+    {
+     "texto": "azul",
+     "t": 1.6786,
+     "pos": 38,
+     "largo": 4
+    },
+    {
+     "texto": "azul",
+     "t": 2.1964,
+     "pos": 46,
+     "largo": 4
+    },
+    {
+     "texto": "oscuro",
+     "t": 2.6429,
+     "pos": 51,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 3.1429,
+     "pos": 61,
+     "largo": 1
+    },
+    {
+     "texto": "negro",
+     "t": 3.5,
+     "pos": 64,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Por la ventana, el mar se va poniendo azul, azul oscuro y negro."
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "Por la ventana, el mar se va poniendo azul... azul oscuro... ¡y negro!",
+   "hueco": 5,
+   "total": 3.5601,
+   "inicio": 0.015,
+   "voz": 3.475,
+   "sobra": 1.525,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.112,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "ventana",
+     "t": 0.208,
+     "pos": 7,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 0.704,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 0.832,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.992,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "va",
+     "t": 1.104,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "poniendo",
+     "t": 1.2,
+     "pos": 29,
+     "largo": 8
+    },
+    {
+     "texto": "azul",
+     "t": 1.504,
+     "pos": 38,
+     "largo": 4
+    },
+    {
+     "texto": "azul",
+     "t": 1.968,
+     "pos": 46,
+     "largo": 4
+    },
+    {
+     "texto": "oscuro",
+     "t": 2.368,
+     "pos": 51,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 2.816,
+     "pos": 61,
+     "largo": 1
+    },
+    {
+     "texto": "negro",
+     "t": 3.136,
+     "pos": 64,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Por la ventana, el mar se va poniendo azul, azul oscuro y negro."
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "Y fíjate en esto: abres el piso, ¡y el agua no se mete! Es que el gas de adentro la empuja con la misma fuerza.",
+   "hueco": 7,
+   "total": 6.88,
+   "inicio": 0.02,
+   "voz": 6.775,
+   "sobra": 0.225,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "fíjate",
+     "t": 0.12,
+     "pos": 2,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 0.54,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "esto",
+     "t": 0.68,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "abres",
+     "t": 1.14,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 1.58,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "piso",
+     "t": 1.7,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 2.02,
+     "pos": 33,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 2.28,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 2.44,
+     "pos": 39,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 2.66,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 2.88,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "mete",
+     "t": 3.1,
+     "pos": 50,
+     "largo": 4
+    },
+    {
+     "texto": "Es",
+     "t": 3.62,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 4.1,
+     "pos": 59,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 4.22,
+     "pos": 63,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 4.34,
+     "pos": 66,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 4.56,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "adentro",
+     "t": 4.7,
+     "pos": 73,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 5.06,
+     "pos": 81,
+     "largo": 2
+    },
+    {
+     "texto": "empuja",
+     "t": 5.2,
+     "pos": 84,
+     "largo": 6
+    },
+    {
+     "texto": "con",
+     "t": 5.64,
+     "pos": 91,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 5.82,
+     "pos": 95,
+     "largo": 2
+    },
+    {
+     "texto": "misma",
+     "t": 5.96,
+     "pos": 98,
+     "largo": 5
+    },
+    {
+     "texto": "fuerza",
+     "t": 6.28,
+     "pos": 104,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y fíjate en esto. Abres el piso y el agua no se mete. Es que el gas de adentro la empuja con la misma fuerza."
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "Y fíjate en esto: abres el piso, ¡y el agua no se mete! Es que el gas de adentro la empuja con la misma fuerza.",
+   "hueco": 7,
+   "total": 6.1165,
+   "inicio": 0.01,
+   "voz": 6.07,
+   "sobra": 0.93,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "fíjate",
+     "t": 0.1071,
+     "pos": 2,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 0.4821,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "esto",
+     "t": 0.6071,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "abres",
+     "t": 1.0179,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 1.4107,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "piso",
+     "t": 1.5179,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.8036,
+     "pos": 33,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 2.0357,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 2.1786,
+     "pos": 39,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 2.375,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 2.5714,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "mete",
+     "t": 2.7679,
+     "pos": 50,
+     "largo": 4
+    },
+    {
+     "texto": "Es",
+     "t": 3.2321,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 3.6607,
+     "pos": 59,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 3.7679,
+     "pos": 63,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 3.875,
+     "pos": 66,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 4.0714,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "adentro",
+     "t": 4.1964,
+     "pos": 73,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 4.5179,
+     "pos": 81,
+     "largo": 2
+    },
+    {
+     "texto": "empuja",
+     "t": 4.6429,
+     "pos": 84,
+     "largo": 6
+    },
+    {
+     "texto": "con",
+     "t": 5.0357,
+     "pos": 91,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 5.1964,
+     "pos": 95,
+     "largo": 2
+    },
+    {
+     "texto": "misma",
+     "t": 5.3214,
+     "pos": 98,
+     "largo": 5
+    },
+    {
+     "texto": "fuerza",
+     "t": 5.6071,
+     "pos": 104,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y fíjate en esto. Abres el piso y el agua no se mete. Es que el gas de adentro la empuja con la misma fuerza."
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "Y fíjate en esto: abres el piso, ¡y el agua no se mete! Es que el gas de adentro la empuja con la misma fuerza.",
+   "hueco": 7,
+   "total": 5.4827,
+   "inicio": 0.01,
+   "voz": 5.44,
+   "sobra": 1.56,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "fíjate",
+     "t": 0.096,
+     "pos": 2,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 0.432,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "esto",
+     "t": 0.544,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "abres",
+     "t": 0.912,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 1.264,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "piso",
+     "t": 1.36,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.616,
+     "pos": 33,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 1.824,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.952,
+     "pos": 39,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 2.128,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 2.304,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "mete",
+     "t": 2.48,
+     "pos": 50,
+     "largo": 4
+    },
+    {
+     "texto": "Es",
+     "t": 2.896,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 3.28,
+     "pos": 59,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 3.376,
+     "pos": 63,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 3.472,
+     "pos": 66,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 3.648,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "adentro",
+     "t": 3.76,
+     "pos": 73,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 4.048,
+     "pos": 81,
+     "largo": 2
+    },
+    {
+     "texto": "empuja",
+     "t": 4.16,
+     "pos": 84,
+     "largo": 6
+    },
+    {
+     "texto": "con",
+     "t": 4.512,
+     "pos": 91,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 4.656,
+     "pos": 95,
+     "largo": 2
+    },
+    {
+     "texto": "misma",
+     "t": 4.768,
+     "pos": 98,
+     "largo": 5
+    },
+    {
+     "texto": "fuerza",
+     "t": 5.024,
+     "pos": 104,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y fíjate en esto. Abres el piso y el agua no se mete. Es que el gas de adentro la empuja con la misma fuerza."
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "Así que, sin pensarlo mucho... ¡al agua!",
+   "hueco": 2.8,
+   "total": 2.56,
+   "inicio": 0.02,
+   "voz": 2.43,
+   "sobra": 0.37,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "Así",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.28,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "sin",
+     "t": 0.68,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "pensarlo",
+     "t": 0.82,
+     "pos": 13,
+     "largo": 8
+    },
+    {
+     "texto": "mucho",
+     "t": 1.38,
+     "pos": 22,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 1.86,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 2.1,
+     "pos": 35,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Así que, sin pensarlo mucho, al agua."
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "Así que, sin pensarlo mucho... ¡al agua!",
+   "hueco": 2.8,
+   "total": 2.2773,
+   "inicio": 0.015,
+   "voz": 2.175,
+   "sobra": 0.625,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "Así",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.25,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "sin",
+     "t": 0.6071,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "pensarlo",
+     "t": 0.7321,
+     "pos": 13,
+     "largo": 8
+    },
+    {
+     "texto": "mucho",
+     "t": 1.2321,
+     "pos": 22,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 1.6607,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.875,
+     "pos": 35,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Así que, sin pensarlo mucho, al agua."
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "Así que, sin pensarlo mucho... ¡al agua!",
+   "hueco": 2.8,
+   "total": 2.0267,
+   "inicio": 0.015,
+   "voz": 1.96,
+   "sobra": 0.84,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "Así",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.224,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "sin",
+     "t": 0.544,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "pensarlo",
+     "t": 0.656,
+     "pos": 13,
+     "largo": 8
+    },
+    {
+     "texto": "mucho",
+     "t": 1.104,
+     "pos": 22,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 1.488,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.68,
+     "pos": 35,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Así que, sin pensarlo mucho, al agua."
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "Está helada, pero por tu traje corre agua caliente. ¡Te llega desde el barco, por esta manguera!",
+   "hueco": 5.5,
+   "total": 5.695,
+   "inicio": 0.03,
+   "voz": 5.625,
+   "sobra": -0.125,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "Está",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "helada",
+     "t": 0.26,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "pero",
+     "t": 0.88,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "por",
+     "t": 1.16,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "tu",
+     "t": 1.34,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "traje",
+     "t": 1.48,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "corre",
+     "t": 1.8,
+     "pos": 31,
+     "largo": 5
+    },
+    {
+     "texto": "agua",
+     "t": 2.08,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "caliente",
+     "t": 2.34,
+     "pos": 42,
+     "largo": 8
+    },
+    {
+     "texto": "Te",
+     "t": 3.32,
+     "pos": 52,
+     "largo": 2
+    },
+    {
+     "texto": "llega",
+     "t": 3.44,
+     "pos": 56,
+     "largo": 5
+    },
+    {
+     "texto": "desde",
+     "t": 3.7,
+     "pos": 62,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 3.94,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "barco",
+     "t": 4.1,
+     "pos": 71,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 4.48,
+     "pos": 78,
+     "largo": 3
+    },
+    {
+     "texto": "esta",
+     "t": 4.9,
+     "pos": 82,
+     "largo": 4
+    },
+    {
+     "texto": "manguera",
+     "t": 5.16,
+     "pos": 87,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Está helada, pero por tu traje corre agua caliente. Te llega desde el barco por esta manguera."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "Está helada, pero por tu traje corre agua caliente. ¡Te llega desde el barco, por esta manguera!",
+   "hueco": 5.5,
+   "total": 5.0863,
+   "inicio": 0.03,
+   "voz": 5.035,
+   "sobra": 0.465,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "Está",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "helada",
+     "t": 0.2321,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "pero",
+     "t": 0.7857,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "por",
+     "t": 1.0357,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "tu",
+     "t": 1.1964,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "traje",
+     "t": 1.3214,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "corre",
+     "t": 1.6071,
+     "pos": 31,
+     "largo": 5
+    },
+    {
+     "texto": "agua",
+     "t": 1.8571,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "caliente",
+     "t": 2.0893,
+     "pos": 42,
+     "largo": 8
+    },
+    {
+     "texto": "Te",
+     "t": 2.9643,
+     "pos": 52,
+     "largo": 2
+    },
+    {
+     "texto": "llega",
+     "t": 3.0714,
+     "pos": 56,
+     "largo": 5
+    },
+    {
+     "texto": "desde",
+     "t": 3.3036,
+     "pos": 62,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 3.5179,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "barco",
+     "t": 3.6607,
+     "pos": 71,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 4.0,
+     "pos": 78,
+     "largo": 3
+    },
+    {
+     "texto": "esta",
+     "t": 4.375,
+     "pos": 82,
+     "largo": 4
+    },
+    {
+     "texto": "manguera",
+     "t": 4.6071,
+     "pos": 87,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Está helada, pero por tu traje corre agua caliente. Te llega desde el barco por esta manguera."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "Está helada, pero por tu traje corre agua caliente. ¡Te llega desde el barco, por esta manguera!",
+   "hueco": 5.5,
+   "total": 4.5538,
+   "inicio": 0.03,
+   "voz": 4.5,
+   "sobra": 1.0,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "Está",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "helada",
+     "t": 0.208,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "pero",
+     "t": 0.704,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "por",
+     "t": 0.928,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "tu",
+     "t": 1.072,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "traje",
+     "t": 1.184,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "corre",
+     "t": 1.44,
+     "pos": 31,
+     "largo": 5
+    },
+    {
+     "texto": "agua",
+     "t": 1.664,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "caliente",
+     "t": 1.872,
+     "pos": 42,
+     "largo": 8
+    },
+    {
+     "texto": "Te",
+     "t": 2.656,
+     "pos": 52,
+     "largo": 2
+    },
+    {
+     "texto": "llega",
+     "t": 2.752,
+     "pos": 56,
+     "largo": 5
+    },
+    {
+     "texto": "desde",
+     "t": 2.96,
+     "pos": 62,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 3.152,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "barco",
+     "t": 3.28,
+     "pos": 71,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 3.584,
+     "pos": 78,
+     "largo": 3
+    },
+    {
+     "texto": "esta",
+     "t": 3.92,
+     "pos": 82,
+     "largo": 4
+    },
+    {
+     "texto": "manguera",
+     "t": 4.128,
+     "pos": 87,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Está helada, pero por tu traje corre agua caliente. Te llega desde el barco por esta manguera."
+  },
+  {
+   "id": "n12",
+   "rate": 0,
+   "texto": "Por aquí también te llega lo que respiras, así que... ¡cuídala mucho!",
+   "hueco": 4.2,
+   "total": 4.045,
+   "inicio": 0.03,
+   "voz": 3.93,
+   "sobra": 0.27,
+   "archivo": "rate-0/n12.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "aquí",
+     "t": 0.12,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "también",
+     "t": 0.28,
+     "pos": 9,
+     "largo": 7
+    },
+    {
+     "texto": "te",
+     "t": 0.54,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "llega",
+     "t": 0.7,
+     "pos": 20,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 0.92,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 1.06,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "respiras",
+     "t": 1.16,
+     "pos": 33,
+     "largo": 8
+    },
+    {
+     "texto": "así",
+     "t": 1.86,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.18,
+     "pos": 47,
+     "largo": 3
+    },
+    {
+     "texto": "cuídala",
+     "t": 2.44,
+     "pos": 54,
+     "largo": 7
+    },
+    {
+     "texto": "mucho",
+     "t": 3.38,
+     "pos": 63,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Por aquí también te llega lo que respiras, así que ¡cuídala mucho!"
+  },
+  {
+   "id": "n12",
+   "rate": 1,
+   "texto": "Por aquí también te llega lo que respiras, así que... ¡cuídala mucho!",
+   "hueco": 4.2,
+   "total": 3.6239,
+   "inicio": 0.01,
+   "voz": 3.54,
+   "sobra": 0.66,
+   "archivo": "rate-1/n12.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "aquí",
+     "t": 0.1071,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "también",
+     "t": 0.25,
+     "pos": 9,
+     "largo": 7
+    },
+    {
+     "texto": "te",
+     "t": 0.4821,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "llega",
+     "t": 0.625,
+     "pos": 20,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 0.8214,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.9464,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "respiras",
+     "t": 1.0357,
+     "pos": 33,
+     "largo": 8
+    },
+    {
+     "texto": "así",
+     "t": 1.6607,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.9464,
+     "pos": 47,
+     "largo": 3
+    },
+    {
+     "texto": "cuídala",
+     "t": 2.1786,
+     "pos": 54,
+     "largo": 7
+    },
+    {
+     "texto": "mucho",
+     "t": 3.0179,
+     "pos": 63,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Por aquí también te llega lo que respiras, así que ¡cuídala mucho!"
+  },
+  {
+   "id": "n12",
+   "rate": 2,
+   "texto": "Por aquí también te llega lo que respiras, así que... ¡cuídala mucho!",
+   "hueco": 4.2,
+   "total": 3.2327,
+   "inicio": 0.01,
+   "voz": 3.17,
+   "sobra": 1.03,
+   "archivo": "rate-2/n12.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "aquí",
+     "t": 0.096,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "también",
+     "t": 0.224,
+     "pos": 9,
+     "largo": 7
+    },
+    {
+     "texto": "te",
+     "t": 0.432,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "llega",
+     "t": 0.56,
+     "pos": 20,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 0.736,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.848,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "respiras",
+     "t": 0.928,
+     "pos": 33,
+     "largo": 8
+    },
+    {
+     "texto": "así",
+     "t": 1.488,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.744,
+     "pos": 47,
+     "largo": 3
+    },
+    {
+     "texto": "cuídala",
+     "t": 1.952,
+     "pos": 54,
+     "largo": 7
+    },
+    {
+     "texto": "mucho",
+     "t": 2.704,
+     "pos": 63,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Por aquí también te llega lo que respiras, así que ¡cuídala mucho!"
+  },
+  {
+   "id": "n13",
+   "rate": 0,
+   "texto": "Y acá no hay sol: solo existe lo que alcanza a alumbrar tu lámpara.",
+   "hueco": 4,
+   "total": 3.76,
+   "inicio": 0.015,
+   "voz": 3.7,
+   "sobra": 0.3,
+   "archivo": "rate-0/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "acá",
+     "t": 0.1,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 0.28,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.44,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "sol",
+     "t": 0.58,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "solo",
+     "t": 1.18,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "existe",
+     "t": 1.4,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "lo",
+     "t": 1.76,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 1.92,
+     "pos": 33,
+     "largo": 3
+    },
+    {
+     "texto": "alcanza",
+     "t": 2.02,
+     "pos": 37,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 2.46,
+     "pos": 45,
+     "largo": 1
+    },
+    {
+     "texto": "alumbrar",
+     "t": 2.64,
+     "pos": 47,
+     "largo": 8
+    },
+    {
+     "texto": "tu",
+     "t": 3.02,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "lámpara",
+     "t": 3.16,
+     "pos": 59,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y acá no hay sol, solo existe lo que alcanza a alumbrar tu lámpara."
+  },
+  {
+   "id": "n13",
+   "rate": 1,
+   "texto": "Y acá no hay sol: solo existe lo que alcanza a alumbrar tu lámpara.",
+   "hueco": 4,
+   "total": 3.3568,
+   "inicio": 0.01,
+   "voz": 3.315,
+   "sobra": 0.685,
+   "archivo": "rate-1/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "acá",
+     "t": 0.0893,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 0.25,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.3929,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "sol",
+     "t": 0.5179,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "solo",
+     "t": 1.0536,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "existe",
+     "t": 1.25,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "lo",
+     "t": 1.5714,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 1.7143,
+     "pos": 33,
+     "largo": 3
+    },
+    {
+     "texto": "alcanza",
+     "t": 1.8036,
+     "pos": 37,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 2.1964,
+     "pos": 45,
+     "largo": 1
+    },
+    {
+     "texto": "alumbrar",
+     "t": 2.3571,
+     "pos": 47,
+     "largo": 8
+    },
+    {
+     "texto": "tu",
+     "t": 2.6964,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "lámpara",
+     "t": 2.8214,
+     "pos": 59,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y acá no hay sol, solo existe lo que alcanza a alumbrar tu lámpara."
+  },
+  {
+   "id": "n13",
+   "rate": 2,
+   "texto": "Y acá no hay sol: solo existe lo que alcanza a alumbrar tu lámpara.",
+   "hueco": 4,
+   "total": 2.9878,
+   "inicio": 0.01,
+   "voz": 2.96,
+   "sobra": 1.04,
+   "archivo": "rate-2/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "acá",
+     "t": 0.08,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 0.224,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.352,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "sol",
+     "t": 0.464,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "solo",
+     "t": 0.944,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "existe",
+     "t": 1.12,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "lo",
+     "t": 1.408,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 1.536,
+     "pos": 33,
+     "largo": 3
+    },
+    {
+     "texto": "alcanza",
+     "t": 1.616,
+     "pos": 37,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 1.968,
+     "pos": 45,
+     "largo": 1
+    },
+    {
+     "texto": "alumbrar",
+     "t": 2.112,
+     "pos": 47,
+     "largo": 8
+    },
+    {
+     "texto": "tu",
+     "t": 2.416,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "lámpara",
+     "t": 2.528,
+     "pos": 59,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y acá no hay sol, solo existe lo que alcanza a alumbrar tu lámpara."
+  },
+  {
+   "id": "n14",
+   "rate": 0,
+   "texto": "¿Y si la apagas?",
+   "hueco": 1.4,
+   "total": 0.865,
+   "inicio": 0.03,
+   "voz": 0.825,
+   "sobra": 0.575,
+   "archivo": "rate-0/n14.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "si",
+     "t": 0.14,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.24,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "apagas",
+     "t": 0.38,
+     "pos": 9,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Y si la pagas?"
+  },
+  {
+   "id": "n14",
+   "rate": 1,
+   "texto": "¿Y si la apagas?",
+   "hueco": 1.4,
+   "total": 0.7859,
+   "inicio": 0.015,
+   "voz": 0.76,
+   "sobra": 0.64,
+   "archivo": "rate-1/n14.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "si",
+     "t": 0.125,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.2143,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "apagas",
+     "t": 0.3393,
+     "pos": 9,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Y si la pagas?"
+  },
+  {
+   "id": "n14",
+   "rate": 2,
+   "texto": "¿Y si la apagas?",
+   "hueco": 1.4,
+   "total": 0.7061,
+   "inicio": 0.015,
+   "voz": 0.685,
+   "sobra": 0.715,
+   "archivo": "rate-2/n14.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "si",
+     "t": 0.112,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.192,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "apagas",
+     "t": 0.304,
+     "pos": 9,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Y si la pagas?"
+  },
+  {
+   "id": "n15",
+   "rate": 0,
+   "texto": "¡Nada! No se ve absolutamente nada.",
+   "hueco": 2.5,
+   "total": 2.4,
+   "inicio": 0.03,
+   "voz": 2.24,
+   "sobra": 0.26,
+   "archivo": "rate-0/n15.wav",
+   "palabras": [
+    {
+     "texto": "Nada",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "No",
+     "t": 0.6,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.9,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "ve",
+     "t": 1.1,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "absolutamente",
+     "t": 1.22,
+     "pos": 16,
+     "largo": 13
+    },
+    {
+     "texto": "nada",
+     "t": 1.74,
+     "pos": 30,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Nada. No se ve absolutamente nada."
+  },
+  {
+   "id": "n15",
+   "rate": 1,
+   "texto": "¡Nada! No se ve absolutamente nada.",
+   "hueco": 2.5,
+   "total": 2.1437,
+   "inicio": 0.01,
+   "voz": 2.03,
+   "sobra": 0.47,
+   "archivo": "rate-1/n15.wav",
+   "palabras": [
+    {
+     "texto": "Nada",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "No",
+     "t": 0.5357,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.8036,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "ve",
+     "t": 0.9821,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "absolutamente",
+     "t": 1.0893,
+     "pos": 16,
+     "largo": 13
+    },
+    {
+     "texto": "nada",
+     "t": 1.5536,
+     "pos": 30,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Nada. No se ve absolutamente nada."
+  },
+  {
+   "id": "n15",
+   "rate": 2,
+   "texto": "¡Nada! No se ve absolutamente nada.",
+   "hueco": 2.5,
+   "total": 1.9278,
+   "inicio": 0.01,
+   "voz": 1.815,
+   "sobra": 0.685,
+   "archivo": "rate-2/n15.wav",
+   "palabras": [
+    {
+     "texto": "Nada",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "No",
+     "t": 0.48,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.72,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "ve",
+     "t": 0.88,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "absolutamente",
+     "t": 0.976,
+     "pos": 16,
+     "largo": 13
+    },
+    {
+     "texto": "nada",
+     "t": 1.392,
+     "pos": 30,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Nada. No se ve absolutamente nada."
+  },
+  {
+   "id": "n16",
+   "rate": 0,
+   "texto": "Pues así se trabaja, ¡en turnos de hasta ocho horas!",
+   "hueco": 3.2,
+   "total": 3.3,
+   "inicio": 0.03,
+   "voz": 3.245,
+   "sobra": -0.045,
+   "archivo": "rate-0/n16.wav",
+   "palabras": [
+    {
+     "texto": "Pues",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "así",
+     "t": 0.26,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.52,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "trabaja",
+     "t": 0.68,
+     "pos": 12,
+     "largo": 7
+    },
+    {
+     "texto": "en",
+     "t": 1.28,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "turnos",
+     "t": 1.6,
+     "pos": 25,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 2.02,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "hasta",
+     "t": 2.14,
+     "pos": 35,
+     "largo": 5
+    },
+    {
+     "texto": "ocho",
+     "t": 2.36,
+     "pos": 41,
+     "largo": 4
+    },
+    {
+     "texto": "horas",
+     "t": 2.78,
+     "pos": 46,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pues así se trabaja, en turnos de hasta 8 horas."
+  },
+  {
+   "id": "n16",
+   "rate": 1,
+   "texto": "Pues así se trabaja, ¡en turnos de hasta ocho horas!",
+   "hueco": 3.2,
+   "total": 2.9622,
+   "inicio": 0.03,
+   "voz": 2.905,
+   "sobra": 0.295,
+   "archivo": "rate-1/n16.wav",
+   "palabras": [
+    {
+     "texto": "Pues",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "así",
+     "t": 0.2321,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.4643,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "trabaja",
+     "t": 0.6071,
+     "pos": 12,
+     "largo": 7
+    },
+    {
+     "texto": "en",
+     "t": 1.1429,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "turnos",
+     "t": 1.4286,
+     "pos": 25,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 1.8036,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "hasta",
+     "t": 1.9107,
+     "pos": 35,
+     "largo": 5
+    },
+    {
+     "texto": "ocho",
+     "t": 2.1071,
+     "pos": 41,
+     "largo": 4
+    },
+    {
+     "texto": "horas",
+     "t": 2.4821,
+     "pos": 46,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pues así se trabaja, en turnos de hasta 8 horas."
+  },
+  {
+   "id": "n16",
+   "rate": 2,
+   "texto": "Pues así se trabaja, ¡en turnos de hasta ocho horas!",
+   "hueco": 3.2,
+   "total": 2.6474,
+   "inicio": 0.02,
+   "voz": 2.605,
+   "sobra": 0.595,
+   "archivo": "rate-2/n16.wav",
+   "palabras": [
+    {
+     "texto": "Pues",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "así",
+     "t": 0.208,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.416,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "trabaja",
+     "t": 0.544,
+     "pos": 12,
+     "largo": 7
+    },
+    {
+     "texto": "en",
+     "t": 1.024,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "turnos",
+     "t": 1.28,
+     "pos": 25,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 1.616,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "hasta",
+     "t": 1.712,
+     "pos": 35,
+     "largo": 5
+    },
+    {
+     "texto": "ocho",
+     "t": 1.888,
+     "pos": 41,
+     "largo": 4
+    },
+    {
+     "texto": "horas",
+     "t": 2.224,
+     "pos": 46,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pues así se trabaja, en turnos de hasta 8 horas."
+  },
+  {
+   "id": "n17",
+   "rate": 0,
+   "texto": "¿Y si ya te quieres ir a tu casa? ¡No se puede! Hay que bajarte la presión poquito a poquito, y eso tarda... ¡unos cinco días!",
+   "hueco": 8,
+   "total": 7.635,
+   "inicio": 0.03,
+   "voz": 7.57,
+   "sobra": 0.43,
+   "archivo": "rate-0/n17.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "si",
+     "t": 0.12,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "ya",
+     "t": 0.26,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 0.42,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "quieres",
+     "t": 0.56,
+     "pos": 12,
+     "largo": 7
+    },
+    {
+     "texto": "ir",
+     "t": 0.78,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "a",
+     "t": 0.94,
+     "pos": 23,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 1.02,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "casa",
+     "t": 1.14,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "No",
+     "t": 1.86,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 2.08,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "puede",
+     "t": 2.26,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "Hay",
+     "t": 3.0,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 3.1,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "bajarte",
+     "t": 3.22,
+     "pos": 56,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 3.6,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "presión",
+     "t": 3.74,
+     "pos": 67,
+     "largo": 7
+    },
+    {
+     "texto": "poquito",
+     "t": 4.12,
+     "pos": 75,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 4.54,
+     "pos": 83,
+     "largo": 1
+    },
+    {
+     "texto": "poquito",
+     "t": 4.72,
+     "pos": 85,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 5.06,
+     "pos": 94,
+     "largo": 1
+    },
+    {
+     "texto": "eso",
+     "t": 5.54,
+     "pos": 96,
+     "largo": 3
+    },
+    {
+     "texto": "tarda",
+     "t": 5.74,
+     "pos": 100,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 6.58,
+     "pos": 109,
+     "largo": 4
+    },
+    {
+     "texto": "cinco",
+     "t": 6.92,
+     "pos": 115,
+     "largo": 5
+    },
+    {
+     "texto": "días",
+     "t": 7.16,
+     "pos": 121,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Y si ya te quieres ir a tu casa? No se puede. Hay que bajarte la presión poquito a poquito y eso tarda. Unos cinco días."
+  },
+  {
+   "id": "n17",
+   "rate": 1,
+   "texto": "¿Y si ya te quieres ir a tu casa? ¡No se puede! Hay que bajarte la presión poquito a poquito, y eso tarda... ¡unos cinco días!",
+   "hueco": 8,
+   "total": 6.8143,
+   "inicio": 0.01,
+   "voz": 6.78,
+   "sobra": 1.22,
+   "archivo": "rate-1/n17.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "si",
+     "t": 0.1071,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "ya",
+     "t": 0.2321,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 0.375,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "quieres",
+     "t": 0.5,
+     "pos": 12,
+     "largo": 7
+    },
+    {
+     "texto": "ir",
+     "t": 0.6964,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "a",
+     "t": 0.8393,
+     "pos": 23,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 0.9107,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "casa",
+     "t": 1.0179,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "No",
+     "t": 1.6607,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 1.8571,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "puede",
+     "t": 2.0179,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "Hay",
+     "t": 2.6786,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.7679,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "bajarte",
+     "t": 2.875,
+     "pos": 56,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 3.2143,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "presión",
+     "t": 3.3393,
+     "pos": 67,
+     "largo": 7
+    },
+    {
+     "texto": "poquito",
+     "t": 3.6786,
+     "pos": 75,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 4.0536,
+     "pos": 83,
+     "largo": 1
+    },
+    {
+     "texto": "poquito",
+     "t": 4.2143,
+     "pos": 85,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 4.5179,
+     "pos": 94,
+     "largo": 1
+    },
+    {
+     "texto": "eso",
+     "t": 4.9464,
+     "pos": 96,
+     "largo": 3
+    },
+    {
+     "texto": "tarda",
+     "t": 5.125,
+     "pos": 100,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 5.875,
+     "pos": 109,
+     "largo": 4
+    },
+    {
+     "texto": "cinco",
+     "t": 6.1786,
+     "pos": 115,
+     "largo": 5
+    },
+    {
+     "texto": "días",
+     "t": 6.3929,
+     "pos": 121,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Y si ya te quieres ir a tu casa? No se puede. Hay que bajarte la presión poquito a poquito y eso tarda. Unos cinco días."
+  },
+  {
+   "id": "n17",
+   "rate": 2,
+   "texto": "¿Y si ya te quieres ir a tu casa? ¡No se puede! Hay que bajarte la presión poquito a poquito, y eso tarda... ¡unos cinco días!",
+   "hueco": 8,
+   "total": 6.113,
+   "inicio": 0.01,
+   "voz": 6.08,
+   "sobra": 1.92,
+   "archivo": "rate-2/n17.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "si",
+     "t": 0.096,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "ya",
+     "t": 0.208,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 0.336,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "quieres",
+     "t": 0.448,
+     "pos": 12,
+     "largo": 7
+    },
+    {
+     "texto": "ir",
+     "t": 0.624,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "a",
+     "t": 0.752,
+     "pos": 23,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 0.816,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "casa",
+     "t": 0.912,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "No",
+     "t": 1.488,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 1.664,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "puede",
+     "t": 1.808,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "Hay",
+     "t": 2.4,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.48,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "bajarte",
+     "t": 2.576,
+     "pos": 56,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 2.88,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "presión",
+     "t": 2.992,
+     "pos": 67,
+     "largo": 7
+    },
+    {
+     "texto": "poquito",
+     "t": 3.296,
+     "pos": 75,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 3.632,
+     "pos": 83,
+     "largo": 1
+    },
+    {
+     "texto": "poquito",
+     "t": 3.776,
+     "pos": 85,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 4.048,
+     "pos": 94,
+     "largo": 1
+    },
+    {
+     "texto": "eso",
+     "t": 4.432,
+     "pos": 96,
+     "largo": 3
+    },
+    {
+     "texto": "tarda",
+     "t": 4.592,
+     "pos": 100,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 5.264,
+     "pos": 109,
+     "largo": 4
+    },
+    {
+     "texto": "cinco",
+     "t": 5.536,
+     "pos": 115,
+     "largo": 5
+    },
+    {
+     "texto": "días",
+     "t": 5.728,
+     "pos": 121,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Y si ya te quieres ir a tu casa? No se puede. Hay que bajarte la presión poquito a poquito y eso tarda. Unos cinco días."
+  },
+  {
+   "id": "n18",
+   "rate": 0,
+   "texto": "¿Sabes en cuánto puede volver una nave de la estación espacial? ¡En menos de cuatro horas!",
+   "hueco": 5.5,
+   "total": 5.055,
+   "inicio": 0.03,
+   "voz": 4.945,
+   "sobra": 0.555,
+   "archivo": "rate-0/n18.wav",
+   "palabras": [
+    {
+     "texto": "Sabes",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 0.4,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "cuánto",
+     "t": 0.52,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "puede",
+     "t": 0.92,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "volver",
+     "t": 1.14,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "una",
+     "t": 1.42,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "nave",
+     "t": 1.78,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 2.1,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 2.24,
+     "pos": 42,
+     "largo": 2
+    },
+    {
+     "texto": "estación",
+     "t": 2.34,
+     "pos": 45,
+     "largo": 8
+    },
+    {
+     "texto": "espacial",
+     "t": 2.7,
+     "pos": 54,
+     "largo": 8
+    },
+    {
+     "texto": "En",
+     "t": 3.64,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "menos",
+     "t": 3.78,
+     "pos": 68,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 4.08,
+     "pos": 74,
+     "largo": 2
+    },
+    {
+     "texto": "cuatro",
+     "t": 4.22,
+     "pos": 77,
+     "largo": 6
+    },
+    {
+     "texto": "horas",
+     "t": 4.52,
+     "pos": 84,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Sabes en cuánto puede volver una nave de la estación espacial? En menos de cuatro horas."
+  },
+  {
+   "id": "n18",
+   "rate": 1,
+   "texto": "¿Sabes en cuánto puede volver una nave de la estación espacial? ¡En menos de cuatro horas!",
+   "hueco": 5.5,
+   "total": 4.4949,
+   "inicio": 0.03,
+   "voz": 4.425,
+   "sobra": 1.075,
+   "archivo": "rate-1/n18.wav",
+   "palabras": [
+    {
+     "texto": "Sabes",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 0.3571,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "cuánto",
+     "t": 0.4643,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "puede",
+     "t": 0.8214,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "volver",
+     "t": 1.0179,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "una",
+     "t": 1.2679,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "nave",
+     "t": 1.5893,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 1.875,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 2.0,
+     "pos": 42,
+     "largo": 2
+    },
+    {
+     "texto": "estación",
+     "t": 2.0893,
+     "pos": 45,
+     "largo": 8
+    },
+    {
+     "texto": "espacial",
+     "t": 2.4107,
+     "pos": 54,
+     "largo": 8
+    },
+    {
+     "texto": "En",
+     "t": 3.25,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "menos",
+     "t": 3.375,
+     "pos": 68,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 3.6429,
+     "pos": 74,
+     "largo": 2
+    },
+    {
+     "texto": "cuatro",
+     "t": 3.7679,
+     "pos": 77,
+     "largo": 6
+    },
+    {
+     "texto": "horas",
+     "t": 4.0357,
+     "pos": 84,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Sabes en cuánto puede volver una nave de la estación espacial? En menos de cuatro horas."
+  },
+  {
+   "id": "n18",
+   "rate": 2,
+   "texto": "¿Sabes en cuánto puede volver una nave de la estación espacial? ¡En menos de cuatro horas!",
+   "hueco": 5.5,
+   "total": 4.031,
+   "inicio": 0.03,
+   "voz": 3.965,
+   "sobra": 1.535,
+   "archivo": "rate-2/n18.wav",
+   "palabras": [
+    {
+     "texto": "Sabes",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 0.32,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "cuánto",
+     "t": 0.416,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "puede",
+     "t": 0.736,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "volver",
+     "t": 0.912,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "una",
+     "t": 1.136,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "nave",
+     "t": 1.424,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 1.68,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.792,
+     "pos": 42,
+     "largo": 2
+    },
+    {
+     "texto": "estación",
+     "t": 1.872,
+     "pos": 45,
+     "largo": 8
+    },
+    {
+     "texto": "espacial",
+     "t": 2.16,
+     "pos": 54,
+     "largo": 8
+    },
+    {
+     "texto": "En",
+     "t": 2.912,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "menos",
+     "t": 3.024,
+     "pos": 68,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 3.264,
+     "pos": 74,
+     "largo": 2
+    },
+    {
+     "texto": "cuatro",
+     "t": 3.376,
+     "pos": 77,
+     "largo": 6
+    },
+    {
+     "texto": "horas",
+     "t": 3.616,
+     "pos": 84,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Sabes en cuánto puede volver una nave de la estación espacial? En menos de cuatro horas."
+  },
+  {
+   "id": "n19",
+   "rate": 0,
+   "texto": "O sea que tu barco está ahí nomás, a ciento veinte metros... ¡y un astronauta regresa antes que tú!",
+   "hueco": 6,
+   "total": 5.76,
+   "inicio": 0.03,
+   "voz": 5.665,
+   "sobra": 0.335,
+   "archivo": "rate-0/n19.wav",
+   "palabras": [
+    {
+     "texto": "O",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "sea",
+     "t": 0.16,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.28,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "tu",
+     "t": 0.42,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "barco",
+     "t": 0.56,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "está",
+     "t": 0.84,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "ahí",
+     "t": 1.04,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "nomás",
+     "t": 1.4,
+     "pos": 28,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 1.92,
+     "pos": 35,
+     "largo": 1
+    },
+    {
+     "texto": "ciento",
+     "t": 2.18,
+     "pos": 37,
+     "largo": 6
+    },
+    {
+     "texto": "veinte",
+     "t": 2.39,
+     "pos": 44,
+     "largo": 6
+    },
+    {
+     "texto": "metros",
+     "t": 2.6,
+     "pos": 51,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 3.3,
+     "pos": 61,
+     "largo": 1
+    },
+    {
+     "texto": "un",
+     "t": 3.64,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "astronauta",
+     "t": 3.8,
+     "pos": 67,
+     "largo": 10
+    },
+    {
+     "texto": "regresa",
+     "t": 4.42,
+     "pos": 78,
+     "largo": 7
+    },
+    {
+     "texto": "antes",
+     "t": 4.88,
+     "pos": 86,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 5.24,
+     "pos": 92,
+     "largo": 3
+    },
+    {
+     "texto": "tú",
+     "t": 5.46,
+     "pos": 96,
+     "largo": 2
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "O sea que tu barco está ahí nomás, a 120 metros, y un astronauta regresa antes que tú."
+  },
+  {
+   "id": "n19",
+   "rate": 1,
+   "texto": "O sea que tu barco está ahí nomás, a ciento veinte metros... ¡y un astronauta regresa antes que tú!",
+   "hueco": 6,
+   "total": 5.1407,
+   "inicio": 0.03,
+   "voz": 5.055,
+   "sobra": 0.945,
+   "archivo": "rate-1/n19.wav",
+   "palabras": [
+    {
+     "texto": "O",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "sea",
+     "t": 0.1429,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.25,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "tu",
+     "t": 0.375,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "barco",
+     "t": 0.5,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "está",
+     "t": 0.75,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "ahí",
+     "t": 0.9286,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "nomás",
+     "t": 1.25,
+     "pos": 28,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 1.7143,
+     "pos": 35,
+     "largo": 1
+    },
+    {
+     "texto": "ciento",
+     "t": 1.9464,
+     "pos": 37,
+     "largo": 6
+    },
+    {
+     "texto": "veinte",
+     "t": 2.1339,
+     "pos": 44,
+     "largo": 6
+    },
+    {
+     "texto": "metros",
+     "t": 2.3214,
+     "pos": 51,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 2.9464,
+     "pos": 61,
+     "largo": 1
+    },
+    {
+     "texto": "un",
+     "t": 3.25,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "astronauta",
+     "t": 3.3929,
+     "pos": 67,
+     "largo": 10
+    },
+    {
+     "texto": "regresa",
+     "t": 3.9464,
+     "pos": 78,
+     "largo": 7
+    },
+    {
+     "texto": "antes",
+     "t": 4.3571,
+     "pos": 86,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 4.6786,
+     "pos": 92,
+     "largo": 3
+    },
+    {
+     "texto": "tú",
+     "t": 4.875,
+     "pos": 96,
+     "largo": 2
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "O sea que tu barco está ahí nomás, a 120 metros, y un astronauta regresa antes que tú."
+  },
+  {
+   "id": "n19",
+   "rate": 2,
+   "texto": "O sea que tu barco está ahí nomás, a ciento veinte metros... ¡y un astronauta regresa antes que tú!",
+   "hueco": 6,
+   "total": 4.6173,
+   "inicio": 0.015,
+   "voz": 4.54,
+   "sobra": 1.46,
+   "archivo": "rate-2/n19.wav",
+   "palabras": [
+    {
+     "texto": "O",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "sea",
+     "t": 0.128,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.224,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "tu",
+     "t": 0.336,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "barco",
+     "t": 0.448,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "está",
+     "t": 0.672,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "ahí",
+     "t": 0.832,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "nomás",
+     "t": 1.12,
+     "pos": 28,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 1.536,
+     "pos": 35,
+     "largo": 1
+    },
+    {
+     "texto": "ciento",
+     "t": 1.744,
+     "pos": 37,
+     "largo": 6
+    },
+    {
+     "texto": "veinte",
+     "t": 1.912,
+     "pos": 44,
+     "largo": 6
+    },
+    {
+     "texto": "metros",
+     "t": 2.08,
+     "pos": 51,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 2.64,
+     "pos": 61,
+     "largo": 1
+    },
+    {
+     "texto": "un",
+     "t": 2.912,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "astronauta",
+     "t": 3.04,
+     "pos": 67,
+     "largo": 10
+    },
+    {
+     "texto": "regresa",
+     "t": 3.536,
+     "pos": 78,
+     "largo": 7
+    },
+    {
+     "texto": "antes",
+     "t": 3.904,
+     "pos": 86,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 4.192,
+     "pos": 92,
+     "largo": 3
+    },
+    {
+     "texto": "tú",
+     "t": 4.368,
+     "pos": 96,
+     "largo": 2
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "O sea que tu barco está ahí nomás, a 120 metros, y un astronauta regresa antes que tú."
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+  "voz": "Microsoft Sabina Desktop",
+  "rates": [
+    0,
+    1,
+    2
+  ],
+  "lineas": [
+    {
+      "id": "n0",
+      "texto": "No voltees. Todavía no.",
+      "hueco": 2.6
+    },
+    {
+      "id": "n1",
+      "texto": "Son las tres cuarenta y uno.",
+      "hueco": 2.25
+    },
+    {
+      "id": "n2",
+      "texto": "Solo vienes por agua.",
+      "hueco": 1.65
+    },
+    {
+      "id": "n3",
+      "texto": "La tienda lleva tres días cerrada.",
+      "hueco": 2.45
+    },
+    {
+      "id": "n4",
+      "texto": "Pero las luces siguen prendidas.",
+      "hueco": 2.45
+    },
+    {
+      "id": "n5",
+      "texto": "Y no hay nadie en la caja.",
+      "hueco": 1.85
+    },
+    {
+      "id": "n6",
+      "texto": "Lo grabas. Para que te crean.",
+      "hueco": 2.05
+    },
+    {
+      "id": "n7",
+      "texto": "Uno. Si no hay cajero, deje el dinero exacto.",
+      "hueco": 3.45
+    },
+    {
+      "id": "n8",
+      "texto": "Dos. No use el baño.",
+      "hueco": 2.05
+    },
+    {
+      "id": "n9",
+      "texto": "Tres. Si en el monitor aparece alguien detrás de usted,",
+      "hueco": 3.45
+    },
+    {
+      "id": "n10",
+      "texto": "no voltee. Pague y salga.",
+      "hueco": 2.45
+    },
+    {
+      "id": "n11",
+      "texto": "El monitor cambia de cámara.",
+      "hueco": 2.25
+    },
+    {
+      "id": "n12",
+      "texto": "En todas estás tú.",
+      "hueco": 1.65
+    },
+    {
+      "id": "n13",
+      "texto": "Solo.",
+      "hueco": 3.65
+    },
+    {
+      "id": "n14",
+      "texto": "Vas por el agua.",
+      "hueco": 3.35
+    },
+    {
+      "id": "n15",
+      "texto": "Tomas la botella. Está helada.",
+      "hueco": 4.35
+    },
+    {
+      "id": "n16",
+      "texto": "Cámara dos.",
+      "hueco": 1.65
+    },
+    {
+      "id": "n17",
+      "texto": "Al fondo del pasillo hay alguien.",
+      "hueco": 2.65
+    },
+    {
+      "id": "n18",
+      "texto": "Con tus ojos, no hay nadie.",
+      "hueco": 2.25
+    },
+    {
+      "id": "n19",
+      "texto": "Cámara tres. Más cerca.",
+      "hueco": 2.35
+    },
+    {
+      "id": "n20",
+      "texto": "La puerta del refri se empaña.",
+      "hueco": 2.15
+    },
+    {
+      "id": "n21",
+      "texto": "Como si alguien respirara.",
+      "hueco": 2.05
+    },
+    {
+      "id": "n22",
+      "texto": "Dinero exacto. Doce pesos.",
+      "hueco": 2.15
+    },
+    {
+      "id": "n23",
+      "texto": "Te tiemblan las manos.",
+      "hueco": 1.7
+    },
+    {
+      "id": "n24",
+      "texto": "No voltees.",
+      "hueco": 3.05
+    },
+    {
+      "id": "n25",
+      "texto": "La puerta no se abre.",
+      "hueco": 1.4
+    },
+    {
+      "id": "n26",
+      "texto": "Se abre.",
+      "hueco": 0.85
+    },
+    {
+      "id": "n27",
+      "texto": "Pero tú no te moviste.",
+      "hueco": 2.65
+    },
+    {
+      "id": "n28",
+      "texto": "En la cámara uno, alguien sale.",
+      "hueco": 2.25
+    },
+    {
+      "id": "n29",
+      "texto": "Trae tu chamarra.",
+      "hueco": 1.45
+    },
+    {
+      "id": "n30",
+      "texto": "Y tú sigues adentro.",
+      "hueco": 1.9
+    }
+  ]
+}

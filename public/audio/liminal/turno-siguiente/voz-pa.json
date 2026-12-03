@@ -1,0 +1,13 @@
+{
+  "cinta": "turno-siguiente",
+  "voz": "Microsoft Sabina Desktop",
+  "nota": "Texto para la voz de los avisos [PA] de guion.md, tal cual. hueco = segundos de voz que da el guion. rate = Rate de System.Speech (-10..10, entero; SSML prosody también se redondea a entero). Rate 3 elegido tras medir (2026-11-27): es el único que deja los cinco avisos entre 2.5 y 3.0 s. Se puede sobrescribir con -Rate al correr el script.",
+  "lineas": [
+    { "id": "pa-00", "guion": "PA-0", "texto": "Ventanilla dos.", "hueco": 0.8, "rate": 3, "nota": "Se genera completa; en la mezcla se corta el arranque para que suene desde '...tanilla dos' (0.0-0.8)." },
+    { "id": "pa-01", "guion": "PA-1", "texto": "Turno A, cero cuarenta y ocho. Ventanilla tres.", "hueco": 2.8, "rate": 3 },
+    { "id": "pa-02", "guion": "PA-2", "texto": "Turno A, cero cincuenta y uno. Ventanilla tres.", "hueco": 2.8, "rate": 3 },
+    { "id": "pa-03", "guion": "PA-3", "texto": "Turno A, cero cuarenta y nueve. Ventanilla tres.", "hueco": 2.8, "rate": 3 },
+    { "id": "pa-04", "guion": "PA-4", "texto": "Turno A, cero cincuenta y dos. Ventanilla tres.", "hueco": 2.8, "rate": 3, "nota": "Desafinada hacia abajo en el procesado, no aquí." },
+    { "id": "pa-05", "guion": "PA-5", "texto": "Turno A, cero cincuenta y tres. Ventanilla tres.", "hueco": 2.8, "rate": 3, "nota": "Desafinada hacia abajo en el procesado, no aquí." }
+  ]
+}

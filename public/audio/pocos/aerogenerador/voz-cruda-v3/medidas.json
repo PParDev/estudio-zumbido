@@ -1,0 +1,5571 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de plancton_ref.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-02T01:45:41",
+ "medidas": [
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "¡Mira dónde estás: a más de cien metros de altura!",
+   "hueco": 2.2,
+   "total": 2.8,
+   "inicio": 0.005,
+   "voz": 2.705,
+   "sobra": -0.505,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Mira",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "dónde",
+     "t": 0.34,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "estás",
+     "t": 0.62,
+     "pos": 12,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 1.12,
+     "pos": 19,
+     "largo": 1
+    },
+    {
+     "texto": "más",
+     "t": 1.32,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 1.52,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "cien",
+     "t": 1.66,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "metros",
+     "t": 1.92,
+     "pos": 33,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 2.18,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "altura",
+     "t": 2.32,
+     "pos": 43,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Mira dónde estás, a más de 100 metros de altura."
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "¡Mira dónde estás: a más de cien metros de altura!",
+   "hueco": 2.2,
+   "total": 2.5105,
+   "inicio": 0.005,
+   "voz": 2.425,
+   "sobra": -0.225,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Mira",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "dónde",
+     "t": 0.3036,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "estás",
+     "t": 0.5536,
+     "pos": 12,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 1.0,
+     "pos": 19,
+     "largo": 1
+    },
+    {
+     "texto": "más",
+     "t": 1.1786,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 1.3571,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "cien",
+     "t": 1.4821,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "metros",
+     "t": 1.7143,
+     "pos": 33,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 1.9464,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "altura",
+     "t": 2.0714,
+     "pos": 43,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Mira dónde estás, a más de 100 metros de altura."
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "¡Mira dónde estás: a más de cien metros de altura!",
+   "hueco": 2.2,
+   "total": 2.2403,
+   "inicio": 0.005,
+   "voz": 2.175,
+   "sobra": 0.025,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Mira",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "dónde",
+     "t": 0.272,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "estás",
+     "t": 0.496,
+     "pos": 12,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 0.896,
+     "pos": 19,
+     "largo": 1
+    },
+    {
+     "texto": "más",
+     "t": 1.056,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 1.216,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "cien",
+     "t": 1.328,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "metros",
+     "t": 1.536,
+     "pos": 33,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 1.744,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "altura",
+     "t": 1.856,
+     "pos": 43,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Mira dónde estás, a más de 100 metros de altura."
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "Pero para llegar hasta allá hay que empezar aquí abajo... ¡y subir todo eso por una escalera!",
+   "hueco": 5,
+   "total": 4.96,
+   "inicio": 0.025,
+   "voz": 4.915,
+   "sobra": 0.085,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "para",
+     "t": 0.18,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "llegar",
+     "t": 0.42,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "hasta",
+     "t": 0.66,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "allá",
+     "t": 0.88,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "hay",
+     "t": 1.1,
+     "pos": 28,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.42,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "empezar",
+     "t": 1.56,
+     "pos": 36,
+     "largo": 7
+    },
+    {
+     "texto": "aquí",
+     "t": 1.86,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "abajo",
+     "t": 2.12,
+     "pos": 49,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 2.48,
+     "pos": 58,
+     "largo": 1
+    },
+    {
+     "texto": "subir",
+     "t": 3.24,
+     "pos": 61,
+     "largo": 5
+    },
+    {
+     "texto": "todo",
+     "t": 3.5,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "eso",
+     "t": 3.82,
+     "pos": 72,
+     "largo": 3
+    },
+    {
+     "texto": "por",
+     "t": 4.08,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "una",
+     "t": 4.3,
+     "pos": 80,
+     "largo": 3
+    },
+    {
+     "texto": "escalera",
+     "t": 4.46,
+     "pos": 84,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero para llegar hasta allá hay que empezar aquí abajo y subir todo eso por una escalera."
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "Pero para llegar hasta allá hay que empezar aquí abajo... ¡y subir todo eso por una escalera!",
+   "hueco": 5,
+   "total": 4.4299,
+   "inicio": 0.025,
+   "voz": 4.4,
+   "sobra": 0.6,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "para",
+     "t": 0.1607,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "llegar",
+     "t": 0.375,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "hasta",
+     "t": 0.5893,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "allá",
+     "t": 0.7857,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "hay",
+     "t": 0.9821,
+     "pos": 28,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.2679,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "empezar",
+     "t": 1.3929,
+     "pos": 36,
+     "largo": 7
+    },
+    {
+     "texto": "aquí",
+     "t": 1.6607,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "abajo",
+     "t": 1.8929,
+     "pos": 49,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 2.2143,
+     "pos": 58,
+     "largo": 1
+    },
+    {
+     "texto": "subir",
+     "t": 2.8929,
+     "pos": 61,
+     "largo": 5
+    },
+    {
+     "texto": "todo",
+     "t": 3.125,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "eso",
+     "t": 3.4107,
+     "pos": 72,
+     "largo": 3
+    },
+    {
+     "texto": "por",
+     "t": 3.6429,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "una",
+     "t": 3.8393,
+     "pos": 80,
+     "largo": 3
+    },
+    {
+     "texto": "escalera",
+     "t": 3.9821,
+     "pos": 84,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero para llegar hasta allá hay que empezar aquí abajo y subir todo eso por una escalera."
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "Pero para llegar hasta allá hay que empezar aquí abajo... ¡y subir todo eso por una escalera!",
+   "hueco": 5,
+   "total": 3.9744,
+   "inicio": 0.025,
+   "voz": 3.935,
+   "sobra": 1.065,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "para",
+     "t": 0.144,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "llegar",
+     "t": 0.336,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "hasta",
+     "t": 0.528,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "allá",
+     "t": 0.704,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "hay",
+     "t": 0.88,
+     "pos": 28,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.136,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "empezar",
+     "t": 1.248,
+     "pos": 36,
+     "largo": 7
+    },
+    {
+     "texto": "aquí",
+     "t": 1.488,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "abajo",
+     "t": 1.696,
+     "pos": 49,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.984,
+     "pos": 58,
+     "largo": 1
+    },
+    {
+     "texto": "subir",
+     "t": 2.592,
+     "pos": 61,
+     "largo": 5
+    },
+    {
+     "texto": "todo",
+     "t": 2.8,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "eso",
+     "t": 3.056,
+     "pos": 72,
+     "largo": 3
+    },
+    {
+     "texto": "por",
+     "t": 3.264,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "una",
+     "t": 3.44,
+     "pos": 80,
+     "largo": 3
+    },
+    {
+     "texto": "escalera",
+     "t": 3.568,
+     "pos": 84,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero para llegar hasta allá hay que empezar aquí abajo y subir todo eso por una escalera."
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "Primero enganchas el freno al cable, lo jalas...",
+   "hueco": 2.8,
+   "total": 2.92,
+   "inicio": 0.03,
+   "voz": 2.82,
+   "sobra": -0.02,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "Primero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "enganchas",
+     "t": 0.36,
+     "pos": 8,
+     "largo": 9
+    },
+    {
+     "texto": "el",
+     "t": 0.88,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "freno",
+     "t": 1.12,
+     "pos": 21,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 1.44,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "cable",
+     "t": 1.58,
+     "pos": 30,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 2.02,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "jalas",
+     "t": 2.32,
+     "pos": 40,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Primero enganchas el freno al cable. Lo jalas."
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "Primero enganchas el freno al cable, lo jalas...",
+   "hueco": 2.8,
+   "total": 2.6143,
+   "inicio": 0.015,
+   "voz": 2.54,
+   "sobra": 0.26,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "Primero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "enganchas",
+     "t": 0.3214,
+     "pos": 8,
+     "largo": 9
+    },
+    {
+     "texto": "el",
+     "t": 0.7857,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "freno",
+     "t": 1.0,
+     "pos": 21,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 1.2857,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "cable",
+     "t": 1.4107,
+     "pos": 30,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 1.8036,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "jalas",
+     "t": 2.0714,
+     "pos": 40,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Primero enganchas el freno al cable. Lo jalas."
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "Primero enganchas el freno al cable, lo jalas...",
+   "hueco": 2.8,
+   "total": 2.339,
+   "inicio": 0.015,
+   "voz": 2.265,
+   "sobra": 0.535,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "Primero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "enganchas",
+     "t": 0.288,
+     "pos": 8,
+     "largo": 9
+    },
+    {
+     "texto": "el",
+     "t": 0.704,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "freno",
+     "t": 0.896,
+     "pos": 21,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 1.152,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "cable",
+     "t": 1.264,
+     "pos": 30,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 1.616,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "jalas",
+     "t": 1.856,
+     "pos": 40,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Primero enganchas el freno al cable. Lo jalas."
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "¡Y listo, agarró! Si te resbalas, se traba solito y te detiene. Así que... ¡a subir!",
+   "hueco": 4.8,
+   "total": 5.82,
+   "inicio": 0.03,
+   "voz": 5.74,
+   "sobra": -0.94,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "listo",
+     "t": 0.12,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "agarró",
+     "t": 0.66,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "Si",
+     "t": 1.58,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 1.76,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "resbalas",
+     "t": 1.88,
+     "pos": 24,
+     "largo": 8
+    },
+    {
+     "texto": "se",
+     "t": 2.58,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "traba",
+     "t": 2.86,
+     "pos": 37,
+     "largo": 5
+    },
+    {
+     "texto": "solito",
+     "t": 3.14,
+     "pos": 43,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 3.54,
+     "pos": 50,
+     "largo": 1
+    },
+    {
+     "texto": "te",
+     "t": 3.72,
+     "pos": 52,
+     "largo": 2
+    },
+    {
+     "texto": "detiene",
+     "t": 3.86,
+     "pos": 55,
+     "largo": 7
+    },
+    {
+     "texto": "Así",
+     "t": 4.7,
+     "pos": 64,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 4.86,
+     "pos": 68,
+     "largo": 3
+    },
+    {
+     "texto": "a",
+     "t": 5.18,
+     "pos": 75,
+     "largo": 1
+    },
+    {
+     "texto": "subir",
+     "t": 5.38,
+     "pos": 78,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y listo, agarró. Si te resbalas, se traba solito y te detiene. Así que, a subir."
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "¡Y listo, agarró! Si te resbalas, se traba solito y te detiene. Así que... ¡a subir!",
+   "hueco": 4.8,
+   "total": 5.1919,
+   "inicio": 0.03,
+   "voz": 5.13,
+   "sobra": -0.33,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "listo",
+     "t": 0.1071,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "agarró",
+     "t": 0.5893,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "Si",
+     "t": 1.4107,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 1.5714,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "resbalas",
+     "t": 1.6786,
+     "pos": 24,
+     "largo": 8
+    },
+    {
+     "texto": "se",
+     "t": 2.3036,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "traba",
+     "t": 2.5536,
+     "pos": 37,
+     "largo": 5
+    },
+    {
+     "texto": "solito",
+     "t": 2.8036,
+     "pos": 43,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 3.1607,
+     "pos": 50,
+     "largo": 1
+    },
+    {
+     "texto": "te",
+     "t": 3.3214,
+     "pos": 52,
+     "largo": 2
+    },
+    {
+     "texto": "detiene",
+     "t": 3.4464,
+     "pos": 55,
+     "largo": 7
+    },
+    {
+     "texto": "Así",
+     "t": 4.1964,
+     "pos": 64,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 4.3393,
+     "pos": 68,
+     "largo": 3
+    },
+    {
+     "texto": "a",
+     "t": 4.625,
+     "pos": 75,
+     "largo": 1
+    },
+    {
+     "texto": "subir",
+     "t": 4.8036,
+     "pos": 78,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y listo, agarró. Si te resbalas, se traba solito y te detiene. Así que, a subir."
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "¡Y listo, agarró! Si te resbalas, se traba solito y te detiene. Así que... ¡a subir!",
+   "hueco": 4.8,
+   "total": 4.6589,
+   "inicio": 0.03,
+   "voz": 4.59,
+   "sobra": 0.21,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "listo",
+     "t": 0.096,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "agarró",
+     "t": 0.528,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "Si",
+     "t": 1.264,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 1.408,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "resbalas",
+     "t": 1.504,
+     "pos": 24,
+     "largo": 8
+    },
+    {
+     "texto": "se",
+     "t": 2.064,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "traba",
+     "t": 2.288,
+     "pos": 37,
+     "largo": 5
+    },
+    {
+     "texto": "solito",
+     "t": 2.512,
+     "pos": 43,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 2.832,
+     "pos": 50,
+     "largo": 1
+    },
+    {
+     "texto": "te",
+     "t": 2.976,
+     "pos": 52,
+     "largo": 2
+    },
+    {
+     "texto": "detiene",
+     "t": 3.088,
+     "pos": 55,
+     "largo": 7
+    },
+    {
+     "texto": "Así",
+     "t": 3.76,
+     "pos": 64,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 3.888,
+     "pos": 68,
+     "largo": 3
+    },
+    {
+     "texto": "a",
+     "t": 4.144,
+     "pos": 75,
+     "largo": 1
+    },
+    {
+     "texto": "subir",
+     "t": 4.304,
+     "pos": 78,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y listo, agarró. Si te resbalas, se traba solito y te detiene. Así que, a subir."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "La torre va por tramos: subes uno, ¡y al final te espera una plataforma para descansar!",
+   "hueco": 5,
+   "total": 5.435,
+   "inicio": 0.03,
+   "voz": 5.375,
+   "sobra": -0.375,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "torre",
+     "t": 0.2,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "va",
+     "t": 0.6,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "por",
+     "t": 0.78,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "tramos",
+     "t": 1.02,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "subes",
+     "t": 1.62,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "uno",
+     "t": 2.12,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "y",
+     "t": 2.34,
+     "pos": 35,
+     "largo": 1
+    },
+    {
+     "texto": "al",
+     "t": 2.8,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "final",
+     "t": 2.94,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "te",
+     "t": 3.14,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "espera",
+     "t": 3.34,
+     "pos": 50,
+     "largo": 6
+    },
+    {
+     "texto": "una",
+     "t": 3.64,
+     "pos": 57,
+     "largo": 3
+    },
+    {
+     "texto": "plataforma",
+     "t": 3.86,
+     "pos": 61,
+     "largo": 10
+    },
+    {
+     "texto": "para",
+     "t": 4.4,
+     "pos": 72,
+     "largo": 4
+    },
+    {
+     "texto": "descansar",
+     "t": 4.78,
+     "pos": 77,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "La torre va por tramos, subes uno y al final te espera una plataforma para descansar."
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "La torre va por tramos: subes uno, ¡y al final te espera una plataforma para descansar!",
+   "hueco": 5,
+   "total": 4.8547,
+   "inicio": 0.025,
+   "voz": 4.81,
+   "sobra": 0.19,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "torre",
+     "t": 0.1786,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "va",
+     "t": 0.5357,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "por",
+     "t": 0.6964,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "tramos",
+     "t": 0.9107,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "subes",
+     "t": 1.4464,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "uno",
+     "t": 1.8929,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "y",
+     "t": 2.0893,
+     "pos": 35,
+     "largo": 1
+    },
+    {
+     "texto": "al",
+     "t": 2.5,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "final",
+     "t": 2.625,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "te",
+     "t": 2.8036,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "espera",
+     "t": 2.9821,
+     "pos": 50,
+     "largo": 6
+    },
+    {
+     "texto": "una",
+     "t": 3.25,
+     "pos": 57,
+     "largo": 3
+    },
+    {
+     "texto": "plataforma",
+     "t": 3.4464,
+     "pos": 61,
+     "largo": 10
+    },
+    {
+     "texto": "para",
+     "t": 3.9286,
+     "pos": 72,
+     "largo": 4
+    },
+    {
+     "texto": "descansar",
+     "t": 4.2679,
+     "pos": 77,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "La torre va por tramos, subes uno y al final te espera una plataforma para descansar."
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "La torre va por tramos: subes uno, ¡y al final te espera una plataforma para descansar!",
+   "hueco": 5,
+   "total": 4.3397,
+   "inicio": 0.025,
+   "voz": 4.295,
+   "sobra": 0.705,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "torre",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "va",
+     "t": 0.48,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "por",
+     "t": 0.624,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "tramos",
+     "t": 0.816,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "subes",
+     "t": 1.296,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "uno",
+     "t": 1.696,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "y",
+     "t": 1.872,
+     "pos": 35,
+     "largo": 1
+    },
+    {
+     "texto": "al",
+     "t": 2.24,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "final",
+     "t": 2.352,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "te",
+     "t": 2.512,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "espera",
+     "t": 2.672,
+     "pos": 50,
+     "largo": 6
+    },
+    {
+     "texto": "una",
+     "t": 2.912,
+     "pos": 57,
+     "largo": 3
+    },
+    {
+     "texto": "plataforma",
+     "t": 3.088,
+     "pos": 61,
+     "largo": 10
+    },
+    {
+     "texto": "para",
+     "t": 3.52,
+     "pos": 72,
+     "largo": 4
+    },
+    {
+     "texto": "descansar",
+     "t": 3.824,
+     "pos": 77,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "La torre va por tramos, subes uno y al final te espera una plataforma para descansar."
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "¡Uf, ya va la primera!",
+   "hueco": 1.6,
+   "total": 1.36,
+   "inicio": 0.005,
+   "voz": 1.34,
+   "sobra": 0.26,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "Uf",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "ya",
+     "t": 0.4,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "va",
+     "t": 0.62,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.74,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "primera",
+     "t": 0.86,
+     "pos": 14,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¡Uf! ¡Ya va la primera!"
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "¡Uf, ya va la primera!",
+   "hueco": 1.6,
+   "total": 1.2233,
+   "inicio": 0.005,
+   "voz": 1.205,
+   "sobra": 0.395,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "Uf",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "ya",
+     "t": 0.3571,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "va",
+     "t": 0.5536,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.6607,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "primera",
+     "t": 0.7679,
+     "pos": 14,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¡Uf! ¡Ya va la primera!"
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "¡Uf, ya va la primera!",
+   "hueco": 1.6,
+   "total": 1.1027,
+   "inicio": 0.005,
+   "voz": 1.085,
+   "sobra": 0.515,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "Uf",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "ya",
+     "t": 0.32,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "va",
+     "t": 0.496,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.592,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "primera",
+     "t": 0.688,
+     "pos": 14,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¡Uf! ¡Ya va la primera!"
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "Cierras la tapa, pasas el gancho a la pared, ¡y respiras!",
+   "hueco": 3.6,
+   "total": 3.72,
+   "inicio": 0.03,
+   "voz": 3.655,
+   "sobra": -0.055,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "Cierras",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 0.42,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "tapa",
+     "t": 0.56,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "pasas",
+     "t": 1.16,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 1.7,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "gancho",
+     "t": 1.82,
+     "pos": 26,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 2.12,
+     "pos": 33,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 2.2,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "pared",
+     "t": 2.26,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 2.56,
+     "pos": 45,
+     "largo": 1
+    },
+    {
+     "texto": "respiras",
+     "t": 3.0,
+     "pos": 48,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Cierras la tapa, pasas el gancho a la pared y respiras."
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "Cierras la tapa, pasas el gancho a la pared, ¡y respiras!",
+   "hueco": 3.6,
+   "total": 3.3257,
+   "inicio": 0.03,
+   "voz": 3.27,
+   "sobra": 0.33,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "Cierras",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 0.375,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "tapa",
+     "t": 0.5,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "pasas",
+     "t": 1.0357,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 1.5179,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "gancho",
+     "t": 1.625,
+     "pos": 26,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 1.8929,
+     "pos": 33,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.9643,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "pared",
+     "t": 2.0179,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 2.2857,
+     "pos": 45,
+     "largo": 1
+    },
+    {
+     "texto": "respiras",
+     "t": 2.6786,
+     "pos": 48,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Cierras la tapa, pasas el gancho a la pared y respiras."
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "Cierras la tapa, pasas el gancho a la pared, ¡y respiras!",
+   "hueco": 3.6,
+   "total": 2.9764,
+   "inicio": 0.03,
+   "voz": 2.925,
+   "sobra": 0.675,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "Cierras",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 0.336,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "tapa",
+     "t": 0.448,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "pasas",
+     "t": 0.928,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 1.36,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "gancho",
+     "t": 1.456,
+     "pos": 26,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 1.696,
+     "pos": 33,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.76,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "pared",
+     "t": 1.808,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 2.048,
+     "pos": 45,
+     "largo": 1
+    },
+    {
+     "texto": "respiras",
+     "t": 2.4,
+     "pos": 48,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Cierras la tapa, pasas el gancho a la pared y respiras."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "Pero todavía falta otro... ¡y otro!",
+   "hueco": 2,
+   "total": 2.4,
+   "inicio": 0.005,
+   "voz": 2.385,
+   "sobra": -0.385,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "todavía",
+     "t": 0.22,
+     "pos": 5,
+     "largo": 7
+    },
+    {
+     "texto": "falta",
+     "t": 0.6,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "otro",
+     "t": 1.02,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.54,
+     "pos": 27,
+     "largo": 1
+    },
+    {
+     "texto": "otro",
+     "t": 1.96,
+     "pos": 30,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¡Pero todavía falta otro! ¡Y otro!"
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "Pero todavía falta otro... ¡y otro!",
+   "hueco": 2,
+   "total": 2.1487,
+   "inicio": 0.005,
+   "voz": 2.13,
+   "sobra": -0.13,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "todavía",
+     "t": 0.1964,
+     "pos": 5,
+     "largo": 7
+    },
+    {
+     "texto": "falta",
+     "t": 0.5357,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "otro",
+     "t": 0.9107,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.375,
+     "pos": 27,
+     "largo": 1
+    },
+    {
+     "texto": "otro",
+     "t": 1.75,
+     "pos": 30,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¡Pero todavía falta otro! ¡Y otro!"
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "Pero todavía falta otro... ¡y otro!",
+   "hueco": 2,
+   "total": 1.9263,
+   "inicio": 0.005,
+   "voz": 1.91,
+   "sobra": 0.09,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "todavía",
+     "t": 0.176,
+     "pos": 5,
+     "largo": 7
+    },
+    {
+     "texto": "falta",
+     "t": 0.48,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "otro",
+     "t": 0.816,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.232,
+     "pos": 27,
+     "largo": 1
+    },
+    {
+     "texto": "otro",
+     "t": 1.568,
+     "pos": 30,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¡Pero todavía falta otro! ¡Y otro!"
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "¡Último tramo, y los brazos ya te tiemblan! Es que subir a mano puede tomar de veinte minutos a una hora.",
+   "hueco": 6.4,
+   "total": 6.54,
+   "inicio": 0.03,
+   "voz": 6.44,
+   "sobra": -0.04,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "Último",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "tramo",
+     "t": 0.42,
+     "pos": 8,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 0.78,
+     "pos": 15,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 1.02,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "brazos",
+     "t": 1.22,
+     "pos": 21,
+     "largo": 6
+    },
+    {
+     "texto": "ya",
+     "t": 1.64,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 1.82,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "tiemblan",
+     "t": 2.02,
+     "pos": 34,
+     "largo": 8
+    },
+    {
+     "texto": "Es",
+     "t": 3.16,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 3.36,
+     "pos": 47,
+     "largo": 3
+    },
+    {
+     "texto": "subir",
+     "t": 3.46,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 3.7,
+     "pos": 57,
+     "largo": 1
+    },
+    {
+     "texto": "mano",
+     "t": 3.84,
+     "pos": 59,
+     "largo": 4
+    },
+    {
+     "texto": "puede",
+     "t": 4.02,
+     "pos": 64,
+     "largo": 5
+    },
+    {
+     "texto": "tomar",
+     "t": 4.32,
+     "pos": 70,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 4.64,
+     "pos": 76,
+     "largo": 2
+    },
+    {
+     "texto": "veinte",
+     "t": 4.86,
+     "pos": 79,
+     "largo": 6
+    },
+    {
+     "texto": "minutos",
+     "t": 5.26,
+     "pos": 86,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 5.66,
+     "pos": 94,
+     "largo": 1
+    },
+    {
+     "texto": "una",
+     "t": 5.98,
+     "pos": 96,
+     "largo": 3
+    },
+    {
+     "texto": "hora",
+     "t": 6.12,
+     "pos": 100,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Último tramo y los brazos ya te tiemblan. Es que subir a mano puede tomar de 20 minutos a una hora."
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "¡Último tramo, y los brazos ya te tiemblan! Es que subir a mano puede tomar de veinte minutos a una hora.",
+   "hueco": 6.4,
+   "total": 5.8098,
+   "inicio": 0.03,
+   "voz": 5.765,
+   "sobra": 0.635,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "Último",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "tramo",
+     "t": 0.375,
+     "pos": 8,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 0.6964,
+     "pos": 15,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 0.9107,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "brazos",
+     "t": 1.0893,
+     "pos": 21,
+     "largo": 6
+    },
+    {
+     "texto": "ya",
+     "t": 1.4643,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 1.625,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "tiemblan",
+     "t": 1.8036,
+     "pos": 34,
+     "largo": 8
+    },
+    {
+     "texto": "Es",
+     "t": 2.8214,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 3.0,
+     "pos": 47,
+     "largo": 3
+    },
+    {
+     "texto": "subir",
+     "t": 3.0893,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 3.3036,
+     "pos": 57,
+     "largo": 1
+    },
+    {
+     "texto": "mano",
+     "t": 3.4286,
+     "pos": 59,
+     "largo": 4
+    },
+    {
+     "texto": "puede",
+     "t": 3.5893,
+     "pos": 64,
+     "largo": 5
+    },
+    {
+     "texto": "tomar",
+     "t": 3.8571,
+     "pos": 70,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 4.1429,
+     "pos": 76,
+     "largo": 2
+    },
+    {
+     "texto": "veinte",
+     "t": 4.3393,
+     "pos": 79,
+     "largo": 6
+    },
+    {
+     "texto": "minutos",
+     "t": 4.6964,
+     "pos": 86,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 5.0536,
+     "pos": 94,
+     "largo": 1
+    },
+    {
+     "texto": "una",
+     "t": 5.3393,
+     "pos": 96,
+     "largo": 3
+    },
+    {
+     "texto": "hora",
+     "t": 5.4643,
+     "pos": 100,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Último tramo y los brazos ya te tiemblan. Es que subir a mano puede tomar de 20 minutos a una hora."
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "¡Último tramo, y los brazos ya te tiemblan! Es que subir a mano puede tomar de veinte minutos a una hora.",
+   "hueco": 6.4,
+   "total": 5.212,
+   "inicio": 0.025,
+   "voz": 5.165,
+   "sobra": 1.235,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "Último",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "tramo",
+     "t": 0.336,
+     "pos": 8,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 0.624,
+     "pos": 15,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 0.816,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "brazos",
+     "t": 0.976,
+     "pos": 21,
+     "largo": 6
+    },
+    {
+     "texto": "ya",
+     "t": 1.312,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 1.456,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "tiemblan",
+     "t": 1.616,
+     "pos": 34,
+     "largo": 8
+    },
+    {
+     "texto": "Es",
+     "t": 2.528,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 2.688,
+     "pos": 47,
+     "largo": 3
+    },
+    {
+     "texto": "subir",
+     "t": 2.768,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 2.96,
+     "pos": 57,
+     "largo": 1
+    },
+    {
+     "texto": "mano",
+     "t": 3.072,
+     "pos": 59,
+     "largo": 4
+    },
+    {
+     "texto": "puede",
+     "t": 3.216,
+     "pos": 64,
+     "largo": 5
+    },
+    {
+     "texto": "tomar",
+     "t": 3.456,
+     "pos": 70,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 3.712,
+     "pos": 76,
+     "largo": 2
+    },
+    {
+     "texto": "veinte",
+     "t": 3.888,
+     "pos": 79,
+     "largo": 6
+    },
+    {
+     "texto": "minutos",
+     "t": 4.208,
+     "pos": 86,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 4.528,
+     "pos": 94,
+     "largo": 1
+    },
+    {
+     "texto": "una",
+     "t": 4.784,
+     "pos": 96,
+     "largo": 3
+    },
+    {
+     "texto": "hora",
+     "t": 4.896,
+     "pos": 100,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Último tramo y los brazos ya te tiemblan. Es que subir a mano puede tomar de 20 minutos a una hora."
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "¡Y llegas a la góndola! Aquí vive el generador, ¡y todo esto está montado hasta arriba de la torre!",
+   "hueco": 5.4,
+   "total": 5.345,
+   "inicio": 0.03,
+   "voz": 5.165,
+   "sobra": 0.235,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "llegas",
+     "t": 0.12,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 0.52,
+     "pos": 10,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 0.64,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "góndola",
+     "t": 0.7,
+     "pos": 15,
+     "largo": 7
+    },
+    {
+     "texto": "Aquí",
+     "t": 1.52,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "vive",
+     "t": 1.78,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 2.0,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "generador",
+     "t": 2.1,
+     "pos": 37,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 2.6,
+     "pos": 48,
+     "largo": 1
+    },
+    {
+     "texto": "todo",
+     "t": 2.92,
+     "pos": 51,
+     "largo": 4
+    },
+    {
+     "texto": "esto",
+     "t": 3.18,
+     "pos": 56,
+     "largo": 4
+    },
+    {
+     "texto": "está",
+     "t": 3.4,
+     "pos": 61,
+     "largo": 4
+    },
+    {
+     "texto": "montado",
+     "t": 3.58,
+     "pos": 66,
+     "largo": 7
+    },
+    {
+     "texto": "hasta",
+     "t": 4.02,
+     "pos": 74,
+     "largo": 5
+    },
+    {
+     "texto": "arriba",
+     "t": 4.24,
+     "pos": 80,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 4.54,
+     "pos": 87,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 4.68,
+     "pos": 90,
+     "largo": 2
+    },
+    {
+     "texto": "torre",
+     "t": 4.8,
+     "pos": 93,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y llegas a la góndola. Aquí vive el generador y todo esto está montado hasta arriba de la torre"
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "¡Y llegas a la góndola! Aquí vive el generador, ¡y todo esto está montado hasta arriba de la torre!",
+   "hueco": 5.4,
+   "total": 4.7528,
+   "inicio": 0.015,
+   "voz": 4.62,
+   "sobra": 0.78,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "llegas",
+     "t": 0.1071,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 0.4643,
+     "pos": 10,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 0.5714,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "góndola",
+     "t": 0.625,
+     "pos": 15,
+     "largo": 7
+    },
+    {
+     "texto": "Aquí",
+     "t": 1.3571,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "vive",
+     "t": 1.5893,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.7857,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "generador",
+     "t": 1.875,
+     "pos": 37,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 2.3214,
+     "pos": 48,
+     "largo": 1
+    },
+    {
+     "texto": "todo",
+     "t": 2.6071,
+     "pos": 51,
+     "largo": 4
+    },
+    {
+     "texto": "esto",
+     "t": 2.8393,
+     "pos": 56,
+     "largo": 4
+    },
+    {
+     "texto": "está",
+     "t": 3.0357,
+     "pos": 61,
+     "largo": 4
+    },
+    {
+     "texto": "montado",
+     "t": 3.1964,
+     "pos": 66,
+     "largo": 7
+    },
+    {
+     "texto": "hasta",
+     "t": 3.5893,
+     "pos": 74,
+     "largo": 5
+    },
+    {
+     "texto": "arriba",
+     "t": 3.7857,
+     "pos": 80,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 4.0536,
+     "pos": 87,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 4.1786,
+     "pos": 90,
+     "largo": 2
+    },
+    {
+     "texto": "torre",
+     "t": 4.2857,
+     "pos": 93,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y llegas a la góndola. Aquí vive el generador y todo esto está montado hasta arriba de la torre"
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "¡Y llegas a la góndola! Aquí vive el generador, ¡y todo esto está montado hasta arriba de la torre!",
+   "hueco": 5.4,
+   "total": 4.2591,
+   "inicio": 0.01,
+   "voz": 4.145,
+   "sobra": 1.255,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "llegas",
+     "t": 0.096,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 0.416,
+     "pos": 10,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 0.512,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "góndola",
+     "t": 0.56,
+     "pos": 15,
+     "largo": 7
+    },
+    {
+     "texto": "Aquí",
+     "t": 1.216,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "vive",
+     "t": 1.424,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.6,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "generador",
+     "t": 1.68,
+     "pos": 37,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 2.08,
+     "pos": 48,
+     "largo": 1
+    },
+    {
+     "texto": "todo",
+     "t": 2.336,
+     "pos": 51,
+     "largo": 4
+    },
+    {
+     "texto": "esto",
+     "t": 2.544,
+     "pos": 56,
+     "largo": 4
+    },
+    {
+     "texto": "está",
+     "t": 2.72,
+     "pos": 61,
+     "largo": 4
+    },
+    {
+     "texto": "montado",
+     "t": 2.864,
+     "pos": 66,
+     "largo": 7
+    },
+    {
+     "texto": "hasta",
+     "t": 3.216,
+     "pos": 74,
+     "largo": 5
+    },
+    {
+     "texto": "arriba",
+     "t": 3.392,
+     "pos": 80,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 3.632,
+     "pos": 87,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 3.744,
+     "pos": 90,
+     "largo": 2
+    },
+    {
+     "texto": "torre",
+     "t": 3.84,
+     "pos": 93,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y llegas a la góndola. Aquí vive el generador y todo esto está montado hasta arriba de la torre"
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "¿Cuánto pesa? ¡Puede pasar de cien toneladas! ¡Y la subieron con grúa!",
+   "hueco": 4,
+   "total": 4.27,
+   "inicio": 0.03,
+   "voz": 4.225,
+   "sobra": -0.225,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "Cuánto",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "pesa",
+     "t": 0.34,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "Puede",
+     "t": 1.38,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "pasar",
+     "t": 1.54,
+     "pos": 21,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.86,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "cien",
+     "t": 2.02,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "toneladas",
+     "t": 2.3,
+     "pos": 35,
+     "largo": 9
+    },
+    {
+     "texto": "Y",
+     "t": 2.88,
+     "pos": 46,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 3.14,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "subieron",
+     "t": 3.28,
+     "pos": 52,
+     "largo": 8
+    },
+    {
+     "texto": "con",
+     "t": 3.66,
+     "pos": 61,
+     "largo": 3
+    },
+    {
+     "texto": "grúa",
+     "t": 3.88,
+     "pos": 65,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Cuánto pesa? Puede pasar de 100 toneladas y la subieron con grúa."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "¿Cuánto pesa? ¡Puede pasar de cien toneladas! ¡Y la subieron con grúa!",
+   "hueco": 4,
+   "total": 3.8243,
+   "inicio": 0.03,
+   "voz": 3.78,
+   "sobra": 0.22,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "Cuánto",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "pesa",
+     "t": 0.3036,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "Puede",
+     "t": 1.2321,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "pasar",
+     "t": 1.375,
+     "pos": 21,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.6607,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "cien",
+     "t": 1.8036,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "toneladas",
+     "t": 2.0536,
+     "pos": 35,
+     "largo": 9
+    },
+    {
+     "texto": "Y",
+     "t": 2.5714,
+     "pos": 46,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 2.8036,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "subieron",
+     "t": 2.9286,
+     "pos": 52,
+     "largo": 8
+    },
+    {
+     "texto": "con",
+     "t": 3.2679,
+     "pos": 61,
+     "largo": 3
+    },
+    {
+     "texto": "grúa",
+     "t": 3.4643,
+     "pos": 65,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Cuánto pesa? Puede pasar de 100 toneladas y la subieron con grúa."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "¿Cuánto pesa? ¡Puede pasar de cien toneladas! ¡Y la subieron con grúa!",
+   "hueco": 4,
+   "total": 3.4297,
+   "inicio": 0.03,
+   "voz": 3.385,
+   "sobra": 0.615,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "Cuánto",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "pesa",
+     "t": 0.272,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "Puede",
+     "t": 1.104,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "pasar",
+     "t": 1.232,
+     "pos": 21,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.488,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "cien",
+     "t": 1.616,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "toneladas",
+     "t": 1.84,
+     "pos": 35,
+     "largo": 9
+    },
+    {
+     "texto": "Y",
+     "t": 2.304,
+     "pos": 46,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 2.512,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "subieron",
+     "t": 2.624,
+     "pos": 52,
+     "largo": 8
+    },
+    {
+     "texto": "con",
+     "t": 2.928,
+     "pos": 61,
+     "largo": 3
+    },
+    {
+     "texto": "grúa",
+     "t": 3.104,
+     "pos": 65,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Cuánto pesa? Puede pasar de 100 toneladas y la subieron con grúa."
+  },
+  {
+   "id": "n12",
+   "rate": 0,
+   "texto": "Ahora enganchas el mosquetón, sueltas el pestillo, empujas la tapa...",
+   "hueco": 3.5,
+   "total": 3.965,
+   "inicio": 0.03,
+   "voz": 3.855,
+   "sobra": -0.355,
+   "archivo": "rate-0/n12.wav",
+   "palabras": [
+    {
+     "texto": "Ahora",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "enganchas",
+     "t": 0.3,
+     "pos": 6,
+     "largo": 9
+    },
+    {
+     "texto": "el",
+     "t": 0.72,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "mosquetón",
+     "t": 0.88,
+     "pos": 19,
+     "largo": 9
+    },
+    {
+     "texto": "sueltas",
+     "t": 1.76,
+     "pos": 30,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 2.14,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "pestillo",
+     "t": 2.26,
+     "pos": 41,
+     "largo": 8
+    },
+    {
+     "texto": "empujas",
+     "t": 2.82,
+     "pos": 51,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 3.32,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "tapa",
+     "t": 3.5,
+     "pos": 62,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Ahora enganchas el mosquetón, sueltas el pestillo, empujas la tapa."
+  },
+  {
+   "id": "n12",
+   "rate": 1,
+   "texto": "Ahora enganchas el mosquetón, sueltas el pestillo, empujas la tapa...",
+   "hueco": 3.5,
+   "total": 3.5013,
+   "inicio": 0.03,
+   "voz": 3.45,
+   "sobra": 0.05,
+   "archivo": "rate-1/n12.wav",
+   "palabras": [
+    {
+     "texto": "Ahora",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "enganchas",
+     "t": 0.2679,
+     "pos": 6,
+     "largo": 9
+    },
+    {
+     "texto": "el",
+     "t": 0.6429,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "mosquetón",
+     "t": 0.7857,
+     "pos": 19,
+     "largo": 9
+    },
+    {
+     "texto": "sueltas",
+     "t": 1.5714,
+     "pos": 30,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 1.9107,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "pestillo",
+     "t": 2.0179,
+     "pos": 41,
+     "largo": 8
+    },
+    {
+     "texto": "empujas",
+     "t": 2.5179,
+     "pos": 51,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 2.9643,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "tapa",
+     "t": 3.125,
+     "pos": 62,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Ahora enganchas el mosquetón, sueltas el pestillo, empujas la tapa."
+  },
+  {
+   "id": "n12",
+   "rate": 2,
+   "texto": "Ahora enganchas el mosquetón, sueltas el pestillo, empujas la tapa...",
+   "hueco": 3.5,
+   "total": 3.1417,
+   "inicio": 0.015,
+   "voz": 3.11,
+   "sobra": 0.39,
+   "archivo": "rate-2/n12.wav",
+   "palabras": [
+    {
+     "texto": "Ahora",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "enganchas",
+     "t": 0.24,
+     "pos": 6,
+     "largo": 9
+    },
+    {
+     "texto": "el",
+     "t": 0.576,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "mosquetón",
+     "t": 0.704,
+     "pos": 19,
+     "largo": 9
+    },
+    {
+     "texto": "sueltas",
+     "t": 1.408,
+     "pos": 30,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 1.712,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "pestillo",
+     "t": 1.808,
+     "pos": 41,
+     "largo": 8
+    },
+    {
+     "texto": "empujas",
+     "t": 2.256,
+     "pos": 51,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 2.656,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "tapa",
+     "t": 2.8,
+     "pos": 62,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Ahora enganchas el mosquetón, sueltas el pestillo, empujas la tapa."
+  },
+  {
+   "id": "n13",
+   "rate": 0,
+   "texto": "¡Y de golpe, el viento te pega de frente!",
+   "hueco": 2.6,
+   "total": 2.485,
+   "inicio": 0.03,
+   "voz": 2.4,
+   "sobra": 0.2,
+   "archivo": "rate-0/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "de",
+     "t": 0.12,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "golpe",
+     "t": 0.26,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.9,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "viento",
+     "t": 1.0,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "te",
+     "t": 1.34,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "pega",
+     "t": 1.54,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 1.86,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "frente",
+     "t": 1.98,
+     "pos": 34,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y de golpe, el viento te pega de frente."
+  },
+  {
+   "id": "n13",
+   "rate": 1,
+   "texto": "¡Y de golpe, el viento te pega de frente!",
+   "hueco": 2.6,
+   "total": 2.2272,
+   "inicio": 0.015,
+   "voz": 2.17,
+   "sobra": 0.43,
+   "archivo": "rate-1/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "de",
+     "t": 0.1071,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "golpe",
+     "t": 0.2321,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.8036,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "viento",
+     "t": 0.8929,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "te",
+     "t": 1.1964,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "pega",
+     "t": 1.375,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 1.6607,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "frente",
+     "t": 1.7679,
+     "pos": 34,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y de golpe, el viento te pega de frente."
+  },
+  {
+   "id": "n13",
+   "rate": 2,
+   "texto": "¡Y de golpe, el viento te pega de frente!",
+   "hueco": 2.6,
+   "total": 2.0002,
+   "inicio": 0.01,
+   "voz": 1.94,
+   "sobra": 0.66,
+   "archivo": "rate-2/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "de",
+     "t": 0.096,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "golpe",
+     "t": 0.208,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.72,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "viento",
+     "t": 0.8,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "te",
+     "t": 1.072,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "pega",
+     "t": 1.232,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 1.488,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "frente",
+     "t": 1.584,
+     "pos": 34,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y de golpe, el viento te pega de frente."
+  },
+  {
+   "id": "n14",
+   "rate": 0,
+   "texto": "Aquí arriba sopla más fuerte que allá abajo, ¡y justo por eso las torres son tan altas!",
+   "hueco": 5,
+   "total": 4.72,
+   "inicio": 0.03,
+   "voz": 4.54,
+   "sobra": 0.46,
+   "archivo": "rate-0/n14.wav",
+   "palabras": [
+    {
+     "texto": "Aquí",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "arriba",
+     "t": 0.22,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "sopla",
+     "t": 0.52,
+     "pos": 12,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 0.86,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "fuerte",
+     "t": 1.02,
+     "pos": 22,
+     "largo": 6
+    },
+    {
+     "texto": "que",
+     "t": 1.32,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "allá",
+     "t": 1.46,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "abajo",
+     "t": 1.62,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.96,
+     "pos": 45,
+     "largo": 1
+    },
+    {
+     "texto": "justo",
+     "t": 2.4,
+     "pos": 48,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 2.64,
+     "pos": 54,
+     "largo": 3
+    },
+    {
+     "texto": "eso",
+     "t": 2.84,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 3.0,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "torres",
+     "t": 3.18,
+     "pos": 66,
+     "largo": 6
+    },
+    {
+     "texto": "son",
+     "t": 3.5,
+     "pos": 73,
+     "largo": 3
+    },
+    {
+     "texto": "tan",
+     "t": 3.7,
+     "pos": 77,
+     "largo": 3
+    },
+    {
+     "texto": "altas",
+     "t": 3.96,
+     "pos": 81,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Aquí arriba sopla más fuerte que allá abajo y justo por eso las torres son tan altas."
+  },
+  {
+   "id": "n14",
+   "rate": 1,
+   "texto": "Aquí arriba sopla más fuerte que allá abajo, ¡y justo por eso las torres son tan altas!",
+   "hueco": 5,
+   "total": 4.2215,
+   "inicio": 0.015,
+   "voz": 4.08,
+   "sobra": 0.92,
+   "archivo": "rate-1/n14.wav",
+   "palabras": [
+    {
+     "texto": "Aquí",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "arriba",
+     "t": 0.1964,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "sopla",
+     "t": 0.4643,
+     "pos": 12,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 0.7679,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "fuerte",
+     "t": 0.9107,
+     "pos": 22,
+     "largo": 6
+    },
+    {
+     "texto": "que",
+     "t": 1.1786,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "allá",
+     "t": 1.3036,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "abajo",
+     "t": 1.4464,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.75,
+     "pos": 45,
+     "largo": 1
+    },
+    {
+     "texto": "justo",
+     "t": 2.1429,
+     "pos": 48,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 2.3571,
+     "pos": 54,
+     "largo": 3
+    },
+    {
+     "texto": "eso",
+     "t": 2.5357,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 2.6786,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "torres",
+     "t": 2.8393,
+     "pos": 66,
+     "largo": 6
+    },
+    {
+     "texto": "son",
+     "t": 3.125,
+     "pos": 73,
+     "largo": 3
+    },
+    {
+     "texto": "tan",
+     "t": 3.3036,
+     "pos": 77,
+     "largo": 3
+    },
+    {
+     "texto": "altas",
+     "t": 3.5357,
+     "pos": 81,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Aquí arriba sopla más fuerte que allá abajo y justo por eso las torres son tan altas."
+  },
+  {
+   "id": "n14",
+   "rate": 2,
+   "texto": "Aquí arriba sopla más fuerte que allá abajo, ¡y justo por eso las torres son tan altas!",
+   "hueco": 5,
+   "total": 3.7858,
+   "inicio": 0.015,
+   "voz": 3.65,
+   "sobra": 1.35,
+   "archivo": "rate-2/n14.wav",
+   "palabras": [
+    {
+     "texto": "Aquí",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "arriba",
+     "t": 0.176,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "sopla",
+     "t": 0.416,
+     "pos": 12,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 0.688,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "fuerte",
+     "t": 0.816,
+     "pos": 22,
+     "largo": 6
+    },
+    {
+     "texto": "que",
+     "t": 1.056,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "allá",
+     "t": 1.168,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "abajo",
+     "t": 1.296,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.568,
+     "pos": 45,
+     "largo": 1
+    },
+    {
+     "texto": "justo",
+     "t": 1.92,
+     "pos": 48,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 2.112,
+     "pos": 54,
+     "largo": 3
+    },
+    {
+     "texto": "eso",
+     "t": 2.272,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 2.4,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "torres",
+     "t": 2.544,
+     "pos": 66,
+     "largo": 6
+    },
+    {
+     "texto": "son",
+     "t": 2.8,
+     "pos": 73,
+     "largo": 3
+    },
+    {
+     "texto": "tan",
+     "t": 2.96,
+     "pos": 77,
+     "largo": 3
+    },
+    {
+     "texto": "altas",
+     "t": 3.168,
+     "pos": 81,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Aquí arriba sopla más fuerte que allá abajo y justo por eso las torres son tan altas."
+  },
+  {
+   "id": "n15",
+   "rate": 0,
+   "texto": "Te enganchas al techo, te paras despacito, y...",
+   "hueco": 2.8,
+   "total": 3.07,
+   "inicio": 0.165,
+   "voz": 2.88,
+   "sobra": -0.08,
+   "archivo": "rate-0/n15.wav",
+   "palabras": [
+    {
+     "texto": "Te",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "enganchas",
+     "t": 0.24,
+     "pos": 3,
+     "largo": 9
+    },
+    {
+     "texto": "al",
+     "t": 0.7,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "techo",
+     "t": 0.88,
+     "pos": 16,
+     "largo": 5
+    },
+    {
+     "texto": "te",
+     "t": 1.48,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "paras",
+     "t": 1.82,
+     "pos": 26,
+     "largo": 5
+    },
+    {
+     "texto": "despacito",
+     "t": 2.04,
+     "pos": 32,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 2.66,
+     "pos": 43,
+     "largo": 1
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Te enganchas al techo, te paras despacito y..."
+  },
+  {
+   "id": "n15",
+   "rate": 1,
+   "texto": "Te enganchas al techo, te paras despacito, y...",
+   "hueco": 2.8,
+   "total": 2.7472,
+   "inicio": 0.03,
+   "voz": 2.69,
+   "sobra": 0.11,
+   "archivo": "rate-1/n15.wav",
+   "palabras": [
+    {
+     "texto": "Te",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "enganchas",
+     "t": 0.2143,
+     "pos": 3,
+     "largo": 9
+    },
+    {
+     "texto": "al",
+     "t": 0.625,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "techo",
+     "t": 0.7857,
+     "pos": 16,
+     "largo": 5
+    },
+    {
+     "texto": "te",
+     "t": 1.3214,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "paras",
+     "t": 1.625,
+     "pos": 26,
+     "largo": 5
+    },
+    {
+     "texto": "despacito",
+     "t": 1.8214,
+     "pos": 32,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 2.375,
+     "pos": 43,
+     "largo": 1
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Te enganchas al techo, te paras despacito y..."
+  },
+  {
+   "id": "n15",
+   "rate": 2,
+   "texto": "Te enganchas al techo, te paras despacito, y...",
+   "hueco": 2.8,
+   "total": 2.4595,
+   "inicio": 0.03,
+   "voz": 2.41,
+   "sobra": 0.39,
+   "archivo": "rate-2/n15.wav",
+   "palabras": [
+    {
+     "texto": "Te",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "enganchas",
+     "t": 0.192,
+     "pos": 3,
+     "largo": 9
+    },
+    {
+     "texto": "al",
+     "t": 0.56,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "techo",
+     "t": 0.704,
+     "pos": 16,
+     "largo": 5
+    },
+    {
+     "texto": "te",
+     "t": 1.184,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "paras",
+     "t": 1.456,
+     "pos": 26,
+     "largo": 5
+    },
+    {
+     "texto": "despacito",
+     "t": 1.632,
+     "pos": 32,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 2.128,
+     "pos": 43,
+     "largo": 1
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Te enganchas al techo, te paras despacito y..."
+  },
+  {
+   "id": "n16",
+   "rate": 0,
+   "texto": "¡Mira nada más! Esta vista la tienen muy pocos.",
+   "hueco": 2.9,
+   "total": 3.145,
+   "inicio": 0.03,
+   "voz": 3.065,
+   "sobra": -0.165,
+   "archivo": "rate-0/n16.wav",
+   "palabras": [
+    {
+     "texto": "Mira",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "nada",
+     "t": 0.42,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 0.66,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "Esta",
+     "t": 1.2,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "vista",
+     "t": 1.62,
+     "pos": 21,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 1.88,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "tienen",
+     "t": 2.04,
+     "pos": 30,
+     "largo": 6
+    },
+    {
+     "texto": "muy",
+     "t": 2.28,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "pocos",
+     "t": 2.56,
+     "pos": 41,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¡Mira nada más! Esta vista la tienen muy pocos."
+  },
+  {
+   "id": "n16",
+   "rate": 1,
+   "texto": "¡Mira nada más! Esta vista la tienen muy pocos.",
+   "hueco": 2.9,
+   "total": 2.8007,
+   "inicio": 0.03,
+   "voz": 2.75,
+   "sobra": 0.15,
+   "archivo": "rate-1/n16.wav",
+   "palabras": [
+    {
+     "texto": "Mira",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "nada",
+     "t": 0.375,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 0.5893,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "Esta",
+     "t": 1.0714,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "vista",
+     "t": 1.4464,
+     "pos": 21,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 1.6786,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "tienen",
+     "t": 1.8214,
+     "pos": 30,
+     "largo": 6
+    },
+    {
+     "texto": "muy",
+     "t": 2.0357,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "pocos",
+     "t": 2.2857,
+     "pos": 41,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¡Mira nada más! Esta vista la tienen muy pocos."
+  },
+  {
+   "id": "n16",
+   "rate": 2,
+   "texto": "¡Mira nada más! Esta vista la tienen muy pocos.",
+   "hueco": 2.9,
+   "total": 2.5163,
+   "inicio": 0.03,
+   "voz": 2.45,
+   "sobra": 0.45,
+   "archivo": "rate-2/n16.wav",
+   "palabras": [
+    {
+     "texto": "Mira",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "nada",
+     "t": 0.336,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 0.528,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "Esta",
+     "t": 0.96,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "vista",
+     "t": 1.296,
+     "pos": 21,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 1.504,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "tienen",
+     "t": 1.632,
+     "pos": 30,
+     "largo": 6
+    },
+    {
+     "texto": "muy",
+     "t": 1.824,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "pocos",
+     "t": 2.048,
+     "pos": 41,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¡Mira nada más! Esta vista la tienen muy pocos."
+  },
+  {
+   "id": "n17",
+   "rate": 0,
+   "texto": "¿Y esa aspa? ¡Mide más de sesenta metros!",
+   "hueco": 2.9,
+   "total": 3.24,
+   "inicio": 0.03,
+   "voz": 3.14,
+   "sobra": -0.24,
+   "archivo": "rate-0/n17.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "esa",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "aspa",
+     "t": 0.42,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "Mide",
+     "t": 0.8,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 1.86,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 2.18,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "sesenta",
+     "t": 2.32,
+     "pos": 26,
+     "largo": 7
+    },
+    {
+     "texto": "metros",
+     "t": 2.72,
+     "pos": 34,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y esa aspa mide más de 60 metros."
+  },
+  {
+   "id": "n17",
+   "rate": 1,
+   "texto": "¿Y esa aspa? ¡Mide más de sesenta metros!",
+   "hueco": 2.9,
+   "total": 2.8653,
+   "inicio": 0.015,
+   "voz": 2.83,
+   "sobra": 0.07,
+   "archivo": "rate-1/n17.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "esa",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "aspa",
+     "t": 0.375,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "Mide",
+     "t": 0.7143,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 1.6607,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 1.9464,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "sesenta",
+     "t": 2.0714,
+     "pos": 26,
+     "largo": 7
+    },
+    {
+     "texto": "metros",
+     "t": 2.4286,
+     "pos": 34,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y esa aspa mide más de 60 metros."
+  },
+  {
+   "id": "n17",
+   "rate": 2,
+   "texto": "¿Y esa aspa? ¡Mide más de sesenta metros!",
+   "hueco": 2.9,
+   "total": 2.563,
+   "inicio": 0.015,
+   "voz": 2.53,
+   "sobra": 0.37,
+   "archivo": "rate-2/n17.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "esa",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "aspa",
+     "t": 0.336,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "Mide",
+     "t": 0.64,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 1.488,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 1.744,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "sesenta",
+     "t": 1.856,
+     "pos": 26,
+     "largo": 7
+    },
+    {
+     "texto": "metros",
+     "t": 2.176,
+     "pos": 34,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y esa aspa mide más de 60 metros."
+  },
+  {
+   "id": "n18",
+   "rate": 0,
+   "texto": "Y está quieta a propósito: para que puedas trabajar aquí arriba, ¡el rotor se frena y se traba!",
+   "hueco": 5.8,
+   "total": 5.465,
+   "inicio": 0.03,
+   "voz": 5.405,
+   "sobra": 0.395,
+   "archivo": "rate-0/n18.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "está",
+     "t": 0.14,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "quieta",
+     "t": 0.38,
+     "pos": 7,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 0.74,
+     "pos": 14,
+     "largo": 1
+    },
+    {
+     "texto": "propósito",
+     "t": 0.82,
+     "pos": 16,
+     "largo": 9
+    },
+    {
+     "texto": "para",
+     "t": 1.58,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 1.96,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "puedas",
+     "t": 2.12,
+     "pos": 36,
+     "largo": 6
+    },
+    {
+     "texto": "trabajar",
+     "t": 2.46,
+     "pos": 43,
+     "largo": 8
+    },
+    {
+     "texto": "aquí",
+     "t": 2.8,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "arriba",
+     "t": 3.06,
+     "pos": 57,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 3.6,
+     "pos": 65,
+     "largo": 2
+    },
+    {
+     "texto": "rotor",
+     "t": 3.96,
+     "pos": 69,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 4.24,
+     "pos": 75,
+     "largo": 2
+    },
+    {
+     "texto": "frena",
+     "t": 4.46,
+     "pos": 78,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 4.78,
+     "pos": 84,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 4.94,
+     "pos": 86,
+     "largo": 2
+    },
+    {
+     "texto": "traba",
+     "t": 5.12,
+     "pos": 89,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y está quieta a propósito, para que puedas trabajar aquí arriba, el rotor se frena y se traba."
+  },
+  {
+   "id": "n18",
+   "rate": 1,
+   "texto": "Y está quieta a propósito: para que puedas trabajar aquí arriba, ¡el rotor se frena y se traba!",
+   "hueco": 5.8,
+   "total": 4.8826,
+   "inicio": 0.015,
+   "voz": 4.855,
+   "sobra": 0.945,
+   "archivo": "rate-1/n18.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "está",
+     "t": 0.125,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "quieta",
+     "t": 0.3393,
+     "pos": 7,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 0.6607,
+     "pos": 14,
+     "largo": 1
+    },
+    {
+     "texto": "propósito",
+     "t": 0.7321,
+     "pos": 16,
+     "largo": 9
+    },
+    {
+     "texto": "para",
+     "t": 1.4107,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 1.75,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "puedas",
+     "t": 1.8929,
+     "pos": 36,
+     "largo": 6
+    },
+    {
+     "texto": "trabajar",
+     "t": 2.1964,
+     "pos": 43,
+     "largo": 8
+    },
+    {
+     "texto": "aquí",
+     "t": 2.5,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "arriba",
+     "t": 2.7321,
+     "pos": 57,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 3.2143,
+     "pos": 65,
+     "largo": 2
+    },
+    {
+     "texto": "rotor",
+     "t": 3.5357,
+     "pos": 69,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 3.7857,
+     "pos": 75,
+     "largo": 2
+    },
+    {
+     "texto": "frena",
+     "t": 3.9821,
+     "pos": 78,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 4.2679,
+     "pos": 84,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 4.4107,
+     "pos": 86,
+     "largo": 2
+    },
+    {
+     "texto": "traba",
+     "t": 4.5714,
+     "pos": 89,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y está quieta a propósito, para que puedas trabajar aquí arriba, el rotor se frena y se traba."
+  },
+  {
+   "id": "n18",
+   "rate": 2,
+   "texto": "Y está quieta a propósito: para que puedas trabajar aquí arriba, ¡el rotor se frena y se traba!",
+   "hueco": 5.8,
+   "total": 4.3732,
+   "inicio": 0.015,
+   "voz": 4.345,
+   "sobra": 1.455,
+   "archivo": "rate-2/n18.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "está",
+     "t": 0.112,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "quieta",
+     "t": 0.304,
+     "pos": 7,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 0.592,
+     "pos": 14,
+     "largo": 1
+    },
+    {
+     "texto": "propósito",
+     "t": 0.656,
+     "pos": 16,
+     "largo": 9
+    },
+    {
+     "texto": "para",
+     "t": 1.264,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 1.568,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "puedas",
+     "t": 1.696,
+     "pos": 36,
+     "largo": 6
+    },
+    {
+     "texto": "trabajar",
+     "t": 1.968,
+     "pos": 43,
+     "largo": 8
+    },
+    {
+     "texto": "aquí",
+     "t": 2.24,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "arriba",
+     "t": 2.448,
+     "pos": 57,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 2.88,
+     "pos": 65,
+     "largo": 2
+    },
+    {
+     "texto": "rotor",
+     "t": 3.168,
+     "pos": 69,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 3.392,
+     "pos": 75,
+     "largo": 2
+    },
+    {
+     "texto": "frena",
+     "t": 3.568,
+     "pos": 78,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 3.824,
+     "pos": 84,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 3.952,
+     "pos": 86,
+     "largo": 2
+    },
+    {
+     "texto": "traba",
+     "t": 4.096,
+     "pos": 89,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y está quieta a propósito, para que puedas trabajar aquí arriba, el rotor se frena y se traba."
+  },
+  {
+   "id": "n19",
+   "rate": 0,
+   "texto": "Porque ahora imagínala girando... ¡la punta pasa de doscientos cincuenta kilómetros por hora!",
+   "hueco": 5.2,
+   "total": 5.04,
+   "inicio": 0.03,
+   "voz": 4.94,
+   "sobra": 0.26,
+   "archivo": "rate-0/n19.wav",
+   "palabras": [
+    {
+     "texto": "Porque",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "ahora",
+     "t": 0.22,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "imagínala",
+     "t": 0.4,
+     "pos": 13,
+     "largo": 9
+    },
+    {
+     "texto": "girando",
+     "t": 0.96,
+     "pos": 23,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 1.52,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "punta",
+     "t": 1.84,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "pasa",
+     "t": 2.28,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 2.62,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "doscientos",
+     "t": 2.8,
+     "pos": 52,
+     "largo": 10
+    },
+    {
+     "texto": "cincuenta",
+     "t": 3.0829,
+     "pos": 63,
+     "largo": 9
+    },
+    {
+     "texto": "kilómetros",
+     "t": 3.34,
+     "pos": 73,
+     "largo": 10
+    },
+    {
+     "texto": "por",
+     "t": 4.38,
+     "pos": 84,
+     "largo": 3
+    },
+    {
+     "texto": "hora",
+     "t": 4.66,
+     "pos": 88,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Porque ahora imagínala girando, la punta pasa de 250 kilómetros por hora."
+  },
+  {
+   "id": "n19",
+   "rate": 1,
+   "texto": "Porque ahora imagínala girando... ¡la punta pasa de doscientos cincuenta kilómetros por hora!",
+   "hueco": 5.2,
+   "total": 4.474,
+   "inicio": 0.015,
+   "voz": 4.435,
+   "sobra": 0.765,
+   "archivo": "rate-1/n19.wav",
+   "palabras": [
+    {
+     "texto": "Porque",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "ahora",
+     "t": 0.1964,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "imagínala",
+     "t": 0.3571,
+     "pos": 13,
+     "largo": 9
+    },
+    {
+     "texto": "girando",
+     "t": 0.8571,
+     "pos": 23,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 1.3571,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "punta",
+     "t": 1.6429,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "pasa",
+     "t": 2.0357,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 2.3393,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "doscientos",
+     "t": 2.5,
+     "pos": 52,
+     "largo": 10
+    },
+    {
+     "texto": "cincuenta",
+     "t": 2.7526,
+     "pos": 63,
+     "largo": 9
+    },
+    {
+     "texto": "kilómetros",
+     "t": 2.9821,
+     "pos": 73,
+     "largo": 10
+    },
+    {
+     "texto": "por",
+     "t": 3.9107,
+     "pos": 84,
+     "largo": 3
+    },
+    {
+     "texto": "hora",
+     "t": 4.1607,
+     "pos": 88,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Porque ahora imagínala girando, la punta pasa de 250 kilómetros por hora."
+  },
+  {
+   "id": "n19",
+   "rate": 2,
+   "texto": "Porque ahora imagínala girando... ¡la punta pasa de doscientos cincuenta kilómetros por hora!",
+   "hueco": 5.2,
+   "total": 4.0072,
+   "inicio": 0.015,
+   "voz": 3.97,
+   "sobra": 1.23,
+   "archivo": "rate-2/n19.wav",
+   "palabras": [
+    {
+     "texto": "Porque",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "ahora",
+     "t": 0.176,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "imagínala",
+     "t": 0.32,
+     "pos": 13,
+     "largo": 9
+    },
+    {
+     "texto": "girando",
+     "t": 0.768,
+     "pos": 23,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 1.216,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "punta",
+     "t": 1.472,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "pasa",
+     "t": 1.824,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 2.096,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "doscientos",
+     "t": 2.24,
+     "pos": 52,
+     "largo": 10
+    },
+    {
+     "texto": "cincuenta",
+     "t": 2.4663,
+     "pos": 63,
+     "largo": 9
+    },
+    {
+     "texto": "kilómetros",
+     "t": 2.672,
+     "pos": 73,
+     "largo": 10
+    },
+    {
+     "texto": "por",
+     "t": 3.504,
+     "pos": 84,
+     "largo": 3
+    },
+    {
+     "texto": "hora",
+     "t": 3.728,
+     "pos": 88,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Porque ahora imagínala girando, la punta pasa de 250 kilómetros por hora."
+  },
+  {
+   "id": "n19b",
+   "rate": 0,
+   "texto": "¡Sí, más de doscientos cincuenta!",
+   "hueco": 1.9,
+   "total": 1.715,
+   "inicio": 0.03,
+   "voz": 1.645,
+   "sobra": 0.255,
+   "archivo": "rate-0/n19b.wav",
+   "palabras": [
+    {
+     "texto": "Sí",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "más",
+     "t": 0.4,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 0.52,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "doscientos",
+     "t": 0.66,
+     "pos": 12,
+     "largo": 10
+    },
+    {
+     "texto": "cincuenta",
+     "t": 1.1917,
+     "pos": 23,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Sí, más de 250."
+  },
+  {
+   "id": "n19b",
+   "rate": 1,
+   "texto": "¡Sí, más de doscientos cincuenta!",
+   "hueco": 1.9,
+   "total": 1.5285,
+   "inicio": 0.02,
+   "voz": 1.475,
+   "sobra": 0.425,
+   "archivo": "rate-1/n19b.wav",
+   "palabras": [
+    {
+     "texto": "Sí",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "más",
+     "t": 0.3571,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 0.4643,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "doscientos",
+     "t": 0.5893,
+     "pos": 12,
+     "largo": 10
+    },
+    {
+     "texto": "cincuenta",
+     "t": 1.064,
+     "pos": 23,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Sí, más de 250."
+  },
+  {
+   "id": "n19b",
+   "rate": 2,
+   "texto": "¡Sí, más de doscientos cincuenta!",
+   "hueco": 1.9,
+   "total": 1.3743,
+   "inicio": 0.02,
+   "voz": 1.325,
+   "sobra": 0.575,
+   "archivo": "rate-2/n19b.wav",
+   "palabras": [
+    {
+     "texto": "Sí",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "más",
+     "t": 0.32,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 0.416,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "doscientos",
+     "t": 0.528,
+     "pos": 12,
+     "largo": 10
+    },
+    {
+     "texto": "cincuenta",
+     "t": 0.9533,
+     "pos": 23,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Sí, más de 250."
+  },
+  {
+   "id": "n20",
+   "rate": 0,
+   "texto": "¿Y ves las de allá? ¡Van igual de rápido!",
+   "hueco": 2.7,
+   "total": 2.48,
+   "inicio": 0.03,
+   "voz": 2.375,
+   "sobra": 0.325,
+   "archivo": "rate-0/n20.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "ves",
+     "t": 0.1,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 0.26,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 0.36,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "allá",
+     "t": 0.5,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "Van",
+     "t": 0.96,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "igual",
+     "t": 1.54,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.72,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "rápido",
+     "t": 1.86,
+     "pos": 34,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Y ves las de allá? ¡Van igual de rápido!"
+  },
+  {
+   "id": "n20",
+   "rate": 1,
+   "texto": "¿Y ves las de allá? ¡Van igual de rápido!",
+   "hueco": 2.7,
+   "total": 2.2167,
+   "inicio": 0.015,
+   "voz": 2.135,
+   "sobra": 0.565,
+   "archivo": "rate-1/n20.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "ves",
+     "t": 0.0893,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 0.2321,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 0.3214,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "allá",
+     "t": 0.4464,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "Van",
+     "t": 0.8571,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "igual",
+     "t": 1.375,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.5357,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "rápido",
+     "t": 1.6607,
+     "pos": 34,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Y ves las de allá? ¡Van igual de rápido!"
+  },
+  {
+   "id": "n20",
+   "rate": 2,
+   "texto": "¿Y ves las de allá? ¡Van igual de rápido!",
+   "hueco": 2.7,
+   "total": 1.9962,
+   "inicio": 0.01,
+   "voz": 1.92,
+   "sobra": 0.78,
+   "archivo": "rate-2/n20.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "ves",
+     "t": 0.08,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 0.208,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 0.288,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "allá",
+     "t": 0.4,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "Van",
+     "t": 0.768,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "igual",
+     "t": 1.232,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.376,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "rápido",
+     "t": 1.488,
+     "pos": 34,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Y ves las de allá? ¡Van igual de rápido!"
+  },
+  {
+   "id": "n21",
+   "rate": 0,
+   "texto": "Pero desde la carretera... ¡se ven lentas!",
+   "hueco": 2.8,
+   "total": 2.385,
+   "inicio": 0.03,
+   "voz": 2.345,
+   "sobra": 0.455,
+   "archivo": "rate-0/n21.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "desde",
+     "t": 0.18,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 0.38,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "carretera",
+     "t": 0.54,
+     "pos": 14,
+     "largo": 9
+    },
+    {
+     "texto": "se",
+     "t": 1.44,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "ven",
+     "t": 1.68,
+     "pos": 31,
+     "largo": 3
+    },
+    {
+     "texto": "lentas",
+     "t": 1.84,
+     "pos": 35,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "pero desde la carretera. Se ven lentas,"
+  },
+  {
+   "id": "n21",
+   "rate": 1,
+   "texto": "Pero desde la carretera... ¡se ven lentas!",
+   "hueco": 2.8,
+   "total": 2.1375,
+   "inicio": 0.03,
+   "voz": 2.1,
+   "sobra": 0.7,
+   "archivo": "rate-1/n21.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "desde",
+     "t": 0.1607,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 0.3393,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "carretera",
+     "t": 0.4821,
+     "pos": 14,
+     "largo": 9
+    },
+    {
+     "texto": "se",
+     "t": 1.2857,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "ven",
+     "t": 1.5,
+     "pos": 31,
+     "largo": 3
+    },
+    {
+     "texto": "lentas",
+     "t": 1.6429,
+     "pos": 35,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "pero desde la carretera. Se ven lentas,"
+  },
+  {
+   "id": "n21",
+   "rate": 2,
+   "texto": "Pero desde la carretera... ¡se ven lentas!",
+   "hueco": 2.8,
+   "total": 1.9138,
+   "inicio": 0.03,
+   "voz": 1.88,
+   "sobra": 0.92,
+   "archivo": "rate-2/n21.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "desde",
+     "t": 0.144,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 0.304,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "carretera",
+     "t": 0.432,
+     "pos": 14,
+     "largo": 9
+    },
+    {
+     "texto": "se",
+     "t": 1.152,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "ven",
+     "t": 1.344,
+     "pos": 31,
+     "largo": 3
+    },
+    {
+     "texto": "lentas",
+     "t": 1.472,
+     "pos": 35,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "pero desde la carretera. Se ven lentas,"
+  }
+ ]
+}

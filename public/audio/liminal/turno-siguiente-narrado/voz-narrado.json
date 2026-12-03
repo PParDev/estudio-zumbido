@@ -1,0 +1,337 @@
+{
+ "cinta": "turno-siguiente (narrado, 93.0 s)",
+ "voz": "Microsoft Sabina Desktop",
+ "nota": "Texto para la voz y renglones del karaoke de guion-narrado.md (tabla \"Narrador, frase por frase\"), tal cual. inicio y termina en tiempo del video. hueco = termina - inicio. rates = los Rate que se prueban (0-2: el narrador nunca más rápido que Rate 2). PA-6 va por la bocina en Rate 3 como las demás llamadas.",
+ "rates": [
+  0,
+  1,
+  2
+ ],
+ "lineas": [
+  {
+   "id": "n1",
+   "guion": "N1",
+   "inicio": 0.15,
+   "termina": 2.45,
+   "hueco": 2.3,
+   "estimado": 2.28,
+   "texto": "Todavía no sabes que es tu turno.",
+   "karaoke": [
+    "Todavía no sabes",
+    "que es tu turno."
+   ]
+  },
+  {
+   "id": "n2",
+   "guion": "N2",
+   "inicio": 3.9,
+   "termina": 5.8,
+   "hueco": 1.9,
+   "estimado": 1.59,
+   "texto": "Tu cita es a las siete.",
+   "karaoke": [
+    "Tu cita es a las siete."
+   ]
+  },
+  {
+   "id": "n3",
+   "guion": "N3",
+   "inicio": 5.9,
+   "termina": 8.7,
+   "hueco": 2.8,
+   "estimado": 2.69,
+   "texto": "Tu turno es el A, cero cincuenta y dos.",
+   "karaoke": [
+    "Tu turno es el A-052."
+   ]
+  },
+  {
+   "id": "n4",
+   "guion": "N4",
+   "inicio": 8.8,
+   "termina": 11.5,
+   "hueco": 2.7,
+   "estimado": 2.69,
+   "texto": "Si no te presentas, pierdes el trámite.",
+   "karaoke": [
+    "Si no te presentas,",
+    "pierdes el trámite."
+   ]
+  },
+  {
+   "id": "n5",
+   "guion": "N5",
+   "inicio": 11.6,
+   "termina": 13.4,
+   "hueco": 1.8,
+   "estimado": 1.59,
+   "texto": "Grabas para que conste.",
+   "karaoke": [
+    "Grabas para que conste."
+   ]
+  },
+  {
+   "id": "n6",
+   "guion": "N6",
+   "inicio": 13.5,
+   "termina": 14.9,
+   "hueco": 1.4,
+   "estimado": 1.38,
+   "texto": "Dos. Espere sentado.",
+   "karaoke": [
+    "2. Espere sentado."
+   ]
+  },
+  {
+   "id": "n7",
+   "guion": "N7",
+   "inicio": 14.95,
+   "termina": 17.6,
+   "hueco": 2.65,
+   "estimado": 2.62,
+   "texto": "Cuatro. No se acerque a una ventanilla",
+   "karaoke": [
+    "4. No se acerque",
+    "a una ventanilla"
+   ]
+  },
+  {
+   "id": "n8",
+   "guion": "N8",
+   "inicio": 17.65,
+   "termina": 19.4,
+   "hueco": 1.75,
+   "estimado": 1.45,
+   "texto": "si no lo han llamado.",
+   "karaoke": [
+    "si no lo han llamado."
+   ]
+  },
+  {
+   "id": "n9",
+   "guion": "N9",
+   "inicio": 23.9,
+   "termina": 25.1,
+   "hueco": 1.2,
+   "estimado": 0.83,
+   "texto": "Faltan tres.",
+   "karaoke": [
+    "Faltan tres."
+   ]
+  },
+  {
+   "id": "n10",
+   "guion": "N10",
+   "inicio": 33.9,
+   "termina": 37.3,
+   "hueco": 3.4,
+   "estimado": 3.38,
+   "texto": "Dos. Si oye un número menor después de uno mayor,",
+   "karaoke": [
+    "2. Si oye un número menor",
+    "después de uno mayor,"
+   ]
+  },
+  {
+   "id": "n11",
+   "guion": "N11",
+   "inicio": 37.35,
+   "termina": 38.4,
+   "hueco": 1.05,
+   "estimado": 0.9,
+   "texto": "no lo repita.",
+   "karaoke": [
+    "no lo repita."
+   ]
+  },
+  {
+   "id": "n12",
+   "guion": "N12",
+   "inicio": 41.4,
+   "termina": 44.2,
+   "hueco": 2.8,
+   "estimado": 2.69,
+   "texto": "Tres. No voltee a ver quién se levanta.",
+   "karaoke": [
+    "3. No voltee a ver",
+    "quién se levanta."
+   ]
+  },
+  {
+   "id": "n13",
+   "guion": "N13",
+   "inicio": 44.3,
+   "termina": 45.6,
+   "hueco": 1.3,
+   "estimado": 1.17,
+   "texto": "Tienes que saber.",
+   "karaoke": [
+    "Tienes que saber."
+   ]
+  },
+  {
+   "id": "n14",
+   "guion": "N14",
+   "inicio": 49.3,
+   "termina": 51.1,
+   "hueco": 1.8,
+   "estimado": 1.59,
+   "texto": "A ti no te han llamado.",
+   "karaoke": [
+    "A ti no te han llamado."
+   ]
+  },
+  {
+   "id": "n15",
+   "guion": "N15",
+   "inicio": 51.2,
+   "termina": 53.5,
+   "hueco": 2.3,
+   "estimado": 2.21,
+   "texto": "Uno. Esta ventanilla no atiende.",
+   "karaoke": [
+    "1. Esta ventanilla",
+    "no atiende."
+   ]
+  },
+  {
+   "id": "n16",
+   "guion": "N16",
+   "inicio": 53.55,
+   "termina": 55.6,
+   "hueco": 2.05,
+   "estimado": 2,
+   "texto": "Dos. No espere frente a ella.",
+   "karaoke": [
+    "2. No espere",
+    "frente a ella."
+   ]
+  },
+  {
+   "id": "n17",
+   "guion": "N17",
+   "inicio": 55.7,
+   "termina": 58.3,
+   "hueco": 2.6,
+   "estimado": 2.48,
+   "texto": "Tres. Si lo llaman, preséntese aquí.",
+   "karaoke": [
+    "3. Si lo llaman,",
+    "preséntese aquí."
+   ]
+  },
+  {
+   "id": "n18",
+   "guion": "N18",
+   "inicio": 61.5,
+   "termina": 63.2,
+   "hueco": 1.7,
+   "estimado": 1.52,
+   "texto": "Te duelen las piernas.",
+   "karaoke": [
+    "Te duelen las piernas."
+   ]
+  },
+  {
+   "id": "n19",
+   "guion": "N19",
+   "inicio": 63.3,
+   "termina": 65.4,
+   "hueco": 2.1,
+   "estimado": 1.93,
+   "texto": "No recuerdas haber esperado.",
+   "karaoke": [
+    "No recuerdas",
+    "haber esperado."
+   ]
+  },
+  {
+   "id": "n20",
+   "guion": "N20",
+   "inicio": 65.5,
+   "termina": 67.9,
+   "hueco": 2.4,
+   "estimado": 2.28,
+   "texto": "Todavía no sabes quién verá esto.",
+   "karaoke": [
+    "Todavía no sabes",
+    "quién verá esto."
+   ]
+  },
+  {
+   "id": "n21",
+   "guion": "N21",
+   "inicio": 68,
+   "termina": 70.45,
+   "hueco": 2.45,
+   "estimado": 2.41,
+   "texto": "Uno. Si está viendo esta grabación,",
+   "karaoke": [
+    "1. Si está viendo",
+    "esta grabación,"
+   ]
+  },
+  {
+   "id": "n22",
+   "guion": "N22",
+   "inicio": 70.5,
+   "termina": 73,
+   "hueco": 2.5,
+   "estimado": 2.14,
+   "texto": "usted tiene el turno siguiente.",
+   "karaoke": [
+    "usted tiene",
+    "el turno siguiente."
+   ]
+  },
+  {
+   "id": "n23",
+   "guion": "N23",
+   "inicio": 73.1,
+   "termina": 74.7,
+   "hueco": 1.6,
+   "estimado": 1.31,
+   "texto": "Ya no tienes miedo.",
+   "karaoke": [
+    "Ya no tienes miedo."
+   ]
+  },
+  {
+   "id": "n24",
+   "guion": "N24",
+   "inicio": 79.9,
+   "termina": 82.1,
+   "hueco": 2.2,
+   "estimado": 1.72,
+   "texto": "Vas a la ventanilla tres.",
+   "karaoke": [
+    "Vas a la ventanilla tres."
+   ]
+  },
+  {
+   "id": "n25",
+   "guion": "N25",
+   "inicio": 89.1,
+   "termina": 92.5,
+   "hueco": 3.4,
+   "estimado": 2.62,
+   "texto": "Permanece en tu lugar. Serás atendido.",
+   "karaoke": [
+    "Permanece en tu lugar.",
+    "Serás atendido."
+   ]
+  },
+  {
+   "id": "pa-6",
+   "guion": "PA-6",
+   "inicio": 85.1,
+   "termina": 87.9,
+   "hueco": 2.8,
+   "texto": "Turno A, cero cincuenta y tres.",
+   "rates": [
+    3
+   ],
+   "bocina": true
+  }
+ ]
+}

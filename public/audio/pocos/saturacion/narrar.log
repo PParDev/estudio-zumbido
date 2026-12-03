@@ -1,0 +1,76 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 571.45it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 29 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 49 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 117 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 127 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 92 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 72 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 133 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 134 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 246 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 71 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 105 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 116 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 101 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n14 generada en 37 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n15 generada en 51 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n16 generada en 106 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n17 generada en 215 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n18 generada en 98 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n19 generada en 170 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n1 voz 2.25 s (hueco 2.3) [estimado] oído: Estás a 120 metros bajo el mar.
+  n2 voz 5.43 s (hueco 6) [whisper] oído: Pero para entender cómo llegaste, hay que volver al barco. Llevas días viviendo en este tubo de metal.
+  n3 voz 5.92 s (hueco 6) [whisper] oído: Y no es castigo, es que aquí adentro ya tienes la presión del fondo, 13 veces la de la calle.
+  n4 voz 6.33 s (hueco 6) [whisper] oído: Así te descomprimes una sola vez hasta el final, mientras vives aquí hasta 28 días.
+  n5 voz 5.30 s (hueco 5) [whisper] oído: ¿La comida? Te la pasan por esa puertita y hay buzos que dicen que no sabe a nada.
+  n6 voz 3.35 s (hueco 3.5) [whisper] oído: ¡Ah! ¿Y cómo respiras Helio? ¡Hablas como caricatura!
+  n7 voz 5.67 s (hueco 5.5) [whisper] oído: Pero ya te toca, cruzas la escotilla, te metes a la campana, te pones el casco y para abajo.
+  n8 voz 4.33 s (hueco 5) [whisper] oído: Por la ventana, el mar se va poniendo azul, azul oscuro y negro.
+  n9 voz 6.78 s (hueco 7) [whisper] oído: Y fíjate en esto. Abres el piso y el agua no se mete. Es que el gas de adentro la empuja con la misma fuerza.
+ n10 voz 2.43 s (hueco 2.8) [whisper] oído: Así que, sin pensarlo mucho, al agua.
+ n11 voz 5.62 s (hueco 5.5) [whisper] oído: Está helada, pero por tu traje corre agua caliente. Te llega desde el barco por esta manguera.
+ n12 voz 3.93 s (hueco 4.2) [whisper] oído: Por aquí también te llega lo que respiras, así que ¡cuídala mucho!
+ n13 voz 3.70 s (hueco 4) [whisper] oído: Y acá no hay sol, solo existe lo que alcanza a alumbrar tu lámpara.
+ n14 voz 0.82 s (hueco 1.4) [whisper] oído: ¿Y si la pagas?
+ n15 voz 2.24 s (hueco 2.5) [whisper] oído: Nada. No se ve absolutamente nada.
+ n16 voz 3.25 s (hueco 3.2) [whisper] oído: Pues así se trabaja, en turnos de hasta 8 horas.
+ n17 voz 7.57 s (hueco 8) [whisper] oído: ¿Y si ya te quieres ir a tu casa? No se puede. Hay que bajarte la presión poquito a poquito y eso tarda. Unos cinco días.
+ n18 voz 4.94 s (hueco 5.5) [whisper] oído: ¿Sabes en cuánto puede volver una nave de la estación espacial? En menos de cuatro horas.
+ n19 voz 5.67 s (hueco 6) [estimado] oído: O sea que tu barco está ahí nomás, a 120 metros, y un astronauta regresa antes que tú.
+listo en 2837 s -> ..\..\public\audio\pocos\saturacion\voz-cruda\medidas.json

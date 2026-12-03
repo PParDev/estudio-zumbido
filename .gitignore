@@ -1,0 +1,22 @@
+out/
+node_modules/
+.env
+
+# Chatterbox: Python, paquetes y modelo (~6 GB), se reinstalan, no se versionan
+herramientas/chatterbox/py311/
+herramientas/chatterbox/python/
+herramientas/chatterbox/hf/
+herramientas/chatterbox/uv-cache/
+herramientas/chatterbox/*.log
+
+# Renders de cada canal (se regeneran con npx remotion render)
+canales/*/out/
+
+# Qwen3-TTS: Python, paquetes y modelos (~12 GB); ver herramientas/qwen3tts/requirements.txt y README.md
+herramientas/qwen3tts/py311/
+herramientas/qwen3tts/paquetes/
+herramientas/qwen3tts/hf/
+
+# Python
+__pycache__/
+*.pyc
