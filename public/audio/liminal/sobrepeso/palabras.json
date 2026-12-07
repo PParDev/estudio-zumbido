@@ -1,0 +1,1661 @@
+{
+  "cinta": "sobrepeso (prueba, 88.0 s)",
+  "generado": "2026-12-04T06:31:21.433Z",
+  "tiempo": "segundos del video (88.0 s = 2640 cuadros a 30 fps)",
+  "nota": "Los tiempos por palabra son de Whisper sobre la toma de Qwen (medidas.json de voz-cruda-qwen), colocados donde el guion pone el \"Inicio\" de la frase (primer sample sobre −40 dBFS). Estimados (Whisper no coincidió con el guion): N12. fin = último tramo de 5 ms sobre −40 dBFS antes de la palabra siguiente. texto = como va en el karaoke (un renglón por frase); dice = lo que dice la voz. cuadro = floor(t × 30).",
+  "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de voz_ejemplo_12s.wav (corte de prueba)",
+  "frases": [
+    {
+      "id": "N0",
+      "texto": "No mires el espejo.",
+      "renglones": [
+        "No mires el espejo."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 0.266,
+      "fin": 1.227,
+      "tope": 2.9,
+      "palabras": [
+        {
+          "texto": "No",
+          "renglon": 0,
+          "inicio": 0.266,
+          "fin": 0.386,
+          "cuadroInicio": 7,
+          "cuadroFin": 11,
+          "dice": "No"
+        },
+        {
+          "texto": "mires",
+          "renglon": 0,
+          "inicio": 0.386,
+          "fin": 0.666,
+          "cuadroInicio": 11,
+          "cuadroFin": 19,
+          "dice": "mires"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 0.666,
+          "fin": 0.806,
+          "cuadroInicio": 19,
+          "cuadroFin": 24,
+          "dice": "el"
+        },
+        {
+          "texto": "espejo.",
+          "renglon": 0,
+          "inicio": 0.806,
+          "fin": 1.227,
+          "cuadroInicio": 24,
+          "cuadroFin": 36,
+          "dice": "espejo"
+        }
+      ]
+    },
+    {
+      "id": "N1",
+      "texto": "Es la una y doce de la mañana.",
+      "renglones": [
+        "Es la una y doce de la mañana."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 4.366,
+      "fin": 6.221,
+      "tope": 7.05,
+      "palabras": [
+        {
+          "texto": "Es",
+          "renglon": 0,
+          "inicio": 4.366,
+          "fin": 4.546,
+          "cuadroInicio": 130,
+          "cuadroFin": 136,
+          "dice": "Es"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 4.546,
+          "fin": 4.686,
+          "cuadroInicio": 136,
+          "cuadroFin": 140,
+          "dice": "la"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 4.686,
+          "fin": 4.926,
+          "cuadroInicio": 140,
+          "cuadroFin": 147,
+          "dice": "una"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 4.926,
+          "fin": 5.326,
+          "cuadroInicio": 147,
+          "cuadroFin": 159,
+          "dice": "y"
+        },
+        {
+          "texto": "doce",
+          "renglon": 0,
+          "inicio": 5.326,
+          "fin": 5.546,
+          "cuadroInicio": 159,
+          "cuadroFin": 166,
+          "dice": "doce"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 5.546,
+          "fin": 5.686,
+          "cuadroInicio": 166,
+          "cuadroFin": 170,
+          "dice": "de"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 5.686,
+          "fin": 5.806,
+          "cuadroInicio": 170,
+          "cuadroFin": 174,
+          "dice": "la"
+        },
+        {
+          "texto": "mañana.",
+          "renglon": 0,
+          "inicio": 5.806,
+          "fin": 6.221,
+          "cuadroInicio": 174,
+          "cuadroFin": 186,
+          "dice": "mañana"
+        }
+      ]
+    },
+    {
+      "id": "N2",
+      "texto": "Sales tarde de la oficina.",
+      "renglones": [
+        "Sales tarde de la oficina."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 7.167,
+      "fin": 8.589,
+      "tope": 9.45,
+      "palabras": [
+        {
+          "texto": "Sales",
+          "renglon": 0,
+          "inicio": 7.167,
+          "fin": 7.507,
+          "cuadroInicio": 215,
+          "cuadroFin": 225,
+          "dice": "Sales"
+        },
+        {
+          "texto": "tarde",
+          "renglon": 0,
+          "inicio": 7.507,
+          "fin": 7.787,
+          "cuadroInicio": 225,
+          "cuadroFin": 233,
+          "dice": "tarde"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 7.787,
+          "fin": 7.947,
+          "cuadroInicio": 233,
+          "cuadroFin": 238,
+          "dice": "de"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 7.947,
+          "fin": 8.047,
+          "cuadroInicio": 238,
+          "cuadroFin": 241,
+          "dice": "la"
+        },
+        {
+          "texto": "oficina.",
+          "renglon": 0,
+          "inicio": 8.047,
+          "fin": 8.589,
+          "cuadroInicio": 241,
+          "cuadroFin": 257,
+          "dice": "oficina"
+        }
+      ]
+    },
+    {
+      "id": "N3",
+      "texto": "Eres el último del edificio.",
+      "renglones": [
+        "Eres el último del edificio."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 9.568,
+      "fin": 11.38,
+      "tope": 12.25,
+      "palabras": [
+        {
+          "texto": "Eres",
+          "renglon": 0,
+          "inicio": 9.568,
+          "fin": 9.908,
+          "cuadroInicio": 287,
+          "cuadroFin": 297,
+          "dice": "Eres"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 9.908,
+          "fin": 10.188,
+          "cuadroInicio": 297,
+          "cuadroFin": 305,
+          "dice": "el"
+        },
+        {
+          "texto": "último",
+          "renglon": 0,
+          "inicio": 10.188,
+          "fin": 10.588,
+          "cuadroInicio": 305,
+          "cuadroFin": 317,
+          "dice": "último"
+        },
+        {
+          "texto": "del",
+          "renglon": 0,
+          "inicio": 10.588,
+          "fin": 10.848,
+          "cuadroInicio": 317,
+          "cuadroFin": 325,
+          "dice": "del"
+        },
+        {
+          "texto": "edificio.",
+          "renglon": 0,
+          "inicio": 10.848,
+          "fin": 11.38,
+          "cuadroInicio": 325,
+          "cuadroFin": 341,
+          "dice": "edificio"
+        }
+      ]
+    },
+    {
+      "id": "N4",
+      "texto": "Aprietas planta baja.",
+      "renglones": [
+        "Aprietas planta baja."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 12.369,
+      "fin": 13.487,
+      "tope": 14.45,
+      "palabras": [
+        {
+          "texto": "Aprietas",
+          "renglon": 0,
+          "inicio": 12.369,
+          "fin": 12.829,
+          "cuadroInicio": 371,
+          "cuadroFin": 384,
+          "dice": "Aprietas"
+        },
+        {
+          "texto": "planta",
+          "renglon": 0,
+          "inicio": 12.829,
+          "fin": 13.169,
+          "cuadroInicio": 384,
+          "cuadroFin": 395,
+          "dice": "planta"
+        },
+        {
+          "texto": "baja.",
+          "renglon": 0,
+          "inicio": 13.169,
+          "fin": 13.487,
+          "cuadroInicio": 395,
+          "cuadroFin": 404,
+          "dice": "baja"
+        }
+      ]
+    },
+    {
+      "id": "N5",
+      "texto": "La pantalla marca el peso.",
+      "renglones": [
+        "La pantalla marca el peso."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 14.566,
+      "fin": 15.943,
+      "tope": 16.75,
+      "palabras": [
+        {
+          "texto": "La",
+          "renglon": 0,
+          "inicio": 14.566,
+          "fin": 14.706,
+          "cuadroInicio": 436,
+          "cuadroFin": 441,
+          "dice": "La"
+        },
+        {
+          "texto": "pantalla",
+          "renglon": 0,
+          "inicio": 14.706,
+          "fin": 15.126,
+          "cuadroInicio": 441,
+          "cuadroFin": 453,
+          "dice": "pantalla"
+        },
+        {
+          "texto": "marca",
+          "renglon": 0,
+          "inicio": 15.126,
+          "fin": 15.435,
+          "cuadroInicio": 453,
+          "cuadroFin": 463,
+          "dice": "marca"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 15.466,
+          "fin": 15.57,
+          "cuadroInicio": 463,
+          "cuadroFin": 467,
+          "dice": "el"
+        },
+        {
+          "texto": "peso.",
+          "renglon": 0,
+          "inicio": 15.605,
+          "fin": 15.943,
+          "cuadroInicio": 468,
+          "cuadroFin": 478,
+          "dice": "peso"
+        }
+      ]
+    },
+    {
+      "id": "N6",
+      "texto": "Ciento cuarenta y un kilos.",
+      "renglones": [
+        "Ciento cuarenta y un kilos."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 16.867,
+      "fin": 18.444,
+      "tope": 19.65,
+      "palabras": [
+        {
+          "texto": "Ciento",
+          "renglon": 0,
+          "inicio": 16.867,
+          "fin": 17.307,
+          "cuadroInicio": 506,
+          "cuadroFin": 519,
+          "dice": "Ciento"
+        },
+        {
+          "texto": "cuarenta",
+          "renglon": 0,
+          "inicio": 17.307,
+          "fin": 17.707,
+          "cuadroInicio": 519,
+          "cuadroFin": 531,
+          "dice": "cuarenta"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 17.707,
+          "fin": 17.867,
+          "cuadroInicio": 531,
+          "cuadroFin": 536,
+          "dice": "y"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 17.867,
+          "fin": 17.927,
+          "cuadroInicio": 536,
+          "cuadroFin": 537,
+          "dice": "un"
+        },
+        {
+          "texto": "kilos.",
+          "renglon": 0,
+          "inicio": 17.927,
+          "fin": 18.444,
+          "cuadroInicio": 537,
+          "cuadroFin": 553,
+          "dice": "kilos"
+        }
+      ]
+    },
+    {
+      "id": "N7",
+      "texto": "Tú pesas setenta.",
+      "renglones": [
+        "Tú pesas setenta."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 19.767,
+      "fin": 20.705,
+      "tope": 22.25,
+      "palabras": [
+        {
+          "texto": "Tú",
+          "renglon": 0,
+          "inicio": 19.767,
+          "fin": 19.887,
+          "cuadroInicio": 593,
+          "cuadroFin": 596,
+          "dice": "Tú"
+        },
+        {
+          "texto": "pesas",
+          "renglon": 0,
+          "inicio": 19.887,
+          "fin": 20.227,
+          "cuadroInicio": 596,
+          "cuadroFin": 606,
+          "dice": "pesas"
+        },
+        {
+          "texto": "setenta.",
+          "renglon": 0,
+          "inicio": 20.227,
+          "fin": 20.705,
+          "cuadroInicio": 606,
+          "cuadroFin": 621,
+          "dice": "setenta"
+        }
+      ]
+    },
+    {
+      "id": "N8",
+      "texto": "Junto a los botones hay una hoja.",
+      "renglones": [
+        "Junto a los botones hay una hoja."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 22.367,
+      "fin": 24.083,
+      "tope": 25.05,
+      "palabras": [
+        {
+          "texto": "Junto",
+          "renglon": 0,
+          "inicio": 22.367,
+          "fin": 22.727,
+          "cuadroInicio": 671,
+          "cuadroFin": 681,
+          "dice": "Junto"
+        },
+        {
+          "texto": "a",
+          "renglon": 0,
+          "inicio": 22.727,
+          "fin": 22.807,
+          "cuadroInicio": 681,
+          "cuadroFin": 684,
+          "dice": "a"
+        },
+        {
+          "texto": "los",
+          "renglon": 0,
+          "inicio": 22.807,
+          "fin": 22.947,
+          "cuadroInicio": 684,
+          "cuadroFin": 688,
+          "dice": "los"
+        },
+        {
+          "texto": "botones",
+          "renglon": 0,
+          "inicio": 22.947,
+          "fin": 23.347,
+          "cuadroInicio": 688,
+          "cuadroFin": 700,
+          "dice": "botones"
+        },
+        {
+          "texto": "hay",
+          "renglon": 0,
+          "inicio": 23.347,
+          "fin": 23.547,
+          "cuadroInicio": 700,
+          "cuadroFin": 706,
+          "dice": "hay"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 23.547,
+          "fin": 23.727,
+          "cuadroInicio": 706,
+          "cuadroFin": 711,
+          "dice": "una"
+        },
+        {
+          "texto": "hoja.",
+          "renglon": 0,
+          "inicio": 23.727,
+          "fin": 24.083,
+          "cuadroInicio": 711,
+          "cuadroFin": 722,
+          "dice": "hoja"
+        }
+      ]
+    },
+    {
+      "id": "N9",
+      "texto": "Dos. Si la pantalla indica más peso del que usted lleva,",
+      "renglones": [
+        "Dos. Si la pantalla indica más peso del que usted lleva,"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 25.169,
+      "fin": 29.023,
+      "tope": 29.45,
+      "palabras": [
+        {
+          "texto": "Dos.",
+          "renglon": 0,
+          "inicio": 25.169,
+          "fin": 25.629,
+          "cuadroInicio": 755,
+          "cuadroFin": 768,
+          "dice": "Dos"
+        },
+        {
+          "texto": "Si",
+          "renglon": 0,
+          "inicio": 25.889,
+          "fin": 26.449,
+          "cuadroInicio": 776,
+          "cuadroFin": 793,
+          "dice": "Si"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 26.449,
+          "fin": 26.589,
+          "cuadroInicio": 793,
+          "cuadroFin": 797,
+          "dice": "la"
+        },
+        {
+          "texto": "pantalla",
+          "renglon": 0,
+          "inicio": 26.589,
+          "fin": 27.029,
+          "cuadroInicio": 797,
+          "cuadroFin": 810,
+          "dice": "pantalla"
+        },
+        {
+          "texto": "indica",
+          "renglon": 0,
+          "inicio": 27.029,
+          "fin": 27.409,
+          "cuadroInicio": 810,
+          "cuadroFin": 822,
+          "dice": "indica"
+        },
+        {
+          "texto": "más",
+          "renglon": 0,
+          "inicio": 27.409,
+          "fin": 27.629,
+          "cuadroInicio": 822,
+          "cuadroFin": 828,
+          "dice": "más"
+        },
+        {
+          "texto": "peso",
+          "renglon": 0,
+          "inicio": 27.629,
+          "fin": 27.969,
+          "cuadroInicio": 828,
+          "cuadroFin": 839,
+          "dice": "peso"
+        },
+        {
+          "texto": "del",
+          "renglon": 0,
+          "inicio": 27.969,
+          "fin": 28.149,
+          "cuadroInicio": 839,
+          "cuadroFin": 844,
+          "dice": "del"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 28.149,
+          "fin": 28.329,
+          "cuadroInicio": 844,
+          "cuadroFin": 849,
+          "dice": "que"
+        },
+        {
+          "texto": "usted",
+          "renglon": 0,
+          "inicio": 28.329,
+          "fin": 28.549,
+          "cuadroInicio": 849,
+          "cuadroFin": 856,
+          "dice": "usted"
+        },
+        {
+          "texto": "lleva,",
+          "renglon": 0,
+          "inicio": 28.549,
+          "fin": 29.023,
+          "cuadroInicio": 856,
+          "cuadroFin": 870,
+          "dice": "lleva"
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "texto": "no mire el espejo.",
+      "renglones": [
+        "no mire el espejo."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 29.565,
+      "fin": 30.554,
+      "tope": 31.45,
+      "palabras": [
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 29.565,
+          "fin": 29.745,
+          "cuadroInicio": 886,
+          "cuadroFin": 892,
+          "dice": "no"
+        },
+        {
+          "texto": "mire",
+          "renglon": 0,
+          "inicio": 29.745,
+          "fin": 29.985,
+          "cuadroInicio": 892,
+          "cuadroFin": 899,
+          "dice": "mire"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 29.985,
+          "fin": 30.085,
+          "cuadroInicio": 899,
+          "cuadroFin": 902,
+          "dice": "el"
+        },
+        {
+          "texto": "espejo.",
+          "renglon": 0,
+          "inicio": 30.085,
+          "fin": 30.554,
+          "cuadroInicio": 902,
+          "cuadroFin": 916,
+          "dice": "espejo"
+        }
+      ]
+    },
+    {
+      "id": "N11",
+      "texto": "Tres. No baje antes de llegar a su piso.",
+      "renglones": [
+        "Tres. No baje antes de llegar a su piso."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 31.567,
+      "fin": 34.22,
+      "tope": 34.85,
+      "palabras": [
+        {
+          "texto": "Tres.",
+          "renglon": 0,
+          "inicio": 31.567,
+          "fin": 31.922,
+          "cuadroInicio": 947,
+          "cuadroFin": 957,
+          "dice": "Tres"
+        },
+        {
+          "texto": "No",
+          "renglon": 0,
+          "inicio": 32.207,
+          "fin": 32.727,
+          "cuadroInicio": 966,
+          "cuadroFin": 981,
+          "dice": "No"
+        },
+        {
+          "texto": "baje",
+          "renglon": 0,
+          "inicio": 32.727,
+          "fin": 33.007,
+          "cuadroInicio": 981,
+          "cuadroFin": 990,
+          "dice": "baje"
+        },
+        {
+          "texto": "antes",
+          "renglon": 0,
+          "inicio": 33.007,
+          "fin": 33.227,
+          "cuadroInicio": 990,
+          "cuadroFin": 996,
+          "dice": "antes"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 33.227,
+          "fin": 33.367,
+          "cuadroInicio": 996,
+          "cuadroFin": 1001,
+          "dice": "de"
+        },
+        {
+          "texto": "llegar",
+          "renglon": 0,
+          "inicio": 33.367,
+          "fin": 33.627,
+          "cuadroInicio": 1001,
+          "cuadroFin": 1008,
+          "dice": "llegar"
+        },
+        {
+          "texto": "a",
+          "renglon": 0,
+          "inicio": 33.627,
+          "fin": 33.747,
+          "cuadroInicio": 1008,
+          "cuadroFin": 1012,
+          "dice": "a"
+        },
+        {
+          "texto": "su",
+          "renglon": 0,
+          "inicio": 33.747,
+          "fin": 33.847,
+          "cuadroInicio": 1012,
+          "cuadroFin": 1015,
+          "dice": "su"
+        },
+        {
+          "texto": "piso.",
+          "renglon": 0,
+          "inicio": 33.847,
+          "fin": 34.22,
+          "cuadroInicio": 1015,
+          "cuadroFin": 1026,
+          "dice": "piso"
+        }
+      ]
+    },
+    {
+      "id": "N12",
+      "texto": "Bajas. Nueve. Ocho.",
+      "renglones": [
+        "Bajas. Nueve. Ocho."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 34.997,
+      "fin": 37.022,
+      "tope": 38.45,
+      "palabras": [
+        {
+          "texto": "Bajas.",
+          "renglon": 0,
+          "inicio": 34.997,
+          "fin": 35.419,
+          "cuadroInicio": 1049,
+          "cuadroFin": 1062,
+          "dice": "Bajas"
+        },
+        {
+          "texto": "Nueve.",
+          "renglon": 0,
+          "inicio": 35.714,
+          "fin": 36.275,
+          "cuadroInicio": 1071,
+          "cuadroFin": 1088,
+          "dice": "Nueve"
+        },
+        {
+          "texto": "Ocho.",
+          "renglon": 0,
+          "inicio": 36.43,
+          "fin": 37.022,
+          "cuadroInicio": 1092,
+          "cuadroFin": 1110,
+          "dice": "Ocho"
+        }
+      ]
+    },
+    {
+      "id": "N13",
+      "texto": "El peso sube en cada piso.",
+      "renglones": [
+        "El peso sube en cada piso."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 38.569,
+      "fin": 39.831,
+      "tope": 41.65,
+      "palabras": [
+        {
+          "texto": "El",
+          "renglon": 0,
+          "inicio": 38.569,
+          "fin": 38.709,
+          "cuadroInicio": 1157,
+          "cuadroFin": 1161,
+          "dice": "El"
+        },
+        {
+          "texto": "peso",
+          "renglon": 0,
+          "inicio": 38.709,
+          "fin": 38.949,
+          "cuadroInicio": 1161,
+          "cuadroFin": 1168,
+          "dice": "peso"
+        },
+        {
+          "texto": "sube",
+          "renglon": 0,
+          "inicio": 38.949,
+          "fin": 39.229,
+          "cuadroInicio": 1168,
+          "cuadroFin": 1176,
+          "dice": "sube"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 39.229,
+          "fin": 39.349,
+          "cuadroInicio": 1176,
+          "cuadroFin": 1180,
+          "dice": "en"
+        },
+        {
+          "texto": "cada",
+          "renglon": 0,
+          "inicio": 39.349,
+          "fin": 39.489,
+          "cuadroInicio": 1180,
+          "cuadroFin": 1184,
+          "dice": "cada"
+        },
+        {
+          "texto": "piso.",
+          "renglon": 0,
+          "inicio": 39.489,
+          "fin": 39.831,
+          "cuadroInicio": 1184,
+          "cuadroFin": 1194,
+          "dice": "piso"
+        }
+      ]
+    },
+    {
+      "id": "N14",
+      "texto": "Ciento noventa.",
+      "renglones": [
+        "Ciento noventa."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 41.767,
+      "fin": 42.572,
+      "tope": 44.65,
+      "palabras": [
+        {
+          "texto": "Ciento",
+          "renglon": 0,
+          "inicio": 41.767,
+          "fin": 42.147,
+          "cuadroInicio": 1253,
+          "cuadroFin": 1264,
+          "dice": "Ciento"
+        },
+        {
+          "texto": "noventa.",
+          "renglon": 0,
+          "inicio": 42.147,
+          "fin": 42.572,
+          "cuadroInicio": 1264,
+          "cuadroFin": 1277,
+          "dice": "noventa"
+        }
+      ]
+    },
+    {
+      "id": "N15",
+      "texto": "El espejo está a tu espalda.",
+      "renglones": [
+        "El espejo está a tu espalda."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 44.769,
+      "fin": 46.1,
+      "tope": 48.45,
+      "palabras": [
+        {
+          "texto": "El",
+          "renglon": 0,
+          "inicio": 44.769,
+          "fin": 44.929,
+          "cuadroInicio": 1343,
+          "cuadroFin": 1347,
+          "dice": "El"
+        },
+        {
+          "texto": "espejo",
+          "renglon": 0,
+          "inicio": 44.929,
+          "fin": 45.309,
+          "cuadroInicio": 1347,
+          "cuadroFin": 1359,
+          "dice": "espejo"
+        },
+        {
+          "texto": "está",
+          "renglon": 0,
+          "inicio": 45.309,
+          "fin": 45.489,
+          "cuadroInicio": 1359,
+          "cuadroFin": 1364,
+          "dice": "está"
+        },
+        {
+          "texto": "a",
+          "renglon": 0,
+          "inicio": 45.489,
+          "fin": 45.584,
+          "cuadroInicio": 1364,
+          "cuadroFin": 1367,
+          "dice": "a"
+        },
+        {
+          "texto": "tu",
+          "renglon": 0,
+          "inicio": 45.609,
+          "fin": 45.689,
+          "cuadroInicio": 1368,
+          "cuadroFin": 1370,
+          "dice": "tu"
+        },
+        {
+          "texto": "espalda.",
+          "renglon": 0,
+          "inicio": 45.689,
+          "fin": 46.1,
+          "cuadroInicio": 1370,
+          "cuadroFin": 1382,
+          "dice": "espalda"
+        }
+      ]
+    },
+    {
+      "id": "N16",
+      "texto": "En el acero de las puertas te ves borroso.",
+      "renglones": [
+        "En el acero de las puertas te ves borroso."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 48.566,
+      "fin": 50.78,
+      "tope": 52.05,
+      "palabras": [
+        {
+          "texto": "En",
+          "renglon": 0,
+          "inicio": 48.566,
+          "fin": 48.746,
+          "cuadroInicio": 1456,
+          "cuadroFin": 1462,
+          "dice": "En"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 48.746,
+          "fin": 48.886,
+          "cuadroInicio": 1462,
+          "cuadroFin": 1466,
+          "dice": "el"
+        },
+        {
+          "texto": "acero",
+          "renglon": 0,
+          "inicio": 48.886,
+          "fin": 49.146,
+          "cuadroInicio": 1466,
+          "cuadroFin": 1474,
+          "dice": "acero"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 49.146,
+          "fin": 49.266,
+          "cuadroInicio": 1474,
+          "cuadroFin": 1477,
+          "dice": "de"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 49.266,
+          "fin": 49.406,
+          "cuadroInicio": 1477,
+          "cuadroFin": 1482,
+          "dice": "las"
+        },
+        {
+          "texto": "puertas",
+          "renglon": 0,
+          "inicio": 49.406,
+          "fin": 49.806,
+          "cuadroInicio": 1482,
+          "cuadroFin": 1494,
+          "dice": "puertas"
+        },
+        {
+          "texto": "te",
+          "renglon": 0,
+          "inicio": 49.806,
+          "fin": 50.026,
+          "cuadroInicio": 1494,
+          "cuadroFin": 1500,
+          "dice": "te"
+        },
+        {
+          "texto": "ves",
+          "renglon": 0,
+          "inicio": 50.026,
+          "fin": 50.226,
+          "cuadroInicio": 1500,
+          "cuadroFin": 1506,
+          "dice": "ves"
+        },
+        {
+          "texto": "borroso.",
+          "renglon": 0,
+          "inicio": 50.226,
+          "fin": 50.78,
+          "cuadroInicio": 1506,
+          "cuadroFin": 1523,
+          "dice": "borroso"
+        }
+      ]
+    },
+    {
+      "id": "N17",
+      "texto": "Y a tu lado, otra mancha.",
+      "renglones": [
+        "Y a tu lado, otra mancha."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 52.166,
+      "fin": 54.054,
+      "tope": 54.85,
+      "palabras": [
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 52.166,
+          "fin": 52.266,
+          "cuadroInicio": 1564,
+          "cuadroFin": 1567,
+          "dice": "Y"
+        },
+        {
+          "texto": "a",
+          "renglon": 0,
+          "inicio": 52.266,
+          "fin": 52.366,
+          "cuadroInicio": 1567,
+          "cuadroFin": 1570,
+          "dice": "a"
+        },
+        {
+          "texto": "tu",
+          "renglon": 0,
+          "inicio": 52.366,
+          "fin": 52.466,
+          "cuadroInicio": 1570,
+          "cuadroFin": 1573,
+          "dice": "tu"
+        },
+        {
+          "texto": "lado,",
+          "renglon": 0,
+          "inicio": 52.466,
+          "fin": 52.796,
+          "cuadroInicio": 1573,
+          "cuadroFin": 1583,
+          "dice": "lado"
+        },
+        {
+          "texto": "otra",
+          "renglon": 0,
+          "inicio": 53.026,
+          "fin": 53.586,
+          "cuadroInicio": 1590,
+          "cuadroFin": 1607,
+          "dice": "otra"
+        },
+        {
+          "texto": "mancha.",
+          "renglon": 0,
+          "inicio": 53.586,
+          "fin": 54.054,
+          "cuadroInicio": 1607,
+          "cuadroFin": 1621,
+          "dice": "mancha"
+        }
+      ]
+    },
+    {
+      "id": "N18",
+      "texto": "Más alta que tú.",
+      "renglones": [
+        "Más alta que tú."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 54.968,
+      "fin": 55.877,
+      "tope": 56.9,
+      "palabras": [
+        {
+          "texto": "Más",
+          "renglon": 0,
+          "inicio": 54.968,
+          "fin": 55.248,
+          "cuadroInicio": 1649,
+          "cuadroFin": 1657,
+          "dice": "Más"
+        },
+        {
+          "texto": "alta",
+          "renglon": 0,
+          "inicio": 55.248,
+          "fin": 55.488,
+          "cuadroInicio": 1657,
+          "cuadroFin": 1664,
+          "dice": "alta"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 55.488,
+          "fin": 55.648,
+          "cuadroInicio": 1664,
+          "cuadroFin": 1669,
+          "dice": "que"
+        },
+        {
+          "texto": "tú.",
+          "renglon": 0,
+          "inicio": 55.648,
+          "fin": 55.877,
+          "cuadroInicio": 1669,
+          "cuadroFin": 1676,
+          "dice": "tú"
+        }
+      ]
+    },
+    {
+      "id": "N19",
+      "texto": "Se detiene.",
+      "renglones": [
+        "Se detiene."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 60.566,
+      "fin": 61.186,
+      "tope": 63.05,
+      "palabras": [
+        {
+          "texto": "Se",
+          "renglon": 0,
+          "inicio": 60.566,
+          "fin": 60.726,
+          "cuadroInicio": 1816,
+          "cuadroFin": 1821,
+          "dice": "Se"
+        },
+        {
+          "texto": "detiene.",
+          "renglon": 0,
+          "inicio": 60.726,
+          "fin": 61.186,
+          "cuadroInicio": 1821,
+          "cuadroFin": 1835,
+          "dice": "detiene"
+        }
+      ]
+    },
+    {
+      "id": "N20",
+      "texto": "Las puertas se abren.",
+      "renglones": [
+        "Las puertas se abren."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 63.167,
+      "fin": 64.138,
+      "tope": 65.45,
+      "palabras": [
+        {
+          "texto": "Las",
+          "renglon": 0,
+          "inicio": 63.167,
+          "fin": 63.367,
+          "cuadroInicio": 1894,
+          "cuadroFin": 1900,
+          "dice": "Las"
+        },
+        {
+          "texto": "puertas",
+          "renglon": 0,
+          "inicio": 63.367,
+          "fin": 63.667,
+          "cuadroInicio": 1900,
+          "cuadroFin": 1909,
+          "dice": "puertas"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 63.667,
+          "fin": 63.867,
+          "cuadroInicio": 1909,
+          "cuadroFin": 1915,
+          "dice": "se"
+        },
+        {
+          "texto": "abren.",
+          "renglon": 0,
+          "inicio": 63.867,
+          "fin": 64.138,
+          "cuadroInicio": 1915,
+          "cuadroFin": 1924,
+          "dice": "abren"
+        }
+      ]
+    },
+    {
+      "id": "N21",
+      "texto": "Afuera no hay número de piso.",
+      "renglones": [
+        "Afuera no hay número de piso."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 65.567,
+      "fin": 67.106,
+      "tope": 68.45,
+      "palabras": [
+        {
+          "texto": "Afuera",
+          "renglon": 0,
+          "inicio": 65.567,
+          "fin": 66.007,
+          "cuadroInicio": 1967,
+          "cuadroFin": 1980,
+          "dice": "Afuera"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 66.007,
+          "fin": 66.167,
+          "cuadroInicio": 1980,
+          "cuadroFin": 1985,
+          "dice": "no"
+        },
+        {
+          "texto": "hay",
+          "renglon": 0,
+          "inicio": 66.167,
+          "fin": 66.287,
+          "cuadroInicio": 1985,
+          "cuadroFin": 1988,
+          "dice": "hay"
+        },
+        {
+          "texto": "número",
+          "renglon": 0,
+          "inicio": 66.287,
+          "fin": 66.547,
+          "cuadroInicio": 1988,
+          "cuadroFin": 1996,
+          "dice": "número"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 66.547,
+          "fin": 66.757,
+          "cuadroInicio": 1996,
+          "cuadroFin": 2002,
+          "dice": "de"
+        },
+        {
+          "texto": "piso.",
+          "renglon": 0,
+          "inicio": 66.767,
+          "fin": 67.106,
+          "cuadroInicio": 2003,
+          "cuadroFin": 2013,
+          "dice": "piso"
+        }
+      ]
+    },
+    {
+      "id": "N22",
+      "texto": "Regla cuatro. Esperas a que se cierren.",
+      "renglones": [
+        "Regla cuatro. Esperas a que se cierren."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 68.566,
+      "fin": 70.951,
+      "tope": 71.5,
+      "palabras": [
+        {
+          "texto": "Regla",
+          "renglon": 0,
+          "inicio": 68.566,
+          "fin": 68.886,
+          "cuadroInicio": 2056,
+          "cuadroFin": 2066,
+          "dice": "Regla"
+        },
+        {
+          "texto": "cuatro.",
+          "renglon": 0,
+          "inicio": 68.886,
+          "fin": 69.306,
+          "cuadroInicio": 2066,
+          "cuadroFin": 2079,
+          "dice": "cuatro"
+        },
+        {
+          "texto": "Esperas",
+          "renglon": 0,
+          "inicio": 69.486,
+          "fin": 70.186,
+          "cuadroInicio": 2084,
+          "cuadroFin": 2105,
+          "dice": "Esperas"
+        },
+        {
+          "texto": "a",
+          "renglon": 0,
+          "inicio": 70.186,
+          "fin": 70.266,
+          "cuadroInicio": 2105,
+          "cuadroFin": 2107,
+          "dice": "a"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 70.266,
+          "fin": 70.366,
+          "cuadroInicio": 2107,
+          "cuadroFin": 2110,
+          "dice": "que"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 70.366,
+          "fin": 70.526,
+          "cuadroInicio": 2110,
+          "cuadroFin": 2115,
+          "dice": "se"
+        },
+        {
+          "texto": "cierren.",
+          "renglon": 0,
+          "inicio": 70.526,
+          "fin": 70.951,
+          "cuadroInicio": 2115,
+          "cuadroFin": 2128,
+          "dice": "cierren"
+        }
+      ]
+    },
+    {
+      "id": "N23",
+      "texto": "El peso baja.",
+      "renglones": [
+        "El peso baja."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 74.367,
+      "fin": 75.191,
+      "tope": 77.25,
+      "palabras": [
+        {
+          "texto": "El",
+          "renglon": 0,
+          "inicio": 74.367,
+          "fin": 74.522,
+          "cuadroInicio": 2231,
+          "cuadroFin": 2235,
+          "dice": "El"
+        },
+        {
+          "texto": "peso",
+          "renglon": 0,
+          "inicio": 74.527,
+          "fin": 74.787,
+          "cuadroInicio": 2235,
+          "cuadroFin": 2243,
+          "dice": "peso"
+        },
+        {
+          "texto": "baja.",
+          "renglon": 0,
+          "inicio": 74.787,
+          "fin": 75.191,
+          "cuadroInicio": 2243,
+          "cuadroFin": 2255,
+          "dice": "baja"
+        }
+      ]
+    },
+    {
+      "id": "N24",
+      "texto": "Setenta.",
+      "renglones": [
+        "Setenta."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 77.368,
+      "fin": 78.2,
+      "tope": 80.85,
+      "palabras": [
+        {
+          "texto": "Setenta.",
+          "renglon": 0,
+          "inicio": 77.368,
+          "fin": 78.2,
+          "cuadroInicio": 2321,
+          "cuadroFin": 2345,
+          "dice": "Setenta"
+        }
+      ]
+    },
+    {
+      "id": "N25",
+      "texto": "Sigues bajando.",
+      "renglones": [
+        "Sigues bajando."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 80.966,
+      "fin": 81.776,
+      "tope": 82.85,
+      "palabras": [
+        {
+          "texto": "Sigues",
+          "renglon": 0,
+          "inicio": 80.966,
+          "fin": 81.326,
+          "cuadroInicio": 2428,
+          "cuadroFin": 2439,
+          "dice": "Sigues"
+        },
+        {
+          "texto": "bajando.",
+          "renglon": 0,
+          "inicio": 81.326,
+          "fin": 81.776,
+          "cuadroInicio": 2439,
+          "cuadroFin": 2453,
+          "dice": "bajando"
+        }
+      ]
+    },
+    {
+      "id": "N26",
+      "texto": "En el acero de las puertas,",
+      "renglones": [
+        "En el acero de las puertas,"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 82.966,
+      "fin": 84.32,
+      "tope": 84.85,
+      "palabras": [
+        {
+          "texto": "En",
+          "renglon": 0,
+          "inicio": 82.966,
+          "fin": 83.126,
+          "cuadroInicio": 2488,
+          "cuadroFin": 2493,
+          "dice": "En"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 83.126,
+          "fin": 83.226,
+          "cuadroInicio": 2493,
+          "cuadroFin": 2496,
+          "dice": "el"
+        },
+        {
+          "texto": "acero",
+          "renglon": 0,
+          "inicio": 83.226,
+          "fin": 83.586,
+          "cuadroInicio": 2496,
+          "cuadroFin": 2507,
+          "dice": "acero"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 83.586,
+          "fin": 83.686,
+          "cuadroInicio": 2507,
+          "cuadroFin": 2510,
+          "dice": "de"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 83.686,
+          "fin": 83.846,
+          "cuadroInicio": 2510,
+          "cuadroFin": 2515,
+          "dice": "las"
+        },
+        {
+          "texto": "puertas,",
+          "renglon": 0,
+          "inicio": 83.846,
+          "fin": 84.32,
+          "cuadroInicio": 2515,
+          "cuadroFin": 2529,
+          "dice": "puertas"
+        }
+      ]
+    },
+    {
+      "id": "N27",
+      "texto": "ya no hay nadie.",
+      "renglones": [
+        "ya no hay nadie."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "inicio": 84.966,
+      "fin": 85.718,
+      "tope": 86.45,
+      "palabras": [
+        {
+          "texto": "ya",
+          "renglon": 0,
+          "inicio": 84.966,
+          "fin": 85.106,
+          "cuadroInicio": 2548,
+          "cuadroFin": 2553,
+          "dice": "ya"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 85.106,
+          "fin": 85.266,
+          "cuadroInicio": 2553,
+          "cuadroFin": 2557,
+          "dice": "no"
+        },
+        {
+          "texto": "hay",
+          "renglon": 0,
+          "inicio": 85.266,
+          "fin": 85.406,
+          "cuadroInicio": 2557,
+          "cuadroFin": 2562,
+          "dice": "hay"
+        },
+        {
+          "texto": "nadie.",
+          "renglon": 0,
+          "inicio": 85.406,
+          "fin": 85.718,
+          "cuadroInicio": 2562,
+          "cuadroFin": 2571,
+          "dice": "nadie"
+        }
+      ]
+    }
+  ]
+}

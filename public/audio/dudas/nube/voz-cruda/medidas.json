@@ -1,0 +1,3240 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de plancton_ref.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-03T23:02:33",
+ "medidas": [
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "Una nube tan esponjosa... ¿cuánto pesará?",
+   "hueco": 2,
+   "total": 2.72,
+   "inicio": 0.03,
+   "voz": 2.605,
+   "sobra": -0.605,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Una",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "nube",
+     "t": 0.2,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "tan",
+     "t": 0.46,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "esponjosa",
+     "t": 0.72,
+     "pos": 13,
+     "largo": 9
+    },
+    {
+     "texto": "cuánto",
+     "t": 1.6,
+     "pos": 26,
+     "largo": 6
+    },
+    {
+     "texto": "pesará",
+     "t": 2.2,
+     "pos": 34,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Una nube tan esponjosa, ¿cuánto pesará?"
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "Una nube tan esponjosa... ¿cuánto pesará?",
+   "hueco": 2,
+   "total": 2.4094,
+   "inicio": 0.03,
+   "voz": 2.32,
+   "sobra": -0.32,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Una",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "nube",
+     "t": 0.1786,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "tan",
+     "t": 0.4107,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "esponjosa",
+     "t": 0.6429,
+     "pos": 13,
+     "largo": 9
+    },
+    {
+     "texto": "cuánto",
+     "t": 1.4286,
+     "pos": 26,
+     "largo": 6
+    },
+    {
+     "texto": "pesará",
+     "t": 1.9643,
+     "pos": 34,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Una nube tan esponjosa, ¿cuánto pesará?"
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "Una nube tan esponjosa... ¿cuánto pesará?",
+   "hueco": 2,
+   "total": 2.16,
+   "inicio": 0.015,
+   "voz": 2.085,
+   "sobra": -0.085,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Una",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "nube",
+     "t": 0.16,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "tan",
+     "t": 0.368,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "esponjosa",
+     "t": 0.576,
+     "pos": 13,
+     "largo": 9
+    },
+    {
+     "texto": "cuánto",
+     "t": 1.28,
+     "pos": 26,
+     "largo": 6
+    },
+    {
+     "texto": "pesará",
+     "t": 1.76,
+     "pos": 34,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Una nube tan esponjosa, ¿cuánto pesará?"
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "¿Nada? ¿Lo que pesa una almohada?",
+   "hueco": 2,
+   "total": 2.205,
+   "inicio": 0.03,
+   "voz": 2.12,
+   "sobra": -0.12,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "Nada",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "Lo",
+     "t": 0.56,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.94,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "pesa",
+     "t": 1.06,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "una",
+     "t": 1.42,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "almohada",
+     "t": 1.62,
+     "pos": 24,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Nada? ¿Lo que pesa una almohada?"
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "¿Nada? ¿Lo que pesa una almohada?",
+   "hueco": 2,
+   "total": 1.9481,
+   "inicio": 0.015,
+   "voz": 1.905,
+   "sobra": 0.095,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "Nada",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "Lo",
+     "t": 0.5,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.8393,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "pesa",
+     "t": 0.9464,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "una",
+     "t": 1.2679,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "almohada",
+     "t": 1.4464,
+     "pos": 24,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Nada? ¿Lo que pesa una almohada?"
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "¿Nada? ¿Lo que pesa una almohada?",
+   "hueco": 2,
+   "total": 1.7493,
+   "inicio": 0.015,
+   "voz": 1.71,
+   "sobra": 0.29,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "Nada",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "Lo",
+     "t": 0.448,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.752,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "pesa",
+     "t": 0.848,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "una",
+     "t": 1.136,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "almohada",
+     "t": 1.296,
+     "pos": 24,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Nada? ¿Lo que pesa una almohada?"
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "Congelemos el cielo. Esta nube es de las chiquitas, y aun así mide como un kilómetro por lado.",
+   "hueco": 2,
+   "total": 5.76,
+   "inicio": 0.02,
+   "voz": 5.72,
+   "sobra": -3.72,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "Congelemos",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 10
+    },
+    {
+     "texto": "el",
+     "t": 0.56,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 0.72,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "Esta",
+     "t": 1.68,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "nube",
+     "t": 1.86,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 2.16,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 2.46,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 2.56,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "chiquitas",
+     "t": 2.7,
+     "pos": 41,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 3.22,
+     "pos": 52,
+     "largo": 1
+    },
+    {
+     "texto": "aun",
+     "t": 3.48,
+     "pos": 54,
+     "largo": 3
+    },
+    {
+     "texto": "así",
+     "t": 3.66,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "mide",
+     "t": 3.94,
+     "pos": 62,
+     "largo": 4
+    },
+    {
+     "texto": "como",
+     "t": 4.32,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "un",
+     "t": 4.56,
+     "pos": 72,
+     "largo": 2
+    },
+    {
+     "texto": "kilómetro",
+     "t": 4.74,
+     "pos": 75,
+     "largo": 9
+    },
+    {
+     "texto": "por",
+     "t": 5.18,
+     "pos": 85,
+     "largo": 3
+    },
+    {
+     "texto": "lado",
+     "t": 5.42,
+     "pos": 89,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Congelemos el cielo. Esta nube es de las chiquitas y aún así mide como un kilómetro por lado."
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "Congelemos el cielo. Esta nube es de las chiquitas, y aun así mide como un kilómetro por lado.",
+   "hueco": 2,
+   "total": 5.1482,
+   "inicio": 0.01,
+   "voz": 5.12,
+   "sobra": -3.12,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "Congelemos",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 10
+    },
+    {
+     "texto": "el",
+     "t": 0.5,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 0.6429,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "Esta",
+     "t": 1.5,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "nube",
+     "t": 1.6607,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 1.9286,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 2.1964,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 2.2857,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "chiquitas",
+     "t": 2.4107,
+     "pos": 41,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 2.875,
+     "pos": 52,
+     "largo": 1
+    },
+    {
+     "texto": "aun",
+     "t": 3.1071,
+     "pos": 54,
+     "largo": 3
+    },
+    {
+     "texto": "así",
+     "t": 3.2679,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "mide",
+     "t": 3.5179,
+     "pos": 62,
+     "largo": 4
+    },
+    {
+     "texto": "como",
+     "t": 3.8571,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "un",
+     "t": 4.0714,
+     "pos": 72,
+     "largo": 2
+    },
+    {
+     "texto": "kilómetro",
+     "t": 4.2321,
+     "pos": 75,
+     "largo": 9
+    },
+    {
+     "texto": "por",
+     "t": 4.625,
+     "pos": 85,
+     "largo": 3
+    },
+    {
+     "texto": "lado",
+     "t": 4.8393,
+     "pos": 89,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Congelemos el cielo. Esta nube es de las chiquitas y aún así mide como un kilómetro por lado."
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "Congelemos el cielo. Esta nube es de las chiquitas, y aun así mide como un kilómetro por lado.",
+   "hueco": 2,
+   "total": 4.6206,
+   "inicio": 0.01,
+   "voz": 4.59,
+   "sobra": -2.59,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "Congelemos",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 10
+    },
+    {
+     "texto": "el",
+     "t": 0.448,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 0.576,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "Esta",
+     "t": 1.344,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "nube",
+     "t": 1.488,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 1.728,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 1.968,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 2.048,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "chiquitas",
+     "t": 2.16,
+     "pos": 41,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 2.576,
+     "pos": 52,
+     "largo": 1
+    },
+    {
+     "texto": "aun",
+     "t": 2.784,
+     "pos": 54,
+     "largo": 3
+    },
+    {
+     "texto": "así",
+     "t": 2.928,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "mide",
+     "t": 3.152,
+     "pos": 62,
+     "largo": 4
+    },
+    {
+     "texto": "como",
+     "t": 3.456,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "un",
+     "t": 3.648,
+     "pos": 72,
+     "largo": 2
+    },
+    {
+     "texto": "kilómetro",
+     "t": 3.792,
+     "pos": 75,
+     "largo": 9
+    },
+    {
+     "texto": "por",
+     "t": 4.144,
+     "pos": 85,
+     "largo": 3
+    },
+    {
+     "texto": "lado",
+     "t": 4.336,
+     "pos": 89,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Congelemos el cielo. Esta nube es de las chiquitas y aún así mide como un kilómetro por lado."
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "Por dentro es casi puro aire. El agua va en gotitas tan chiquitas que en un metro cúbico hay como medio gramo: unas diez gotas.",
+   "hueco": 2,
+   "total": 6.85,
+   "inicio": 0.03,
+   "voz": 6.76,
+   "sobra": -4.76,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "dentro",
+     "t": 0.22,
+     "pos": 4,
+     "largo": 6
+    },
+    {
+     "texto": "es",
+     "t": 0.48,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "casi",
+     "t": 0.64,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "puro",
+     "t": 0.86,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "aire",
+     "t": 1.1,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "El",
+     "t": 1.62,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.94,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "va",
+     "t": 2.16,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "en",
+     "t": 2.32,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "gotitas",
+     "t": 2.36,
+     "pos": 44,
+     "largo": 7
+    },
+    {
+     "texto": "tan",
+     "t": 2.74,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "chiquitas",
+     "t": 2.92,
+     "pos": 56,
+     "largo": 9
+    },
+    {
+     "texto": "que",
+     "t": 3.36,
+     "pos": 66,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 3.54,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 3.66,
+     "pos": 73,
+     "largo": 2
+    },
+    {
+     "texto": "metro",
+     "t": 3.78,
+     "pos": 76,
+     "largo": 5
+    },
+    {
+     "texto": "cúbico",
+     "t": 4.0,
+     "pos": 82,
+     "largo": 6
+    },
+    {
+     "texto": "hay",
+     "t": 4.4,
+     "pos": 89,
+     "largo": 3
+    },
+    {
+     "texto": "como",
+     "t": 4.6,
+     "pos": 93,
+     "largo": 4
+    },
+    {
+     "texto": "medio",
+     "t": 4.8,
+     "pos": 98,
+     "largo": 5
+    },
+    {
+     "texto": "gramo",
+     "t": 5.06,
+     "pos": 104,
+     "largo": 5
+    },
+    {
+     "texto": "unas",
+     "t": 5.72,
+     "pos": 111,
+     "largo": 4
+    },
+    {
+     "texto": "diez",
+     "t": 6.1,
+     "pos": 116,
+     "largo": 4
+    },
+    {
+     "texto": "gotas",
+     "t": 6.3,
+     "pos": 121,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Por dentro es casi puro aire, el agua va en gotitas tan chiquitas que en un metro cúbico hay como medio gramo, unas 10 gotas."
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "Por dentro es casi puro aire. El agua va en gotitas tan chiquitas que en un metro cúbico hay como medio gramo: unas diez gotas.",
+   "hueco": 2,
+   "total": 6.1104,
+   "inicio": 0.02,
+   "voz": 6.055,
+   "sobra": -4.055,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "dentro",
+     "t": 0.1964,
+     "pos": 4,
+     "largo": 6
+    },
+    {
+     "texto": "es",
+     "t": 0.4286,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "casi",
+     "t": 0.5714,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "puro",
+     "t": 0.7679,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "aire",
+     "t": 0.9821,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "El",
+     "t": 1.4464,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.7321,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "va",
+     "t": 1.9286,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "en",
+     "t": 2.0714,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "gotitas",
+     "t": 2.1071,
+     "pos": 44,
+     "largo": 7
+    },
+    {
+     "texto": "tan",
+     "t": 2.4464,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "chiquitas",
+     "t": 2.6071,
+     "pos": 56,
+     "largo": 9
+    },
+    {
+     "texto": "que",
+     "t": 3.0,
+     "pos": 66,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 3.1607,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 3.2679,
+     "pos": 73,
+     "largo": 2
+    },
+    {
+     "texto": "metro",
+     "t": 3.375,
+     "pos": 76,
+     "largo": 5
+    },
+    {
+     "texto": "cúbico",
+     "t": 3.5714,
+     "pos": 82,
+     "largo": 6
+    },
+    {
+     "texto": "hay",
+     "t": 3.9286,
+     "pos": 89,
+     "largo": 3
+    },
+    {
+     "texto": "como",
+     "t": 4.1071,
+     "pos": 93,
+     "largo": 4
+    },
+    {
+     "texto": "medio",
+     "t": 4.2857,
+     "pos": 98,
+     "largo": 5
+    },
+    {
+     "texto": "gramo",
+     "t": 4.5179,
+     "pos": 104,
+     "largo": 5
+    },
+    {
+     "texto": "unas",
+     "t": 5.1071,
+     "pos": 111,
+     "largo": 4
+    },
+    {
+     "texto": "diez",
+     "t": 5.4464,
+     "pos": 116,
+     "largo": 4
+    },
+    {
+     "texto": "gotas",
+     "t": 5.625,
+     "pos": 121,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Por dentro es casi puro aire, el agua va en gotitas tan chiquitas que en un metro cúbico hay como medio gramo, unas 10 gotas."
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "Por dentro es casi puro aire. El agua va en gotitas tan chiquitas que en un metro cúbico hay como medio gramo: unas diez gotas.",
+   "hueco": 2,
+   "total": 5.4631,
+   "inicio": 0.02,
+   "voz": 5.425,
+   "sobra": -3.425,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "dentro",
+     "t": 0.176,
+     "pos": 4,
+     "largo": 6
+    },
+    {
+     "texto": "es",
+     "t": 0.384,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "casi",
+     "t": 0.512,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "puro",
+     "t": 0.688,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "aire",
+     "t": 0.88,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "El",
+     "t": 1.296,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.552,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "va",
+     "t": 1.728,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "en",
+     "t": 1.856,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "gotitas",
+     "t": 1.888,
+     "pos": 44,
+     "largo": 7
+    },
+    {
+     "texto": "tan",
+     "t": 2.192,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "chiquitas",
+     "t": 2.336,
+     "pos": 56,
+     "largo": 9
+    },
+    {
+     "texto": "que",
+     "t": 2.688,
+     "pos": 66,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 2.832,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 2.928,
+     "pos": 73,
+     "largo": 2
+    },
+    {
+     "texto": "metro",
+     "t": 3.024,
+     "pos": 76,
+     "largo": 5
+    },
+    {
+     "texto": "cúbico",
+     "t": 3.2,
+     "pos": 82,
+     "largo": 6
+    },
+    {
+     "texto": "hay",
+     "t": 3.52,
+     "pos": 89,
+     "largo": 3
+    },
+    {
+     "texto": "como",
+     "t": 3.68,
+     "pos": 93,
+     "largo": 4
+    },
+    {
+     "texto": "medio",
+     "t": 3.84,
+     "pos": 98,
+     "largo": 5
+    },
+    {
+     "texto": "gramo",
+     "t": 4.048,
+     "pos": 104,
+     "largo": 5
+    },
+    {
+     "texto": "unas",
+     "t": 4.576,
+     "pos": 111,
+     "largo": 4
+    },
+    {
+     "texto": "diez",
+     "t": 4.88,
+     "pos": 116,
+     "largo": 4
+    },
+    {
+     "texto": "gotas",
+     "t": 5.04,
+     "pos": 121,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Por dentro es casi puro aire, el agua va en gotitas tan chiquitas que en un metro cúbico hay como medio gramo, unas 10 gotas."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "Pero en esta nube caben mil millones de esos cubos. Súmalos... ¡y salen unas quinientas toneladas! Como cien elefantes.",
+   "hueco": 2,
+   "total": 7.415,
+   "inicio": 0.03,
+   "voz": 7.235,
+   "sobra": -5.235,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.18,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "esta",
+     "t": 0.34,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "nube",
+     "t": 0.54,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "caben",
+     "t": 0.8,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "mil",
+     "t": 1.12,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "millones",
+     "t": 1.38,
+     "pos": 28,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 1.74,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "esos",
+     "t": 1.94,
+     "pos": 40,
+     "largo": 4
+    },
+    {
+     "texto": "cubos",
+     "t": 2.2,
+     "pos": 45,
+     "largo": 5
+    },
+    {
+     "texto": "Súmalos",
+     "t": 3.08,
+     "pos": 52,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 3.62,
+     "pos": 63,
+     "largo": 1
+    },
+    {
+     "texto": "salen",
+     "t": 4.0,
+     "pos": 66,
+     "largo": 5
+    },
+    {
+     "texto": "unas",
+     "t": 4.36,
+     "pos": 72,
+     "largo": 4
+    },
+    {
+     "texto": "quinientas",
+     "t": 4.68,
+     "pos": 77,
+     "largo": 10
+    },
+    {
+     "texto": "toneladas",
+     "t": 5.08,
+     "pos": 88,
+     "largo": 9
+    },
+    {
+     "texto": "Como",
+     "t": 5.94,
+     "pos": 99,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 6.28,
+     "pos": 104,
+     "largo": 4
+    },
+    {
+     "texto": "elefantes",
+     "t": 6.6,
+     "pos": 109,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Pero en esta nube caben mil millones de esos cubos. Súmalos y salen unas 500 toneladas, como 100 elefantes."
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "Pero en esta nube caben mil millones de esos cubos. Súmalos... ¡y salen unas quinientas toneladas! Como cien elefantes.",
+   "hueco": 2,
+   "total": 6.6205,
+   "inicio": 0.02,
+   "voz": 6.48,
+   "sobra": -4.48,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.1607,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "esta",
+     "t": 0.3036,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "nube",
+     "t": 0.4821,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "caben",
+     "t": 0.7143,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "mil",
+     "t": 1.0,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "millones",
+     "t": 1.2321,
+     "pos": 28,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 1.5536,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "esos",
+     "t": 1.7321,
+     "pos": 40,
+     "largo": 4
+    },
+    {
+     "texto": "cubos",
+     "t": 1.9643,
+     "pos": 45,
+     "largo": 5
+    },
+    {
+     "texto": "Súmalos",
+     "t": 2.75,
+     "pos": 52,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 3.2321,
+     "pos": 63,
+     "largo": 1
+    },
+    {
+     "texto": "salen",
+     "t": 3.5714,
+     "pos": 66,
+     "largo": 5
+    },
+    {
+     "texto": "unas",
+     "t": 3.8929,
+     "pos": 72,
+     "largo": 4
+    },
+    {
+     "texto": "quinientas",
+     "t": 4.1786,
+     "pos": 77,
+     "largo": 10
+    },
+    {
+     "texto": "toneladas",
+     "t": 4.5357,
+     "pos": 88,
+     "largo": 9
+    },
+    {
+     "texto": "Como",
+     "t": 5.3036,
+     "pos": 99,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 5.6071,
+     "pos": 104,
+     "largo": 4
+    },
+    {
+     "texto": "elefantes",
+     "t": 5.8929,
+     "pos": 109,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Pero en esta nube caben mil millones de esos cubos. Súmalos y salen unas 500 toneladas, como 100 elefantes."
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "Pero en esta nube caben mil millones de esos cubos. Súmalos... ¡y salen unas quinientas toneladas! Como cien elefantes.",
+   "hueco": 2,
+   "total": 5.9401,
+   "inicio": 0.01,
+   "voz": 5.815,
+   "sobra": -3.815,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.144,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "esta",
+     "t": 0.272,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "nube",
+     "t": 0.432,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "caben",
+     "t": 0.64,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "mil",
+     "t": 0.896,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "millones",
+     "t": 1.104,
+     "pos": 28,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 1.392,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "esos",
+     "t": 1.552,
+     "pos": 40,
+     "largo": 4
+    },
+    {
+     "texto": "cubos",
+     "t": 1.76,
+     "pos": 45,
+     "largo": 5
+    },
+    {
+     "texto": "Súmalos",
+     "t": 2.464,
+     "pos": 52,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 2.896,
+     "pos": 63,
+     "largo": 1
+    },
+    {
+     "texto": "salen",
+     "t": 3.2,
+     "pos": 66,
+     "largo": 5
+    },
+    {
+     "texto": "unas",
+     "t": 3.488,
+     "pos": 72,
+     "largo": 4
+    },
+    {
+     "texto": "quinientas",
+     "t": 3.744,
+     "pos": 77,
+     "largo": 10
+    },
+    {
+     "texto": "toneladas",
+     "t": 4.064,
+     "pos": 88,
+     "largo": 9
+    },
+    {
+     "texto": "Como",
+     "t": 4.752,
+     "pos": 99,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 5.024,
+     "pos": 104,
+     "largo": 4
+    },
+    {
+     "texto": "elefantes",
+     "t": 5.28,
+     "pos": 109,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Pero en esta nube caben mil millones de esos cubos. Súmalos y salen unas 500 toneladas, como 100 elefantes."
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "¿Y cómo no se cae? Sí se cae, pero muy despacito: cada gotita baja apenas unos treinta metros en una hora.",
+   "hueco": 2,
+   "total": 7.195,
+   "inicio": 0.03,
+   "voz": 7.14,
+   "sobra": -5.14,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "cómo",
+     "t": 0.14,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 0.38,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.52,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "cae",
+     "t": 0.66,
+     "pos": 14,
+     "largo": 3
+    },
+    {
+     "texto": "Sí",
+     "t": 1.2,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 1.74,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "cae",
+     "t": 1.9,
+     "pos": 25,
+     "largo": 3
+    },
+    {
+     "texto": "pero",
+     "t": 2.32,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "muy",
+     "t": 2.48,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "despacito",
+     "t": 2.7,
+     "pos": 39,
+     "largo": 9
+    },
+    {
+     "texto": "cada",
+     "t": 3.74,
+     "pos": 50,
+     "largo": 4
+    },
+    {
+     "texto": "gotita",
+     "t": 4.18,
+     "pos": 55,
+     "largo": 6
+    },
+    {
+     "texto": "baja",
+     "t": 4.56,
+     "pos": 62,
+     "largo": 4
+    },
+    {
+     "texto": "apenas",
+     "t": 4.82,
+     "pos": 67,
+     "largo": 6
+    },
+    {
+     "texto": "unos",
+     "t": 5.18,
+     "pos": 74,
+     "largo": 4
+    },
+    {
+     "texto": "treinta",
+     "t": 5.56,
+     "pos": 79,
+     "largo": 7
+    },
+    {
+     "texto": "metros",
+     "t": 5.9,
+     "pos": 87,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 6.32,
+     "pos": 94,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 6.66,
+     "pos": 97,
+     "largo": 3
+    },
+    {
+     "texto": "hora",
+     "t": 6.88,
+     "pos": 101,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Y cómo no se cae? Sí se cae, pero muy despacito. Cada gotita baja apenas unos 30 metros en una hora."
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "¿Y cómo no se cae? Sí se cae, pero muy despacito: cada gotita baja apenas unos treinta metros en una hora.",
+   "hueco": 2,
+   "total": 6.4397,
+   "inicio": 0.015,
+   "voz": 6.4,
+   "sobra": -4.4,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "cómo",
+     "t": 0.125,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 0.3393,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.4643,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "cae",
+     "t": 0.5893,
+     "pos": 14,
+     "largo": 3
+    },
+    {
+     "texto": "Sí",
+     "t": 1.0714,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 1.5536,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "cae",
+     "t": 1.6964,
+     "pos": 25,
+     "largo": 3
+    },
+    {
+     "texto": "pero",
+     "t": 2.0714,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "muy",
+     "t": 2.2143,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "despacito",
+     "t": 2.4107,
+     "pos": 39,
+     "largo": 9
+    },
+    {
+     "texto": "cada",
+     "t": 3.3393,
+     "pos": 50,
+     "largo": 4
+    },
+    {
+     "texto": "gotita",
+     "t": 3.7321,
+     "pos": 55,
+     "largo": 6
+    },
+    {
+     "texto": "baja",
+     "t": 4.0714,
+     "pos": 62,
+     "largo": 4
+    },
+    {
+     "texto": "apenas",
+     "t": 4.3036,
+     "pos": 67,
+     "largo": 6
+    },
+    {
+     "texto": "unos",
+     "t": 4.625,
+     "pos": 74,
+     "largo": 4
+    },
+    {
+     "texto": "treinta",
+     "t": 4.9643,
+     "pos": 79,
+     "largo": 7
+    },
+    {
+     "texto": "metros",
+     "t": 5.2679,
+     "pos": 87,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 5.6429,
+     "pos": 94,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 5.9464,
+     "pos": 97,
+     "largo": 3
+    },
+    {
+     "texto": "hora",
+     "t": 6.1429,
+     "pos": 101,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Y cómo no se cae? Sí se cae, pero muy despacito. Cada gotita baja apenas unos 30 metros en una hora."
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "¿Y cómo no se cae? Sí se cae, pero muy despacito: cada gotita baja apenas unos treinta metros en una hora.",
+   "hueco": 2,
+   "total": 5.7711,
+   "inicio": 0.015,
+   "voz": 5.735,
+   "sobra": -3.735,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "cómo",
+     "t": 0.112,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 0.304,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.416,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "cae",
+     "t": 0.528,
+     "pos": 14,
+     "largo": 3
+    },
+    {
+     "texto": "Sí",
+     "t": 0.96,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 1.392,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "cae",
+     "t": 1.52,
+     "pos": 25,
+     "largo": 3
+    },
+    {
+     "texto": "pero",
+     "t": 1.856,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "muy",
+     "t": 1.984,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "despacito",
+     "t": 2.16,
+     "pos": 39,
+     "largo": 9
+    },
+    {
+     "texto": "cada",
+     "t": 2.992,
+     "pos": 50,
+     "largo": 4
+    },
+    {
+     "texto": "gotita",
+     "t": 3.344,
+     "pos": 55,
+     "largo": 6
+    },
+    {
+     "texto": "baja",
+     "t": 3.648,
+     "pos": 62,
+     "largo": 4
+    },
+    {
+     "texto": "apenas",
+     "t": 3.856,
+     "pos": 67,
+     "largo": 6
+    },
+    {
+     "texto": "unos",
+     "t": 4.144,
+     "pos": 74,
+     "largo": 4
+    },
+    {
+     "texto": "treinta",
+     "t": 4.448,
+     "pos": 79,
+     "largo": 7
+    },
+    {
+     "texto": "metros",
+     "t": 4.72,
+     "pos": 87,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 5.056,
+     "pos": 94,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 5.328,
+     "pos": 97,
+     "largo": 3
+    },
+    {
+     "texto": "hora",
+     "t": 5.504,
+     "pos": 101,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Y cómo no se cae? Sí se cae, pero muy despacito. Cada gotita baja apenas unos 30 metros en una hora."
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "Y desde abajo sube aire tibio que la empuja más rápido de lo que ella baja.",
+   "hueco": 2,
+   "total": 4.065,
+   "inicio": 0.03,
+   "voz": 3.985,
+   "sobra": -1.985,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "desde",
+     "t": 0.1,
+     "pos": 2,
+     "largo": 5
+    },
+    {
+     "texto": "abajo",
+     "t": 0.3,
+     "pos": 8,
+     "largo": 5
+    },
+    {
+     "texto": "sube",
+     "t": 0.68,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "aire",
+     "t": 1.12,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "tibio",
+     "t": 1.36,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 1.76,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 1.92,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "empuja",
+     "t": 2.04,
+     "pos": 37,
+     "largo": 6
+    },
+    {
+     "texto": "más",
+     "t": 2.42,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "rápido",
+     "t": 2.62,
+     "pos": 48,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 3.0,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "lo",
+     "t": 3.2,
+     "pos": 58,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 3.32,
+     "pos": 61,
+     "largo": 3
+    },
+    {
+     "texto": "ella",
+     "t": 3.44,
+     "pos": 65,
+     "largo": 4
+    },
+    {
+     "texto": "baja",
+     "t": 3.64,
+     "pos": 70,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y desde abajo sube aire tibio que la empuja más rápido de lo que ella baja."
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "Y desde abajo sube aire tibio que la empuja más rápido de lo que ella baja.",
+   "hueco": 2,
+   "total": 3.6305,
+   "inicio": 0.03,
+   "voz": 3.56,
+   "sobra": -1.56,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "desde",
+     "t": 0.0893,
+     "pos": 2,
+     "largo": 5
+    },
+    {
+     "texto": "abajo",
+     "t": 0.2679,
+     "pos": 8,
+     "largo": 5
+    },
+    {
+     "texto": "sube",
+     "t": 0.6071,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "aire",
+     "t": 1.0,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "tibio",
+     "t": 1.2143,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 1.5714,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 1.7143,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "empuja",
+     "t": 1.8214,
+     "pos": 37,
+     "largo": 6
+    },
+    {
+     "texto": "más",
+     "t": 2.1607,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "rápido",
+     "t": 2.3393,
+     "pos": 48,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 2.6786,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "lo",
+     "t": 2.8571,
+     "pos": 58,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 2.9643,
+     "pos": 61,
+     "largo": 3
+    },
+    {
+     "texto": "ella",
+     "t": 3.0714,
+     "pos": 65,
+     "largo": 4
+    },
+    {
+     "texto": "baja",
+     "t": 3.25,
+     "pos": 70,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y desde abajo sube aire tibio que la empuja más rápido de lo que ella baja."
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "Y desde abajo sube aire tibio que la empuja más rápido de lo que ella baja.",
+   "hueco": 2,
+   "total": 3.2531,
+   "inicio": 0.03,
+   "voz": 3.19,
+   "sobra": -1.19,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "desde",
+     "t": 0.08,
+     "pos": 2,
+     "largo": 5
+    },
+    {
+     "texto": "abajo",
+     "t": 0.24,
+     "pos": 8,
+     "largo": 5
+    },
+    {
+     "texto": "sube",
+     "t": 0.544,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "aire",
+     "t": 0.896,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "tibio",
+     "t": 1.088,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 1.408,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 1.536,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "empuja",
+     "t": 1.632,
+     "pos": 37,
+     "largo": 6
+    },
+    {
+     "texto": "más",
+     "t": 1.936,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "rápido",
+     "t": 2.096,
+     "pos": 48,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 2.4,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "lo",
+     "t": 2.56,
+     "pos": 58,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 2.656,
+     "pos": 61,
+     "largo": 3
+    },
+    {
+     "texto": "ella",
+     "t": 2.752,
+     "pos": 65,
+     "largo": 4
+    },
+    {
+     "texto": "baja",
+     "t": 2.912,
+     "pos": 70,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y desde abajo sube aire tibio que la empuja más rápido de lo que ella baja."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "Además, el aire de ese mismo cubo pesa como dos mil veces más que el agua.",
+   "hueco": 2,
+   "total": 4.4,
+   "inicio": 0.02,
+   "voz": 4.325,
+   "sobra": -2.325,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "Además",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 0.58,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "aire",
+     "t": 0.8,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 1.02,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "ese",
+     "t": 1.18,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "mismo",
+     "t": 1.4,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "cubo",
+     "t": 1.76,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "pesa",
+     "t": 2.1,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "como",
+     "t": 2.54,
+     "pos": 39,
+     "largo": 4
+    },
+    {
+     "texto": "dos",
+     "t": 2.74,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "mil",
+     "t": 2.94,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "veces",
+     "t": 3.18,
+     "pos": 52,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 3.44,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 3.74,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 3.92,
+     "pos": 66,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 4.02,
+     "pos": 69,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Además, el aire de ese mismo cubo pesa como 2,000 veces más que el agua."
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "Además, el aire de ese mismo cubo pesa como dos mil veces más que el agua.",
+   "hueco": 2,
+   "total": 3.9076,
+   "inicio": 0.01,
+   "voz": 3.875,
+   "sobra": -1.875,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "Además",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 0.5179,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "aire",
+     "t": 0.7143,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 0.9107,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "ese",
+     "t": 1.0536,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "mismo",
+     "t": 1.25,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "cubo",
+     "t": 1.5714,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "pesa",
+     "t": 1.875,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "como",
+     "t": 2.2679,
+     "pos": 39,
+     "largo": 4
+    },
+    {
+     "texto": "dos",
+     "t": 2.4464,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "mil",
+     "t": 2.625,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "veces",
+     "t": 2.8393,
+     "pos": 52,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 3.0714,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 3.3393,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 3.5,
+     "pos": 66,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 3.5893,
+     "pos": 69,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Además, el aire de ese mismo cubo pesa como 2,000 veces más que el agua."
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "Además, el aire de ese mismo cubo pesa como dos mil veces más que el agua.",
+   "hueco": 2,
+   "total": 3.5002,
+   "inicio": 0.01,
+   "voz": 3.475,
+   "sobra": -1.475,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "Además",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 0.464,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "aire",
+     "t": 0.64,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 0.816,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "ese",
+     "t": 0.944,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "mismo",
+     "t": 1.12,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "cubo",
+     "t": 1.408,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "pesa",
+     "t": 1.68,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "como",
+     "t": 2.032,
+     "pos": 39,
+     "largo": 4
+    },
+    {
+     "texto": "dos",
+     "t": 2.192,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "mil",
+     "t": 2.352,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "veces",
+     "t": 2.544,
+     "pos": 52,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 2.752,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.992,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 3.136,
+     "pos": 66,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 3.216,
+     "pos": 69,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Además, el aire de ese mismo cubo pesa como 2,000 veces más que el agua."
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "Así que sí: una nube pesa como cien elefantes. Solo que en gotitas, y el aire las carga.",
+   "hueco": 2,
+   "total": 5.8,
+   "inicio": 0.03,
+   "voz": 5.745,
+   "sobra": -3.745,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "Así",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.26,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "sí",
+     "t": 0.4,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 1.12,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "nube",
+     "t": 1.4,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "pesa",
+     "t": 1.64,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "como",
+     "t": 2.04,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 2.26,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "elefantes",
+     "t": 2.56,
+     "pos": 36,
+     "largo": 9
+    },
+    {
+     "texto": "Solo",
+     "t": 3.54,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 3.8,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 3.96,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "gotitas",
+     "t": 4.04,
+     "pos": 59,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 4.52,
+     "pos": 68,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 4.84,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "aire",
+     "t": 4.96,
+     "pos": 73,
+     "largo": 4
+    },
+    {
+     "texto": "las",
+     "t": 5.16,
+     "pos": 78,
+     "largo": 3
+    },
+    {
+     "texto": "carga",
+     "t": 5.4,
+     "pos": 82,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Así que sí, una nube pesa como 100 elefantes, solo que en gotitas y el aire las carga."
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "Así que sí: una nube pesa como cien elefantes. Solo que en gotitas, y el aire las carga.",
+   "hueco": 2,
+   "total": 5.177,
+   "inicio": 0.015,
+   "voz": 5.15,
+   "sobra": -3.15,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "Así",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.2321,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "sí",
+     "t": 0.3571,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 1.0,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "nube",
+     "t": 1.25,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "pesa",
+     "t": 1.4643,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "como",
+     "t": 1.8214,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 2.0179,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "elefantes",
+     "t": 2.2857,
+     "pos": 36,
+     "largo": 9
+    },
+    {
+     "texto": "Solo",
+     "t": 3.1607,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 3.3929,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 3.5357,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "gotitas",
+     "t": 3.6071,
+     "pos": 59,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 4.0357,
+     "pos": 68,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 4.3214,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "aire",
+     "t": 4.4286,
+     "pos": 73,
+     "largo": 4
+    },
+    {
+     "texto": "las",
+     "t": 4.6071,
+     "pos": 78,
+     "largo": 3
+    },
+    {
+     "texto": "carga",
+     "t": 4.8214,
+     "pos": 82,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Así que sí, una nube pesa como 100 elefantes, solo que en gotitas y el aire las carga."
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "Así que sí: una nube pesa como cien elefantes. Solo que en gotitas, y el aire las carga.",
+   "hueco": 2,
+   "total": 4.6337,
+   "inicio": 0.015,
+   "voz": 4.61,
+   "sobra": -2.61,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "Así",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.208,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "sí",
+     "t": 0.32,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 0.896,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "nube",
+     "t": 1.12,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "pesa",
+     "t": 1.312,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "como",
+     "t": 1.632,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 1.808,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "elefantes",
+     "t": 2.048,
+     "pos": 36,
+     "largo": 9
+    },
+    {
+     "texto": "Solo",
+     "t": 2.832,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 3.04,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 3.168,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "gotitas",
+     "t": 3.232,
+     "pos": 59,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 3.616,
+     "pos": 68,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 3.872,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "aire",
+     "t": 3.968,
+     "pos": 73,
+     "largo": 4
+    },
+    {
+     "texto": "las",
+     "t": 4.128,
+     "pos": 78,
+     "largo": 3
+    },
+    {
+     "texto": "carga",
+     "t": 4.32,
+     "pos": 82,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Así que sí, una nube pesa como 100 elefantes, solo que en gotitas y el aire las carga."
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "Tilo quiere comprobarlo.",
+   "hueco": 2,
+   "total": 1.2,
+   "inicio": 0.03,
+   "voz": 1.135,
+   "sobra": 0.865,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "quiere",
+     "t": 0.24,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "comprobarlo",
+     "t": 0.5,
+     "pos": 12,
+     "largo": 11
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo quiere comprobarlo."
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "Tilo quiere comprobarlo.",
+   "hueco": 2,
+   "total": 1.0755,
+   "inicio": 0.015,
+   "voz": 1.035,
+   "sobra": 0.965,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "quiere",
+     "t": 0.2143,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "comprobarlo",
+     "t": 0.4464,
+     "pos": 12,
+     "largo": 11
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo quiere comprobarlo."
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "Tilo quiere comprobarlo.",
+   "hueco": 2,
+   "total": 0.9606,
+   "inicio": 0.015,
+   "voz": 0.92,
+   "sobra": 1.08,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "quiere",
+     "t": 0.192,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "comprobarlo",
+     "t": 0.4,
+     "pos": 12,
+     "largo": 11
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo quiere comprobarlo."
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "Bueno... ya pesa algo.",
+   "hueco": 2,
+   "total": 1.6,
+   "inicio": 0.01,
+   "voz": 1.53,
+   "sobra": 0.47,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "Bueno",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "ya",
+     "t": 0.64,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "pesa",
+     "t": 0.88,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "algo",
+     "t": 1.24,
+     "pos": 17,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Bueno, ya pesa algo."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "Bueno... ya pesa algo.",
+   "hueco": 2,
+   "total": 1.4145,
+   "inicio": 0.01,
+   "voz": 1.38,
+   "sobra": 0.62,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "Bueno",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "ya",
+     "t": 0.5714,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "pesa",
+     "t": 0.7857,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "algo",
+     "t": 1.1071,
+     "pos": 17,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Bueno, ya pesa algo."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "Bueno... ya pesa algo.",
+   "hueco": 2,
+   "total": 1.2678,
+   "inicio": 0.01,
+   "voz": 1.235,
+   "sobra": 0.765,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "Bueno",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "ya",
+     "t": 0.512,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "pesa",
+     "t": 0.704,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "algo",
+     "t": 0.992,
+     "pos": 17,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Bueno, ya pesa algo."
+  }
+ ]
+}

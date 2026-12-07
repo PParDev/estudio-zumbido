@@ -1,0 +1,1542 @@
+{
+  "video": "nube (prueba, 62 s)",
+  "generado": "2026-12-04T06:03:46.604Z",
+  "tiempo": "segundos del video (62 s = 1860 cuadros a 30 fps)",
+  "nota": "inicio = Whisper alineado sobre la toma, colocado donde el guion pone el inicio de la frase. cuadro = floor(t × 30).",
+  "voz": "plancton, Qwen3-TTS local",
+  "frases": [
+    {
+      "id": "N1",
+      "texto": "Una nube tan esponjosa... ¿cuánto pesará?",
+      "renglones": [
+        "Una nube tan esponjosa... ¿cuánto pesará?"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 0.367,
+      "fin": 2.998,
+      "tope": 3.005,
+      "palabras": [
+        {
+          "texto": "Una",
+          "renglon": 0,
+          "inicio": 0.367,
+          "fin": 0.567,
+          "cuadroInicio": 10,
+          "cuadroFin": 16,
+          "dice": "Una"
+        },
+        {
+          "texto": "nube",
+          "renglon": 0,
+          "inicio": 0.567,
+          "fin": 0.827,
+          "cuadroInicio": 16,
+          "cuadroFin": 24,
+          "dice": "nube"
+        },
+        {
+          "texto": "tan",
+          "renglon": 0,
+          "inicio": 0.827,
+          "fin": 1.087,
+          "cuadroInicio": 24,
+          "cuadroFin": 32,
+          "dice": "tan"
+        },
+        {
+          "texto": "esponjosa...",
+          "renglon": 0,
+          "inicio": 1.087,
+          "fin": 1.901,
+          "cuadroInicio": 32,
+          "cuadroFin": 57,
+          "dice": "esponjosa"
+        },
+        {
+          "texto": "¿cuánto",
+          "renglon": 0,
+          "inicio": 1.967,
+          "fin": 2.567,
+          "cuadroInicio": 58,
+          "cuadroFin": 76,
+          "dice": "cuánto"
+        },
+        {
+          "texto": "pesará?",
+          "renglon": 0,
+          "inicio": 2.567,
+          "fin": 2.998,
+          "cuadroInicio": 76,
+          "cuadroFin": 89,
+          "dice": "pesará"
+        }
+      ]
+    },
+    {
+      "id": "N2",
+      "texto": "¿Nada? ¿Lo que pesa una almohada?",
+      "renglones": [
+        "¿Nada? ¿Lo que pesa una almohada?"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 3.471,
+      "fin": 5.619,
+      "tope": 5.625,
+      "palabras": [
+        {
+          "texto": "¿Nada?",
+          "renglon": 0,
+          "inicio": 3.471,
+          "fin": 3.976,
+          "cuadroInicio": 104,
+          "cuadroFin": 119,
+          "dice": "Nada"
+        },
+        {
+          "texto": "¿Lo",
+          "renglon": 0,
+          "inicio": 4.031,
+          "fin": 4.411,
+          "cuadroInicio": 120,
+          "cuadroFin": 132,
+          "dice": "Lo"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 4.411,
+          "fin": 4.531,
+          "cuadroInicio": 132,
+          "cuadroFin": 135,
+          "dice": "que"
+        },
+        {
+          "texto": "pesa",
+          "renglon": 0,
+          "inicio": 4.531,
+          "fin": 4.891,
+          "cuadroInicio": 135,
+          "cuadroFin": 146,
+          "dice": "pesa"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 4.891,
+          "fin": 5.091,
+          "cuadroInicio": 146,
+          "cuadroFin": 152,
+          "dice": "una"
+        },
+        {
+          "texto": "almohada?",
+          "renglon": 0,
+          "inicio": 5.091,
+          "fin": 5.619,
+          "cuadroInicio": 152,
+          "cuadroFin": 168,
+          "dice": "almohada"
+        }
+      ]
+    },
+    {
+      "id": "N3",
+      "texto": "Congelemos el cielo. Esta nube es de las chiquitas, y aun así mide como un kilómetro por lado.",
+      "renglones": [
+        "Congelemos el cielo. Esta nube es de las chiquitas, y aun así mide como un kilómetro por lado."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 7.002,
+      "fin": 12.739,
+      "tope": 12.745,
+      "palabras": [
+        {
+          "texto": "Congelemos",
+          "renglon": 0,
+          "inicio": 7.002,
+          "fin": 7.562,
+          "cuadroInicio": 210,
+          "cuadroFin": 226,
+          "dice": "Congelemos"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 7.562,
+          "fin": 7.722,
+          "cuadroInicio": 226,
+          "cuadroFin": 231,
+          "dice": "el"
+        },
+        {
+          "texto": "cielo.",
+          "renglon": 0,
+          "inicio": 7.722,
+          "fin": 8.682,
+          "cuadroInicio": 231,
+          "cuadroFin": 260,
+          "dice": "cielo"
+        },
+        {
+          "texto": "Esta",
+          "renglon": 0,
+          "inicio": 8.682,
+          "fin": 8.862,
+          "cuadroInicio": 260,
+          "cuadroFin": 265,
+          "dice": "Esta"
+        },
+        {
+          "texto": "nube",
+          "renglon": 0,
+          "inicio": 8.862,
+          "fin": 9.162,
+          "cuadroInicio": 265,
+          "cuadroFin": 274,
+          "dice": "nube"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 9.162,
+          "fin": 9.462,
+          "cuadroInicio": 274,
+          "cuadroFin": 283,
+          "dice": "es"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 9.462,
+          "fin": 9.562,
+          "cuadroInicio": 283,
+          "cuadroFin": 286,
+          "dice": "de"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 9.562,
+          "fin": 9.702,
+          "cuadroInicio": 286,
+          "cuadroFin": 291,
+          "dice": "las"
+        },
+        {
+          "texto": "chiquitas,",
+          "renglon": 0,
+          "inicio": 9.702,
+          "fin": 10.222,
+          "cuadroInicio": 291,
+          "cuadroFin": 306,
+          "dice": "chiquitas"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 10.222,
+          "fin": 10.482,
+          "cuadroInicio": 306,
+          "cuadroFin": 314,
+          "dice": "y"
+        },
+        {
+          "texto": "aun",
+          "renglon": 0,
+          "inicio": 10.482,
+          "fin": 10.662,
+          "cuadroInicio": 314,
+          "cuadroFin": 319,
+          "dice": "aun"
+        },
+        {
+          "texto": "así",
+          "renglon": 0,
+          "inicio": 10.662,
+          "fin": 10.942,
+          "cuadroInicio": 319,
+          "cuadroFin": 328,
+          "dice": "así"
+        },
+        {
+          "texto": "mide",
+          "renglon": 0,
+          "inicio": 10.942,
+          "fin": 11.322,
+          "cuadroInicio": 328,
+          "cuadroFin": 339,
+          "dice": "mide"
+        },
+        {
+          "texto": "como",
+          "renglon": 0,
+          "inicio": 11.322,
+          "fin": 11.562,
+          "cuadroInicio": 339,
+          "cuadroFin": 346,
+          "dice": "como"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 11.562,
+          "fin": 11.742,
+          "cuadroInicio": 346,
+          "cuadroFin": 352,
+          "dice": "un"
+        },
+        {
+          "texto": "kilómetro",
+          "renglon": 0,
+          "inicio": 11.742,
+          "fin": 12.182,
+          "cuadroInicio": 352,
+          "cuadroFin": 365,
+          "dice": "kilómetro"
+        },
+        {
+          "texto": "por",
+          "renglon": 0,
+          "inicio": 12.182,
+          "fin": 12.422,
+          "cuadroInicio": 365,
+          "cuadroFin": 372,
+          "dice": "por"
+        },
+        {
+          "texto": "lado.",
+          "renglon": 0,
+          "inicio": 12.422,
+          "fin": 12.739,
+          "cuadroInicio": 372,
+          "cuadroFin": 382,
+          "dice": "lado"
+        }
+      ]
+    },
+    {
+      "id": "N4",
+      "texto": "Por dentro es casi puro aire. El agua va en gotitas tan chiquitas que en un metro cúbico hay como medio gramo: unas diez gotas.",
+      "renglones": [
+        "Por dentro es casi puro aire. El agua va en gotitas tan chiquitas que en un metro cúbico hay como medio gramo: unas diez gotas."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 13.115,
+      "fin": 19.903,
+      "tope": 19.905,
+      "palabras": [
+        {
+          "texto": "Por",
+          "renglon": 0,
+          "inicio": 13.115,
+          "fin": 13.335,
+          "cuadroInicio": 393,
+          "cuadroFin": 400,
+          "dice": "Por"
+        },
+        {
+          "texto": "dentro",
+          "renglon": 0,
+          "inicio": 13.335,
+          "fin": 13.595,
+          "cuadroInicio": 400,
+          "cuadroFin": 407,
+          "dice": "dentro"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 13.595,
+          "fin": 13.755,
+          "cuadroInicio": 407,
+          "cuadroFin": 412,
+          "dice": "es"
+        },
+        {
+          "texto": "casi",
+          "renglon": 0,
+          "inicio": 13.755,
+          "fin": 13.975,
+          "cuadroInicio": 412,
+          "cuadroFin": 419,
+          "dice": "casi"
+        },
+        {
+          "texto": "puro",
+          "renglon": 0,
+          "inicio": 13.975,
+          "fin": 14.215,
+          "cuadroInicio": 419,
+          "cuadroFin": 426,
+          "dice": "puro"
+        },
+        {
+          "texto": "aire.",
+          "renglon": 0,
+          "inicio": 14.215,
+          "fin": 14.64,
+          "cuadroInicio": 426,
+          "cuadroFin": 439,
+          "dice": "aire"
+        },
+        {
+          "texto": "El",
+          "renglon": 0,
+          "inicio": 14.735,
+          "fin": 15.055,
+          "cuadroInicio": 442,
+          "cuadroFin": 451,
+          "dice": "El"
+        },
+        {
+          "texto": "agua",
+          "renglon": 0,
+          "inicio": 15.055,
+          "fin": 15.275,
+          "cuadroInicio": 451,
+          "cuadroFin": 458,
+          "dice": "agua"
+        },
+        {
+          "texto": "va",
+          "renglon": 0,
+          "inicio": 15.275,
+          "fin": 15.435,
+          "cuadroInicio": 458,
+          "cuadroFin": 463,
+          "dice": "va"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 15.435,
+          "fin": 15.475,
+          "cuadroInicio": 463,
+          "cuadroFin": 464,
+          "dice": "en"
+        },
+        {
+          "texto": "gotitas",
+          "renglon": 0,
+          "inicio": 15.475,
+          "fin": 15.855,
+          "cuadroInicio": 464,
+          "cuadroFin": 475,
+          "dice": "gotitas"
+        },
+        {
+          "texto": "tan",
+          "renglon": 0,
+          "inicio": 15.855,
+          "fin": 16.035,
+          "cuadroInicio": 475,
+          "cuadroFin": 481,
+          "dice": "tan"
+        },
+        {
+          "texto": "chiquitas",
+          "renglon": 0,
+          "inicio": 16.035,
+          "fin": 16.475,
+          "cuadroInicio": 481,
+          "cuadroFin": 494,
+          "dice": "chiquitas"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 16.475,
+          "fin": 16.655,
+          "cuadroInicio": 494,
+          "cuadroFin": 499,
+          "dice": "que"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 16.655,
+          "fin": 16.775,
+          "cuadroInicio": 499,
+          "cuadroFin": 503,
+          "dice": "en"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 16.775,
+          "fin": 16.895,
+          "cuadroInicio": 503,
+          "cuadroFin": 506,
+          "dice": "un"
+        },
+        {
+          "texto": "metro",
+          "renglon": 0,
+          "inicio": 16.895,
+          "fin": 17.115,
+          "cuadroInicio": 506,
+          "cuadroFin": 513,
+          "dice": "metro"
+        },
+        {
+          "texto": "cúbico",
+          "renglon": 0,
+          "inicio": 17.115,
+          "fin": 17.515,
+          "cuadroInicio": 513,
+          "cuadroFin": 525,
+          "dice": "cúbico"
+        },
+        {
+          "texto": "hay",
+          "renglon": 0,
+          "inicio": 17.515,
+          "fin": 17.715,
+          "cuadroInicio": 525,
+          "cuadroFin": 531,
+          "dice": "hay"
+        },
+        {
+          "texto": "como",
+          "renglon": 0,
+          "inicio": 17.715,
+          "fin": 17.915,
+          "cuadroInicio": 531,
+          "cuadroFin": 537,
+          "dice": "como"
+        },
+        {
+          "texto": "medio",
+          "renglon": 0,
+          "inicio": 17.915,
+          "fin": 18.175,
+          "cuadroInicio": 537,
+          "cuadroFin": 545,
+          "dice": "medio"
+        },
+        {
+          "texto": "gramo:",
+          "renglon": 0,
+          "inicio": 18.175,
+          "fin": 18.62,
+          "cuadroInicio": 545,
+          "cuadroFin": 558,
+          "dice": "gramo"
+        },
+        {
+          "texto": "unas",
+          "renglon": 0,
+          "inicio": 18.835,
+          "fin": 19.215,
+          "cuadroInicio": 565,
+          "cuadroFin": 576,
+          "dice": "unas"
+        },
+        {
+          "texto": "diez",
+          "renglon": 0,
+          "inicio": 19.215,
+          "fin": 19.415,
+          "cuadroInicio": 576,
+          "cuadroFin": 582,
+          "dice": "diez"
+        },
+        {
+          "texto": "gotas.",
+          "renglon": 0,
+          "inicio": 19.415,
+          "fin": 19.903,
+          "cuadroInicio": 582,
+          "cuadroFin": 597,
+          "dice": "gotas"
+        }
+      ]
+    },
+    {
+      "id": "N5",
+      "texto": "Pero en esta nube caben mil millones de esos cubos. Súmalos... ¡y salen unas quinientas toneladas! Como cien elefantes.",
+      "renglones": [
+        "Pero en esta nube caben mil millones de esos cubos. Súmalos... ¡y salen unas quinientas toneladas! Como cien elefantes."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 20.271,
+      "fin": 27.535,
+      "tope": 27.54,
+      "palabras": [
+        {
+          "texto": "Pero",
+          "renglon": 0,
+          "inicio": 20.271,
+          "fin": 20.451,
+          "cuadroInicio": 608,
+          "cuadroFin": 613,
+          "dice": "Pero"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 20.451,
+          "fin": 20.611,
+          "cuadroInicio": 613,
+          "cuadroFin": 618,
+          "dice": "en"
+        },
+        {
+          "texto": "esta",
+          "renglon": 0,
+          "inicio": 20.611,
+          "fin": 20.811,
+          "cuadroInicio": 618,
+          "cuadroFin": 624,
+          "dice": "esta"
+        },
+        {
+          "texto": "nube",
+          "renglon": 0,
+          "inicio": 20.811,
+          "fin": 21.071,
+          "cuadroInicio": 624,
+          "cuadroFin": 632,
+          "dice": "nube"
+        },
+        {
+          "texto": "caben",
+          "renglon": 0,
+          "inicio": 21.071,
+          "fin": 21.391,
+          "cuadroInicio": 632,
+          "cuadroFin": 641,
+          "dice": "caben"
+        },
+        {
+          "texto": "mil",
+          "renglon": 0,
+          "inicio": 21.391,
+          "fin": 21.651,
+          "cuadroInicio": 641,
+          "cuadroFin": 649,
+          "dice": "mil"
+        },
+        {
+          "texto": "millones",
+          "renglon": 0,
+          "inicio": 21.651,
+          "fin": 22.011,
+          "cuadroInicio": 649,
+          "cuadroFin": 660,
+          "dice": "millones"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 22.011,
+          "fin": 22.211,
+          "cuadroInicio": 660,
+          "cuadroFin": 666,
+          "dice": "de"
+        },
+        {
+          "texto": "esos",
+          "renglon": 0,
+          "inicio": 22.211,
+          "fin": 22.471,
+          "cuadroInicio": 666,
+          "cuadroFin": 674,
+          "dice": "esos"
+        },
+        {
+          "texto": "cubos.",
+          "renglon": 0,
+          "inicio": 22.471,
+          "fin": 22.981,
+          "cuadroInicio": 674,
+          "cuadroFin": 689,
+          "dice": "cubos"
+        },
+        {
+          "texto": "Súmalos...",
+          "renglon": 0,
+          "inicio": 23.351,
+          "fin": 23.891,
+          "cuadroInicio": 700,
+          "cuadroFin": 716,
+          "dice": "Súmalos"
+        },
+        {
+          "texto": "¡y",
+          "renglon": 0,
+          "inicio": 23.891,
+          "fin": 24.271,
+          "cuadroInicio": 716,
+          "cuadroFin": 728,
+          "dice": "y"
+        },
+        {
+          "texto": "salen",
+          "renglon": 0,
+          "inicio": 24.271,
+          "fin": 24.631,
+          "cuadroInicio": 728,
+          "cuadroFin": 738,
+          "dice": "salen"
+        },
+        {
+          "texto": "unas",
+          "renglon": 0,
+          "inicio": 24.631,
+          "fin": 24.951,
+          "cuadroInicio": 738,
+          "cuadroFin": 748,
+          "dice": "unas"
+        },
+        {
+          "texto": "quinientas",
+          "renglon": 0,
+          "inicio": 24.951,
+          "fin": 25.351,
+          "cuadroInicio": 748,
+          "cuadroFin": 760,
+          "dice": "quinientas"
+        },
+        {
+          "texto": "toneladas!",
+          "renglon": 0,
+          "inicio": 25.351,
+          "fin": 26.131,
+          "cuadroInicio": 760,
+          "cuadroFin": 783,
+          "dice": "toneladas"
+        },
+        {
+          "texto": "Como",
+          "renglon": 0,
+          "inicio": 26.211,
+          "fin": 26.551,
+          "cuadroInicio": 786,
+          "cuadroFin": 796,
+          "dice": "Como"
+        },
+        {
+          "texto": "cien",
+          "renglon": 0,
+          "inicio": 26.551,
+          "fin": 26.871,
+          "cuadroInicio": 796,
+          "cuadroFin": 806,
+          "dice": "cien"
+        },
+        {
+          "texto": "elefantes.",
+          "renglon": 0,
+          "inicio": 26.871,
+          "fin": 27.535,
+          "cuadroInicio": 806,
+          "cuadroFin": 826,
+          "dice": "elefantes"
+        }
+      ]
+    },
+    {
+      "id": "N6",
+      "texto": "¿Y cómo no se cae? Sí se cae, pero muy despacito: cada gotita baja apenas unos treinta metros en una hora.",
+      "renglones": [
+        "¿Y cómo no se cae? Sí se cae, pero muy despacito: cada gotita baja apenas unos treinta metros en una hora."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 27.908,
+      "fin": 35.077,
+      "tope": 35.08,
+      "palabras": [
+        {
+          "texto": "¿Y",
+          "renglon": 0,
+          "inicio": 27.908,
+          "fin": 28.048,
+          "cuadroInicio": 837,
+          "cuadroFin": 841,
+          "dice": "Y"
+        },
+        {
+          "texto": "cómo",
+          "renglon": 0,
+          "inicio": 28.048,
+          "fin": 28.288,
+          "cuadroInicio": 841,
+          "cuadroFin": 848,
+          "dice": "cómo"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 28.288,
+          "fin": 28.428,
+          "cuadroInicio": 848,
+          "cuadroFin": 852,
+          "dice": "no"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 28.428,
+          "fin": 28.568,
+          "cuadroInicio": 852,
+          "cuadroFin": 857,
+          "dice": "se"
+        },
+        {
+          "texto": "cae?",
+          "renglon": 0,
+          "inicio": 28.568,
+          "fin": 28.948,
+          "cuadroInicio": 857,
+          "cuadroFin": 868,
+          "dice": "cae"
+        },
+        {
+          "texto": "Sí",
+          "renglon": 0,
+          "inicio": 29.108,
+          "fin": 29.648,
+          "cuadroInicio": 873,
+          "cuadroFin": 889,
+          "dice": "Sí"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 29.648,
+          "fin": 29.808,
+          "cuadroInicio": 889,
+          "cuadroFin": 894,
+          "dice": "se"
+        },
+        {
+          "texto": "cae,",
+          "renglon": 0,
+          "inicio": 29.808,
+          "fin": 30.228,
+          "cuadroInicio": 894,
+          "cuadroFin": 906,
+          "dice": "cae"
+        },
+        {
+          "texto": "pero",
+          "renglon": 0,
+          "inicio": 30.228,
+          "fin": 30.388,
+          "cuadroInicio": 906,
+          "cuadroFin": 911,
+          "dice": "pero"
+        },
+        {
+          "texto": "muy",
+          "renglon": 0,
+          "inicio": 30.388,
+          "fin": 30.608,
+          "cuadroInicio": 911,
+          "cuadroFin": 918,
+          "dice": "muy"
+        },
+        {
+          "texto": "despacito:",
+          "renglon": 0,
+          "inicio": 30.608,
+          "fin": 31.278,
+          "cuadroInicio": 918,
+          "cuadroFin": 938,
+          "dice": "despacito"
+        },
+        {
+          "texto": "cada",
+          "renglon": 0,
+          "inicio": 31.648,
+          "fin": 32.088,
+          "cuadroInicio": 949,
+          "cuadroFin": 962,
+          "dice": "cada"
+        },
+        {
+          "texto": "gotita",
+          "renglon": 0,
+          "inicio": 32.088,
+          "fin": 32.468,
+          "cuadroInicio": 962,
+          "cuadroFin": 974,
+          "dice": "gotita"
+        },
+        {
+          "texto": "baja",
+          "renglon": 0,
+          "inicio": 32.468,
+          "fin": 32.728,
+          "cuadroInicio": 974,
+          "cuadroFin": 981,
+          "dice": "baja"
+        },
+        {
+          "texto": "apenas",
+          "renglon": 0,
+          "inicio": 32.728,
+          "fin": 33.088,
+          "cuadroInicio": 981,
+          "cuadroFin": 992,
+          "dice": "apenas"
+        },
+        {
+          "texto": "unos",
+          "renglon": 0,
+          "inicio": 33.088,
+          "fin": 33.468,
+          "cuadroInicio": 992,
+          "cuadroFin": 1004,
+          "dice": "unos"
+        },
+        {
+          "texto": "treinta",
+          "renglon": 0,
+          "inicio": 33.468,
+          "fin": 33.808,
+          "cuadroInicio": 1004,
+          "cuadroFin": 1014,
+          "dice": "treinta"
+        },
+        {
+          "texto": "metros",
+          "renglon": 0,
+          "inicio": 33.808,
+          "fin": 34.228,
+          "cuadroInicio": 1014,
+          "cuadroFin": 1026,
+          "dice": "metros"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 34.228,
+          "fin": 34.568,
+          "cuadroInicio": 1026,
+          "cuadroFin": 1037,
+          "dice": "en"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 34.568,
+          "fin": 34.788,
+          "cuadroInicio": 1037,
+          "cuadroFin": 1043,
+          "dice": "una"
+        },
+        {
+          "texto": "hora.",
+          "renglon": 0,
+          "inicio": 34.788,
+          "fin": 35.077,
+          "cuadroInicio": 1043,
+          "cuadroFin": 1052,
+          "dice": "hora"
+        }
+      ]
+    },
+    {
+      "id": "N7",
+      "texto": "Y desde abajo sube aire tibio que la empuja más rápido de lo que ella baja.",
+      "renglones": [
+        "Y desde abajo sube aire tibio que la empuja más rápido de lo que ella baja."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 35.396,
+      "fin": 39.407,
+      "tope": 39.415,
+      "palabras": [
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 35.396,
+          "fin": 35.496,
+          "cuadroInicio": 1061,
+          "cuadroFin": 1064,
+          "dice": "Y"
+        },
+        {
+          "texto": "desde",
+          "renglon": 0,
+          "inicio": 35.496,
+          "fin": 35.696,
+          "cuadroInicio": 1064,
+          "cuadroFin": 1070,
+          "dice": "desde"
+        },
+        {
+          "texto": "abajo",
+          "renglon": 0,
+          "inicio": 35.696,
+          "fin": 36.076,
+          "cuadroInicio": 1070,
+          "cuadroFin": 1082,
+          "dice": "abajo"
+        },
+        {
+          "texto": "sube",
+          "renglon": 0,
+          "inicio": 36.076,
+          "fin": 36.516,
+          "cuadroInicio": 1082,
+          "cuadroFin": 1095,
+          "dice": "sube"
+        },
+        {
+          "texto": "aire",
+          "renglon": 0,
+          "inicio": 36.516,
+          "fin": 36.756,
+          "cuadroInicio": 1095,
+          "cuadroFin": 1102,
+          "dice": "aire"
+        },
+        {
+          "texto": "tibio",
+          "renglon": 0,
+          "inicio": 36.756,
+          "fin": 37.156,
+          "cuadroInicio": 1102,
+          "cuadroFin": 1114,
+          "dice": "tibio"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 37.156,
+          "fin": 37.316,
+          "cuadroInicio": 1114,
+          "cuadroFin": 1119,
+          "dice": "que"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 37.316,
+          "fin": 37.436,
+          "cuadroInicio": 1119,
+          "cuadroFin": 1123,
+          "dice": "la"
+        },
+        {
+          "texto": "empuja",
+          "renglon": 0,
+          "inicio": 37.436,
+          "fin": 37.816,
+          "cuadroInicio": 1123,
+          "cuadroFin": 1134,
+          "dice": "empuja"
+        },
+        {
+          "texto": "más",
+          "renglon": 0,
+          "inicio": 37.816,
+          "fin": 38.016,
+          "cuadroInicio": 1134,
+          "cuadroFin": 1140,
+          "dice": "más"
+        },
+        {
+          "texto": "rápido",
+          "renglon": 0,
+          "inicio": 38.016,
+          "fin": 38.396,
+          "cuadroInicio": 1140,
+          "cuadroFin": 1151,
+          "dice": "rápido"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 38.396,
+          "fin": 38.596,
+          "cuadroInicio": 1151,
+          "cuadroFin": 1157,
+          "dice": "de"
+        },
+        {
+          "texto": "lo",
+          "renglon": 0,
+          "inicio": 38.596,
+          "fin": 38.716,
+          "cuadroInicio": 1157,
+          "cuadroFin": 1161,
+          "dice": "lo"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 38.716,
+          "fin": 38.836,
+          "cuadroInicio": 1161,
+          "cuadroFin": 1165,
+          "dice": "que"
+        },
+        {
+          "texto": "ella",
+          "renglon": 0,
+          "inicio": 38.836,
+          "fin": 39.036,
+          "cuadroInicio": 1165,
+          "cuadroFin": 1171,
+          "dice": "ella"
+        },
+        {
+          "texto": "baja.",
+          "renglon": 0,
+          "inicio": 39.036,
+          "fin": 39.407,
+          "cuadroInicio": 1171,
+          "cuadroFin": 1182,
+          "dice": "baja"
+        }
+      ]
+    },
+    {
+      "id": "N8",
+      "texto": "Además, el aire de ese mismo cubo pesa como dos mil veces más que el agua.",
+      "renglones": [
+        "Además, el aire de ese mismo cubo pesa como dos mil veces más que el agua."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 39.742,
+      "fin": 44.084,
+      "tope": 44.09,
+      "palabras": [
+        {
+          "texto": "Además,",
+          "renglon": 0,
+          "inicio": 39.742,
+          "fin": 40.322,
+          "cuadroInicio": 1192,
+          "cuadroFin": 1209,
+          "dice": "Además"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 40.322,
+          "fin": 40.542,
+          "cuadroInicio": 1209,
+          "cuadroFin": 1216,
+          "dice": "el"
+        },
+        {
+          "texto": "aire",
+          "renglon": 0,
+          "inicio": 40.542,
+          "fin": 40.762,
+          "cuadroInicio": 1216,
+          "cuadroFin": 1222,
+          "dice": "aire"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 40.762,
+          "fin": 40.922,
+          "cuadroInicio": 1222,
+          "cuadroFin": 1227,
+          "dice": "de"
+        },
+        {
+          "texto": "ese",
+          "renglon": 0,
+          "inicio": 40.922,
+          "fin": 41.142,
+          "cuadroInicio": 1227,
+          "cuadroFin": 1234,
+          "dice": "ese"
+        },
+        {
+          "texto": "mismo",
+          "renglon": 0,
+          "inicio": 41.142,
+          "fin": 41.502,
+          "cuadroInicio": 1234,
+          "cuadroFin": 1245,
+          "dice": "mismo"
+        },
+        {
+          "texto": "cubo",
+          "renglon": 0,
+          "inicio": 41.502,
+          "fin": 41.842,
+          "cuadroInicio": 1245,
+          "cuadroFin": 1255,
+          "dice": "cubo"
+        },
+        {
+          "texto": "pesa",
+          "renglon": 0,
+          "inicio": 41.842,
+          "fin": 42.282,
+          "cuadroInicio": 1255,
+          "cuadroFin": 1268,
+          "dice": "pesa"
+        },
+        {
+          "texto": "como",
+          "renglon": 0,
+          "inicio": 42.282,
+          "fin": 42.482,
+          "cuadroInicio": 1268,
+          "cuadroFin": 1274,
+          "dice": "como"
+        },
+        {
+          "texto": "dos",
+          "renglon": 0,
+          "inicio": 42.482,
+          "fin": 42.682,
+          "cuadroInicio": 1274,
+          "cuadroFin": 1280,
+          "dice": "dos"
+        },
+        {
+          "texto": "mil",
+          "renglon": 0,
+          "inicio": 42.682,
+          "fin": 42.922,
+          "cuadroInicio": 1280,
+          "cuadroFin": 1287,
+          "dice": "mil"
+        },
+        {
+          "texto": "veces",
+          "renglon": 0,
+          "inicio": 42.922,
+          "fin": 43.182,
+          "cuadroInicio": 1287,
+          "cuadroFin": 1295,
+          "dice": "veces"
+        },
+        {
+          "texto": "más",
+          "renglon": 0,
+          "inicio": 43.182,
+          "fin": 43.482,
+          "cuadroInicio": 1295,
+          "cuadroFin": 1304,
+          "dice": "más"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 43.482,
+          "fin": 43.662,
+          "cuadroInicio": 1304,
+          "cuadroFin": 1309,
+          "dice": "que"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 43.662,
+          "fin": 43.762,
+          "cuadroInicio": 1309,
+          "cuadroFin": 1312,
+          "dice": "el"
+        },
+        {
+          "texto": "agua.",
+          "renglon": 0,
+          "inicio": 43.762,
+          "fin": 44.084,
+          "cuadroInicio": 1312,
+          "cuadroFin": 1322,
+          "dice": "agua"
+        }
+      ]
+    },
+    {
+      "id": "N9",
+      "texto": "Así que sí: una nube pesa como cien elefantes. Solo que en gotitas, y el aire las carga.",
+      "renglones": [
+        "Así que sí: una nube pesa como cien elefantes. Solo que en gotitas, y el aire las carga."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 44.459,
+      "fin": 50.229,
+      "tope": 50.235,
+      "palabras": [
+        {
+          "texto": "Así",
+          "renglon": 0,
+          "inicio": 44.459,
+          "fin": 44.719,
+          "cuadroInicio": 1333,
+          "cuadroFin": 1341,
+          "dice": "Así"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 44.719,
+          "fin": 44.859,
+          "cuadroInicio": 1341,
+          "cuadroFin": 1345,
+          "dice": "que"
+        },
+        {
+          "texto": "sí:",
+          "renglon": 0,
+          "inicio": 44.859,
+          "fin": 45.579,
+          "cuadroInicio": 1345,
+          "cuadroFin": 1367,
+          "dice": "sí"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 45.579,
+          "fin": 45.859,
+          "cuadroInicio": 1367,
+          "cuadroFin": 1375,
+          "dice": "una"
+        },
+        {
+          "texto": "nube",
+          "renglon": 0,
+          "inicio": 45.859,
+          "fin": 46.099,
+          "cuadroInicio": 1375,
+          "cuadroFin": 1382,
+          "dice": "nube"
+        },
+        {
+          "texto": "pesa",
+          "renglon": 0,
+          "inicio": 46.099,
+          "fin": 46.499,
+          "cuadroInicio": 1382,
+          "cuadroFin": 1394,
+          "dice": "pesa"
+        },
+        {
+          "texto": "como",
+          "renglon": 0,
+          "inicio": 46.499,
+          "fin": 46.719,
+          "cuadroInicio": 1394,
+          "cuadroFin": 1401,
+          "dice": "como"
+        },
+        {
+          "texto": "cien",
+          "renglon": 0,
+          "inicio": 46.719,
+          "fin": 47.019,
+          "cuadroInicio": 1401,
+          "cuadroFin": 1410,
+          "dice": "cien"
+        },
+        {
+          "texto": "elefantes.",
+          "renglon": 0,
+          "inicio": 47.019,
+          "fin": 47.994,
+          "cuadroInicio": 1410,
+          "cuadroFin": 1439,
+          "dice": "elefantes"
+        },
+        {
+          "texto": "Solo",
+          "renglon": 0,
+          "inicio": 47.999,
+          "fin": 48.259,
+          "cuadroInicio": 1439,
+          "cuadroFin": 1447,
+          "dice": "Solo"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 48.259,
+          "fin": 48.419,
+          "cuadroInicio": 1447,
+          "cuadroFin": 1452,
+          "dice": "que"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 48.419,
+          "fin": 48.499,
+          "cuadroInicio": 1452,
+          "cuadroFin": 1454,
+          "dice": "en"
+        },
+        {
+          "texto": "gotitas,",
+          "renglon": 0,
+          "inicio": 48.499,
+          "fin": 48.979,
+          "cuadroInicio": 1454,
+          "cuadroFin": 1469,
+          "dice": "gotitas"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 48.979,
+          "fin": 49.299,
+          "cuadroInicio": 1469,
+          "cuadroFin": 1478,
+          "dice": "y"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 49.299,
+          "fin": 49.419,
+          "cuadroInicio": 1478,
+          "cuadroFin": 1482,
+          "dice": "el"
+        },
+        {
+          "texto": "aire",
+          "renglon": 0,
+          "inicio": 49.419,
+          "fin": 49.619,
+          "cuadroInicio": 1482,
+          "cuadroFin": 1488,
+          "dice": "aire"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 49.619,
+          "fin": 49.859,
+          "cuadroInicio": 1488,
+          "cuadroFin": 1495,
+          "dice": "las"
+        },
+        {
+          "texto": "carga.",
+          "renglon": 0,
+          "inicio": 49.859,
+          "fin": 50.229,
+          "cuadroInicio": 1495,
+          "cuadroFin": 1506,
+          "dice": "carga"
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "texto": "Tilo quiere comprobarlo.",
+      "renglones": [
+        "Tilo quiere comprobarlo."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 52.401,
+      "fin": 53.561,
+      "tope": 53.57,
+      "palabras": [
+        {
+          "texto": "Tilo",
+          "renglon": 0,
+          "inicio": 52.401,
+          "fin": 52.641,
+          "cuadroInicio": 1572,
+          "cuadroFin": 1579,
+          "dice": "Tilo"
+        },
+        {
+          "texto": "quiere",
+          "renglon": 0,
+          "inicio": 52.641,
+          "fin": 52.901,
+          "cuadroInicio": 1579,
+          "cuadroFin": 1587,
+          "dice": "quiere"
+        },
+        {
+          "texto": "comprobarlo.",
+          "renglon": 0,
+          "inicio": 52.901,
+          "fin": 53.561,
+          "cuadroInicio": 1587,
+          "cuadroFin": 1606,
+          "dice": "comprobarlo"
+        }
+      ]
+    },
+    {
+      "id": "N11",
+      "texto": "Bueno... ya pesa algo.",
+      "renglones": [
+        "Bueno... ya pesa algo."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 59.556,
+      "fin": 61.095,
+      "tope": 61.1,
+      "palabras": [
+        {
+          "texto": "Bueno...",
+          "renglon": 0,
+          "inicio": 59.556,
+          "fin": 60.196,
+          "cuadroInicio": 1786,
+          "cuadroFin": 1805,
+          "dice": "Bueno"
+        },
+        {
+          "texto": "ya",
+          "renglon": 0,
+          "inicio": 60.196,
+          "fin": 60.436,
+          "cuadroInicio": 1805,
+          "cuadroFin": 1813,
+          "dice": "ya"
+        },
+        {
+          "texto": "pesa",
+          "renglon": 0,
+          "inicio": 60.436,
+          "fin": 60.796,
+          "cuadroInicio": 1813,
+          "cuadroFin": 1823,
+          "dice": "pesa"
+        },
+        {
+          "texto": "algo.",
+          "renglon": 0,
+          "inicio": 60.796,
+          "fin": 61.095,
+          "cuadroInicio": 1823,
+          "cuadroFin": 1832,
+          "dice": "algo"
+        }
+      ]
+    }
+  ]
+}

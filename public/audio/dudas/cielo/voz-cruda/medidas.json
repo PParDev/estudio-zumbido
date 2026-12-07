@@ -1,0 +1,4680 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de plancton_ref.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-06T05:14:41",
+ "medidas": [
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "Tilo pinta el cielo en la banqueta… y se le acaba el azul.",
+   "hueco": 5,
+   "total": 3.36,
+   "inicio": 0.03,
+   "voz": 3.305,
+   "sobra": 1.695,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "pinta",
+     "t": 0.22,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.56,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 0.7,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 0.96,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.08,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "banqueta",
+     "t": 1.16,
+     "pos": 26,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 1.64,
+     "pos": 36,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 2.1,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "le",
+     "t": 2.26,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "acaba",
+     "t": 2.36,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 2.7,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "azul",
+     "t": 2.9,
+     "pos": 53,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo pinta el cielo en la banqueta y se le acaba el azul."
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "Tilo pinta el cielo en la banqueta… y se le acaba el azul.",
+   "hueco": 5,
+   "total": 2.9996,
+   "inicio": 0.015,
+   "voz": 2.975,
+   "sobra": 2.025,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "pinta",
+     "t": 0.1964,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.5,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 0.625,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 0.8571,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.9643,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "banqueta",
+     "t": 1.0357,
+     "pos": 26,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 1.4643,
+     "pos": 36,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 1.875,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "le",
+     "t": 2.0179,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "acaba",
+     "t": 2.1071,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 2.4107,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "azul",
+     "t": 2.5893,
+     "pos": 53,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo pinta el cielo en la banqueta y se le acaba el azul."
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "Tilo pinta el cielo en la banqueta… y se le acaba el azul.",
+   "hueco": 5,
+   "total": 2.7003,
+   "inicio": 0.015,
+   "voz": 2.665,
+   "sobra": 2.335,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "pinta",
+     "t": 0.176,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.448,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 0.56,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 0.768,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.864,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "banqueta",
+     "t": 0.928,
+     "pos": 26,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 1.312,
+     "pos": 36,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 1.68,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "le",
+     "t": 1.808,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "acaba",
+     "t": 1.888,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 2.16,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "azul",
+     "t": 2.32,
+     "pos": 53,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo pinta el cielo en la banqueta y se le acaba el azul."
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "Le queda el morado. ¿Y por qué el cielo no escogió ese?",
+   "hueco": 5,
+   "total": 3.32,
+   "inicio": 0.03,
+   "voz": 3.245,
+   "sobra": 1.755,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "Le",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "queda",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.46,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "morado",
+     "t": 0.6,
+     "pos": 12,
+     "largo": 6
+    },
+    {
+     "texto": "Y",
+     "t": 1.2,
+     "pos": 20,
+     "largo": 1
+    },
+    {
+     "texto": "por",
+     "t": 1.56,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "qué",
+     "t": 1.74,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 1.88,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 2.06,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "no",
+     "t": 2.3,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "escogió",
+     "t": 2.44,
+     "pos": 43,
+     "largo": 7
+    },
+    {
+     "texto": "ese",
+     "t": 2.84,
+     "pos": 51,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Le queda el morado, ¿y por qué el cielo no escogió ese?"
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "Le queda el morado. ¿Y por qué el cielo no escogió ese?",
+   "hueco": 5,
+   "total": 2.9704,
+   "inicio": 0.01,
+   "voz": 2.925,
+   "sobra": 2.075,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "Le",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "queda",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.4107,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "morado",
+     "t": 0.5357,
+     "pos": 12,
+     "largo": 6
+    },
+    {
+     "texto": "Y",
+     "t": 1.0714,
+     "pos": 20,
+     "largo": 1
+    },
+    {
+     "texto": "por",
+     "t": 1.3929,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "qué",
+     "t": 1.5536,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 1.6786,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 1.8393,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "no",
+     "t": 2.0536,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "escogió",
+     "t": 2.1786,
+     "pos": 43,
+     "largo": 7
+    },
+    {
+     "texto": "ese",
+     "t": 2.5357,
+     "pos": 51,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Le queda el morado, ¿y por qué el cielo no escogió ese?"
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "Le queda el morado. ¿Y por qué el cielo no escogió ese?",
+   "hueco": 5,
+   "total": 2.6453,
+   "inicio": 0.005,
+   "voz": 2.62,
+   "sobra": 2.38,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "Le",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "queda",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.368,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "morado",
+     "t": 0.48,
+     "pos": 12,
+     "largo": 6
+    },
+    {
+     "texto": "Y",
+     "t": 0.96,
+     "pos": 20,
+     "largo": 1
+    },
+    {
+     "texto": "por",
+     "t": 1.248,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "qué",
+     "t": 1.392,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 1.504,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 1.648,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "no",
+     "t": 1.84,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "escogió",
+     "t": 1.952,
+     "pos": 43,
+     "largo": 7
+    },
+    {
+     "texto": "ese",
+     "t": 2.272,
+     "pos": 51,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Le queda el morado, ¿y por qué el cielo no escogió ese?"
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "Quieto ahí, rayito de sol.",
+   "hueco": 5,
+   "total": 1.655,
+   "inicio": 0.03,
+   "voz": 1.61,
+   "sobra": 3.39,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "Quieto",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "ahí",
+     "t": 0.28,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "rayito",
+     "t": 0.72,
+     "pos": 12,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 1.24,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "sol",
+     "t": 1.38,
+     "pos": 22,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Quieto ahí, rayito de sol."
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "Quieto ahí, rayito de sol.",
+   "hueco": 5,
+   "total": 1.4817,
+   "inicio": 0.03,
+   "voz": 1.435,
+   "sobra": 3.565,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "Quieto",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "ahí",
+     "t": 0.25,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "rayito",
+     "t": 0.6429,
+     "pos": 12,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 1.1071,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "sol",
+     "t": 1.2321,
+     "pos": 22,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Quieto ahí, rayito de sol."
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "Quieto ahí, rayito de sol.",
+   "hueco": 5,
+   "total": 1.3314,
+   "inicio": 0.025,
+   "voz": 1.29,
+   "sobra": 3.71,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "Quieto",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "ahí",
+     "t": 0.224,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "rayito",
+     "t": 0.576,
+     "pos": 12,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.992,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "sol",
+     "t": 1.104,
+     "pos": 22,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Quieto ahí, rayito de sol."
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "Primero, un mito: no es que refleje el mar. Aquí no hay mar.",
+   "hueco": 5,
+   "total": 4.935,
+   "inicio": 0.03,
+   "voz": 4.88,
+   "sobra": 0.12,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "Primero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "un",
+     "t": 0.84,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "mito",
+     "t": 1.14,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 1.74,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "es",
+     "t": 2.14,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 2.28,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "refleje",
+     "t": 2.4,
+     "pos": 28,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 2.82,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 2.94,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "Aquí",
+     "t": 3.46,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 4.04,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 4.44,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "mar",
+     "t": 4.66,
+     "pos": 56,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Primero, un mito. No es que refleje el mar. Aquí no hay mar."
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "Primero, un mito: no es que refleje el mar. Aquí no hay mar.",
+   "hueco": 5,
+   "total": 4.4092,
+   "inicio": 0.015,
+   "voz": 4.38,
+   "sobra": 0.62,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "Primero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "un",
+     "t": 0.75,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "mito",
+     "t": 1.0179,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 1.5536,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "es",
+     "t": 1.9107,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 2.0357,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "refleje",
+     "t": 2.1429,
+     "pos": 28,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 2.5179,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 2.625,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "Aquí",
+     "t": 3.0893,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 3.6071,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 3.9643,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "mar",
+     "t": 4.1607,
+     "pos": 56,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Primero, un mito. No es que refleje el mar. Aquí no hay mar."
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "Primero, un mito: no es que refleje el mar. Aquí no hay mar.",
+   "hueco": 5,
+   "total": 3.9567,
+   "inicio": 0.015,
+   "voz": 3.925,
+   "sobra": 1.075,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "Primero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "un",
+     "t": 0.672,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "mito",
+     "t": 0.912,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 1.392,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "es",
+     "t": 1.712,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 1.824,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "refleje",
+     "t": 1.92,
+     "pos": 28,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 2.256,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 2.352,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "Aquí",
+     "t": 2.768,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 3.232,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 3.552,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "mar",
+     "t": 3.728,
+     "pos": 56,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Primero, un mito. No es que refleje el mar. Aquí no hay mar."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "La luz del sol parece blanca, pero trae todos los colores revueltos. Un prisma los separa.",
+   "hueco": 5,
+   "total": 5.595,
+   "inicio": 0.03,
+   "voz": 5.535,
+   "sobra": -0.535,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "luz",
+     "t": 0.2,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "del",
+     "t": 0.42,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "sol",
+     "t": 0.6,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "parece",
+     "t": 0.8,
+     "pos": 15,
+     "largo": 6
+    },
+    {
+     "texto": "blanca",
+     "t": 1.14,
+     "pos": 22,
+     "largo": 6
+    },
+    {
+     "texto": "pero",
+     "t": 1.74,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "trae",
+     "t": 2.1,
+     "pos": 35,
+     "largo": 4
+    },
+    {
+     "texto": "todos",
+     "t": 2.44,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "los",
+     "t": 2.74,
+     "pos": 46,
+     "largo": 3
+    },
+    {
+     "texto": "colores",
+     "t": 2.94,
+     "pos": 50,
+     "largo": 7
+    },
+    {
+     "texto": "revueltos",
+     "t": 3.32,
+     "pos": 58,
+     "largo": 9
+    },
+    {
+     "texto": "Un",
+     "t": 4.4,
+     "pos": 69,
+     "largo": 2
+    },
+    {
+     "texto": "prisma",
+     "t": 4.56,
+     "pos": 72,
+     "largo": 6
+    },
+    {
+     "texto": "los",
+     "t": 4.88,
+     "pos": 79,
+     "largo": 3
+    },
+    {
+     "texto": "separa",
+     "t": 5.06,
+     "pos": 83,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "La luz del sol parece blanca, pero trae todos los colores revueltos. Un prisma los separa."
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "La luz del sol parece blanca, pero trae todos los colores revueltos. Un prisma los separa.",
+   "hueco": 5,
+   "total": 4.9931,
+   "inicio": 0.03,
+   "voz": 4.945,
+   "sobra": 0.055,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "luz",
+     "t": 0.1786,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "del",
+     "t": 0.375,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "sol",
+     "t": 0.5357,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "parece",
+     "t": 0.7143,
+     "pos": 15,
+     "largo": 6
+    },
+    {
+     "texto": "blanca",
+     "t": 1.0179,
+     "pos": 22,
+     "largo": 6
+    },
+    {
+     "texto": "pero",
+     "t": 1.5536,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "trae",
+     "t": 1.875,
+     "pos": 35,
+     "largo": 4
+    },
+    {
+     "texto": "todos",
+     "t": 2.1786,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "los",
+     "t": 2.4464,
+     "pos": 46,
+     "largo": 3
+    },
+    {
+     "texto": "colores",
+     "t": 2.625,
+     "pos": 50,
+     "largo": 7
+    },
+    {
+     "texto": "revueltos",
+     "t": 2.9643,
+     "pos": 58,
+     "largo": 9
+    },
+    {
+     "texto": "Un",
+     "t": 3.9286,
+     "pos": 69,
+     "largo": 2
+    },
+    {
+     "texto": "prisma",
+     "t": 4.0714,
+     "pos": 72,
+     "largo": 6
+    },
+    {
+     "texto": "los",
+     "t": 4.3571,
+     "pos": 79,
+     "largo": 3
+    },
+    {
+     "texto": "separa",
+     "t": 4.5179,
+     "pos": 83,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "La luz del sol parece blanca, pero trae todos los colores revueltos. Un prisma los separa."
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "La luz del sol parece blanca, pero trae todos los colores revueltos. Un prisma los separa.",
+   "hueco": 5,
+   "total": 4.4814,
+   "inicio": 0.03,
+   "voz": 4.435,
+   "sobra": 0.565,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "luz",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "del",
+     "t": 0.336,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "sol",
+     "t": 0.48,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "parece",
+     "t": 0.64,
+     "pos": 15,
+     "largo": 6
+    },
+    {
+     "texto": "blanca",
+     "t": 0.912,
+     "pos": 22,
+     "largo": 6
+    },
+    {
+     "texto": "pero",
+     "t": 1.392,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "trae",
+     "t": 1.68,
+     "pos": 35,
+     "largo": 4
+    },
+    {
+     "texto": "todos",
+     "t": 1.952,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "los",
+     "t": 2.192,
+     "pos": 46,
+     "largo": 3
+    },
+    {
+     "texto": "colores",
+     "t": 2.352,
+     "pos": 50,
+     "largo": 7
+    },
+    {
+     "texto": "revueltos",
+     "t": 2.656,
+     "pos": 58,
+     "largo": 9
+    },
+    {
+     "texto": "Un",
+     "t": 3.52,
+     "pos": 69,
+     "largo": 2
+    },
+    {
+     "texto": "prisma",
+     "t": 3.648,
+     "pos": 72,
+     "largo": 6
+    },
+    {
+     "texto": "los",
+     "t": 3.904,
+     "pos": 79,
+     "largo": 3
+    },
+    {
+     "texto": "separa",
+     "t": 4.048,
+     "pos": 83,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "La luz del sol parece blanca, pero trae todos los colores revueltos. Un prisma los separa."
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "Cada color es una onda: la del rojo mide unos setecientos nanómetros; la del violeta, unos cuatrocientos. Millonésimas de milímetro.",
+   "hueco": 5,
+   "total": 7.915,
+   "inicio": 0.03,
+   "voz": 7.75,
+   "sobra": -2.75,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "Cada",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "color",
+     "t": 0.28,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "es",
+     "t": 0.54,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 0.7,
+     "pos": 14,
+     "largo": 3
+    },
+    {
+     "texto": "onda",
+     "t": 0.86,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 1.38,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "del",
+     "t": 1.56,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "rojo",
+     "t": 1.7,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "mide",
+     "t": 1.98,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "unos",
+     "t": 2.24,
+     "pos": 41,
+     "largo": 4
+    },
+    {
+     "texto": "setecientos",
+     "t": 2.46,
+     "pos": 46,
+     "largo": 11
+    },
+    {
+     "texto": "nanómetros",
+     "t": 2.9,
+     "pos": 58,
+     "largo": 10
+    },
+    {
+     "texto": "la",
+     "t": 3.9,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "del",
+     "t": 4.14,
+     "pos": 73,
+     "largo": 3
+    },
+    {
+     "texto": "violeta",
+     "t": 4.32,
+     "pos": 77,
+     "largo": 7
+    },
+    {
+     "texto": "unos",
+     "t": 4.78,
+     "pos": 86,
+     "largo": 4
+    },
+    {
+     "texto": "cuatrocientos",
+     "t": 5.12,
+     "pos": 91,
+     "largo": 13
+    },
+    {
+     "texto": "Millonésimas",
+     "t": 6.22,
+     "pos": 106,
+     "largo": 12
+    },
+    {
+     "texto": "de",
+     "t": 7.08,
+     "pos": 119,
+     "largo": 2
+    },
+    {
+     "texto": "milímetro",
+     "t": 7.2,
+     "pos": 122,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Cada color es una onda, la del rojo mide unos 700 nanómetros, la del violeta unos 400, millonésimas de milímetro."
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "Cada color es una onda: la del rojo mide unos setecientos nanómetros; la del violeta, unos cuatrocientos. Millonésimas de milímetro.",
+   "hueco": 5,
+   "total": 7.0288,
+   "inicio": 0.02,
+   "voz": 6.93,
+   "sobra": -1.93,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "Cada",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "color",
+     "t": 0.25,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "es",
+     "t": 0.4821,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 0.625,
+     "pos": 14,
+     "largo": 3
+    },
+    {
+     "texto": "onda",
+     "t": 0.7679,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 1.2321,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "del",
+     "t": 1.3929,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "rojo",
+     "t": 1.5179,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "mide",
+     "t": 1.7679,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "unos",
+     "t": 2.0,
+     "pos": 41,
+     "largo": 4
+    },
+    {
+     "texto": "setecientos",
+     "t": 2.1964,
+     "pos": 46,
+     "largo": 11
+    },
+    {
+     "texto": "nanómetros",
+     "t": 2.5893,
+     "pos": 58,
+     "largo": 10
+    },
+    {
+     "texto": "la",
+     "t": 3.4821,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "del",
+     "t": 3.6964,
+     "pos": 73,
+     "largo": 3
+    },
+    {
+     "texto": "violeta",
+     "t": 3.8571,
+     "pos": 77,
+     "largo": 7
+    },
+    {
+     "texto": "unos",
+     "t": 4.2679,
+     "pos": 86,
+     "largo": 4
+    },
+    {
+     "texto": "cuatrocientos",
+     "t": 4.5714,
+     "pos": 91,
+     "largo": 13
+    },
+    {
+     "texto": "Millonésimas",
+     "t": 5.5536,
+     "pos": 106,
+     "largo": 12
+    },
+    {
+     "texto": "de",
+     "t": 6.3214,
+     "pos": 119,
+     "largo": 2
+    },
+    {
+     "texto": "milímetro",
+     "t": 6.4286,
+     "pos": 122,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Cada color es una onda, la del rojo mide unos 700 nanómetros, la del violeta unos 400, millonésimas de milímetro."
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "Cada color es una onda: la del rojo mide unos setecientos nanómetros; la del violeta, unos cuatrocientos. Millonésimas de milímetro.",
+   "hueco": 5,
+   "total": 6.3065,
+   "inicio": 0.02,
+   "voz": 6.215,
+   "sobra": -1.215,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "Cada",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "color",
+     "t": 0.224,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "es",
+     "t": 0.432,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 0.56,
+     "pos": 14,
+     "largo": 3
+    },
+    {
+     "texto": "onda",
+     "t": 0.688,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 1.104,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "del",
+     "t": 1.248,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "rojo",
+     "t": 1.36,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "mide",
+     "t": 1.584,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "unos",
+     "t": 1.792,
+     "pos": 41,
+     "largo": 4
+    },
+    {
+     "texto": "setecientos",
+     "t": 1.968,
+     "pos": 46,
+     "largo": 11
+    },
+    {
+     "texto": "nanómetros",
+     "t": 2.32,
+     "pos": 58,
+     "largo": 10
+    },
+    {
+     "texto": "la",
+     "t": 3.12,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "del",
+     "t": 3.312,
+     "pos": 73,
+     "largo": 3
+    },
+    {
+     "texto": "violeta",
+     "t": 3.456,
+     "pos": 77,
+     "largo": 7
+    },
+    {
+     "texto": "unos",
+     "t": 3.824,
+     "pos": 86,
+     "largo": 4
+    },
+    {
+     "texto": "cuatrocientos",
+     "t": 4.096,
+     "pos": 91,
+     "largo": 13
+    },
+    {
+     "texto": "Millonésimas",
+     "t": 4.976,
+     "pos": 106,
+     "largo": 12
+    },
+    {
+     "texto": "de",
+     "t": 5.664,
+     "pos": 119,
+     "largo": 2
+    },
+    {
+     "texto": "milímetro",
+     "t": 5.76,
+     "pos": 122,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Cada color es una onda, la del rojo mide unos 700 nanómetros, la del violeta unos 400, millonésimas de milímetro."
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "El aire son pedacitos muchísimo más chicos que esas ondas: las largas pasan casi derecho; las cortas rebotan para todos lados.",
+   "hueco": 5,
+   "total": 7.66,
+   "inicio": 0.025,
+   "voz": 7.485,
+   "sobra": -2.485,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "aire",
+     "t": 0.14,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "son",
+     "t": 0.32,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "pedacitos",
+     "t": 0.5,
+     "pos": 12,
+     "largo": 9
+    },
+    {
+     "texto": "muchísimo",
+     "t": 1.0,
+     "pos": 22,
+     "largo": 9
+    },
+    {
+     "texto": "más",
+     "t": 1.58,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "chicos",
+     "t": 1.92,
+     "pos": 36,
+     "largo": 6
+    },
+    {
+     "texto": "que",
+     "t": 2.18,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "esas",
+     "t": 2.38,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "ondas",
+     "t": 2.6,
+     "pos": 52,
+     "largo": 5
+    },
+    {
+     "texto": "las",
+     "t": 3.38,
+     "pos": 59,
+     "largo": 3
+    },
+    {
+     "texto": "largas",
+     "t": 3.56,
+     "pos": 63,
+     "largo": 6
+    },
+    {
+     "texto": "pasan",
+     "t": 3.9,
+     "pos": 70,
+     "largo": 5
+    },
+    {
+     "texto": "casi",
+     "t": 4.26,
+     "pos": 76,
+     "largo": 4
+    },
+    {
+     "texto": "derecho",
+     "t": 4.54,
+     "pos": 81,
+     "largo": 7
+    },
+    {
+     "texto": "las",
+     "t": 5.36,
+     "pos": 90,
+     "largo": 3
+    },
+    {
+     "texto": "cortas",
+     "t": 5.52,
+     "pos": 94,
+     "largo": 6
+    },
+    {
+     "texto": "rebotan",
+     "t": 5.92,
+     "pos": 101,
+     "largo": 7
+    },
+    {
+     "texto": "para",
+     "t": 6.38,
+     "pos": 109,
+     "largo": 4
+    },
+    {
+     "texto": "todos",
+     "t": 6.6,
+     "pos": 114,
+     "largo": 5
+    },
+    {
+     "texto": "lados",
+     "t": 6.96,
+     "pos": 120,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El aire son pedacitos muchísimo más chicos que esas ondas. Las largas pasan casi derecho. Las cortas rebotan para todos lados."
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "El aire son pedacitos muchísimo más chicos que esas ondas: las largas pasan casi derecho; las cortas rebotan para todos lados.",
+   "hueco": 5,
+   "total": 6.8527,
+   "inicio": 0.015,
+   "voz": 6.7,
+   "sobra": -1.7,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "aire",
+     "t": 0.125,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "son",
+     "t": 0.2857,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "pedacitos",
+     "t": 0.4464,
+     "pos": 12,
+     "largo": 9
+    },
+    {
+     "texto": "muchísimo",
+     "t": 0.8929,
+     "pos": 22,
+     "largo": 9
+    },
+    {
+     "texto": "más",
+     "t": 1.4107,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "chicos",
+     "t": 1.7143,
+     "pos": 36,
+     "largo": 6
+    },
+    {
+     "texto": "que",
+     "t": 1.9464,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "esas",
+     "t": 2.125,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "ondas",
+     "t": 2.3214,
+     "pos": 52,
+     "largo": 5
+    },
+    {
+     "texto": "las",
+     "t": 3.0179,
+     "pos": 59,
+     "largo": 3
+    },
+    {
+     "texto": "largas",
+     "t": 3.1786,
+     "pos": 63,
+     "largo": 6
+    },
+    {
+     "texto": "pasan",
+     "t": 3.4821,
+     "pos": 70,
+     "largo": 5
+    },
+    {
+     "texto": "casi",
+     "t": 3.8036,
+     "pos": 76,
+     "largo": 4
+    },
+    {
+     "texto": "derecho",
+     "t": 4.0536,
+     "pos": 81,
+     "largo": 7
+    },
+    {
+     "texto": "las",
+     "t": 4.7857,
+     "pos": 90,
+     "largo": 3
+    },
+    {
+     "texto": "cortas",
+     "t": 4.9286,
+     "pos": 94,
+     "largo": 6
+    },
+    {
+     "texto": "rebotan",
+     "t": 5.2857,
+     "pos": 101,
+     "largo": 7
+    },
+    {
+     "texto": "para",
+     "t": 5.6964,
+     "pos": 109,
+     "largo": 4
+    },
+    {
+     "texto": "todos",
+     "t": 5.8929,
+     "pos": 114,
+     "largo": 5
+    },
+    {
+     "texto": "lados",
+     "t": 6.2143,
+     "pos": 120,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El aire son pedacitos muchísimo más chicos que esas ondas. Las largas pasan casi derecho. Las cortas rebotan para todos lados."
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "El aire son pedacitos muchísimo más chicos que esas ondas: las largas pasan casi derecho; las cortas rebotan para todos lados.",
+   "hueco": 5,
+   "total": 6.1378,
+   "inicio": 0.005,
+   "voz": 6.015,
+   "sobra": -1.015,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "aire",
+     "t": 0.112,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "son",
+     "t": 0.256,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "pedacitos",
+     "t": 0.4,
+     "pos": 12,
+     "largo": 9
+    },
+    {
+     "texto": "muchísimo",
+     "t": 0.8,
+     "pos": 22,
+     "largo": 9
+    },
+    {
+     "texto": "más",
+     "t": 1.264,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "chicos",
+     "t": 1.536,
+     "pos": 36,
+     "largo": 6
+    },
+    {
+     "texto": "que",
+     "t": 1.744,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "esas",
+     "t": 1.904,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "ondas",
+     "t": 2.08,
+     "pos": 52,
+     "largo": 5
+    },
+    {
+     "texto": "las",
+     "t": 2.704,
+     "pos": 59,
+     "largo": 3
+    },
+    {
+     "texto": "largas",
+     "t": 2.848,
+     "pos": 63,
+     "largo": 6
+    },
+    {
+     "texto": "pasan",
+     "t": 3.12,
+     "pos": 70,
+     "largo": 5
+    },
+    {
+     "texto": "casi",
+     "t": 3.408,
+     "pos": 76,
+     "largo": 4
+    },
+    {
+     "texto": "derecho",
+     "t": 3.632,
+     "pos": 81,
+     "largo": 7
+    },
+    {
+     "texto": "las",
+     "t": 4.288,
+     "pos": 90,
+     "largo": 3
+    },
+    {
+     "texto": "cortas",
+     "t": 4.416,
+     "pos": 94,
+     "largo": 6
+    },
+    {
+     "texto": "rebotan",
+     "t": 4.736,
+     "pos": 101,
+     "largo": 7
+    },
+    {
+     "texto": "para",
+     "t": 5.104,
+     "pos": 109,
+     "largo": 4
+    },
+    {
+     "texto": "todos",
+     "t": 5.28,
+     "pos": 114,
+     "largo": 5
+    },
+    {
+     "texto": "lados",
+     "t": 5.568,
+     "pos": 120,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El aire son pedacitos muchísimo más chicos que esas ondas. Las largas pasan casi derecho. Las cortas rebotan para todos lados."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "Las más cortas rebotan hasta diez veces más que la roja. Mires a donde mires, te llega azul.",
+   "hueco": 5,
+   "total": 5.95,
+   "inicio": 0.03,
+   "voz": 5.87,
+   "sobra": -0.87,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "Las",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "más",
+     "t": 0.22,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "cortas",
+     "t": 0.46,
+     "pos": 8,
+     "largo": 6
+    },
+    {
+     "texto": "rebotan",
+     "t": 0.9,
+     "pos": 15,
+     "largo": 7
+    },
+    {
+     "texto": "hasta",
+     "t": 1.42,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "diez",
+     "t": 1.64,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "veces",
+     "t": 1.9,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 2.24,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.56,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 2.7,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "roja",
+     "t": 2.82,
+     "pos": 51,
+     "largo": 4
+    },
+    {
+     "texto": "Mires",
+     "t": 3.8,
+     "pos": 57,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 4.1,
+     "pos": 63,
+     "largo": 1
+    },
+    {
+     "texto": "donde",
+     "t": 4.24,
+     "pos": 65,
+     "largo": 5
+    },
+    {
+     "texto": "mires",
+     "t": 4.42,
+     "pos": 71,
+     "largo": 5
+    },
+    {
+     "texto": "te",
+     "t": 4.94,
+     "pos": 78,
+     "largo": 2
+    },
+    {
+     "texto": "llega",
+     "t": 5.24,
+     "pos": 81,
+     "largo": 5
+    },
+    {
+     "texto": "azul",
+     "t": 5.5,
+     "pos": 87,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Las más cortas rebotan hasta 10 veces más que la roja. Mires a dónde mires, te llega azul."
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "Las más cortas rebotan hasta diez veces más que la roja. Mires a donde mires, te llega azul.",
+   "hueco": 5,
+   "total": 5.2925,
+   "inicio": 0.02,
+   "voz": 5.245,
+   "sobra": -0.245,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "Las",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "más",
+     "t": 0.1964,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "cortas",
+     "t": 0.4107,
+     "pos": 8,
+     "largo": 6
+    },
+    {
+     "texto": "rebotan",
+     "t": 0.8036,
+     "pos": 15,
+     "largo": 7
+    },
+    {
+     "texto": "hasta",
+     "t": 1.2679,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "diez",
+     "t": 1.4643,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "veces",
+     "t": 1.6964,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 2.0,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.2857,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 2.4107,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "roja",
+     "t": 2.5179,
+     "pos": 51,
+     "largo": 4
+    },
+    {
+     "texto": "Mires",
+     "t": 3.3929,
+     "pos": 57,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 3.6607,
+     "pos": 63,
+     "largo": 1
+    },
+    {
+     "texto": "donde",
+     "t": 3.7857,
+     "pos": 65,
+     "largo": 5
+    },
+    {
+     "texto": "mires",
+     "t": 3.9464,
+     "pos": 71,
+     "largo": 5
+    },
+    {
+     "texto": "te",
+     "t": 4.4107,
+     "pos": 78,
+     "largo": 2
+    },
+    {
+     "texto": "llega",
+     "t": 4.6786,
+     "pos": 81,
+     "largo": 5
+    },
+    {
+     "texto": "azul",
+     "t": 4.9107,
+     "pos": 87,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Las más cortas rebotan hasta 10 veces más que la roja. Mires a dónde mires, te llega azul."
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "Las más cortas rebotan hasta diez veces más que la roja. Mires a donde mires, te llega azul.",
+   "hueco": 5,
+   "total": 4.7489,
+   "inicio": 0.02,
+   "voz": 4.705,
+   "sobra": 0.295,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "Las",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "más",
+     "t": 0.176,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "cortas",
+     "t": 0.368,
+     "pos": 8,
+     "largo": 6
+    },
+    {
+     "texto": "rebotan",
+     "t": 0.72,
+     "pos": 15,
+     "largo": 7
+    },
+    {
+     "texto": "hasta",
+     "t": 1.136,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "diez",
+     "t": 1.312,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "veces",
+     "t": 1.52,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 1.792,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.048,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 2.16,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "roja",
+     "t": 2.256,
+     "pos": 51,
+     "largo": 4
+    },
+    {
+     "texto": "Mires",
+     "t": 3.04,
+     "pos": 57,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 3.28,
+     "pos": 63,
+     "largo": 1
+    },
+    {
+     "texto": "donde",
+     "t": 3.392,
+     "pos": 65,
+     "largo": 5
+    },
+    {
+     "texto": "mires",
+     "t": 3.536,
+     "pos": 71,
+     "largo": 5
+    },
+    {
+     "texto": "te",
+     "t": 3.952,
+     "pos": 78,
+     "largo": 2
+    },
+    {
+     "texto": "llega",
+     "t": 4.192,
+     "pos": 81,
+     "largo": 5
+    },
+    {
+     "texto": "azul",
+     "t": 4.4,
+     "pos": 87,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Las más cortas rebotan hasta 10 veces más que la roja. Mires a dónde mires, te llega azul."
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "En la Luna, sin aire, el cielo es negro hasta de día.",
+   "hueco": 5,
+   "total": 3.4,
+   "inicio": 0.03,
+   "voz": 3.22,
+   "sobra": 1.78,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.38,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "Luna",
+     "t": 0.5,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "sin",
+     "t": 0.94,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "aire",
+     "t": 1.1,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.54,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 1.7,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "es",
+     "t": 1.92,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "negro",
+     "t": 2.1,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "hasta",
+     "t": 2.38,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.74,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "día",
+     "t": 2.92,
+     "pos": 49,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "En la luna, sin aire, el cielo es negro hasta de día."
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "En la Luna, sin aire, el cielo es negro hasta de día.",
+   "hueco": 5,
+   "total": 3.0151,
+   "inicio": 0.015,
+   "voz": 2.89,
+   "sobra": 2.11,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.3393,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "Luna",
+     "t": 0.4464,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "sin",
+     "t": 0.8393,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "aire",
+     "t": 0.9821,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.375,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 1.5179,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "es",
+     "t": 1.7143,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "negro",
+     "t": 1.875,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "hasta",
+     "t": 2.125,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.4464,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "día",
+     "t": 2.6071,
+     "pos": 49,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "En la luna, sin aire, el cielo es negro hasta de día."
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "En la Luna, sin aire, el cielo es negro hasta de día.",
+   "hueco": 5,
+   "total": 2.7039,
+   "inicio": 0.015,
+   "voz": 2.595,
+   "sobra": 2.405,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.304,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "Luna",
+     "t": 0.4,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "sin",
+     "t": 0.752,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "aire",
+     "t": 0.88,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.232,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 1.36,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "es",
+     "t": 1.536,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "negro",
+     "t": 1.68,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "hasta",
+     "t": 1.904,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.192,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "día",
+     "t": 2.336,
+     "pos": 49,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "En la luna, sin aire, el cielo es negro hasta de día."
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "Pero la más cortita es la violeta, el morado del arcoíris: rebota todavía más que el azul. ¿Entonces?",
+   "hueco": 5,
+   "total": 6.705,
+   "inicio": 0.03,
+   "voz": 6.64,
+   "sobra": -1.64,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.03,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 0.3723,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "más",
+     "t": 0.5776,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "cortita",
+     "t": 0.8514,
+     "pos": 12,
+     "largo": 7
+    },
+    {
+     "texto": "es",
+     "t": 1.3991,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.6044,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "violeta",
+     "t": 1.8098,
+     "pos": 26,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 2.3574,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "morado",
+     "t": 2.5628,
+     "pos": 38,
+     "largo": 6
+    },
+    {
+     "texto": "del",
+     "t": 3.042,
+     "pos": 45,
+     "largo": 3
+    },
+    {
+     "texto": "arcoíris",
+     "t": 3.3158,
+     "pos": 49,
+     "largo": 8
+    },
+    {
+     "texto": "rebota",
+     "t": 3.9319,
+     "pos": 59,
+     "largo": 6
+    },
+    {
+     "texto": "todavía",
+     "t": 4.411,
+     "pos": 66,
+     "largo": 7
+    },
+    {
+     "texto": "más",
+     "t": 4.9587,
+     "pos": 74,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 5.2325,
+     "pos": 78,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 5.5063,
+     "pos": 82,
+     "largo": 2
+    },
+    {
+     "texto": "azul",
+     "t": 5.7116,
+     "pos": 85,
+     "largo": 4
+    },
+    {
+     "texto": "Entonces",
+     "t": 6.0539,
+     "pos": 91,
+     "largo": 8
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Pero la más cortita es la violeta, el morado del arco iris. Rebota todavía más que el azul. ¿Entonces?"
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "Pero la más cortita es la violeta, el morado del arcoíris: rebota todavía más que el azul. ¿Entonces?",
+   "hueco": 5,
+   "total": 5.9943,
+   "inicio": 0.035,
+   "voz": 5.935,
+   "sobra": -0.935,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0268,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 0.3324,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "más",
+     "t": 0.5157,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "cortita",
+     "t": 0.7602,
+     "pos": 12,
+     "largo": 7
+    },
+    {
+     "texto": "es",
+     "t": 1.2492,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.4325,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "violeta",
+     "t": 1.6159,
+     "pos": 26,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 2.1048,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "morado",
+     "t": 2.2882,
+     "pos": 38,
+     "largo": 6
+    },
+    {
+     "texto": "del",
+     "t": 2.7161,
+     "pos": 45,
+     "largo": 3
+    },
+    {
+     "texto": "arcoíris",
+     "t": 2.9605,
+     "pos": 49,
+     "largo": 8
+    },
+    {
+     "texto": "rebota",
+     "t": 3.5106,
+     "pos": 59,
+     "largo": 6
+    },
+    {
+     "texto": "todavía",
+     "t": 3.9384,
+     "pos": 66,
+     "largo": 7
+    },
+    {
+     "texto": "más",
+     "t": 4.4274,
+     "pos": 74,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 4.6719,
+     "pos": 78,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 4.9163,
+     "pos": 82,
+     "largo": 2
+    },
+    {
+     "texto": "azul",
+     "t": 5.0996,
+     "pos": 85,
+     "largo": 4
+    },
+    {
+     "texto": "Entonces",
+     "t": 5.4053,
+     "pos": 91,
+     "largo": 8
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Pero la más cortita es la violeta, el morado del arco iris. Rebota todavía más que el azul. ¿Entonces?"
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "Pero la más cortita es la violeta, el morado del arcoíris: rebota todavía más que el azul. ¿Entonces?",
+   "hueco": 5,
+   "total": 5.3632,
+   "inicio": 0.025,
+   "voz": 5.32,
+   "sobra": -0.32,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.024,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 0.2978,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "más",
+     "t": 0.4621,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "cortita",
+     "t": 0.6811,
+     "pos": 12,
+     "largo": 7
+    },
+    {
+     "texto": "es",
+     "t": 1.1193,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.2835,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "violeta",
+     "t": 1.4478,
+     "pos": 26,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 1.8859,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "morado",
+     "t": 2.0502,
+     "pos": 38,
+     "largo": 6
+    },
+    {
+     "texto": "del",
+     "t": 2.4336,
+     "pos": 45,
+     "largo": 3
+    },
+    {
+     "texto": "arcoíris",
+     "t": 2.6526,
+     "pos": 49,
+     "largo": 8
+    },
+    {
+     "texto": "rebota",
+     "t": 3.1455,
+     "pos": 59,
+     "largo": 6
+    },
+    {
+     "texto": "todavía",
+     "t": 3.5288,
+     "pos": 66,
+     "largo": 7
+    },
+    {
+     "texto": "más",
+     "t": 3.967,
+     "pos": 74,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 4.186,
+     "pos": 78,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 4.405,
+     "pos": 82,
+     "largo": 2
+    },
+    {
+     "texto": "azul",
+     "t": 4.5693,
+     "pos": 85,
+     "largo": 4
+    },
+    {
+     "texto": "Entonces",
+     "t": 4.8431,
+     "pos": 91,
+     "largo": 8
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Pero la más cortita es la violeta, el morado del arco iris. Rebota todavía más que el azul. ¿Entonces?"
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "Primera trampa: el sol manda menos violeta que azul.",
+   "hueco": 5,
+   "total": 3.355,
+   "inicio": 0.03,
+   "voz": 3.175,
+   "sobra": 1.825,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "Primera",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "trampa",
+     "t": 0.4,
+     "pos": 8,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 1.0,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "sol",
+     "t": 1.34,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "manda",
+     "t": 1.56,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "menos",
+     "t": 1.94,
+     "pos": 29,
+     "largo": 5
+    },
+    {
+     "texto": "violeta",
+     "t": 2.28,
+     "pos": 35,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 2.72,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "azul",
+     "t": 2.86,
+     "pos": 47,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Primera trampa. El sol manda menos violeta que azul."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "Primera trampa: el sol manda menos violeta que azul.",
+   "hueco": 5,
+   "total": 2.9999,
+   "inicio": 0.015,
+   "voz": 2.86,
+   "sobra": 2.14,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "Primera",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "trampa",
+     "t": 0.3571,
+     "pos": 8,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 0.8929,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "sol",
+     "t": 1.1964,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "manda",
+     "t": 1.3929,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "menos",
+     "t": 1.7321,
+     "pos": 29,
+     "largo": 5
+    },
+    {
+     "texto": "violeta",
+     "t": 2.0357,
+     "pos": 35,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 2.4286,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "azul",
+     "t": 2.5536,
+     "pos": 47,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Primera trampa. El sol manda menos violeta que azul."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "Primera trampa: el sol manda menos violeta que azul.",
+   "hueco": 5,
+   "total": 2.6975,
+   "inicio": 0.015,
+   "voz": 2.555,
+   "sobra": 2.445,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "Primera",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "trampa",
+     "t": 0.32,
+     "pos": 8,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 0.8,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "sol",
+     "t": 1.072,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "manda",
+     "t": 1.248,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "menos",
+     "t": 1.552,
+     "pos": 29,
+     "largo": 5
+    },
+    {
+     "texto": "violeta",
+     "t": 1.824,
+     "pos": 35,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 2.176,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "azul",
+     "t": 2.288,
+     "pos": 47,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Primera trampa. El sol manda menos violeta que azul."
+  },
+  {
+   "id": "n12",
+   "rate": 0,
+   "texto": "Segunda: tu ojo. Al violeta de la orilla es unas cien veces menos sensible que al azul.",
+   "hueco": 5,
+   "total": 5.28,
+   "inicio": 0.01,
+   "voz": 5.235,
+   "sobra": -0.235,
+   "archivo": "rate-0/n12.wav",
+   "palabras": [
+    {
+     "texto": "Segunda",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "tu",
+     "t": 0.92,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "ojo",
+     "t": 1.08,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "Al",
+     "t": 1.84,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "violeta",
+     "t": 1.98,
+     "pos": 20,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 2.36,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 2.48,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "orilla",
+     "t": 2.56,
+     "pos": 34,
+     "largo": 6
+    },
+    {
+     "texto": "es",
+     "t": 2.8,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "unas",
+     "t": 2.96,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 3.16,
+     "pos": 49,
+     "largo": 4
+    },
+    {
+     "texto": "veces",
+     "t": 3.46,
+     "pos": 54,
+     "largo": 5
+    },
+    {
+     "texto": "menos",
+     "t": 3.8,
+     "pos": 60,
+     "largo": 5
+    },
+    {
+     "texto": "sensible",
+     "t": 4.1,
+     "pos": 66,
+     "largo": 8
+    },
+    {
+     "texto": "que",
+     "t": 4.58,
+     "pos": 75,
+     "largo": 3
+    },
+    {
+     "texto": "al",
+     "t": 4.78,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "azul",
+     "t": 4.9,
+     "pos": 82,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Segunda, tu ojo, al violeta de la orilla es unas 100 veces menos sensible que al azul."
+  },
+  {
+   "id": "n12",
+   "rate": 1,
+   "texto": "Segunda: tu ojo. Al violeta de la orilla es unas cien veces menos sensible que al azul.",
+   "hueco": 5,
+   "total": 4.704,
+   "inicio": 0.01,
+   "voz": 4.675,
+   "sobra": 0.325,
+   "archivo": "rate-1/n12.wav",
+   "palabras": [
+    {
+     "texto": "Segunda",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "tu",
+     "t": 0.8214,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "ojo",
+     "t": 0.9643,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "Al",
+     "t": 1.6429,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "violeta",
+     "t": 1.7679,
+     "pos": 20,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 2.1071,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 2.2143,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "orilla",
+     "t": 2.2857,
+     "pos": 34,
+     "largo": 6
+    },
+    {
+     "texto": "es",
+     "t": 2.5,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "unas",
+     "t": 2.6429,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 2.8214,
+     "pos": 49,
+     "largo": 4
+    },
+    {
+     "texto": "veces",
+     "t": 3.0893,
+     "pos": 54,
+     "largo": 5
+    },
+    {
+     "texto": "menos",
+     "t": 3.3929,
+     "pos": 60,
+     "largo": 5
+    },
+    {
+     "texto": "sensible",
+     "t": 3.6607,
+     "pos": 66,
+     "largo": 8
+    },
+    {
+     "texto": "que",
+     "t": 4.0893,
+     "pos": 75,
+     "largo": 3
+    },
+    {
+     "texto": "al",
+     "t": 4.2679,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "azul",
+     "t": 4.375,
+     "pos": 82,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Segunda, tu ojo, al violeta de la orilla es unas 100 veces menos sensible que al azul."
+  },
+  {
+   "id": "n12",
+   "rate": 2,
+   "texto": "Segunda: tu ojo. Al violeta de la orilla es unas cien veces menos sensible que al azul.",
+   "hueco": 5,
+   "total": 4.215,
+   "inicio": 0.01,
+   "voz": 4.185,
+   "sobra": 0.815,
+   "archivo": "rate-2/n12.wav",
+   "palabras": [
+    {
+     "texto": "Segunda",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "tu",
+     "t": 0.736,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "ojo",
+     "t": 0.864,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "Al",
+     "t": 1.472,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "violeta",
+     "t": 1.584,
+     "pos": 20,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 1.888,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.984,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "orilla",
+     "t": 2.048,
+     "pos": 34,
+     "largo": 6
+    },
+    {
+     "texto": "es",
+     "t": 2.24,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "unas",
+     "t": 2.368,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 2.528,
+     "pos": 49,
+     "largo": 4
+    },
+    {
+     "texto": "veces",
+     "t": 2.768,
+     "pos": 54,
+     "largo": 5
+    },
+    {
+     "texto": "menos",
+     "t": 3.04,
+     "pos": 60,
+     "largo": 5
+    },
+    {
+     "texto": "sensible",
+     "t": 3.28,
+     "pos": 66,
+     "largo": 8
+    },
+    {
+     "texto": "que",
+     "t": 3.664,
+     "pos": 75,
+     "largo": 3
+    },
+    {
+     "texto": "al",
+     "t": 3.824,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "azul",
+     "t": 3.92,
+     "pos": 82,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Segunda, tu ojo, al violeta de la orilla es unas 100 veces menos sensible que al azul."
+  },
+  {
+   "id": "n13",
+   "rate": 0,
+   "texto": "Y tus conos, los sensores de color, ven violeta con azul igual que azul con blanco.",
+   "hueco": 5,
+   "total": 4.81,
+   "inicio": 0.03,
+   "voz": 4.755,
+   "sobra": 0.245,
+   "archivo": "rate-0/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "tus",
+     "t": 0.12,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "conos",
+     "t": 0.32,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "los",
+     "t": 0.82,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "sensores",
+     "t": 1.04,
+     "pos": 17,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 1.48,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "color",
+     "t": 1.6,
+     "pos": 29,
+     "largo": 5
+    },
+    {
+     "texto": "ven",
+     "t": 2.22,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "violeta",
+     "t": 2.46,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "con",
+     "t": 2.94,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "azul",
+     "t": 3.14,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "igual",
+     "t": 3.46,
+     "pos": 57,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 3.76,
+     "pos": 63,
+     "largo": 3
+    },
+    {
+     "texto": "azul",
+     "t": 4.0,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "con",
+     "t": 4.24,
+     "pos": 72,
+     "largo": 3
+    },
+    {
+     "texto": "blanco",
+     "t": 4.46,
+     "pos": 76,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y tus conos, los sensores de color, ven violeta con azul igual que azul con blanco."
+  },
+  {
+   "id": "n13",
+   "rate": 1,
+   "texto": "Y tus conos, los sensores de color, ven violeta con azul igual que azul con blanco.",
+   "hueco": 5,
+   "total": 4.3036,
+   "inicio": 0.015,
+   "voz": 4.275,
+   "sobra": 0.725,
+   "archivo": "rate-1/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "tus",
+     "t": 0.1071,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "conos",
+     "t": 0.2857,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "los",
+     "t": 0.7321,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "sensores",
+     "t": 0.9286,
+     "pos": 17,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 1.3214,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "color",
+     "t": 1.4286,
+     "pos": 29,
+     "largo": 5
+    },
+    {
+     "texto": "ven",
+     "t": 1.9821,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "violeta",
+     "t": 2.1964,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "con",
+     "t": 2.625,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "azul",
+     "t": 2.8036,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "igual",
+     "t": 3.0893,
+     "pos": 57,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 3.3571,
+     "pos": 63,
+     "largo": 3
+    },
+    {
+     "texto": "azul",
+     "t": 3.5714,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "con",
+     "t": 3.7857,
+     "pos": 72,
+     "largo": 3
+    },
+    {
+     "texto": "blanco",
+     "t": 3.9821,
+     "pos": 76,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y tus conos, los sensores de color, ven violeta con azul igual que azul con blanco."
+  },
+  {
+   "id": "n13",
+   "rate": 2,
+   "texto": "Y tus conos, los sensores de color, ven violeta con azul igual que azul con blanco.",
+   "hueco": 5,
+   "total": 3.8572,
+   "inicio": 0.015,
+   "voz": 3.83,
+   "sobra": 1.17,
+   "archivo": "rate-2/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "tus",
+     "t": 0.096,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "conos",
+     "t": 0.256,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "los",
+     "t": 0.656,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "sensores",
+     "t": 0.832,
+     "pos": 17,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 1.184,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "color",
+     "t": 1.28,
+     "pos": 29,
+     "largo": 5
+    },
+    {
+     "texto": "ven",
+     "t": 1.776,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "violeta",
+     "t": 1.968,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "con",
+     "t": 2.352,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "azul",
+     "t": 2.512,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "igual",
+     "t": 2.768,
+     "pos": 57,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 3.008,
+     "pos": 63,
+     "largo": 3
+    },
+    {
+     "texto": "azul",
+     "t": 3.2,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "con",
+     "t": 3.392,
+     "pos": 72,
+     "largo": 3
+    },
+    {
+     "texto": "blanco",
+     "t": 3.568,
+     "pos": 76,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y tus conos, los sensores de color, ven violeta con azul igual que azul con blanco."
+  },
+  {
+   "id": "n14",
+   "rate": 0,
+   "texto": "El cielo sí trae violeta… pero llega poco, y tu ojo casi no le hace caso: lo ve azul clarito.",
+   "hueco": 5,
+   "total": 7.25,
+   "inicio": 0.03,
+   "voz": 7.16,
+   "sobra": -2.16,
+   "archivo": "rate-0/n14.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "sí",
+     "t": 0.48,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "trae",
+     "t": 0.68,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "violeta",
+     "t": 1.0,
+     "pos": 17,
+     "largo": 7
+    },
+    {
+     "texto": "pero",
+     "t": 1.8,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "llega",
+     "t": 2.34,
+     "pos": 31,
+     "largo": 5
+    },
+    {
+     "texto": "poco",
+     "t": 2.64,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 2.98,
+     "pos": 43,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 3.48,
+     "pos": 45,
+     "largo": 2
+    },
+    {
+     "texto": "ojo",
+     "t": 3.68,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "casi",
+     "t": 4.0,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 4.34,
+     "pos": 57,
+     "largo": 2
+    },
+    {
+     "texto": "le",
+     "t": 4.58,
+     "pos": 60,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 4.72,
+     "pos": 63,
+     "largo": 4
+    },
+    {
+     "texto": "caso",
+     "t": 4.9,
+     "pos": 68,
+     "largo": 4
+    },
+    {
+     "texto": "lo",
+     "t": 5.76,
+     "pos": 74,
+     "largo": 2
+    },
+    {
+     "texto": "ve",
+     "t": 5.96,
+     "pos": 77,
+     "largo": 2
+    },
+    {
+     "texto": "azul",
+     "t": 6.16,
+     "pos": 80,
+     "largo": 4
+    },
+    {
+     "texto": "clarito",
+     "t": 6.62,
+     "pos": 85,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El cielo sí trae violeta, pero llega poco y tu ojo casi no le hace caso. Lo ve azul clarito."
+  },
+  {
+   "id": "n14",
+   "rate": 1,
+   "texto": "El cielo sí trae violeta… pero llega poco, y tu ojo casi no le hace caso: lo ve azul clarito.",
+   "hueco": 5,
+   "total": 6.4723,
+   "inicio": 0.035,
+   "voz": 6.39,
+   "sobra": -1.39,
+   "archivo": "rate-1/n14.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "sí",
+     "t": 0.4286,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "trae",
+     "t": 0.6071,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "violeta",
+     "t": 0.8929,
+     "pos": 17,
+     "largo": 7
+    },
+    {
+     "texto": "pero",
+     "t": 1.6071,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "llega",
+     "t": 2.0893,
+     "pos": 31,
+     "largo": 5
+    },
+    {
+     "texto": "poco",
+     "t": 2.3571,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 2.6607,
+     "pos": 43,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 3.1071,
+     "pos": 45,
+     "largo": 2
+    },
+    {
+     "texto": "ojo",
+     "t": 3.2857,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "casi",
+     "t": 3.5714,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 3.875,
+     "pos": 57,
+     "largo": 2
+    },
+    {
+     "texto": "le",
+     "t": 4.0893,
+     "pos": 60,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 4.2143,
+     "pos": 63,
+     "largo": 4
+    },
+    {
+     "texto": "caso",
+     "t": 4.375,
+     "pos": 68,
+     "largo": 4
+    },
+    {
+     "texto": "lo",
+     "t": 5.1429,
+     "pos": 74,
+     "largo": 2
+    },
+    {
+     "texto": "ve",
+     "t": 5.3214,
+     "pos": 77,
+     "largo": 2
+    },
+    {
+     "texto": "azul",
+     "t": 5.5,
+     "pos": 80,
+     "largo": 4
+    },
+    {
+     "texto": "clarito",
+     "t": 5.9107,
+     "pos": 85,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El cielo sí trae violeta, pero llega poco y tu ojo casi no le hace caso. Lo ve azul clarito."
+  },
+  {
+   "id": "n14",
+   "rate": 2,
+   "texto": "El cielo sí trae violeta… pero llega poco, y tu ojo casi no le hace caso: lo ve azul clarito.",
+   "hueco": 5,
+   "total": 5.8054,
+   "inicio": 0.035,
+   "voz": 5.725,
+   "sobra": -0.725,
+   "archivo": "rate-2/n14.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "sí",
+     "t": 0.384,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "trae",
+     "t": 0.544,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "violeta",
+     "t": 0.8,
+     "pos": 17,
+     "largo": 7
+    },
+    {
+     "texto": "pero",
+     "t": 1.44,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "llega",
+     "t": 1.872,
+     "pos": 31,
+     "largo": 5
+    },
+    {
+     "texto": "poco",
+     "t": 2.112,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 2.384,
+     "pos": 43,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 2.784,
+     "pos": 45,
+     "largo": 2
+    },
+    {
+     "texto": "ojo",
+     "t": 2.944,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "casi",
+     "t": 3.2,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 3.472,
+     "pos": 57,
+     "largo": 2
+    },
+    {
+     "texto": "le",
+     "t": 3.664,
+     "pos": 60,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 3.776,
+     "pos": 63,
+     "largo": 4
+    },
+    {
+     "texto": "caso",
+     "t": 3.92,
+     "pos": 68,
+     "largo": 4
+    },
+    {
+     "texto": "lo",
+     "t": 4.608,
+     "pos": 74,
+     "largo": 2
+    },
+    {
+     "texto": "ve",
+     "t": 4.768,
+     "pos": 77,
+     "largo": 2
+    },
+    {
+     "texto": "azul",
+     "t": 4.928,
+     "pos": 80,
+     "largo": 4
+    },
+    {
+     "texto": "clarito",
+     "t": 5.296,
+     "pos": 85,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El cielo sí trae violeta, pero llega poco y tu ojo casi no le hace caso. Lo ve azul clarito."
+  },
+  {
+   "id": "n15",
+   "rate": 0,
+   "texto": "El cielo de Tilo: más violeta que nunca… y con nube nueva.",
+   "hueco": 5,
+   "total": 4.135,
+   "inicio": 0.025,
+   "voz": 3.96,
+   "sobra": 1.04,
+   "archivo": "rate-0/n15.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 0.2,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.54,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.76,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 1.26,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "violeta",
+     "t": 1.64,
+     "pos": 22,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 2.08,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "nunca",
+     "t": 2.2,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 2.52,
+     "pos": 41,
+     "largo": 1
+    },
+    {
+     "texto": "con",
+     "t": 3.02,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "nube",
+     "t": 3.3,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "nueva",
+     "t": 3.54,
+     "pos": 52,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El cielo de Tilo, más violeta que nunca y con nube nueva."
+  },
+  {
+   "id": "n15",
+   "rate": 1,
+   "texto": "El cielo de Tilo: más violeta que nunca… y con nube nueva.",
+   "hueco": 5,
+   "total": 3.7041,
+   "inicio": 0.025,
+   "voz": 3.545,
+   "sobra": 1.455,
+   "archivo": "rate-1/n15.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 0.1786,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.4821,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.6786,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 1.125,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "violeta",
+     "t": 1.4643,
+     "pos": 22,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 1.8571,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "nunca",
+     "t": 1.9643,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 2.25,
+     "pos": 41,
+     "largo": 1
+    },
+    {
+     "texto": "con",
+     "t": 2.6964,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "nube",
+     "t": 2.9464,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "nueva",
+     "t": 3.1607,
+     "pos": 52,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El cielo de Tilo, más violeta que nunca y con nube nueva."
+  },
+  {
+   "id": "n15",
+   "rate": 2,
+   "texto": "El cielo de Tilo: más violeta que nunca… y con nube nueva.",
+   "hueco": 5,
+   "total": 3.3135,
+   "inicio": 0.025,
+   "voz": 3.17,
+   "sobra": 1.83,
+   "archivo": "rate-2/n15.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.432,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.608,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 1.008,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "violeta",
+     "t": 1.312,
+     "pos": 22,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 1.664,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "nunca",
+     "t": 1.76,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 2.016,
+     "pos": 41,
+     "largo": 1
+    },
+    {
+     "texto": "con",
+     "t": 2.416,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "nube",
+     "t": 2.64,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "nueva",
+     "t": 2.832,
+     "pos": 52,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El cielo de Tilo, más violeta que nunca y con nube nueva."
+  }
+ ]
+}

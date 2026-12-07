@@ -1,0 +1,52 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|##########| 4/4 [00:00<00:00, 102.62it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 410 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 320 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 415 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 571 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 518 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 805 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 567 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 443 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 559 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 195 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 202 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n1 voz 2.60 s (hueco 2) [whisper] oído: Una nube tan esponjosa, ¿cuánto pesará?
+  n2 voz 2.12 s (hueco 2) [whisper] oído: ¿Nada? ¿Lo que pesa una almohada?
+  n3 voz 5.72 s (hueco 2) [whisper] oído: Congelemos el cielo. Esta nube es de las chiquitas y aún así mide como un kilómetro por lado.
+  n4 voz 6.76 s (hueco 2) [whisper] oído: Por dentro es casi puro aire, el agua va en gotitas tan chiquitas que en un metro cúbico hay como medio gramo, unas 10 gotas.
+  n5 voz 7.23 s (hueco 2) [whisper] oído: Pero en esta nube caben mil millones de esos cubos. Súmalos y salen unas 500 toneladas, como 100 elefantes.
+  n6 voz 7.14 s (hueco 2) [whisper] oído: ¿Y cómo no se cae? Sí se cae, pero muy despacito. Cada gotita baja apenas unos 30 metros en una hora.
+  n7 voz 3.98 s (hueco 2) [whisper] oído: Y desde abajo sube aire tibio que la empuja más rápido de lo que ella baja.
+  n8 voz 4.33 s (hueco 2) [whisper] oído: Además, el aire de ese mismo cubo pesa como 2,000 veces más que el agua.
+  n9 voz 5.74 s (hueco 2) [whisper] oído: Así que sí, una nube pesa como 100 elefantes, solo que en gotitas y el aire las carga.
+ n10 voz 1.13 s (hueco 2) [whisper] oído: Tilo quiere comprobarlo.
+ n11 voz 1.53 s (hueco 2) [whisper] oído: Bueno, ya pesa algo.
+listo en 6144 s -> public\audio\dudas\nube\voz-cruda\medidas.json

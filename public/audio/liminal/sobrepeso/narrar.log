@@ -1,0 +1,103 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|##########| 4/4 [00:00<00:00, 96.92it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n0 generada en 261 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 313 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 239 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 299 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 116 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 270 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 184 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 210 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 298 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 539 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 279 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 582 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 225 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 77 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n14 generada en 150 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n15 generada en 238 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n16 generada en 296 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n17 generada en 232 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n18 generada en 164 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n19 generada en 63 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n20 generada en 181 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n21 generada en 289 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n22 generada en 433 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n23 generada en 87 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n24 generada en 66 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n25 generada en 35 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n26 generada en 102 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n27 generada en 92 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n0 voz 0.93 s (hueco 2.6) [whisper] oído: No mires el espejo.
+  n1 voz 1.83 s (hueco 2.65) [whisper] oído: Es la 1 y 12 de la mañana.
+  n2 voz 1.39 s (hueco 2.25) [whisper] oído: Sales tarde de la oficina.
+  n3 voz 1.78 s (hueco 2.65) [whisper] oído: Eres el último del edificio.
+  n4 voz 1.09 s (hueco 2.05) [whisper] oído: Aprietas planta baja.
+  n5 voz 1.35 s (hueco 2.15) [whisper] oído: la pantalla marca el peso.
+  n6 voz 1.55 s (hueco 2.75) [whisper] oído: Ciento cuarenta y un kilos.
+  n7 voz 0.91 s (hueco 2.45) [whisper] oído: Tú pesas 70.
+  n8 voz 1.69 s (hueco 2.65) [whisper] oído: Junto a los botones hay una hoja.
+  n9 voz 3.83 s (hueco 4.25) [whisper] oído: 2. Si la pantalla indica más peso del que usted lleva,
+ n10 voz 0.96 s (hueco 1.85) [whisper] oído: no mire el espejo.
+ n11 voz 2.62 s (hueco 3.25) [whisper] oído: 3. No baje antes de llegar a su piso.
+ n12 voz 2.03 s (hueco 3.45) [estimado] oído: Bajas, 9, 8.
+ n13 voz 1.23 s (hueco 3.05) [whisper] oído: El peso sube en cada piso.
+ n14 voz 0.78 s (hueco 2.85) [whisper] oído: Ciento noventa.
+ n15 voz 1.30 s (hueco 3.65) [whisper] oído: El espejo está a tu espalda.
+ n16 voz 2.19 s (hueco 3.45) [whisper] oído: En el acero de las puertas te ves borroso.
+ n17 voz 1.86 s (hueco 2.65) [whisper] oído: Y a tu lado, otra mancha.
+ n18 voz 0.88 s (hueco 1.9) [whisper] oído: Más alta que tú.
+ n19 voz 0.59 s (hueco 2.45) [whisper] oído: Se detiene.
+ n20 voz 0.94 s (hueco 2.25) [whisper] oído: Las puertas se abren.
+ n21 voz 1.51 s (hueco 2.85) [whisper] oído: Afuera no hay número de piso.
+ n22 voz 2.35 s (hueco 2.9) [whisper] oído: Regla 4. Esperas a que se cierren.
+ n23 voz 0.79 s (hueco 2.85) [whisper] oído: El peso baja.
+ n24 voz 0.80 s (hueco 3.45) [whisper] oído: Setenta.
+ n25 voz 0.79 s (hueco 1.85) [whisper] oído: Sigues bajando.
+ n26 voz 1.32 s (hueco 1.85) [whisper] oído: en el acero de las puertas?
+ n27 voz 0.72 s (hueco 1.45) [whisper] oído: Ya no hay nadie.
+listo en 7770 s -> ..\..\public\audio\liminal\sobrepeso\voz-cruda-qwen\medidas.json

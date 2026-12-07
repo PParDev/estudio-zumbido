@@ -1,0 +1,4293 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de plancton_ref.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-06T21:25:12",
+ "medidas": [
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "Tilo sacude el librero… y encuentra un caracol enorme.",
+   "hueco": 5,
+   "total": 3.2,
+   "inicio": 0.03,
+   "voz": 3.045,
+   "sobra": 1.955,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "sacude",
+     "t": 0.22,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 0.7,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "librero",
+     "t": 0.82,
+     "pos": 15,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 1.22,
+     "pos": 24,
+     "largo": 1
+    },
+    {
+     "texto": "encuentra",
+     "t": 1.64,
+     "pos": 26,
+     "largo": 9
+    },
+    {
+     "texto": "un",
+     "t": 2.02,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "caracol",
+     "t": 2.16,
+     "pos": 39,
+     "largo": 7
+    },
+    {
+     "texto": "enorme",
+     "t": 2.62,
+     "pos": 47,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo sacude el librero y encuentra un caracol enorme."
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "Tilo sacude el librero… y encuentra un caracol enorme.",
+   "hueco": 5,
+   "total": 2.83,
+   "inicio": 0.015,
+   "voz": 2.74,
+   "sobra": 2.26,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "sacude",
+     "t": 0.1964,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 0.625,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "librero",
+     "t": 0.7321,
+     "pos": 15,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 1.0893,
+     "pos": 24,
+     "largo": 1
+    },
+    {
+     "texto": "encuentra",
+     "t": 1.4643,
+     "pos": 26,
+     "largo": 9
+    },
+    {
+     "texto": "un",
+     "t": 1.8036,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "caracol",
+     "t": 1.9286,
+     "pos": 39,
+     "largo": 7
+    },
+    {
+     "texto": "enorme",
+     "t": 2.3393,
+     "pos": 47,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo sacude el librero y encuentra un caracol enorme."
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "Tilo sacude el librero… y encuentra un caracol enorme.",
+   "hueco": 5,
+   "total": 2.5268,
+   "inicio": 0.015,
+   "voz": 2.44,
+   "sobra": 2.56,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "sacude",
+     "t": 0.176,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 0.56,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "librero",
+     "t": 0.656,
+     "pos": 15,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 0.976,
+     "pos": 24,
+     "largo": 1
+    },
+    {
+     "texto": "encuentra",
+     "t": 1.312,
+     "pos": 26,
+     "largo": 9
+    },
+    {
+     "texto": "un",
+     "t": 1.616,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "caracol",
+     "t": 1.728,
+     "pos": 39,
+     "largo": 7
+    },
+    {
+     "texto": "enorme",
+     "t": 2.096,
+     "pos": 47,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo sacude el librero y encuentra un caracol enorme."
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "Se lo acerca a la oreja… y se oye el mar. Aquí. En una sala.",
+   "hueco": 5,
+   "total": 4.24,
+   "inicio": 0.01,
+   "voz": 4.17,
+   "sobra": 0.83,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "lo",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "acerca",
+     "t": 0.28,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 0.64,
+     "pos": 13,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 0.8,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "oreja",
+     "t": 0.86,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.26,
+     "pos": 25,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 1.68,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "oye",
+     "t": 1.92,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 2.18,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 2.36,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "Aquí",
+     "t": 2.76,
+     "pos": 42,
+     "largo": 4
+    },
+    {
+     "texto": "En",
+     "t": 3.4,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 3.64,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "sala",
+     "t": 3.82,
+     "pos": 55,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se lo acerca a la oreja y se oye el mar, aquí, en una sala."
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "Se lo acerca a la oreja… y se oye el mar. Aquí. En una sala.",
+   "hueco": 5,
+   "total": 3.7672,
+   "inicio": 0.01,
+   "voz": 3.73,
+   "sobra": 1.27,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "lo",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "acerca",
+     "t": 0.25,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 0.5714,
+     "pos": 13,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 0.7143,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "oreja",
+     "t": 0.7679,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.125,
+     "pos": 25,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 1.5,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "oye",
+     "t": 1.7143,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 1.9464,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 2.1071,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "Aquí",
+     "t": 2.4643,
+     "pos": 42,
+     "largo": 4
+    },
+    {
+     "texto": "En",
+     "t": 3.0357,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 3.25,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "sala",
+     "t": 3.4107,
+     "pos": 55,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se lo acerca a la oreja y se oye el mar, aquí, en una sala."
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "Se lo acerca a la oreja… y se oye el mar. Aquí. En una sala.",
+   "hueco": 5,
+   "total": 3.3737,
+   "inicio": 0.01,
+   "voz": 3.345,
+   "sobra": 1.655,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "lo",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "acerca",
+     "t": 0.224,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 0.512,
+     "pos": 13,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 0.64,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "oreja",
+     "t": 0.688,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.008,
+     "pos": 25,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 1.344,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "oye",
+     "t": 1.536,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 1.744,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 1.888,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "Aquí",
+     "t": 2.208,
+     "pos": 42,
+     "largo": 4
+    },
+    {
+     "texto": "En",
+     "t": 2.72,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 2.912,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "sala",
+     "t": 3.056,
+     "pos": 55,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se lo acerca a la oreja y se oye el mar, aquí, en una sala."
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "Quiere oírlo mejor, pero la casa hace ruido.",
+   "hueco": 5,
+   "total": 2.92,
+   "inicio": 0.03,
+   "voz": 2.74,
+   "sobra": 2.26,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "Quiere",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "oírlo",
+     "t": 0.22,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "mejor",
+     "t": 0.58,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "pero",
+     "t": 1.16,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 1.7,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "casa",
+     "t": 1.86,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "hace",
+     "t": 2.12,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "ruido",
+     "t": 2.36,
+     "pos": 38,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Quiere oírlo mejor? Pero la casa hace ruido."
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "Quiere oírlo mejor, pero la casa hace ruido.",
+   "hueco": 5,
+   "total": 2.5897,
+   "inicio": 0.03,
+   "voz": 2.455,
+   "sobra": 2.545,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "Quiere",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "oírlo",
+     "t": 0.1964,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "mejor",
+     "t": 0.5179,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "pero",
+     "t": 1.0357,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 1.5179,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "casa",
+     "t": 1.6607,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "hace",
+     "t": 1.8929,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "ruido",
+     "t": 2.1071,
+     "pos": 38,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Quiere oírlo mejor? Pero la casa hace ruido."
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "Quiere oírlo mejor, pero la casa hace ruido.",
+   "hueco": 5,
+   "total": 2.3215,
+   "inicio": 0.025,
+   "voz": 2.2,
+   "sobra": 2.8,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "Quiere",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "oírlo",
+     "t": 0.176,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "mejor",
+     "t": 0.464,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "pero",
+     "t": 0.928,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 1.36,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "casa",
+     "t": 1.488,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "hace",
+     "t": 1.696,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "ruido",
+     "t": 1.888,
+     "pos": 38,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Quiere oírlo mejor? Pero la casa hace ruido."
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "Tilo pide silencio… y la casa le hace caso.",
+   "hueco": 5,
+   "total": 2.8,
+   "inicio": 0.025,
+   "voz": 2.695,
+   "sobra": 2.305,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "pide",
+     "t": 0.26,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "silencio",
+     "t": 0.56,
+     "pos": 10,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 1.08,
+     "pos": 20,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.34,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "casa",
+     "t": 1.48,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "le",
+     "t": 1.78,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 2.08,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "caso",
+     "t": 2.32,
+     "pos": 38,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo pide silencio y la casa le hace caso."
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "Tilo pide silencio… y la casa le hace caso.",
+   "hueco": 5,
+   "total": 2.5062,
+   "inicio": 0.015,
+   "voz": 2.425,
+   "sobra": 2.575,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "pide",
+     "t": 0.2321,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "silencio",
+     "t": 0.5,
+     "pos": 10,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 0.9643,
+     "pos": 20,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.1964,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "casa",
+     "t": 1.3214,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "le",
+     "t": 1.5893,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 1.8571,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "caso",
+     "t": 2.0714,
+     "pos": 38,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo pide silencio y la casa le hace caso."
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "Tilo pide silencio… y la casa le hace caso.",
+   "hueco": 5,
+   "total": 2.2446,
+   "inicio": 0.015,
+   "voz": 2.17,
+   "sobra": 2.83,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "pide",
+     "t": 0.208,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "silencio",
+     "t": 0.448,
+     "pos": 10,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 0.864,
+     "pos": 20,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.072,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "casa",
+     "t": 1.184,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "le",
+     "t": 1.424,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 1.664,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "caso",
+     "t": 1.856,
+     "pos": 38,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo pide silencio y la casa le hace caso."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "Y el mar… se apagó.",
+   "hueco": 5,
+   "total": 1.485,
+   "inicio": 0.03,
+   "voz": 1.405,
+   "sobra": 3.595,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 0.16,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 0.32,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.54,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "apagó",
+     "t": 1.02,
+     "pos": 13,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y el mar se apagó."
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "Y el mar… se apagó.",
+   "hueco": 5,
+   "total": 1.3324,
+   "inicio": 0.015,
+   "voz": 1.28,
+   "sobra": 3.72,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 0.1429,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 0.2857,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.4821,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "apagó",
+     "t": 0.9107,
+     "pos": 13,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y el mar se apagó."
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "Y el mar… se apagó.",
+   "hueco": 5,
+   "total": 1.1733,
+   "inicio": 0.01,
+   "voz": 1.15,
+   "sobra": 3.85,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 0.128,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 0.256,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.432,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "apagó",
+     "t": 0.816,
+     "pos": 13,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y el mar se apagó."
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "Primer mito: el caracol no guarda el mar. Adentro, nomás polvo.",
+   "hueco": 5,
+   "total": 4.555,
+   "inicio": 0.03,
+   "voz": 4.445,
+   "sobra": 0.555,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "Primer",
+     "t": 0.03,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "mito",
+     "t": 0.5486,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 0.919,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "caracol",
+     "t": 1.1412,
+     "pos": 16,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 1.7339,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "guarda",
+     "t": 1.9562,
+     "pos": 27,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 2.4747,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 2.697,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "Adentro",
+     "t": 2.9933,
+     "pos": 42,
+     "largo": 7
+    },
+    {
+     "texto": "nomás",
+     "t": 3.586,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "polvo",
+     "t": 4.0305,
+     "pos": 57,
+     "largo": 5
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Primer mito, el caracol no guarda el mar, adentro no más polvo."
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "Primer mito: el caracol no guarda el mar. Adentro, nomás polvo.",
+   "hueco": 5,
+   "total": 4.0376,
+   "inicio": 0.02,
+   "voz": 3.98,
+   "sobra": 1.02,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "Primer",
+     "t": 0.0268,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "mito",
+     "t": 0.4898,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 0.8205,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "caracol",
+     "t": 1.0189,
+     "pos": 16,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 1.5481,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "guarda",
+     "t": 1.7466,
+     "pos": 27,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 2.2096,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 2.408,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "Adentro",
+     "t": 2.6726,
+     "pos": 42,
+     "largo": 7
+    },
+    {
+     "texto": "nomás",
+     "t": 3.2018,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "polvo",
+     "t": 3.5987,
+     "pos": 57,
+     "largo": 5
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Primer mito, el caracol no guarda el mar, adentro no más polvo."
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "Primer mito: el caracol no guarda el mar. Adentro, nomás polvo.",
+   "hueco": 5,
+   "total": 3.6352,
+   "inicio": 0.02,
+   "voz": 3.57,
+   "sobra": 1.43,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "Primer",
+     "t": 0.024,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "mito",
+     "t": 0.4389,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 0.7352,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "caracol",
+     "t": 0.913,
+     "pos": 16,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 1.3871,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "guarda",
+     "t": 1.565,
+     "pos": 27,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 1.9798,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 2.1576,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "Adentro",
+     "t": 2.3946,
+     "pos": 42,
+     "largo": 7
+    },
+    {
+     "texto": "nomás",
+     "t": 2.8688,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "polvo",
+     "t": 3.2244,
+     "pos": 57,
+     "largo": 5
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Primer mito, el caracol no guarda el mar, adentro no más polvo."
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "Segundo mito: tu sangre. La de Tilo sigue corriendo, y más si brinca… y el caracol, callado.",
+   "hueco": 5,
+   "total": 7.155,
+   "inicio": 0.03,
+   "voz": 7.055,
+   "sobra": -2.055,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "Segundo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "mito",
+     "t": 0.44,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "tu",
+     "t": 1.06,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "sangre",
+     "t": 1.36,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "La",
+     "t": 2.24,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 2.4,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "Tilo",
+     "t": 2.6,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "sigue",
+     "t": 2.82,
+     "pos": 36,
+     "largo": 5
+    },
+    {
+     "texto": "corriendo",
+     "t": 3.08,
+     "pos": 42,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 3.76,
+     "pos": 53,
+     "largo": 1
+    },
+    {
+     "texto": "más",
+     "t": 4.0,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "si",
+     "t": 4.28,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "brinca",
+     "t": 4.58,
+     "pos": 62,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 4.96,
+     "pos": 70,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 5.54,
+     "pos": 72,
+     "largo": 2
+    },
+    {
+     "texto": "caracol",
+     "t": 5.68,
+     "pos": 75,
+     "largo": 7
+    },
+    {
+     "texto": "callado",
+     "t": 6.22,
+     "pos": 84,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Segundo mito, tu sangre. La de Tilo sigue corriendo, y más si brinca y el caracol callado."
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "Segundo mito: tu sangre. La de Tilo sigue corriendo, y más si brinca… y el caracol, callado.",
+   "hueco": 5,
+   "total": 6.3549,
+   "inicio": 0.015,
+   "voz": 6.315,
+   "sobra": -1.315,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "Segundo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "mito",
+     "t": 0.3929,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "tu",
+     "t": 0.9464,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "sangre",
+     "t": 1.2143,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "La",
+     "t": 2.0,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 2.1429,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "Tilo",
+     "t": 2.3214,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "sigue",
+     "t": 2.5179,
+     "pos": 36,
+     "largo": 5
+    },
+    {
+     "texto": "corriendo",
+     "t": 2.75,
+     "pos": 42,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 3.3571,
+     "pos": 53,
+     "largo": 1
+    },
+    {
+     "texto": "más",
+     "t": 3.5714,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "si",
+     "t": 3.8214,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "brinca",
+     "t": 4.0893,
+     "pos": 62,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 4.4286,
+     "pos": 70,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 4.9464,
+     "pos": 72,
+     "largo": 2
+    },
+    {
+     "texto": "caracol",
+     "t": 5.0714,
+     "pos": 75,
+     "largo": 7
+    },
+    {
+     "texto": "callado",
+     "t": 5.5536,
+     "pos": 84,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Segundo mito, tu sangre. La de Tilo sigue corriendo, y más si brinca y el caracol callado."
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "Segundo mito: tu sangre. La de Tilo sigue corriendo, y más si brinca… y el caracol, callado.",
+   "hueco": 5,
+   "total": 5.6912,
+   "inicio": 0.015,
+   "voz": 5.655,
+   "sobra": -0.655,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "Segundo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "mito",
+     "t": 0.352,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "tu",
+     "t": 0.848,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "sangre",
+     "t": 1.088,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "La",
+     "t": 1.792,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 1.92,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "Tilo",
+     "t": 2.08,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "sigue",
+     "t": 2.256,
+     "pos": 36,
+     "largo": 5
+    },
+    {
+     "texto": "corriendo",
+     "t": 2.464,
+     "pos": 42,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 3.008,
+     "pos": 53,
+     "largo": 1
+    },
+    {
+     "texto": "más",
+     "t": 3.2,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "si",
+     "t": 3.424,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "brinca",
+     "t": 3.664,
+     "pos": 62,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 3.968,
+     "pos": 70,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 4.432,
+     "pos": 72,
+     "largo": 2
+    },
+    {
+     "texto": "caracol",
+     "t": 4.544,
+     "pos": 75,
+     "largo": 7
+    },
+    {
+     "texto": "callado",
+     "t": 4.976,
+     "pos": 84,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Segundo mito, tu sangre. La de Tilo sigue corriendo, y más si brinca y el caracol callado."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "La pista es el silencio: con poco ruido, poco mar.",
+   "hueco": 5,
+   "total": 3.345,
+   "inicio": 0.03,
+   "voz": 3.165,
+   "sobra": 1.835,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "pista",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "es",
+     "t": 0.46,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 0.66,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "silencio",
+     "t": 0.78,
+     "pos": 15,
+     "largo": 8
+    },
+    {
+     "texto": "con",
+     "t": 1.44,
+     "pos": 25,
+     "largo": 3
+    },
+    {
+     "texto": "poco",
+     "t": 1.68,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "ruido",
+     "t": 1.98,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "poco",
+     "t": 2.54,
+     "pos": 41,
+     "largo": 4
+    },
+    {
+     "texto": "mar",
+     "t": 2.88,
+     "pos": 46,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "La pista es el silencio. Con poco ruido, poco mar."
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "La pista es el silencio: con poco ruido, poco mar.",
+   "hueco": 5,
+   "total": 2.949,
+   "inicio": 0.01,
+   "voz": 2.85,
+   "sobra": 2.15,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "pista",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "es",
+     "t": 0.4107,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 0.5893,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "silencio",
+     "t": 0.6964,
+     "pos": 15,
+     "largo": 8
+    },
+    {
+     "texto": "con",
+     "t": 1.2857,
+     "pos": 25,
+     "largo": 3
+    },
+    {
+     "texto": "poco",
+     "t": 1.5,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "ruido",
+     "t": 1.7679,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "poco",
+     "t": 2.2679,
+     "pos": 41,
+     "largo": 4
+    },
+    {
+     "texto": "mar",
+     "t": 2.5714,
+     "pos": 46,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "La pista es el silencio. Con poco ruido, poco mar."
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "La pista es el silencio: con poco ruido, poco mar.",
+   "hueco": 5,
+   "total": 2.657,
+   "inicio": 0.01,
+   "voz": 2.55,
+   "sobra": 2.45,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "pista",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "es",
+     "t": 0.368,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 0.528,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "silencio",
+     "t": 0.624,
+     "pos": 15,
+     "largo": 8
+    },
+    {
+     "texto": "con",
+     "t": 1.152,
+     "pos": 25,
+     "largo": 3
+    },
+    {
+     "texto": "poco",
+     "t": 1.344,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "ruido",
+     "t": 1.584,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "poco",
+     "t": 2.032,
+     "pos": 41,
+     "largo": 4
+    },
+    {
+     "texto": "mar",
+     "t": 2.304,
+     "pos": 46,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "La pista es el silencio. Con poco ruido, poco mar."
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "El caracol no hace ruido: atrapa el que ya hay. El refri, el viento, los tubos del agua.",
+   "hueco": 5,
+   "total": 6.975,
+   "inicio": 0.03,
+   "voz": 6.795,
+   "sobra": -1.795,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "caracol",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 0.62,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 0.92,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "ruido",
+     "t": 1.18,
+     "pos": 19,
+     "largo": 5
+    },
+    {
+     "texto": "atrapa",
+     "t": 1.88,
+     "pos": 26,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 2.46,
+     "pos": 33,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 2.68,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "ya",
+     "t": 2.8,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 2.96,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "El",
+     "t": 3.58,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "refri",
+     "t": 4.04,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 4.68,
+     "pos": 58,
+     "largo": 2
+    },
+    {
+     "texto": "viento",
+     "t": 5.02,
+     "pos": 61,
+     "largo": 6
+    },
+    {
+     "texto": "los",
+     "t": 5.74,
+     "pos": 69,
+     "largo": 3
+    },
+    {
+     "texto": "tubos",
+     "t": 5.9,
+     "pos": 73,
+     "largo": 5
+    },
+    {
+     "texto": "del",
+     "t": 6.3,
+     "pos": 79,
+     "largo": 3
+    },
+    {
+     "texto": "agua",
+     "t": 6.46,
+     "pos": 83,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El caracol no hace ruido, atrapa el que ya hay, el refri, el viento, los tubos del agua."
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "El caracol no hace ruido: atrapa el que ya hay. El refri, el viento, los tubos del agua.",
+   "hueco": 5,
+   "total": 6.2408,
+   "inicio": 0.015,
+   "voz": 6.09,
+   "sobra": -1.09,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "caracol",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 0.5536,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 0.8214,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "ruido",
+     "t": 1.0536,
+     "pos": 19,
+     "largo": 5
+    },
+    {
+     "texto": "atrapa",
+     "t": 1.6786,
+     "pos": 26,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 2.1964,
+     "pos": 33,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 2.3929,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "ya",
+     "t": 2.5,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 2.6429,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "El",
+     "t": 3.1964,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "refri",
+     "t": 3.6071,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 4.1786,
+     "pos": 58,
+     "largo": 2
+    },
+    {
+     "texto": "viento",
+     "t": 4.4821,
+     "pos": 61,
+     "largo": 6
+    },
+    {
+     "texto": "los",
+     "t": 5.125,
+     "pos": 69,
+     "largo": 3
+    },
+    {
+     "texto": "tubos",
+     "t": 5.2679,
+     "pos": 73,
+     "largo": 5
+    },
+    {
+     "texto": "del",
+     "t": 5.625,
+     "pos": 79,
+     "largo": 3
+    },
+    {
+     "texto": "agua",
+     "t": 5.7679,
+     "pos": 83,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El caracol no hace ruido, atrapa el que ya hay, el refri, el viento, los tubos del agua."
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "El caracol no hace ruido: atrapa el que ya hay. El refri, el viento, los tubos del agua.",
+   "hueco": 5,
+   "total": 5.5858,
+   "inicio": 0.015,
+   "voz": 5.455,
+   "sobra": -0.455,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "caracol",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 0.496,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 0.736,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "ruido",
+     "t": 0.944,
+     "pos": 19,
+     "largo": 5
+    },
+    {
+     "texto": "atrapa",
+     "t": 1.504,
+     "pos": 26,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 1.968,
+     "pos": 33,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 2.144,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "ya",
+     "t": 2.24,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 2.368,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "El",
+     "t": 2.864,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "refri",
+     "t": 3.232,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 3.744,
+     "pos": 58,
+     "largo": 2
+    },
+    {
+     "texto": "viento",
+     "t": 4.016,
+     "pos": 61,
+     "largo": 6
+    },
+    {
+     "texto": "los",
+     "t": 4.592,
+     "pos": 69,
+     "largo": 3
+    },
+    {
+     "texto": "tubos",
+     "t": 4.72,
+     "pos": 73,
+     "largo": 5
+    },
+    {
+     "texto": "del",
+     "t": 5.04,
+     "pos": 79,
+     "largo": 3
+    },
+    {
+     "texto": "agua",
+     "t": 5.168,
+     "pos": 83,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El caracol no hace ruido, atrapa el que ya hay, el refri, el viento, los tubos del agua."
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "Ese ruido rebota en sus paredes duras: unos tonos se apagan y otros crecen. Eso es resonar.",
+   "hueco": 5,
+   "total": 6.26,
+   "inicio": 0.03,
+   "voz": 6.085,
+   "sobra": -1.085,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "Ese",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "ruido",
+     "t": 0.28,
+     "pos": 4,
+     "largo": 5
+    },
+    {
+     "texto": "rebota",
+     "t": 0.54,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 1.0,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "sus",
+     "t": 1.1,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "paredes",
+     "t": 1.26,
+     "pos": 24,
+     "largo": 7
+    },
+    {
+     "texto": "duras",
+     "t": 1.68,
+     "pos": 32,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 2.46,
+     "pos": 39,
+     "largo": 4
+    },
+    {
+     "texto": "tonos",
+     "t": 2.76,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 3.04,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "apagan",
+     "t": 3.18,
+     "pos": 53,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 3.58,
+     "pos": 60,
+     "largo": 1
+    },
+    {
+     "texto": "otros",
+     "t": 3.88,
+     "pos": 62,
+     "largo": 5
+    },
+    {
+     "texto": "crecen",
+     "t": 4.16,
+     "pos": 68,
+     "largo": 6
+    },
+    {
+     "texto": "Eso",
+     "t": 5.18,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "es",
+     "t": 5.36,
+     "pos": 80,
+     "largo": 2
+    },
+    {
+     "texto": "resonar",
+     "t": 5.54,
+     "pos": 83,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ese ruido rebota en sus paredes duras. Unos tonos se apagan y otros crecen. Eso es resonar."
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "Ese ruido rebota en sus paredes duras: unos tonos se apagan y otros crecen. Eso es resonar.",
+   "hueco": 5,
+   "total": 5.5742,
+   "inicio": 0.03,
+   "voz": 5.445,
+   "sobra": -0.445,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "Ese",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "ruido",
+     "t": 0.25,
+     "pos": 4,
+     "largo": 5
+    },
+    {
+     "texto": "rebota",
+     "t": 0.4821,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 0.8929,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "sus",
+     "t": 0.9821,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "paredes",
+     "t": 1.125,
+     "pos": 24,
+     "largo": 7
+    },
+    {
+     "texto": "duras",
+     "t": 1.5,
+     "pos": 32,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 2.1964,
+     "pos": 39,
+     "largo": 4
+    },
+    {
+     "texto": "tonos",
+     "t": 2.4643,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 2.7143,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "apagan",
+     "t": 2.8393,
+     "pos": 53,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 3.1964,
+     "pos": 60,
+     "largo": 1
+    },
+    {
+     "texto": "otros",
+     "t": 3.4643,
+     "pos": 62,
+     "largo": 5
+    },
+    {
+     "texto": "crecen",
+     "t": 3.7143,
+     "pos": 68,
+     "largo": 6
+    },
+    {
+     "texto": "Eso",
+     "t": 4.625,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "es",
+     "t": 4.7857,
+     "pos": 80,
+     "largo": 2
+    },
+    {
+     "texto": "resonar",
+     "t": 4.9464,
+     "pos": 83,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ese ruido rebota en sus paredes duras. Unos tonos se apagan y otros crecen. Eso es resonar."
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "Ese ruido rebota en sus paredes duras: unos tonos se apagan y otros crecen. Eso es resonar.",
+   "hueco": 5,
+   "total": 4.9937,
+   "inicio": 0.025,
+   "voz": 4.88,
+   "sobra": 0.12,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "Ese",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "ruido",
+     "t": 0.224,
+     "pos": 4,
+     "largo": 5
+    },
+    {
+     "texto": "rebota",
+     "t": 0.432,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 0.8,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "sus",
+     "t": 0.88,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "paredes",
+     "t": 1.008,
+     "pos": 24,
+     "largo": 7
+    },
+    {
+     "texto": "duras",
+     "t": 1.344,
+     "pos": 32,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 1.968,
+     "pos": 39,
+     "largo": 4
+    },
+    {
+     "texto": "tonos",
+     "t": 2.208,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 2.432,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "apagan",
+     "t": 2.544,
+     "pos": 53,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 2.864,
+     "pos": 60,
+     "largo": 1
+    },
+    {
+     "texto": "otros",
+     "t": 3.104,
+     "pos": 62,
+     "largo": 5
+    },
+    {
+     "texto": "crecen",
+     "t": 3.328,
+     "pos": 68,
+     "largo": 6
+    },
+    {
+     "texto": "Eso",
+     "t": 4.144,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "es",
+     "t": 4.288,
+     "pos": 80,
+     "largo": 2
+    },
+    {
+     "texto": "resonar",
+     "t": 4.432,
+     "pos": 83,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ese ruido rebota en sus paredes duras. Unos tonos se apagan y otros crecen. Eso es resonar."
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "Y los que crecen suelen ser graves, como el rumor de las olas.",
+   "hueco": 5,
+   "total": 3.355,
+   "inicio": 0.03,
+   "voz": 3.255,
+   "sobra": 1.745,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 0.1,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.28,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "crecen",
+     "t": 0.42,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "suelen",
+     "t": 0.8,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "ser",
+     "t": 1.14,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "graves",
+     "t": 1.4,
+     "pos": 28,
+     "largo": 6
+    },
+    {
+     "texto": "como",
+     "t": 2.0,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 2.28,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "rumor",
+     "t": 2.4,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.64,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 2.78,
+     "pos": 53,
+     "largo": 3
+    },
+    {
+     "texto": "olas",
+     "t": 2.94,
+     "pos": 57,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y los que crecen suelen ser graves, como el rumor de las olas."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "Y los que crecen suelen ser graves, como el rumor de las olas.",
+   "hueco": 5,
+   "total": 2.9752,
+   "inicio": 0.02,
+   "voz": 2.925,
+   "sobra": 2.075,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 0.0893,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.25,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "crecen",
+     "t": 0.375,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "suelen",
+     "t": 0.7143,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "ser",
+     "t": 1.0179,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "graves",
+     "t": 1.25,
+     "pos": 28,
+     "largo": 6
+    },
+    {
+     "texto": "como",
+     "t": 1.7857,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 2.0357,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "rumor",
+     "t": 2.1429,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.3571,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 2.4821,
+     "pos": 53,
+     "largo": 3
+    },
+    {
+     "texto": "olas",
+     "t": 2.625,
+     "pos": 57,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y los que crecen suelen ser graves, como el rumor de las olas."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "Y los que crecen suelen ser graves, como el rumor de las olas.",
+   "hueco": 5,
+   "total": 2.6622,
+   "inicio": 0.01,
+   "voz": 2.63,
+   "sobra": 2.37,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 0.08,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.224,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "crecen",
+     "t": 0.336,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "suelen",
+     "t": 0.64,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "ser",
+     "t": 0.912,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "graves",
+     "t": 1.12,
+     "pos": 28,
+     "largo": 6
+    },
+    {
+     "texto": "como",
+     "t": 1.6,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.824,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "rumor",
+     "t": 1.92,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.112,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 2.224,
+     "pos": 53,
+     "largo": 3
+    },
+    {
+     "texto": "olas",
+     "t": 2.352,
+     "pos": 57,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y los que crecen suelen ser graves, como el rumor de las olas."
+  },
+  {
+   "id": "n12",
+   "rate": 0,
+   "texto": "Y como sabes que viene de la playa, tu cabeza pone el resto.",
+   "hueco": 5,
+   "total": 3.035,
+   "inicio": 0.03,
+   "voz": 2.935,
+   "sobra": 2.065,
+   "archivo": "rate-0/n12.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "como",
+     "t": 0.1,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "sabes",
+     "t": 0.34,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 0.68,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "viene",
+     "t": 0.84,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.04,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.16,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "playa",
+     "t": 1.26,
+     "pos": 29,
+     "largo": 5
+    },
+    {
+     "texto": "tu",
+     "t": 1.68,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "cabeza",
+     "t": 1.74,
+     "pos": 39,
+     "largo": 6
+    },
+    {
+     "texto": "pone",
+     "t": 2.1,
+     "pos": 46,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 2.46,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "resto",
+     "t": 2.66,
+     "pos": 54,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y como sabes que viene de la playa, tu cabeza pone el resto."
+  },
+  {
+   "id": "n12",
+   "rate": 1,
+   "texto": "Y como sabes que viene de la playa, tu cabeza pone el resto.",
+   "hueco": 5,
+   "total": 2.6792,
+   "inicio": 0.01,
+   "voz": 2.645,
+   "sobra": 2.355,
+   "archivo": "rate-1/n12.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "como",
+     "t": 0.0893,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "sabes",
+     "t": 0.3036,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 0.6071,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "viene",
+     "t": 0.75,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.9286,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.0357,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "playa",
+     "t": 1.125,
+     "pos": 29,
+     "largo": 5
+    },
+    {
+     "texto": "tu",
+     "t": 1.5,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "cabeza",
+     "t": 1.5536,
+     "pos": 39,
+     "largo": 6
+    },
+    {
+     "texto": "pone",
+     "t": 1.875,
+     "pos": 46,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 2.1964,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "resto",
+     "t": 2.375,
+     "pos": 54,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y como sabes que viene de la playa, tu cabeza pone el resto."
+  },
+  {
+   "id": "n12",
+   "rate": 2,
+   "texto": "Y como sabes que viene de la playa, tu cabeza pone el resto.",
+   "hueco": 5,
+   "total": 2.4107,
+   "inicio": 0.01,
+   "voz": 2.375,
+   "sobra": 2.625,
+   "archivo": "rate-2/n12.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "como",
+     "t": 0.08,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "sabes",
+     "t": 0.272,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 0.544,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "viene",
+     "t": 0.672,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.832,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.928,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "playa",
+     "t": 1.008,
+     "pos": 29,
+     "largo": 5
+    },
+    {
+     "texto": "tu",
+     "t": 1.344,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "cabeza",
+     "t": 1.392,
+     "pos": 39,
+     "largo": 6
+    },
+    {
+     "texto": "pone",
+     "t": 1.68,
+     "pos": 46,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.968,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "resto",
+     "t": 2.128,
+     "pos": 54,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y como sabes que viene de la playa, tu cabeza pone el resto."
+  },
+  {
+   "id": "n13",
+   "rate": 0,
+   "texto": "Un vaso o tu mano ahuecada hacen lo mismo. Cada hueco suena distinto.",
+   "hueco": 5,
+   "total": 4.64,
+   "inicio": 0.025,
+   "voz": 4.595,
+   "sobra": 0.405,
+   "archivo": "rate-0/n13.wav",
+   "palabras": [
+    {
+     "texto": "Un",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "vaso",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "o",
+     "t": 0.54,
+     "pos": 8,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 0.72,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "mano",
+     "t": 0.82,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "ahuecada",
+     "t": 1.04,
+     "pos": 18,
+     "largo": 8
+    },
+    {
+     "texto": "hacen",
+     "t": 1.58,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 1.94,
+     "pos": 33,
+     "largo": 2
+    },
+    {
+     "texto": "mismo",
+     "t": 2.08,
+     "pos": 36,
+     "largo": 5
+    },
+    {
+     "texto": "Cada",
+     "t": 2.9,
+     "pos": 43,
+     "largo": 4
+    },
+    {
+     "texto": "hueco",
+     "t": 3.18,
+     "pos": 48,
+     "largo": 5
+    },
+    {
+     "texto": "suena",
+     "t": 3.56,
+     "pos": 54,
+     "largo": 5
+    },
+    {
+     "texto": "distinto",
+     "t": 4.06,
+     "pos": 60,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Un vaso o tu mano ahuecada hacen lo mismo. Cada hueco suena distinto."
+  },
+  {
+   "id": "n13",
+   "rate": 1,
+   "texto": "Un vaso o tu mano ahuecada hacen lo mismo. Cada hueco suena distinto.",
+   "hueco": 5,
+   "total": 4.1495,
+   "inicio": 0.015,
+   "voz": 4.115,
+   "sobra": 0.885,
+   "archivo": "rate-1/n13.wav",
+   "palabras": [
+    {
+     "texto": "Un",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "vaso",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "o",
+     "t": 0.4821,
+     "pos": 8,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 0.6429,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "mano",
+     "t": 0.7321,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "ahuecada",
+     "t": 0.9286,
+     "pos": 18,
+     "largo": 8
+    },
+    {
+     "texto": "hacen",
+     "t": 1.4107,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 1.7321,
+     "pos": 33,
+     "largo": 2
+    },
+    {
+     "texto": "mismo",
+     "t": 1.8571,
+     "pos": 36,
+     "largo": 5
+    },
+    {
+     "texto": "Cada",
+     "t": 2.5893,
+     "pos": 43,
+     "largo": 4
+    },
+    {
+     "texto": "hueco",
+     "t": 2.8393,
+     "pos": 48,
+     "largo": 5
+    },
+    {
+     "texto": "suena",
+     "t": 3.1786,
+     "pos": 54,
+     "largo": 5
+    },
+    {
+     "texto": "distinto",
+     "t": 3.625,
+     "pos": 60,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Un vaso o tu mano ahuecada hacen lo mismo. Cada hueco suena distinto."
+  },
+  {
+   "id": "n13",
+   "rate": 2,
+   "texto": "Un vaso o tu mano ahuecada hacen lo mismo. Cada hueco suena distinto.",
+   "hueco": 5,
+   "total": 3.7234,
+   "inicio": 0.015,
+   "voz": 3.69,
+   "sobra": 1.31,
+   "archivo": "rate-2/n13.wav",
+   "palabras": [
+    {
+     "texto": "Un",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "vaso",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "o",
+     "t": 0.432,
+     "pos": 8,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 0.576,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "mano",
+     "t": 0.656,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "ahuecada",
+     "t": 0.832,
+     "pos": 18,
+     "largo": 8
+    },
+    {
+     "texto": "hacen",
+     "t": 1.264,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 1.552,
+     "pos": 33,
+     "largo": 2
+    },
+    {
+     "texto": "mismo",
+     "t": 1.664,
+     "pos": 36,
+     "largo": 5
+    },
+    {
+     "texto": "Cada",
+     "t": 2.32,
+     "pos": 43,
+     "largo": 4
+    },
+    {
+     "texto": "hueco",
+     "t": 2.544,
+     "pos": 48,
+     "largo": 5
+    },
+    {
+     "texto": "suena",
+     "t": 2.848,
+     "pos": 54,
+     "largo": 5
+    },
+    {
+     "texto": "distinto",
+     "t": 3.248,
+     "pos": 60,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Un vaso o tu mano ahuecada hacen lo mismo. Cada hueco suena distinto."
+  },
+  {
+   "id": "n14",
+   "rate": 0,
+   "texto": "Hasta tu oreja: su tubito, de unos dos centímetros y medio, refuerza los tonos con que entiendes la voz.",
+   "hueco": 5,
+   "total": 5.61,
+   "inicio": 0.03,
+   "voz": 5.535,
+   "sobra": -0.535,
+   "archivo": "rate-0/n14.wav",
+   "palabras": [
+    {
+     "texto": "Hasta",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "tu",
+     "t": 0.2,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "oreja",
+     "t": 0.34,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "su",
+     "t": 0.82,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "tubito",
+     "t": 1.08,
+     "pos": 19,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 1.54,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "unos",
+     "t": 1.72,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "dos",
+     "t": 1.94,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "centímetros",
+     "t": 2.12,
+     "pos": 39,
+     "largo": 11
+    },
+    {
+     "texto": "y",
+     "t": 2.7,
+     "pos": 51,
+     "largo": 1
+    },
+    {
+     "texto": "medio",
+     "t": 2.88,
+     "pos": 53,
+     "largo": 5
+    },
+    {
+     "texto": "refuerza",
+     "t": 3.12,
+     "pos": 60,
+     "largo": 8
+    },
+    {
+     "texto": "los",
+     "t": 3.82,
+     "pos": 69,
+     "largo": 3
+    },
+    {
+     "texto": "tonos",
+     "t": 3.96,
+     "pos": 73,
+     "largo": 5
+    },
+    {
+     "texto": "con",
+     "t": 4.26,
+     "pos": 79,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 4.4,
+     "pos": 83,
+     "largo": 3
+    },
+    {
+     "texto": "entiendes",
+     "t": 4.56,
+     "pos": 87,
+     "largo": 9
+    },
+    {
+     "texto": "la",
+     "t": 5.04,
+     "pos": 97,
+     "largo": 2
+    },
+    {
+     "texto": "voz",
+     "t": 5.2,
+     "pos": 100,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "hasta tu oreja. Su tubito de unos dos centímetros y medio refuerza los tonos con que entiendes la voz."
+  },
+  {
+   "id": "n14",
+   "rate": 1,
+   "texto": "Hasta tu oreja: su tubito, de unos dos centímetros y medio, refuerza los tonos con que entiendes la voz.",
+   "hueco": 5,
+   "total": 5.0144,
+   "inicio": 0.015,
+   "voz": 4.97,
+   "sobra": 0.03,
+   "archivo": "rate-1/n14.wav",
+   "palabras": [
+    {
+     "texto": "Hasta",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "tu",
+     "t": 0.1786,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "oreja",
+     "t": 0.3036,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "su",
+     "t": 0.7321,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "tubito",
+     "t": 0.9643,
+     "pos": 19,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 1.375,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "unos",
+     "t": 1.5357,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "dos",
+     "t": 1.7321,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "centímetros",
+     "t": 1.8929,
+     "pos": 39,
+     "largo": 11
+    },
+    {
+     "texto": "y",
+     "t": 2.4107,
+     "pos": 51,
+     "largo": 1
+    },
+    {
+     "texto": "medio",
+     "t": 2.5714,
+     "pos": 53,
+     "largo": 5
+    },
+    {
+     "texto": "refuerza",
+     "t": 2.7857,
+     "pos": 60,
+     "largo": 8
+    },
+    {
+     "texto": "los",
+     "t": 3.4107,
+     "pos": 69,
+     "largo": 3
+    },
+    {
+     "texto": "tonos",
+     "t": 3.5357,
+     "pos": 73,
+     "largo": 5
+    },
+    {
+     "texto": "con",
+     "t": 3.8036,
+     "pos": 79,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 3.9286,
+     "pos": 83,
+     "largo": 3
+    },
+    {
+     "texto": "entiendes",
+     "t": 4.0714,
+     "pos": 87,
+     "largo": 9
+    },
+    {
+     "texto": "la",
+     "t": 4.5,
+     "pos": 97,
+     "largo": 2
+    },
+    {
+     "texto": "voz",
+     "t": 4.6429,
+     "pos": 100,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "hasta tu oreja. Su tubito de unos dos centímetros y medio refuerza los tonos con que entiendes la voz."
+  },
+  {
+   "id": "n14",
+   "rate": 2,
+   "texto": "Hasta tu oreja: su tubito, de unos dos centímetros y medio, refuerza los tonos con que entiendes la voz.",
+   "hueco": 5,
+   "total": 4.4953,
+   "inicio": 0.015,
+   "voz": 4.45,
+   "sobra": 0.55,
+   "archivo": "rate-2/n14.wav",
+   "palabras": [
+    {
+     "texto": "Hasta",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "tu",
+     "t": 0.16,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "oreja",
+     "t": 0.272,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "su",
+     "t": 0.656,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "tubito",
+     "t": 0.864,
+     "pos": 19,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 1.232,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "unos",
+     "t": 1.376,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "dos",
+     "t": 1.552,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "centímetros",
+     "t": 1.696,
+     "pos": 39,
+     "largo": 11
+    },
+    {
+     "texto": "y",
+     "t": 2.16,
+     "pos": 51,
+     "largo": 1
+    },
+    {
+     "texto": "medio",
+     "t": 2.304,
+     "pos": 53,
+     "largo": 5
+    },
+    {
+     "texto": "refuerza",
+     "t": 2.496,
+     "pos": 60,
+     "largo": 8
+    },
+    {
+     "texto": "los",
+     "t": 3.056,
+     "pos": 69,
+     "largo": 3
+    },
+    {
+     "texto": "tonos",
+     "t": 3.168,
+     "pos": 73,
+     "largo": 5
+    },
+    {
+     "texto": "con",
+     "t": 3.408,
+     "pos": 79,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 3.52,
+     "pos": 83,
+     "largo": 3
+    },
+    {
+     "texto": "entiendes",
+     "t": 3.648,
+     "pos": 87,
+     "largo": 9
+    },
+    {
+     "texto": "la",
+     "t": 4.032,
+     "pos": 97,
+     "largo": 2
+    },
+    {
+     "texto": "voz",
+     "t": 4.16,
+     "pos": 100,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "hasta tu oreja. Su tubito de unos dos centímetros y medio refuerza los tonos con que entiendes la voz."
+  },
+  {
+   "id": "n15",
+   "rate": 0,
+   "texto": "¿Se oye el mar? No: se oye tu casa, rebotando en un hueco.",
+   "hueco": 5,
+   "total": 4.24,
+   "inicio": 0.005,
+   "voz": 4.18,
+   "sobra": 0.82,
+   "archivo": "rate-0/n15.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "oye",
+     "t": 0.26,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.48,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 0.62,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "No",
+     "t": 1.04,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 1.86,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "oye",
+     "t": 2.12,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "tu",
+     "t": 2.34,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "casa",
+     "t": 2.5,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "rebotando",
+     "t": 2.8,
+     "pos": 36,
+     "largo": 9
+    },
+    {
+     "texto": "en",
+     "t": 3.52,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 3.64,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "hueco",
+     "t": 3.76,
+     "pos": 52,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Se oye el mar? No, se oye tu casa rebotando en un hueco."
+  },
+  {
+   "id": "n15",
+   "rate": 1,
+   "texto": "¿Se oye el mar? No: se oye tu casa, rebotando en un hueco.",
+   "hueco": 5,
+   "total": 3.7941,
+   "inicio": 0.005,
+   "voz": 3.73,
+   "sobra": 1.27,
+   "archivo": "rate-1/n15.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "oye",
+     "t": 0.2321,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.4286,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 0.5536,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "No",
+     "t": 0.9286,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 1.6607,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "oye",
+     "t": 1.8929,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "tu",
+     "t": 2.0893,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "casa",
+     "t": 2.2321,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "rebotando",
+     "t": 2.5,
+     "pos": 36,
+     "largo": 9
+    },
+    {
+     "texto": "en",
+     "t": 3.1429,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 3.25,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "hueco",
+     "t": 3.3571,
+     "pos": 52,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Se oye el mar? No, se oye tu casa rebotando en un hueco."
+  },
+  {
+   "id": "n15",
+   "rate": 2,
+   "texto": "¿Se oye el mar? No: se oye tu casa, rebotando en un hueco.",
+   "hueco": 5,
+   "total": 3.397,
+   "inicio": 0.005,
+   "voz": 3.35,
+   "sobra": 1.65,
+   "archivo": "rate-2/n15.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "oye",
+     "t": 0.208,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.384,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 0.496,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "No",
+     "t": 0.832,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 1.488,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "oye",
+     "t": 1.696,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "tu",
+     "t": 1.872,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "casa",
+     "t": 2.0,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "rebotando",
+     "t": 2.24,
+     "pos": 36,
+     "largo": 9
+    },
+    {
+     "texto": "en",
+     "t": 2.816,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 2.912,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "hueco",
+     "t": 3.008,
+     "pos": 52,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Se oye el mar? No, se oye tu casa rebotando en un hueco."
+  },
+  {
+   "id": "n16",
+   "rate": 0,
+   "texto": "Mar en la sala… con todo y arena.",
+   "hueco": 5,
+   "total": 2.56,
+   "inicio": 0.01,
+   "voz": 2.44,
+   "sobra": 2.56,
+   "archivo": "rate-0/n16.wav",
+   "palabras": [
+    {
+     "texto": "Mar",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 0.44,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.54,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "sala",
+     "t": 0.64,
+     "pos": 10,
+     "largo": 4
+    },
+    {
+     "texto": "con",
+     "t": 1.16,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "todo",
+     "t": 1.5,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.88,
+     "pos": 25,
+     "largo": 1
+    },
+    {
+     "texto": "arena",
+     "t": 2.04,
+     "pos": 27,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Mar en la sala, con todo y arena."
+  },
+  {
+   "id": "n16",
+   "rate": 1,
+   "texto": "Mar en la sala… con todo y arena.",
+   "hueco": 5,
+   "total": 2.3014,
+   "inicio": 0.01,
+   "voz": 2.185,
+   "sobra": 2.815,
+   "archivo": "rate-1/n16.wav",
+   "palabras": [
+    {
+     "texto": "Mar",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 0.3929,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.4821,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "sala",
+     "t": 0.5714,
+     "pos": 10,
+     "largo": 4
+    },
+    {
+     "texto": "con",
+     "t": 1.0357,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "todo",
+     "t": 1.3393,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.6786,
+     "pos": 25,
+     "largo": 1
+    },
+    {
+     "texto": "arena",
+     "t": 1.8214,
+     "pos": 27,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Mar en la sala, con todo y arena."
+  },
+  {
+   "id": "n16",
+   "rate": 2,
+   "texto": "Mar en la sala… con todo y arena.",
+   "hueco": 5,
+   "total": 2.0551,
+   "inicio": 0.01,
+   "voz": 1.955,
+   "sobra": 3.045,
+   "archivo": "rate-2/n16.wav",
+   "palabras": [
+    {
+     "texto": "Mar",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 0.352,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.432,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "sala",
+     "t": 0.512,
+     "pos": 10,
+     "largo": 4
+    },
+    {
+     "texto": "con",
+     "t": 0.928,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "todo",
+     "t": 1.2,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.504,
+     "pos": 25,
+     "largo": 1
+    },
+    {
+     "texto": "arena",
+     "t": 1.632,
+     "pos": 27,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Mar en la sala, con todo y arena."
+  }
+ ]
+}

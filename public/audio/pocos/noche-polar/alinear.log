@@ -1,0 +1,18 @@
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+n1 voz 3.68 Aquí la noche dura seis meses y esta es la luz que te toca. | aquí@0.00 la@0.28 noche@0.42 dura@0.70 seis@0.96 meses@1.26 y@1.70 esta@2.34 es@2.58 la@2.72 luz@2.82 que@3.06 te@3.20 toca@3.36
+n2 voz 5.17 Pero vamos desde adentro. Antes de salir, te pones capa sobre capa. Sobre capa. | pero@0.00 vamos@0.16 desde@0.42 adentro@0.68 antes@1.56 de@1.68 salir@1.84 te@2.28 pones@2.48 capa@2.82 sobre@3.16 capa@3.38 sobre@4.38 capa@4.80
+n3 voz 5.42 Guantes encima de los guantes, gogles, la cara tapada, ni un pedacito de piel afuera. | guantes@0.00 encima@0.46 de@0.88 los@1.04 guantes@1.18 gogles@1.86 la@2.40 cara@2.60 tapada@2.92 ni@3.70 un@4.04 pedacito@4.22 de@4.72 piel@4.84 afuera@5.06
+n4 voz 5.04 ¿Por qué tanto? Porque allá afuera en invierno andan como a 60 grados bajo cero. | por@0.00 qué@0.20 tanto@0.34 porque@0.96 allá@1.46 afuera@1.70 en@2.10 invierno@2.28 andan@2.78 como@3.28 a@3.50 sesenta@3.64 grados@3.98 bajo@4.44 cero@4.72
+n5 voz 2.94 Abres la puerta y el frío te pega como una pared. | abres@0.00 la@0.32 puerta@0.44 y@0.78 el@1.26 frío@1.38 te@1.66 pega@1.88 como@2.18 una@2.40 pared@2.60
+n6 voz 4.08 Con este frío, la piel que dejes destapada se te congela en un par de minutos. | con@0.00 este@0.14 frío@0.34 la@0.96 piel@1.10 que@1.38 dejes@1.54 destapada@1.84 se@2.40 te@2.58 congela@2.68 en@3.12 un@3.24 par@3.32 de@3.50 minutos@3.62
+n7 voz 6.75 ¿Ves esas luces rojas allá lejos? Son rojas a propósito. Cualquier otra luz les estorba a los que estudian el cielo. | ves@0.00 esas@0.38 luces@0.68 rojas@1.02 allá@1.48 lejos@1.72 son@2.68 rojas@2.74 a@3.10 propósito@3.22 cualquier@4.22 otra@4.54 luz@4.72 les@4.94 estorba@5.14 a@5.56 los@5.66 que@5.76 estudian@5.88 el@6.26 cielo@6.40
+n8 voz 4.18 En todo el invierno aquí viven unas 50 personas, y nadie puede irse. | en@0.00 todo@0.16 el@0.46 invierno@0.60 aquí@0.96 viven@1.18 unas@1.48 cincuenta@1.66 personas@1.98 y@2.74 nadie@3.16 puede@3.48 irse@3.78
+n9 voz 3.60 Hace tanto frío que ningún avión puede aterrizar hasta que regrese el sol. | hace@0.00 tanto@0.26 frío@0.54 que@0.86 ningún@1.02 avión@1.26 puede@1.60 aterrizar@1.86 hasta@2.40 que@2.68 regrese@2.86 el@3.24 sol@3.36
+n10 voz 2.50 ¿Ahora haz algo? Apaga tu lámpara. | ahora@0.00 haz@0.36 algo@0.68 apaga@1.16 tu@1.88 lámpara@2.04
+n11 voz 4.47 ¡Ahí está! Una aurora, cortinas verdes moviéndose encima de ti. | ahí@0.00 está@0.22 una@1.04 aurora@1.46 cortinas@2.10 verdes@2.72 moviéndose@3.12 encima@3.68 de@4.08 ti@4.24
+n12 voz 3.29 seis meses de noche y de vez en cuando el cielo te regala esto. | seis@0.00 meses@0.32 de@0.62 noche@0.78 y@1.08 de@1.48 vez@1.58 en@1.72 cuando@1.86 el@2.10 cielo@2.34 te@2.56 regala@2.70 esto@3.02
+n13 voz 4.84 Y ahora mira para abajo. Estás parado sobre hielo de casi 3 kilómetros de grueso. | y@0.00 ahora@0.10 mira@0.34 para@0.64 abajo@0.88 estás@1.56 parado@2.10 sobre@2.48 hielo@2.76 de@3.10 casi@3.22 tres@3.54 kilómetros@3.82 de@4.32 grueso@4.46
+n14 voz 3.33 Y ese hielo camina. Se mueve unos 10 metros cada año. | y@0.00 ese@0.12 hielo@0.38 camina@0.70 se@1.28 mueve@1.62 unos@1.92 diez@2.14 metros@2.36 cada@2.76 año@3.04
+n15 voz 5.26 O sea que la base entera, con todo y tú adentro, va de viaje y nadie lo siente. | o@0.00 sea@0.16 que@0.26 la@0.42 base@0.52 entera@0.74 con@1.32 todo@1.68 y@1.96 tú@2.26 adentro@2.44 va@3.14 de@3.58 viaje@3.74 y@4.06 nadie@4.38 lo@4.68 siente@4.86
+FIN

@@ -1,0 +1,67 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|##########| 4/4 [00:00<00:00, 252.86it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 114 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 129 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 97 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 138 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 73 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 140 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 201 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 117 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 206 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 185 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 100 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 131 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 167 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n14 generada en 156 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n15 generada en 118 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n16 generada en 14789 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n1 voz 3.04 s (hueco 5) [whisper] oído: Tilo sacude el librero y encuentra un caracol enorme.
+  n2 voz 4.17 s (hueco 5) [whisper] oído: Se lo acerca a la oreja y se oye el mar, aquí, en una sala.
+  n3 voz 2.74 s (hueco 5) [whisper] oído: ¿Quiere oírlo mejor? Pero la casa hace ruido.
+  n4 voz 2.69 s (hueco 5) [whisper] oído: Tilo pide silencio y la casa le hace caso.
+  n5 voz 1.40 s (hueco 5) [whisper] oído: Y el mar se apagó.
+  n6 voz 4.44 s (hueco 5) [estimado] oído: Primer mito, el caracol no guarda el mar, adentro no más polvo.
+  n7 voz 7.05 s (hueco 5) [whisper] oído: Segundo mito, tu sangre. La de Tilo sigue corriendo, y más si brinca y el caracol callado.
+  n8 voz 3.17 s (hueco 5) [whisper] oído: La pista es el silencio. Con poco ruido, poco mar.
+  n9 voz 6.79 s (hueco 5) [whisper] oído: El caracol no hace ruido, atrapa el que ya hay, el refri, el viento, los tubos del agua.
+ n10 voz 6.08 s (hueco 5) [whisper] oído: Ese ruido rebota en sus paredes duras. Unos tonos se apagan y otros crecen. Eso es resonar.
+ n11 voz 3.25 s (hueco 5) [whisper] oído: Y los que crecen suelen ser graves, como el rumor de las olas.
+ n12 voz 2.94 s (hueco 5) [whisper] oído: Y como sabes que viene de la playa, tu cabeza pone el resto.
+ n13 voz 4.59 s (hueco 5) [whisper] oído: Un vaso o tu mano ahuecada hacen lo mismo. Cada hueco suena distinto.
+ n14 voz 5.53 s (hueco 5) [whisper] oído: hasta tu oreja. Su tubito de unos dos centímetros y medio refuerza los tonos con que entiendes la voz.
+ n15 voz 4.18 s (hueco 5) [whisper] oído: ¿Se oye el mar? No, se oye tu casa rebotando en un hueco.
+ n16 voz 2.44 s (hueco 5) [whisper] oído: Mar en la sala, con todo y arena.
+listo en 17624 s -> ..\..\public\audio\dudas\caracol\voz-cruda\medidas.json

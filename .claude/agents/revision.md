@@ -13,12 +13,11 @@ Si el encargo no dice el canal, pregúntalo. Revisa contra las reglas **de ese c
 
 ## Revisión
 
-1. **Audio** del MP4: `npx remotion ffmpeg -hide_banner -nostats -i <mp4> -vn -af loudnorm=print_format=json -f null -`
-   → integrado −14 ±1 LUFS y pico real ≤ −1 dBTP.
+1. **Audio** del MP4: `npm run medir -- <mp4>` → integrado −14 ±1 LUFS y pico real ≤ −1 dBTP.
 2. **Cuadros**: saca solo los momentos clave del guion (gancho, el centro de la historia, el pico, el remate final; 4
-   en modo prueba, hasta 10 en modo publicación) con
-   `npx remotion ffmpeg -ss <t> -i <mp4> -frames:v 1 -vf scale=540:-2 <png>` y míralos: ¿se entiende lo que cuenta la
-   voz?, ¿se lee el texto en pantalla?, ¿tapa algo importante?
+   en modo prueba, hasta 10 en modo publicación) en una sola hoja con
+   `npm run fijos -- --video <mp4> <t1> <t2> …` y mírala: ¿se entiende lo que cuenta la voz?, ¿se lee el
+   texto en pantalla?, ¿tapa algo importante?
 3. **Riesgos**: nada de marcas, logos ni personas reales; ningún texto copiado; voces que no imitan a nadie real; más
    lo que prohíba el canal.
 

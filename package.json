@@ -30,17 +30,28 @@
   "scripts": {
     "dev": "remotion studio",
     "lint": "eslint src && tsc",
+    "medir": "node herramientas/medir.cjs",
+    "fijos": "node herramientas/fijos.cjs",
+    "portal": "node herramientas/portal/portal.cjs",
     "sonido:turno-siguiente": "node scripts/liminal/sonido-turno-siguiente.cjs",
     "sonido:turno-siguiente-90": "node scripts/liminal/sonido-turno-siguiente-90.cjs",
     "sonido:turno-siguiente-narrado": "node scripts/liminal/sonido-turno-siguiente-narrado.cjs",
     "sonido:cliente-detras": "node scripts/liminal/sonido-cliente-detras.cjs",
     "sonido:nivel-menos-4": "node scripts/liminal/sonido-nivel-menos-4.cjs",
+    "sonido:sobrepeso": "node scripts/liminal/sonido-sobrepeso.cjs",
     "sonido:aerogenerador": "node scripts/pocos/sonido-aerogenerador.cjs",
     "sonido:saturacion": "node scripts/pocos/sonido-saturacion.cjs",
     "sonido:mina": "node scripts/pocos/sonido-mina.cjs",
+    "sonido:noche-polar": "node scripts/pocos/sonido-noche-polar.cjs",
     "pocos:fijos": "node scripts/pocos/fijos.cjs",
     "sonido:pan-tostado": "node scripts/dudas/sonido-pan-tostado.cjs",
-    "sonido:luz-apagada": "node scripts/dudas/sonido-luz-apagada.cjs"
+    "sonido:luz-apagada": "node scripts/dudas/sonido-luz-apagada.cjs",
+    "sonido:nube": "node scripts/dudas/sonido-nube.cjs",
+    "sonido:dedos-arrugados": "node scripts/dudas/sonido-dedos-arrugados.cjs",
+    "sonido:luna": "node scripts/dudas/sonido-luna.cjs",
+    "sonido:cielo": "node scripts/dudas/sonido-cielo.cjs",
+    "sonido:caracol": "node scripts/dudas/sonido-caracol.cjs",
+    "sonido:hielo": "node scripts/dudas/sonido-hielo.cjs"
   },
   "allowScripts": {
     "esbuild": false

@@ -7,3 +7,21 @@ si espera una decisión pendiente del `CLAUDE.md` del canal.
 |---|---|---|---|---|---|
 | Pan tostado | `videos/pan-tostado/` | ¿Por qué el pan tostado siempre cae del lado de la mantequilla? (versión 3) | 62.6 s | prueba (voz y ritmo con visto bueno; falta nombre público y empaque) | 2026-12-02 |
 | Luz apagada | `videos/luz-apagada/` | ¿A dónde se va la luz cuando apagas el foco? | 62.6 s | prueba (espera visto bueno del usuario) | 2026-12-02 |
+| Nube | `videos/nube/` | ¿Cuánto pesa una nube? | 62.0 s | prueba (espera visto bueno del usuario) | 2026-12-03 |
+| Dedos arrugados | `videos/dedos-arrugados/` | ¿Por qué se arrugan los dedos en el agua? (primero de ~1:30, sobre la base) | 94.1 s | v3 aprobada por el usuario | 2026-12-05 |
+| Luna | `videos/luna/` | ¿Por qué no se cae la Luna? | 94.2 s | prueba v2 (espera que el usuario la vea) | 2026-12-05 |
+| Cielo | `videos/cielo/` | ¿Por qué el cielo no es morado? | 95.9 s | prueba v2 (espera que el usuario la vea) | 2026-12-06 |
+| Caracol | `videos/caracol/` | ¿Se oye el mar en un caracol? | 95.3 s | prueba v2 (espera que el usuario la vea) | 2026-12-06 |
+
+## Gasto por video
+
+Una línea por video al terminarlo (regla del `CLAUDE.md` del estudio): tokens de cada puesto (vienen en el aviso con
+el que termina cada agente) y hojas que miró cada uno. Empezó el 2026-12-03; los videos anteriores no se midieron.
+
+| Video | Fecha | Sesión principal | `guion` | `sonido` | `animacion` | `revision` | Hojas (cuadros) | Nota |
+|---|---|---|---|---|---|---|---|---|
+| Nube | 2026-12-03 | (sin dato) | — (lo hizo la sesión principal) | 121 655 | 239 530 | — | animacion 4 (32 cuadros); principal 1 (6) | Voz ~1 h por máquina ocupada |
+| Dedos arrugados | 2026-12-05 | (sin dato) | 136 072 | 126 717 | 304 372 (con la corrección de la v1) | — | animacion 8 (64 cuadros); principal 9 (106) | Primero de ~1:30; 3 renders: la v1 salió con pies en la cara de Tilo y la revisión de 6 cuadros no lo vio |
+| Luna | 2026-12-05 | (sin dato) | 145 120 | 146 184 | 194 624 (con la corrección de la v1) | — | animacion 7 (82 cuadros); principal 5 (70) | La sesión principal puso los tiempos al día con el palabras.json final (animacion usó uno anterior, 2.8 s corrido); 2 renders |
+| Cielo | 2026-12-06 | (sin dato) | 141 471 | 134 478 | 314 252 (con la corrección de la v1) | — | animacion 6 (44 cuadros); principal 4 (74) | Esta vez animacion alineó con el palabras.json final; 2 renders |
+| Caracol | 2026-12-06 | (sin dato) | 137 299 | 178 624 | 369 644 (con la corrección de la v1) | — | animacion 6 (48 cuadros); principal 4 (73) | Se cortó una vez por el límite de uso y se retomó; 2 renders |

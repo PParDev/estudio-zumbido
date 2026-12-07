@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<title>Portal · Estudio Zumbido</title>
+<style>
+  :root { --fondo:#16161a; --caja:#202027; --borde:#33333d; --texto:#ececf1; --tenue:#9a9aa8; --acento:#f2c14e; --ok:#5cc98a; --aviso:#e8875a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 system-ui, "Segoe UI", sans-serif; background:var(--fondo); color:var(--texto); }
+  header { display:flex; align-items:center; gap:16px; padding:14px 24px; border-bottom:1px solid var(--borde); position:sticky; top:0; background:var(--fondo); z-index:2; flex-wrap:wrap; }
+  h1 { font-size:17px; margin:0 12px 0 0; }
+  nav button { background:none; border:1px solid var(--borde); color:var(--texto); padding:7px 16px; border-radius:20px; cursor:pointer; font:inherit; margin-right:6px; }
+  nav button.activo { background:var(--acento); border-color:var(--acento); color:#16161a; font-weight:600; }
+  #ritmo { margin-left:auto; color:var(--tenue); font-size:13px; }
+  #ritmo.aviso { color:var(--aviso); }
+  main { padding:20px 24px; display:grid; gap:18px; }
+  .video { display:grid; grid-template-columns: 220px 120px 1fr; gap:20px; background:var(--caja); border:1px solid var(--borde); border-radius:12px; padding:16px; }
+  video { width:220px; aspect-ratio:9/16; background:#000; border-radius:8px; }
+  .portada { width:120px; }
+  .portada img, .portada .vacia { width:120px; aspect-ratio:9/16; border-radius:6px; object-fit:cover; background:#111; display:flex; align-items:center; justify-content:center; color:var(--tenue); font-size:12px; text-align:center; }
+  .portada small { color:var(--tenue); display:block; margin-top:4px; font-size:12px; }
+  h2 { margin:0 0 2px; font-size:18px; }
+  .meta { color:var(--tenue); font-size:13px; margin-bottom:12px; word-break:break-all; }
+  .campo { margin-bottom:10px; }
+  .campo label { display:block; font-size:12px; color:var(--tenue); text-transform:uppercase; letter-spacing:.04em; margin-bottom:3px; }
+  .fila { display:flex; gap:8px; align-items:flex-start; }
+  .texto { flex:1; background:#141418; border:1px solid var(--borde); border-radius:6px; padding:7px 10px; white-space:pre-wrap; min-height:34px; }
+  .cuenta { font-size:12px; color:var(--tenue); }
+  .cuenta.mal { color:var(--aviso); }
+  button.b, a.b { background:#2c2c36; border:1px solid var(--borde); color:var(--texto); padding:7px 12px; border-radius:6px; cursor:pointer; font:inherit; font-size:13px; text-decoration:none; white-space:nowrap; }
+  button.b:hover, a.b:hover { border-color:var(--acento); }
+  .acciones { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; align-items:center; }
+  .subido { display:flex; gap:14px; margin-top:12px; font-size:14px; }
+  .subido label { cursor:pointer; }
+  .subido .fecha { color:var(--ok); font-size:12px; }
+  .falta { color:var(--aviso); }
+  .copiado { border-color:var(--ok) !important; color:var(--ok) !important; }
+  @media (max-width: 900px) { .video { grid-template-columns: 1fr; } video { width:100%; max-width:300px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Estudio Zumbido · portal</h1>
+  <nav id="canales"></nav>
+  <span id="ritmo"></span>
+</header>
+<main id="lista"></main>
+
+<template id="tpl">
+  <section class="video">
+    <div><video controls preload="metadata"></video></div>
+    <div class="portada">
+      <div class="hueco"></div>
+      <button class="b usar" style="margin-top:8px;width:100%">Portada = este cuadro</button>
+    </div>
+    <div>
+      <h2></h2>
+      <div class="meta"></div>
+      <div class="paquete"></div>
+      <div class="acciones">
+        <button class="b mostrar">Mostrar el video en la carpeta</button>
+        <a class="b" href="https://www.youtube.com/upload" target="_blank" rel="noopener">Abrir subida de YouTube</a>
+        <a class="b" href="https://www.facebook.com/reels/create" target="_blank" rel="noopener">Abrir subida de Facebook</a>
+      </div>
+      <div class="subido"></div>
+    </div>
+  </section>
+</template>
+
+<script>
+const $ = (s, el = document) => el.querySelector(s);
+let datos = [], canal = localStorage.getItem('canal');
+
+const post = (accion, dato) => fetch('/api/' + accion, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Portal': '1' }, body: JSON.stringify(dato) })
+  .then((r) => r.json()).then((r) => { if (r.error) alert(r.error); return r; });
+const archivo = (ruta) => '/archivo?ruta=' + encodeURIComponent(ruta.split('?')[0]) + (ruta.includes('?') ? '&' + ruta.split('?')[1] : '');
+const fecha = (ms) => new Date(ms).toLocaleString('es-MX', { dateStyle: 'medium', timeStyle: 'short' });
+
+function copiar(btn, texto) {
+  navigator.clipboard.writeText(texto).then(() => { btn.classList.add('copiado'); btn.textContent = 'Copiado'; setTimeout(() => { btn.classList.remove('copiado'); btn.textContent = 'Copiar'; }, 1200); });
+}
+
+function campo(etiqueta, texto, limite) {
+  const d = document.createElement('div');
+  d.className = 'campo';
+  d.innerHTML = '<label></label><div class="fila"><div class="texto"></div><button class="b">Copiar</button></div>';
+  $('label', d).textContent = etiqueta;
+  $('.texto', d).textContent = texto;
+  if (limite) {
+    const c = document.createElement('span');
+    c.className = 'cuenta' + (texto.length > limite ? ' mal' : '');
+    c.textContent = ` ${texto.length}/${limite}`;
+    $('label', d).append(c);
+  }
+  $('button', d).onclick = (e) => copiar(e.target, texto);
+  return d;
+}
+
+// "Sin ráfagas": la última subida de todo el estudio, sumando canales.
+function ritmo() {
+  let ultima = null;
+  for (const c of datos) for (const v of c.videos) for (const [p, f] of Object.entries(v.estado.subido || {}))
+    if (!ultima || f > ultima.f) ultima = { f, p, c: c.canal, v: v.nombre };
+  const el = $('#ritmo');
+  if (!ultima) { el.textContent = 'Todavía no hay nada marcado como subido'; el.className = ''; return; }
+  const horas = (Date.now() - new Date(ultima.f)) / 36e5;
+  el.textContent = `Última subida (todos los canales): ${ultima.c} · ${ultima.v} en ${ultima.p}, hace ${horas < 1 ? 'menos de 1 h' : Math.round(horas) + ' h'}`;
+  el.className = horas < 12 ? 'aviso' : '';
+}
+
+function pintar() {
+  const nav = $('#canales');
+  nav.innerHTML = '';
+  for (const c of datos) {
+    const b = document.createElement('button');
+    b.textContent = `${c.canal} (${c.videos.length})`;
+    if (c.canal === canal) b.className = 'activo';
+    b.onclick = () => { canal = c.canal; localStorage.setItem('canal', canal); pintar(); };
+    nav.append(b);
+  }
+  ritmo();
+  const lista = $('#lista');
+  lista.innerHTML = '';
+  const c = datos.find((x) => x.canal === canal);
+  if (!c) { lista.innerHTML = '<p>Elige un canal.</p>'; return; }
+  for (const v of c.videos) {
+    const el = $('#tpl').content.firstElementChild.cloneNode(true);
+    const vid = $('video', el);
+    vid.src = archivo(v.render);
+    $('h2', el).textContent = v.nombre;
+    $('.meta', el).textContent = `${v.renderCorto} · render del ${fecha(v.fechaRender)}`;
+
+    const hueco = $('.hueco', el);
+    if (v.miniatura) {
+      hueco.innerHTML = `<img alt="portada"><small>Segundo ${v.estado.portada ?? '?'}</small>`;
+      $('img', hueco).src = archivo(v.miniatura);
+      $('img', hueco).onclick = () => { vid.currentTime = v.estado.portada || 0; };
+    } else hueco.innerHTML = '<div class="vacia">Sin portada:<br>pausa el video y usa el botón</div>';
+    $('.usar', el).onclick = () => post('portada', { canal, id: v.id, t: vid.currentTime }).then(cargar);
+
+    const paq = $('.paquete', el);
+    if (v.titulo) {
+      const tags = v.hashtags.trim();
+      paq.append(
+        campo('Título (YouTube y Facebook)', v.titulo, 100),
+        campo('Descripción de YouTube', [v.titulo, [tags, '#shorts'].filter(Boolean).join(' ')].join('\n\n')),
+        campo('Texto de Facebook', [v.titulo, tags].filter(Boolean).join('\n\n')),
+      );
+    } else paq.innerHTML = `<p class="falta">Falta el texto: escribe <code>${v.docs}/publicar.md</code> con <code>Título:</code> y <code>Hashtags:</code>.</p>`;
+
+    $('.mostrar', el).onclick = () => post('mostrar', { ruta: v.render });
+
+    const sub = $('.subido', el);
+    for (const [p, nombre] of [['youtube', 'YouTube'], ['facebook', 'Facebook']]) {
+      const f = (v.estado.subido || {})[p];
+      const l = document.createElement('label');
+      l.innerHTML = `<input type="checkbox"${f ? ' checked' : ''}> Ya lo subí a ${nombre} <span class="fecha"></span>`;
+      if (f) $('.fecha', l).textContent = fecha(f);
+      $('input', l).onchange = (e) => post('subido', { canal, id: v.id, plataforma: p, valor: e.target.checked }).then(cargar);
+      sub.append(l);
+    }
+    lista.append(el);
+  }
+}
+
+function cargar() {
+  return fetch('/api/canales').then((r) => r.json()).then((d) => {
+    datos = d;
+    if (!datos.some((c) => c.canal === canal)) canal = datos[0]?.canal;
+    // Repinta sin perder la posición de lectura.
+    const y = scrollY; pintar(); scrollTo(0, y);
+  });
+}
+cargar();
+</script>
+</body>
+</html>

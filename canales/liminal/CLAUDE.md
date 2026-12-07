@@ -78,7 +78,8 @@ Lo que antes vivía en los agentes y es solo de `liminal`:
   `sonido:<cinta>` en `package.json`; audio en `public/audio/liminal/<cinta>/` (`mezcla.wav`, `palabras.json`).
 - Render (en segundo plano):
   `npx remotion render <Composicion> canales/liminal/out/<cinta>/<cinta>.mp4 --gl=angle --concurrency=1 --timeout=240000`.
-  Fijos: `npx remotion still <Composicion> canales/liminal/out/<cinta>/fijos/<t>.png --frame=<n> --gl=angle`.
+  Fijos: en una sola hoja con `npm run fijos -- <Composicion> <t1> <t2> …` (o `--video <mp4>`; ver el `CLAUDE.md` del
+  estudio); uno suelto con `npx remotion still <Composicion> canales/liminal/out/<cinta>/fijos/<t>.png --frame=<n> --gl=angle`.
 - No cambiar el resultado de cintas ya hechas: si algo compartido no sirve, se copia a la carpeta nueva.
 
 ## Cintas
@@ -90,6 +91,7 @@ Lo que antes vivía en los agentes y es solo de `liminal`:
 | Turno siguiente narrada (93 s) | Primera prueba con narrador y karaoke | `canales/liminal/out/turno-siguiente-narrado/` |
 | Cliente detrás (85 s) | Primera prueba con el formato actual | `canales/liminal/out/cliente-detras/` |
 | Nivel −4 (88.5 s) | Primera hecha desde cero con Mem en Qwen | `canales/liminal/out/nivel-menos-4/` |
+| Sobrepeso (88 s) | Elevador de oficinas: la pantalla marca más peso del que llevas. **Estado**: prueba (2026-12-03). **Qué falta**: que el usuario la vea; pico real −0.98 dBTP en el mp4 (0.02 sobre el tope); puertas grises y planas al final (81–86.6), tu reflejo se distingue poco (52–57), rayas del acero muy marcadas, la lámpara del fondo se apaga a 77.8 y no a 77.0; efectos sin escuchar | `canales/liminal/out/sobrepeso/` |
 
 Ideas guardadas: [`cintas/ideas-2.md`](cintas/ideas-2.md) (Alberca techada; Nivel −4 ya se hizo) y
 [`cintas/ideas.md`](cintas/ideas.md) (primera ronda: Alberca ocupada, Boleto perdido).

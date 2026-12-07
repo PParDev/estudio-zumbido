@@ -27,8 +27,11 @@ puede estar usándolo.
 - **Empezar o retomar**: leer el `CLAUDE.md` del canal, su tabla "Videos" y, al retomar, solo el guion de ese video.
 - **Correcciones**: el mismo día, en el mismo chat; días después, en un chat nuevo ("Canal pocos, corregir saturacion: …").
 - **Terminar**: antes de cerrar, anotar las decisiones con fecha y poner al día **Estado** y **Qué falta** en la tabla
-  "Videos" del canal. El usuario archiva el chat.
+  "Videos" del canal, y una línea de **gasto** en el registro del canal: tokens de cada puesto (vienen en el aviso
+  con el que termina cada agente) y cuántas hojas miró cada uno. El usuario archiva el chat.
 - **Un solo render a la vez** entre todos los chats (memoria de video).
+- **GitHub**: el estudio está en un repositorio público (`PParDev/estudio-zumbido`, rama `main`). Se sube solo cuando
+  el usuario lo pide, y solo lo de tu canal; nunca renders, modelos, llaves ni datos personales (ver `.gitignore`).
 
 ## El equipo
 
@@ -63,11 +66,18 @@ canales/<canal>/out/<video>/                  renders (no se guardan en git)
 
 **Modo prueba** (por defecto, mientras el formato del canal no esté decidido):
 1. Idea y guion: la sesión principal (o `guion` si hay que escribir varias ideas).
-2. `sonido` y `animacion` en paralelo, con encargos cortos y "modo prueba".
+2. `sonido` y `animacion` en paralelo, con encargos cortos y "modo prueba". Cada encargo repite estos límites:
+   - `animacion` construye mientras sale la voz y al final alinea con `palabras.json` (la fuente de los tiempos).
+     Revisa con **hojas** (varios cuadros en un PNG, `npm run fijos -- <Composicion> <t1> <t2> …`): **máximo 4 en
+     modo prueba**, 8 en publicación. Lo que siga mal
+     después de la última no lo persigue: lo anota con su segundo y lo ve el usuario en el render.
+   - `sonido` lanza la voz en segundo plano y espera **con una sola espera** hasta tener voz, `palabras.json` y mezcla
+     medida; no reporta avances por frase (cada aviso cuesta como un mensaje entero).
 3. Render: la sesión principal, en segundo plano:
    `npx remotion render <Composicion> canales/<canal>/out/<video>/<video>.mp4 --gl=angle --concurrency=1 --timeout=240000`
    (`--gl=angle` es necesario en esta máquina; `--concurrency=1` por memoria de video).
-4. Revisión: la sesión principal mide el audio y mira 2–4 cuadros. Sin `revision`.
+4. Revisión: la sesión principal mide con `npm run medir -- <video>.mp4` y mira una hoja de 4–6 cuadros (adelanto,
+   sellos, momento). Sin `revision`.
 
 **Modo publicación** (cuando el usuario apruebe una prueba): lo mismo, más voz humana, pulido de `animacion` según una
 revisión de `revision` con hasta 10 cuadros, y el registro en `canales/<canal>/registro.md` (en `liminal`,
@@ -102,12 +112,19 @@ manuales. Por eso:
 - **Nada de plantilla**: la firma de un canal es su voz y su forma, no frases fijas; sin muletillas ni preguntas A/B.
   Ningún video reutiliza el guion o el lugar de otro.
 - **Sin ráfagas**: publicar a ritmo humano, también sumando todos los canales.
+- **Dónde y qué se publica** (decidido por el usuario el 2026-12-03): en **YouTube (Shorts) y Facebook (Reels)**. La
+  **última versión** de cada video es siempre la que el usuario aprueba; no hace falta preguntar cuál.
 - **Etiqueta de contenido alterado o sintético**: no aplica a animación claramente no realista ni a texto a voz que no
   imita a una persona real.
 - Antes de publicar, revisar si YouTube cambió sus reglas.
 
 ## Herramientas comunes
 
+- **`npm run portal`** (`herramientas/portal/`): portal local (http://127.0.0.1:4321) para subir a mano. Muestra la
+  última versión de cada video con su texto para copiar, portada y "ya lo subí". El texto sale de
+  `canales/<canal>/<videos>/<video>/publicar.md`: solo `Título:` (también sirve de descripción) y `Hashtags:` (3–4,
+  sin `#shorts`, que el portal agrega para YouTube). Al terminar un video, el chat de ese video escribe su
+  `publicar.md`. No sube nada solo.
 - **Proyecto Remotion** en la raíz (`package.json`, `src/Root.tsx`, `public/`): uno solo para todos los canales.
   `npm run dev` abre el estudio; `npm run lint` revisa ESLint y TypeScript.
 - **`herramientas/voz-windows/`**: voz de Windows (Sabina, es-MX) para pruebas. `voz-windows-palabras.ps1` da tiempos
@@ -121,7 +138,15 @@ manuales. Por eso:
 - **`herramientas/qwen3tts/`**: Qwen3-TTS local (CPU, Apache 2.0) y Whisper. Correr siempre con su
   `py311\python.exe` y `HF_HOME` en `herramientas\qwen3tts\hf`. `narrar_cinta_qwen.py <lineas.json> <referencia.wav>
   <salida>` narra un video y mide tiempos por palabra; `transcribir.py` transcribe; `clonar_qwen.py` saca una muestra.
-  Cada referencia necesita su `.txt` con el texto exacto.
+  Cada referencia necesita su `.txt` con el texto exacto. Si un script falla al cargar `soxr` (Smart App Control
+  bloquea su DLL desde 2026-12-03), córrelo a través de `herramientas\qwen3tts\sin_soxr.py <script.py> [args]`, que
+  lo cambia por scipy; no se desactiva la protección.
+- **`npm run fijos -- <Composicion> <t1> <t2> …`** (`herramientas/fijos.cjs`): junta cuadros sueltos en una hoja PNG
+  en `canales/<canal>/out/hoja-<Composicion>.png`, sin renderizar el video; `--video <mp4>` saca los cuadros de un
+  render; `--cada 5` uno cada 5 s; `--cols`, `--ancho`. Sirve para todos los canales (`pocos:fijos` es la versión
+  vieja de `pocos` y se queda igual).
+- **`npm run medir -- <archivo.wav|mp4> [...]`** (`herramientas/medir.cjs`): LUFS integrados, pico real, duración,
+  tamaño y resolución; dice si cumple −14 LUFS y ≤ −1 dBTP. El ffmpeg de Remotion no trae `ebur128`: no buscar otro.
 - **Voces de referencia** (en `herramientas/chatterbox/referencia/`; el usuario dice que ambas son diseño suyo). Cada
   canal dice en su `CLAUDE.md` cuál usa:
   - **Mem**: `voz_ejemplo_12s.wav`. La usa `liminal`.

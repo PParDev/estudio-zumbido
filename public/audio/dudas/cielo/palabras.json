@@ -1,0 +1,2232 @@
+{
+  "video": "cielo (prueba, 95.92 s)",
+  "generado": "2026-12-06T12:15:07.692Z",
+  "tiempo": "segundos del video (95.92 s = 2878 cuadros a 30 fps)",
+  "nota": "inicio = Whisper alineado sobre la toma, colocado donde el guion pone el inicio de la frase. cuadro = floor(t × 30).",
+  "voz": "plancton, Qwen3-TTS local",
+  "frases": [
+    {
+      "id": "N1",
+      "texto": "Tilo pinta el cielo en la banqueta… y se le acaba el azul.",
+      "renglones": [
+        "Tilo pinta el cielo en la banqueta… y se le acaba el azul."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 0.169,
+      "fin": 3.503,
+      "tope": 3.505,
+      "palabras": [
+        {
+          "texto": "Tilo",
+          "renglon": 0,
+          "inicio": 0.169,
+          "fin": 0.389,
+          "cuadroInicio": 5,
+          "cuadroFin": 11,
+          "dice": "Tilo"
+        },
+        {
+          "texto": "pinta",
+          "renglon": 0,
+          "inicio": 0.389,
+          "fin": 0.729,
+          "cuadroInicio": 11,
+          "cuadroFin": 21,
+          "dice": "pinta"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 0.729,
+          "fin": 0.869,
+          "cuadroInicio": 21,
+          "cuadroFin": 26,
+          "dice": "el"
+        },
+        {
+          "texto": "cielo",
+          "renglon": 0,
+          "inicio": 0.869,
+          "fin": 1.129,
+          "cuadroInicio": 26,
+          "cuadroFin": 33,
+          "dice": "cielo"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 1.129,
+          "fin": 1.249,
+          "cuadroInicio": 33,
+          "cuadroFin": 37,
+          "dice": "en"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 1.249,
+          "fin": 1.329,
+          "cuadroInicio": 37,
+          "cuadroFin": 39,
+          "dice": "la"
+        },
+        {
+          "texto": "banqueta…",
+          "renglon": 0,
+          "inicio": 1.329,
+          "fin": 1.809,
+          "cuadroInicio": 39,
+          "cuadroFin": 54,
+          "dice": "banqueta"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 1.809,
+          "fin": 2.269,
+          "cuadroInicio": 54,
+          "cuadroFin": 68,
+          "dice": "y"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 2.269,
+          "fin": 2.429,
+          "cuadroInicio": 68,
+          "cuadroFin": 72,
+          "dice": "se"
+        },
+        {
+          "texto": "le",
+          "renglon": 0,
+          "inicio": 2.429,
+          "fin": 2.529,
+          "cuadroInicio": 72,
+          "cuadroFin": 75,
+          "dice": "le"
+        },
+        {
+          "texto": "acaba",
+          "renglon": 0,
+          "inicio": 2.529,
+          "fin": 2.869,
+          "cuadroInicio": 75,
+          "cuadroFin": 86,
+          "dice": "acaba"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 2.869,
+          "fin": 3.069,
+          "cuadroInicio": 86,
+          "cuadroFin": 92,
+          "dice": "el"
+        },
+        {
+          "texto": "azul.",
+          "renglon": 0,
+          "inicio": 3.069,
+          "fin": 3.503,
+          "cuadroInicio": 92,
+          "cuadroFin": 105,
+          "dice": "azul"
+        }
+      ]
+    },
+    {
+      "id": "N2",
+      "texto": "Le queda el morado. ¿Y por qué el cielo no escogió ese?",
+      "renglones": [
+        "Le queda el morado. ¿Y por qué el cielo no escogió ese?"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 4.567,
+      "fin": 7.841,
+      "tope": 7.845,
+      "palabras": [
+        {
+          "texto": "Le",
+          "renglon": 0,
+          "inicio": 4.567,
+          "fin": 4.747,
+          "cuadroInicio": 137,
+          "cuadroFin": 142,
+          "dice": "Le"
+        },
+        {
+          "texto": "queda",
+          "renglon": 0,
+          "inicio": 4.747,
+          "fin": 5.027,
+          "cuadroInicio": 142,
+          "cuadroFin": 150,
+          "dice": "queda"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 5.027,
+          "fin": 5.167,
+          "cuadroInicio": 150,
+          "cuadroFin": 155,
+          "dice": "el"
+        },
+        {
+          "texto": "morado.",
+          "renglon": 0,
+          "inicio": 5.167,
+          "fin": 5.717,
+          "cuadroInicio": 155,
+          "cuadroFin": 171,
+          "dice": "morado"
+        },
+        {
+          "texto": "¿Y",
+          "renglon": 0,
+          "inicio": 5.767,
+          "fin": 6.127,
+          "cuadroInicio": 173,
+          "cuadroFin": 183,
+          "dice": "Y"
+        },
+        {
+          "texto": "por",
+          "renglon": 0,
+          "inicio": 6.127,
+          "fin": 6.307,
+          "cuadroInicio": 183,
+          "cuadroFin": 189,
+          "dice": "por"
+        },
+        {
+          "texto": "qué",
+          "renglon": 0,
+          "inicio": 6.307,
+          "fin": 6.447,
+          "cuadroInicio": 189,
+          "cuadroFin": 193,
+          "dice": "qué"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 6.447,
+          "fin": 6.627,
+          "cuadroInicio": 193,
+          "cuadroFin": 198,
+          "dice": "el"
+        },
+        {
+          "texto": "cielo",
+          "renglon": 0,
+          "inicio": 6.627,
+          "fin": 6.867,
+          "cuadroInicio": 198,
+          "cuadroFin": 206,
+          "dice": "cielo"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 6.867,
+          "fin": 7.007,
+          "cuadroInicio": 206,
+          "cuadroFin": 210,
+          "dice": "no"
+        },
+        {
+          "texto": "escogió",
+          "renglon": 0,
+          "inicio": 7.007,
+          "fin": 7.407,
+          "cuadroInicio": 210,
+          "cuadroFin": 222,
+          "dice": "escogió"
+        },
+        {
+          "texto": "ese?",
+          "renglon": 0,
+          "inicio": 7.407,
+          "fin": 7.841,
+          "cuadroInicio": 222,
+          "cuadroFin": 235,
+          "dice": "ese"
+        }
+      ]
+    },
+    {
+      "id": "N3",
+      "texto": "Quieto ahí, rayito de sol.",
+      "renglones": [
+        "Quieto ahí, rayito de sol."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 9.167,
+      "fin": 10.804,
+      "tope": 10.81,
+      "palabras": [
+        {
+          "texto": "Quieto",
+          "renglon": 0,
+          "inicio": 9.167,
+          "fin": 9.447,
+          "cuadroInicio": 275,
+          "cuadroFin": 283,
+          "dice": "Quieto"
+        },
+        {
+          "texto": "ahí,",
+          "renglon": 0,
+          "inicio": 9.447,
+          "fin": 9.887,
+          "cuadroInicio": 283,
+          "cuadroFin": 296,
+          "dice": "ahí"
+        },
+        {
+          "texto": "rayito",
+          "renglon": 0,
+          "inicio": 9.887,
+          "fin": 10.407,
+          "cuadroInicio": 296,
+          "cuadroFin": 312,
+          "dice": "rayito"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 10.407,
+          "fin": 10.547,
+          "cuadroInicio": 312,
+          "cuadroFin": 316,
+          "dice": "de"
+        },
+        {
+          "texto": "sol.",
+          "renglon": 0,
+          "inicio": 10.547,
+          "fin": 10.804,
+          "cuadroInicio": 316,
+          "cuadroFin": 324,
+          "dice": "sol"
+        }
+      ]
+    },
+    {
+      "id": "N4",
+      "texto": "Primero, un mito: no es que refleje el mar. Aquí no hay mar.",
+      "renglones": [
+        "Primero, un mito: no es que refleje el mar. Aquí no hay mar."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 11.565,
+      "fin": 16.472,
+      "tope": 16.48,
+      "palabras": [
+        {
+          "texto": "Primero,",
+          "renglon": 0,
+          "inicio": 11.565,
+          "fin": 12.37,
+          "cuadroInicio": 346,
+          "cuadroFin": 371,
+          "dice": "Primero"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 12.405,
+          "fin": 12.705,
+          "cuadroInicio": 372,
+          "cuadroFin": 381,
+          "dice": "un"
+        },
+        {
+          "texto": "mito:",
+          "renglon": 0,
+          "inicio": 12.705,
+          "fin": 13.305,
+          "cuadroInicio": 381,
+          "cuadroFin": 399,
+          "dice": "mito"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 13.305,
+          "fin": 13.705,
+          "cuadroInicio": 399,
+          "cuadroFin": 411,
+          "dice": "no"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 13.705,
+          "fin": 13.845,
+          "cuadroInicio": 411,
+          "cuadroFin": 415,
+          "dice": "es"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 13.845,
+          "fin": 13.965,
+          "cuadroInicio": 415,
+          "cuadroFin": 418,
+          "dice": "que"
+        },
+        {
+          "texto": "refleje",
+          "renglon": 0,
+          "inicio": 13.965,
+          "fin": 14.385,
+          "cuadroInicio": 418,
+          "cuadroFin": 431,
+          "dice": "refleje"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 14.385,
+          "fin": 14.505,
+          "cuadroInicio": 431,
+          "cuadroFin": 435,
+          "dice": "el"
+        },
+        {
+          "texto": "mar.",
+          "renglon": 0,
+          "inicio": 14.505,
+          "fin": 15.025,
+          "cuadroInicio": 435,
+          "cuadroFin": 450,
+          "dice": "mar"
+        },
+        {
+          "texto": "Aquí",
+          "renglon": 0,
+          "inicio": 15.025,
+          "fin": 15.605,
+          "cuadroInicio": 450,
+          "cuadroFin": 468,
+          "dice": "Aquí"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 15.605,
+          "fin": 16.005,
+          "cuadroInicio": 468,
+          "cuadroFin": 480,
+          "dice": "no"
+        },
+        {
+          "texto": "hay",
+          "renglon": 0,
+          "inicio": 16.005,
+          "fin": 16.225,
+          "cuadroInicio": 480,
+          "cuadroFin": 486,
+          "dice": "hay"
+        },
+        {
+          "texto": "mar.",
+          "renglon": 0,
+          "inicio": 16.225,
+          "fin": 16.472,
+          "cuadroInicio": 486,
+          "cuadroFin": 494,
+          "dice": "mar"
+        }
+      ]
+    },
+    {
+      "id": "N5",
+      "texto": "La luz del sol parece blanca, pero trae todos los colores revueltos. Un prisma los separa.",
+      "renglones": [
+        "La luz del sol parece blanca, pero trae todos los colores revueltos. Un prisma los separa."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 16.796,
+      "fin": 22.357,
+      "tope": 22.365,
+      "palabras": [
+        {
+          "texto": "La",
+          "renglon": 0,
+          "inicio": 16.796,
+          "fin": 16.996,
+          "cuadroInicio": 503,
+          "cuadroFin": 509,
+          "dice": "La"
+        },
+        {
+          "texto": "luz",
+          "renglon": 0,
+          "inicio": 16.996,
+          "fin": 17.216,
+          "cuadroInicio": 509,
+          "cuadroFin": 516,
+          "dice": "luz"
+        },
+        {
+          "texto": "del",
+          "renglon": 0,
+          "inicio": 17.216,
+          "fin": 17.396,
+          "cuadroInicio": 516,
+          "cuadroFin": 521,
+          "dice": "del"
+        },
+        {
+          "texto": "sol",
+          "renglon": 0,
+          "inicio": 17.396,
+          "fin": 17.596,
+          "cuadroInicio": 521,
+          "cuadroFin": 527,
+          "dice": "sol"
+        },
+        {
+          "texto": "parece",
+          "renglon": 0,
+          "inicio": 17.596,
+          "fin": 17.936,
+          "cuadroInicio": 527,
+          "cuadroFin": 538,
+          "dice": "parece"
+        },
+        {
+          "texto": "blanca,",
+          "renglon": 0,
+          "inicio": 17.936,
+          "fin": 18.456,
+          "cuadroInicio": 538,
+          "cuadroFin": 553,
+          "dice": "blanca"
+        },
+        {
+          "texto": "pero",
+          "renglon": 0,
+          "inicio": 18.536,
+          "fin": 18.896,
+          "cuadroInicio": 556,
+          "cuadroFin": 566,
+          "dice": "pero"
+        },
+        {
+          "texto": "trae",
+          "renglon": 0,
+          "inicio": 18.896,
+          "fin": 19.236,
+          "cuadroInicio": 566,
+          "cuadroFin": 577,
+          "dice": "trae"
+        },
+        {
+          "texto": "todos",
+          "renglon": 0,
+          "inicio": 19.236,
+          "fin": 19.536,
+          "cuadroInicio": 577,
+          "cuadroFin": 586,
+          "dice": "todos"
+        },
+        {
+          "texto": "los",
+          "renglon": 0,
+          "inicio": 19.536,
+          "fin": 19.736,
+          "cuadroInicio": 586,
+          "cuadroFin": 592,
+          "dice": "los"
+        },
+        {
+          "texto": "colores",
+          "renglon": 0,
+          "inicio": 19.736,
+          "fin": 20.116,
+          "cuadroInicio": 592,
+          "cuadroFin": 603,
+          "dice": "colores"
+        },
+        {
+          "texto": "revueltos.",
+          "renglon": 0,
+          "inicio": 20.116,
+          "fin": 20.816,
+          "cuadroInicio": 603,
+          "cuadroFin": 624,
+          "dice": "revueltos"
+        },
+        {
+          "texto": "Un",
+          "renglon": 0,
+          "inicio": 21.196,
+          "fin": 21.356,
+          "cuadroInicio": 635,
+          "cuadroFin": 640,
+          "dice": "Un"
+        },
+        {
+          "texto": "prisma",
+          "renglon": 0,
+          "inicio": 21.356,
+          "fin": 21.676,
+          "cuadroInicio": 640,
+          "cuadroFin": 650,
+          "dice": "prisma"
+        },
+        {
+          "texto": "los",
+          "renglon": 0,
+          "inicio": 21.676,
+          "fin": 21.856,
+          "cuadroInicio": 650,
+          "cuadroFin": 655,
+          "dice": "los"
+        },
+        {
+          "texto": "separa.",
+          "renglon": 0,
+          "inicio": 21.856,
+          "fin": 22.357,
+          "cuadroInicio": 655,
+          "cuadroFin": 670,
+          "dice": "separa"
+        }
+      ]
+    },
+    {
+      "id": "N6",
+      "texto": "Cada color es una onda: la del rojo mide unos setecientos nanómetros; la del violeta, unos cuatrocientos. Millonésimas de milímetro.",
+      "renglones": [
+        "Cada color es una onda: la del rojo mide unos setecientos nanómetros; la del violeta, unos cuatrocientos. Millonésimas de milímetro."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 23.332,
+      "fin": 31.11,
+      "tope": 31.115,
+      "palabras": [
+        {
+          "texto": "Cada",
+          "renglon": 0,
+          "inicio": 23.332,
+          "fin": 23.612,
+          "cuadroInicio": 699,
+          "cuadroFin": 708,
+          "dice": "Cada"
+        },
+        {
+          "texto": "color",
+          "renglon": 0,
+          "inicio": 23.612,
+          "fin": 23.872,
+          "cuadroInicio": 708,
+          "cuadroFin": 716,
+          "dice": "color"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 23.872,
+          "fin": 24.032,
+          "cuadroInicio": 716,
+          "cuadroFin": 720,
+          "dice": "es"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 24.032,
+          "fin": 24.192,
+          "cuadroInicio": 720,
+          "cuadroFin": 725,
+          "dice": "una"
+        },
+        {
+          "texto": "onda:",
+          "renglon": 0,
+          "inicio": 24.192,
+          "fin": 24.572,
+          "cuadroInicio": 725,
+          "cuadroFin": 737,
+          "dice": "onda"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 24.712,
+          "fin": 24.892,
+          "cuadroInicio": 741,
+          "cuadroFin": 746,
+          "dice": "la"
+        },
+        {
+          "texto": "del",
+          "renglon": 0,
+          "inicio": 24.892,
+          "fin": 25.032,
+          "cuadroInicio": 746,
+          "cuadroFin": 750,
+          "dice": "del"
+        },
+        {
+          "texto": "rojo",
+          "renglon": 0,
+          "inicio": 25.032,
+          "fin": 25.312,
+          "cuadroInicio": 750,
+          "cuadroFin": 759,
+          "dice": "rojo"
+        },
+        {
+          "texto": "mide",
+          "renglon": 0,
+          "inicio": 25.312,
+          "fin": 25.572,
+          "cuadroInicio": 759,
+          "cuadroFin": 767,
+          "dice": "mide"
+        },
+        {
+          "texto": "unos",
+          "renglon": 0,
+          "inicio": 25.572,
+          "fin": 25.792,
+          "cuadroInicio": 767,
+          "cuadroFin": 773,
+          "dice": "unos"
+        },
+        {
+          "texto": "setecientos",
+          "renglon": 0,
+          "inicio": 25.792,
+          "fin": 26.232,
+          "cuadroInicio": 773,
+          "cuadroFin": 786,
+          "dice": "setecientos"
+        },
+        {
+          "texto": "nanómetros;",
+          "renglon": 0,
+          "inicio": 26.232,
+          "fin": 27.062,
+          "cuadroInicio": 786,
+          "cuadroFin": 811,
+          "dice": "nanómetros"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 27.232,
+          "fin": 27.472,
+          "cuadroInicio": 816,
+          "cuadroFin": 824,
+          "dice": "la"
+        },
+        {
+          "texto": "del",
+          "renglon": 0,
+          "inicio": 27.472,
+          "fin": 27.652,
+          "cuadroInicio": 824,
+          "cuadroFin": 829,
+          "dice": "del"
+        },
+        {
+          "texto": "violeta,",
+          "renglon": 0,
+          "inicio": 27.652,
+          "fin": 28.112,
+          "cuadroInicio": 829,
+          "cuadroFin": 843,
+          "dice": "violeta"
+        },
+        {
+          "texto": "unos",
+          "renglon": 0,
+          "inicio": 28.112,
+          "fin": 28.452,
+          "cuadroInicio": 843,
+          "cuadroFin": 853,
+          "dice": "unos"
+        },
+        {
+          "texto": "cuatrocientos.",
+          "renglon": 0,
+          "inicio": 28.452,
+          "fin": 29.327,
+          "cuadroInicio": 853,
+          "cuadroFin": 879,
+          "dice": "cuatrocientos"
+        },
+        {
+          "texto": "Millonésimas",
+          "renglon": 0,
+          "inicio": 29.552,
+          "fin": 30.412,
+          "cuadroInicio": 886,
+          "cuadroFin": 912,
+          "dice": "Millonésimas"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 30.412,
+          "fin": 30.532,
+          "cuadroInicio": 912,
+          "cuadroFin": 915,
+          "dice": "de"
+        },
+        {
+          "texto": "milímetro.",
+          "renglon": 0,
+          "inicio": 30.532,
+          "fin": 31.11,
+          "cuadroInicio": 915,
+          "cuadroFin": 933,
+          "dice": "milímetro"
+        }
+      ]
+    },
+    {
+      "id": "N7",
+      "texto": "El aire son pedacitos muchísimo más chicos que esas ondas: las largas pasan casi derecho; las cortas rebotan para todos lados.",
+      "renglones": [
+        "El aire son pedacitos muchísimo más chicos que esas ondas: las largas pasan casi derecho; las cortas rebotan para todos lados."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 31.438,
+      "fin": 38.943,
+      "tope": 38.95,
+      "palabras": [
+        {
+          "texto": "El",
+          "renglon": 0,
+          "inicio": 31.438,
+          "fin": 31.578,
+          "cuadroInicio": 943,
+          "cuadroFin": 947,
+          "dice": "El"
+        },
+        {
+          "texto": "aire",
+          "renglon": 0,
+          "inicio": 31.578,
+          "fin": 31.758,
+          "cuadroInicio": 947,
+          "cuadroFin": 952,
+          "dice": "aire"
+        },
+        {
+          "texto": "son",
+          "renglon": 0,
+          "inicio": 31.758,
+          "fin": 31.938,
+          "cuadroInicio": 952,
+          "cuadroFin": 958,
+          "dice": "son"
+        },
+        {
+          "texto": "pedacitos",
+          "renglon": 0,
+          "inicio": 31.938,
+          "fin": 32.438,
+          "cuadroInicio": 958,
+          "cuadroFin": 973,
+          "dice": "pedacitos"
+        },
+        {
+          "texto": "muchísimo",
+          "renglon": 0,
+          "inicio": 32.438,
+          "fin": 33.018,
+          "cuadroInicio": 973,
+          "cuadroFin": 990,
+          "dice": "muchísimo"
+        },
+        {
+          "texto": "más",
+          "renglon": 0,
+          "inicio": 33.018,
+          "fin": 33.358,
+          "cuadroInicio": 990,
+          "cuadroFin": 1000,
+          "dice": "más"
+        },
+        {
+          "texto": "chicos",
+          "renglon": 0,
+          "inicio": 33.358,
+          "fin": 33.618,
+          "cuadroInicio": 1000,
+          "cuadroFin": 1008,
+          "dice": "chicos"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 33.618,
+          "fin": 33.818,
+          "cuadroInicio": 1008,
+          "cuadroFin": 1014,
+          "dice": "que"
+        },
+        {
+          "texto": "esas",
+          "renglon": 0,
+          "inicio": 33.818,
+          "fin": 34.038,
+          "cuadroInicio": 1014,
+          "cuadroFin": 1021,
+          "dice": "esas"
+        },
+        {
+          "texto": "ondas:",
+          "renglon": 0,
+          "inicio": 34.038,
+          "fin": 34.818,
+          "cuadroInicio": 1021,
+          "cuadroFin": 1044,
+          "dice": "ondas"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 34.818,
+          "fin": 34.998,
+          "cuadroInicio": 1044,
+          "cuadroFin": 1049,
+          "dice": "las"
+        },
+        {
+          "texto": "largas",
+          "renglon": 0,
+          "inicio": 34.998,
+          "fin": 35.338,
+          "cuadroInicio": 1049,
+          "cuadroFin": 1060,
+          "dice": "largas"
+        },
+        {
+          "texto": "pasan",
+          "renglon": 0,
+          "inicio": 35.338,
+          "fin": 35.698,
+          "cuadroInicio": 1060,
+          "cuadroFin": 1070,
+          "dice": "pasan"
+        },
+        {
+          "texto": "casi",
+          "renglon": 0,
+          "inicio": 35.698,
+          "fin": 35.978,
+          "cuadroInicio": 1070,
+          "cuadroFin": 1079,
+          "dice": "casi"
+        },
+        {
+          "texto": "derecho;",
+          "renglon": 0,
+          "inicio": 35.978,
+          "fin": 36.798,
+          "cuadroInicio": 1079,
+          "cuadroFin": 1103,
+          "dice": "derecho"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 36.798,
+          "fin": 36.958,
+          "cuadroInicio": 1103,
+          "cuadroFin": 1108,
+          "dice": "las"
+        },
+        {
+          "texto": "cortas",
+          "renglon": 0,
+          "inicio": 36.958,
+          "fin": 37.358,
+          "cuadroInicio": 1108,
+          "cuadroFin": 1120,
+          "dice": "cortas"
+        },
+        {
+          "texto": "rebotan",
+          "renglon": 0,
+          "inicio": 37.358,
+          "fin": 37.818,
+          "cuadroInicio": 1120,
+          "cuadroFin": 1134,
+          "dice": "rebotan"
+        },
+        {
+          "texto": "para",
+          "renglon": 0,
+          "inicio": 37.818,
+          "fin": 38.038,
+          "cuadroInicio": 1134,
+          "cuadroFin": 1141,
+          "dice": "para"
+        },
+        {
+          "texto": "todos",
+          "renglon": 0,
+          "inicio": 38.038,
+          "fin": 38.398,
+          "cuadroInicio": 1141,
+          "cuadroFin": 1151,
+          "dice": "todos"
+        },
+        {
+          "texto": "lados.",
+          "renglon": 0,
+          "inicio": 38.398,
+          "fin": 38.943,
+          "cuadroInicio": 1151,
+          "cuadroFin": 1168,
+          "dice": "lados"
+        }
+      ]
+    },
+    {
+      "id": "N8",
+      "texto": "Las más cortas rebotan hasta diez veces más que la roja. Mires a donde mires, te llega azul.",
+      "renglones": [
+        "Las más cortas rebotan hasta diez veces más que la roja. Mires a donde mires, te llega azul."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 39.268,
+      "fin": 45.165,
+      "tope": 45.17,
+      "palabras": [
+        {
+          "texto": "Las",
+          "renglon": 0,
+          "inicio": 39.268,
+          "fin": 39.488,
+          "cuadroInicio": 1178,
+          "cuadroFin": 1184,
+          "dice": "Las"
+        },
+        {
+          "texto": "más",
+          "renglon": 0,
+          "inicio": 39.488,
+          "fin": 39.728,
+          "cuadroInicio": 1184,
+          "cuadroFin": 1191,
+          "dice": "más"
+        },
+        {
+          "texto": "cortas",
+          "renglon": 0,
+          "inicio": 39.728,
+          "fin": 40.168,
+          "cuadroInicio": 1191,
+          "cuadroFin": 1205,
+          "dice": "cortas"
+        },
+        {
+          "texto": "rebotan",
+          "renglon": 0,
+          "inicio": 40.168,
+          "fin": 40.688,
+          "cuadroInicio": 1205,
+          "cuadroFin": 1220,
+          "dice": "rebotan"
+        },
+        {
+          "texto": "hasta",
+          "renglon": 0,
+          "inicio": 40.688,
+          "fin": 40.908,
+          "cuadroInicio": 1220,
+          "cuadroFin": 1227,
+          "dice": "hasta"
+        },
+        {
+          "texto": "diez",
+          "renglon": 0,
+          "inicio": 40.908,
+          "fin": 41.168,
+          "cuadroInicio": 1227,
+          "cuadroFin": 1235,
+          "dice": "diez"
+        },
+        {
+          "texto": "veces",
+          "renglon": 0,
+          "inicio": 41.168,
+          "fin": 41.508,
+          "cuadroInicio": 1235,
+          "cuadroFin": 1245,
+          "dice": "veces"
+        },
+        {
+          "texto": "más",
+          "renglon": 0,
+          "inicio": 41.508,
+          "fin": 41.828,
+          "cuadroInicio": 1245,
+          "cuadroFin": 1254,
+          "dice": "más"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 41.828,
+          "fin": 41.968,
+          "cuadroInicio": 1254,
+          "cuadroFin": 1259,
+          "dice": "que"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 41.968,
+          "fin": 42.088,
+          "cuadroInicio": 1259,
+          "cuadroFin": 1262,
+          "dice": "la"
+        },
+        {
+          "texto": "roja.",
+          "renglon": 0,
+          "inicio": 42.088,
+          "fin": 42.533,
+          "cuadroInicio": 1262,
+          "cuadroFin": 1276,
+          "dice": "roja"
+        },
+        {
+          "texto": "Mires",
+          "renglon": 0,
+          "inicio": 43.068,
+          "fin": 43.368,
+          "cuadroInicio": 1292,
+          "cuadroFin": 1301,
+          "dice": "Mires"
+        },
+        {
+          "texto": "a",
+          "renglon": 0,
+          "inicio": 43.368,
+          "fin": 43.508,
+          "cuadroInicio": 1301,
+          "cuadroFin": 1305,
+          "dice": "a"
+        },
+        {
+          "texto": "donde",
+          "renglon": 0,
+          "inicio": 43.508,
+          "fin": 43.688,
+          "cuadroInicio": 1305,
+          "cuadroFin": 1310,
+          "dice": "donde"
+        },
+        {
+          "texto": "mires,",
+          "renglon": 0,
+          "inicio": 43.688,
+          "fin": 44.118,
+          "cuadroInicio": 1310,
+          "cuadroFin": 1323,
+          "dice": "mires"
+        },
+        {
+          "texto": "te",
+          "renglon": 0,
+          "inicio": 44.208,
+          "fin": 44.508,
+          "cuadroInicio": 1326,
+          "cuadroFin": 1335,
+          "dice": "te"
+        },
+        {
+          "texto": "llega",
+          "renglon": 0,
+          "inicio": 44.508,
+          "fin": 44.768,
+          "cuadroInicio": 1335,
+          "cuadroFin": 1343,
+          "dice": "llega"
+        },
+        {
+          "texto": "azul.",
+          "renglon": 0,
+          "inicio": 44.768,
+          "fin": 45.165,
+          "cuadroInicio": 1343,
+          "cuadroFin": 1354,
+          "dice": "azul"
+        }
+      ]
+    },
+    {
+      "id": "N9",
+      "texto": "En la Luna, sin aire, el cielo es negro hasta de día.",
+      "renglones": [
+        "En la Luna, sin aire, el cielo es negro hasta de día."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 45.487,
+      "fin": 48.734,
+      "tope": 48.74,
+      "palabras": [
+        {
+          "texto": "En",
+          "renglon": 0,
+          "inicio": 45.487,
+          "fin": 45.867,
+          "cuadroInicio": 1364,
+          "cuadroFin": 1376,
+          "dice": "En"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 45.867,
+          "fin": 45.987,
+          "cuadroInicio": 1376,
+          "cuadroFin": 1379,
+          "dice": "la"
+        },
+        {
+          "texto": "Luna,",
+          "renglon": 0,
+          "inicio": 45.987,
+          "fin": 46.427,
+          "cuadroInicio": 1379,
+          "cuadroFin": 1392,
+          "dice": "Luna"
+        },
+        {
+          "texto": "sin",
+          "renglon": 0,
+          "inicio": 46.427,
+          "fin": 46.587,
+          "cuadroInicio": 1392,
+          "cuadroFin": 1397,
+          "dice": "sin"
+        },
+        {
+          "texto": "aire,",
+          "renglon": 0,
+          "inicio": 46.587,
+          "fin": 46.952,
+          "cuadroInicio": 1397,
+          "cuadroFin": 1408,
+          "dice": "aire"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 47.027,
+          "fin": 47.187,
+          "cuadroInicio": 1410,
+          "cuadroFin": 1415,
+          "dice": "el"
+        },
+        {
+          "texto": "cielo",
+          "renglon": 0,
+          "inicio": 47.187,
+          "fin": 47.407,
+          "cuadroInicio": 1415,
+          "cuadroFin": 1422,
+          "dice": "cielo"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 47.407,
+          "fin": 47.587,
+          "cuadroInicio": 1422,
+          "cuadroFin": 1427,
+          "dice": "es"
+        },
+        {
+          "texto": "negro",
+          "renglon": 0,
+          "inicio": 47.587,
+          "fin": 47.867,
+          "cuadroInicio": 1427,
+          "cuadroFin": 1436,
+          "dice": "negro"
+        },
+        {
+          "texto": "hasta",
+          "renglon": 0,
+          "inicio": 47.867,
+          "fin": 48.227,
+          "cuadroInicio": 1436,
+          "cuadroFin": 1446,
+          "dice": "hasta"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 48.227,
+          "fin": 48.407,
+          "cuadroInicio": 1446,
+          "cuadroFin": 1452,
+          "dice": "de"
+        },
+        {
+          "texto": "día.",
+          "renglon": 0,
+          "inicio": 48.407,
+          "fin": 48.734,
+          "cuadroInicio": 1452,
+          "cuadroFin": 1462,
+          "dice": "día"
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "texto": "Pero la más cortita es la violeta, el morado del arcoíris: rebota todavía más que el azul. ¿Entonces?",
+      "renglones": [
+        "Pero la más cortita es la violeta, el morado del arcoíris: rebota todavía más que el azul. ¿Entonces?"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 49.536,
+      "fin": 56.173,
+      "tope": 56.18,
+      "palabras": [
+        {
+          "texto": "Pero",
+          "renglon": 0,
+          "inicio": 49.536,
+          "fin": 49.879,
+          "cuadroInicio": 1486,
+          "cuadroFin": 1496,
+          "dice": "Pero"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 49.879,
+          "fin": 50.084,
+          "cuadroInicio": 1496,
+          "cuadroFin": 1502,
+          "dice": "la"
+        },
+        {
+          "texto": "más",
+          "renglon": 0,
+          "inicio": 50.084,
+          "fin": 50.358,
+          "cuadroInicio": 1502,
+          "cuadroFin": 1510,
+          "dice": "más"
+        },
+        {
+          "texto": "cortita",
+          "renglon": 0,
+          "inicio": 50.358,
+          "fin": 50.906,
+          "cuadroInicio": 1510,
+          "cuadroFin": 1527,
+          "dice": "cortita"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 50.906,
+          "fin": 51.111,
+          "cuadroInicio": 1527,
+          "cuadroFin": 1533,
+          "dice": "es"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 51.111,
+          "fin": 51.316,
+          "cuadroInicio": 1533,
+          "cuadroFin": 1539,
+          "dice": "la"
+        },
+        {
+          "texto": "violeta,",
+          "renglon": 0,
+          "inicio": 51.316,
+          "fin": 51.864,
+          "cuadroInicio": 1539,
+          "cuadroFin": 1555,
+          "dice": "violeta"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 51.864,
+          "fin": 52.069,
+          "cuadroInicio": 1555,
+          "cuadroFin": 1562,
+          "dice": "el"
+        },
+        {
+          "texto": "morado",
+          "renglon": 0,
+          "inicio": 52.069,
+          "fin": 52.548,
+          "cuadroInicio": 1562,
+          "cuadroFin": 1576,
+          "dice": "morado"
+        },
+        {
+          "texto": "del",
+          "renglon": 0,
+          "inicio": 52.548,
+          "fin": 52.822,
+          "cuadroInicio": 1576,
+          "cuadroFin": 1584,
+          "dice": "del"
+        },
+        {
+          "texto": "arcoíris:",
+          "renglon": 0,
+          "inicio": 52.822,
+          "fin": 53.073,
+          "cuadroInicio": 1584,
+          "cuadroFin": 1592,
+          "dice": "arcoíris"
+        },
+        {
+          "texto": "rebota",
+          "renglon": 0,
+          "inicio": 53.438,
+          "fin": 53.917,
+          "cuadroInicio": 1603,
+          "cuadroFin": 1617,
+          "dice": "rebota"
+        },
+        {
+          "texto": "todavía",
+          "renglon": 0,
+          "inicio": 53.917,
+          "fin": 54.465,
+          "cuadroInicio": 1617,
+          "cuadroFin": 1633,
+          "dice": "todavía"
+        },
+        {
+          "texto": "más",
+          "renglon": 0,
+          "inicio": 54.465,
+          "fin": 54.739,
+          "cuadroInicio": 1633,
+          "cuadroFin": 1642,
+          "dice": "más"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 54.739,
+          "fin": 55.013,
+          "cuadroInicio": 1642,
+          "cuadroFin": 1650,
+          "dice": "que"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 55.013,
+          "fin": 55.083,
+          "cuadroInicio": 1650,
+          "cuadroFin": 1652,
+          "dice": "el"
+        },
+        {
+          "texto": "azul.",
+          "renglon": 0,
+          "inicio": 55.218,
+          "fin": 55.56,
+          "cuadroInicio": 1656,
+          "cuadroFin": 1666,
+          "dice": "azul"
+        },
+        {
+          "texto": "¿Entonces?",
+          "renglon": 0,
+          "inicio": 55.56,
+          "fin": 56.173,
+          "cuadroInicio": 1666,
+          "cuadroFin": 1685,
+          "dice": "Entonces"
+        }
+      ]
+    },
+    {
+      "id": "N11",
+      "texto": "Primera trampa: el sol manda menos violeta que azul.",
+      "renglones": [
+        "Primera trampa: el sol manda menos violeta que azul."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 57.147,
+      "fin": 60.348,
+      "tope": 60.355,
+      "palabras": [
+        {
+          "texto": "Primera",
+          "renglon": 0,
+          "inicio": 57.147,
+          "fin": 57.547,
+          "cuadroInicio": 1714,
+          "cuadroFin": 1726,
+          "dice": "Primera"
+        },
+        {
+          "texto": "trampa:",
+          "renglon": 0,
+          "inicio": 57.547,
+          "fin": 58.027,
+          "cuadroInicio": 1726,
+          "cuadroFin": 1740,
+          "dice": "trampa"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 58.147,
+          "fin": 58.487,
+          "cuadroInicio": 1744,
+          "cuadroFin": 1754,
+          "dice": "el"
+        },
+        {
+          "texto": "sol",
+          "renglon": 0,
+          "inicio": 58.487,
+          "fin": 58.707,
+          "cuadroInicio": 1754,
+          "cuadroFin": 1761,
+          "dice": "sol"
+        },
+        {
+          "texto": "manda",
+          "renglon": 0,
+          "inicio": 58.707,
+          "fin": 59.087,
+          "cuadroInicio": 1761,
+          "cuadroFin": 1772,
+          "dice": "manda"
+        },
+        {
+          "texto": "menos",
+          "renglon": 0,
+          "inicio": 59.087,
+          "fin": 59.427,
+          "cuadroInicio": 1772,
+          "cuadroFin": 1782,
+          "dice": "menos"
+        },
+        {
+          "texto": "violeta",
+          "renglon": 0,
+          "inicio": 59.427,
+          "fin": 59.867,
+          "cuadroInicio": 1782,
+          "cuadroFin": 1795,
+          "dice": "violeta"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 59.867,
+          "fin": 60.007,
+          "cuadroInicio": 1795,
+          "cuadroFin": 1800,
+          "dice": "que"
+        },
+        {
+          "texto": "azul.",
+          "renglon": 0,
+          "inicio": 60.007,
+          "fin": 60.348,
+          "cuadroInicio": 1800,
+          "cuadroFin": 1810,
+          "dice": "azul"
+        }
+      ]
+    },
+    {
+      "id": "N12",
+      "texto": "Segunda: tu ojo. Al violeta de la orilla es unas cien veces menos sensible que al azul.",
+      "renglones": [
+        "Segunda: tu ojo. Al violeta de la orilla es unas cien veces menos sensible que al azul."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 60.693,
+      "fin": 65.936,
+      "tope": 65.94,
+      "palabras": [
+        {
+          "texto": "Segunda:",
+          "renglon": 0,
+          "inicio": 60.693,
+          "fin": 61.613,
+          "cuadroInicio": 1820,
+          "cuadroFin": 1848,
+          "dice": "Segunda"
+        },
+        {
+          "texto": "tu",
+          "renglon": 0,
+          "inicio": 61.613,
+          "fin": 61.773,
+          "cuadroInicio": 1848,
+          "cuadroFin": 1853,
+          "dice": "tu"
+        },
+        {
+          "texto": "ojo.",
+          "renglon": 0,
+          "inicio": 61.773,
+          "fin": 62.533,
+          "cuadroInicio": 1853,
+          "cuadroFin": 1875,
+          "dice": "ojo"
+        },
+        {
+          "texto": "Al",
+          "renglon": 0,
+          "inicio": 62.533,
+          "fin": 62.673,
+          "cuadroInicio": 1875,
+          "cuadroFin": 1880,
+          "dice": "Al"
+        },
+        {
+          "texto": "violeta",
+          "renglon": 0,
+          "inicio": 62.673,
+          "fin": 63.053,
+          "cuadroInicio": 1880,
+          "cuadroFin": 1891,
+          "dice": "violeta"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 63.053,
+          "fin": 63.173,
+          "cuadroInicio": 1891,
+          "cuadroFin": 1895,
+          "dice": "de"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 63.173,
+          "fin": 63.253,
+          "cuadroInicio": 1895,
+          "cuadroFin": 1897,
+          "dice": "la"
+        },
+        {
+          "texto": "orilla",
+          "renglon": 0,
+          "inicio": 63.253,
+          "fin": 63.493,
+          "cuadroInicio": 1897,
+          "cuadroFin": 1904,
+          "dice": "orilla"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 63.493,
+          "fin": 63.653,
+          "cuadroInicio": 1904,
+          "cuadroFin": 1909,
+          "dice": "es"
+        },
+        {
+          "texto": "unas",
+          "renglon": 0,
+          "inicio": 63.653,
+          "fin": 63.853,
+          "cuadroInicio": 1909,
+          "cuadroFin": 1915,
+          "dice": "unas"
+        },
+        {
+          "texto": "cien",
+          "renglon": 0,
+          "inicio": 63.853,
+          "fin": 64.153,
+          "cuadroInicio": 1915,
+          "cuadroFin": 1924,
+          "dice": "cien"
+        },
+        {
+          "texto": "veces",
+          "renglon": 0,
+          "inicio": 64.153,
+          "fin": 64.493,
+          "cuadroInicio": 1924,
+          "cuadroFin": 1934,
+          "dice": "veces"
+        },
+        {
+          "texto": "menos",
+          "renglon": 0,
+          "inicio": 64.493,
+          "fin": 64.793,
+          "cuadroInicio": 1934,
+          "cuadroFin": 1943,
+          "dice": "menos"
+        },
+        {
+          "texto": "sensible",
+          "renglon": 0,
+          "inicio": 64.793,
+          "fin": 65.273,
+          "cuadroInicio": 1943,
+          "cuadroFin": 1958,
+          "dice": "sensible"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 65.273,
+          "fin": 65.473,
+          "cuadroInicio": 1958,
+          "cuadroFin": 1964,
+          "dice": "que"
+        },
+        {
+          "texto": "al",
+          "renglon": 0,
+          "inicio": 65.473,
+          "fin": 65.593,
+          "cuadroInicio": 1964,
+          "cuadroFin": 1967,
+          "dice": "al"
+        },
+        {
+          "texto": "azul.",
+          "renglon": 0,
+          "inicio": 65.593,
+          "fin": 65.936,
+          "cuadroInicio": 1967,
+          "cuadroFin": 1978,
+          "dice": "azul"
+        }
+      ]
+    },
+    {
+      "id": "N13",
+      "texto": "Y tus conos, los sensores de color, ven violeta con azul igual que azul con blanco.",
+      "renglones": [
+        "Y tus conos, los sensores de color, ven violeta con azul igual que azul con blanco."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 67.767,
+      "fin": 72.55,
+      "tope": 72.555,
+      "palabras": [
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 67.767,
+          "fin": 67.887,
+          "cuadroInicio": 2032,
+          "cuadroFin": 2036,
+          "dice": "Y"
+        },
+        {
+          "texto": "tus",
+          "renglon": 0,
+          "inicio": 67.887,
+          "fin": 68.087,
+          "cuadroInicio": 2036,
+          "cuadroFin": 2042,
+          "dice": "tus"
+        },
+        {
+          "texto": "conos,",
+          "renglon": 0,
+          "inicio": 68.087,
+          "fin": 68.582,
+          "cuadroInicio": 2042,
+          "cuadroFin": 2057,
+          "dice": "conos"
+        },
+        {
+          "texto": "los",
+          "renglon": 0,
+          "inicio": 68.587,
+          "fin": 68.807,
+          "cuadroInicio": 2057,
+          "cuadroFin": 2064,
+          "dice": "los"
+        },
+        {
+          "texto": "sensores",
+          "renglon": 0,
+          "inicio": 68.807,
+          "fin": 69.247,
+          "cuadroInicio": 2064,
+          "cuadroFin": 2077,
+          "dice": "sensores"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 69.247,
+          "fin": 69.367,
+          "cuadroInicio": 2077,
+          "cuadroFin": 2080,
+          "dice": "de"
+        },
+        {
+          "texto": "color,",
+          "renglon": 0,
+          "inicio": 69.367,
+          "fin": 69.987,
+          "cuadroInicio": 2080,
+          "cuadroFin": 2099,
+          "dice": "color"
+        },
+        {
+          "texto": "ven",
+          "renglon": 0,
+          "inicio": 69.987,
+          "fin": 70.227,
+          "cuadroInicio": 2099,
+          "cuadroFin": 2106,
+          "dice": "ven"
+        },
+        {
+          "texto": "violeta",
+          "renglon": 0,
+          "inicio": 70.227,
+          "fin": 70.707,
+          "cuadroInicio": 2106,
+          "cuadroFin": 2121,
+          "dice": "violeta"
+        },
+        {
+          "texto": "con",
+          "renglon": 0,
+          "inicio": 70.707,
+          "fin": 70.907,
+          "cuadroInicio": 2121,
+          "cuadroFin": 2127,
+          "dice": "con"
+        },
+        {
+          "texto": "azul",
+          "renglon": 0,
+          "inicio": 70.907,
+          "fin": 71.227,
+          "cuadroInicio": 2127,
+          "cuadroFin": 2136,
+          "dice": "azul"
+        },
+        {
+          "texto": "igual",
+          "renglon": 0,
+          "inicio": 71.227,
+          "fin": 71.527,
+          "cuadroInicio": 2136,
+          "cuadroFin": 2145,
+          "dice": "igual"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 71.527,
+          "fin": 71.767,
+          "cuadroInicio": 2145,
+          "cuadroFin": 2152,
+          "dice": "que"
+        },
+        {
+          "texto": "azul",
+          "renglon": 0,
+          "inicio": 71.767,
+          "fin": 72.007,
+          "cuadroInicio": 2152,
+          "cuadroFin": 2160,
+          "dice": "azul"
+        },
+        {
+          "texto": "con",
+          "renglon": 0,
+          "inicio": 72.007,
+          "fin": 72.227,
+          "cuadroInicio": 2160,
+          "cuadroFin": 2166,
+          "dice": "con"
+        },
+        {
+          "texto": "blanco.",
+          "renglon": 0,
+          "inicio": 72.227,
+          "fin": 72.55,
+          "cuadroInicio": 2166,
+          "cuadroFin": 2176,
+          "dice": "blanco"
+        }
+      ]
+    },
+    {
+      "id": "N14",
+      "texto": "El cielo sí trae violeta… pero llega poco, y tu ojo casi no le hace caso: lo ve azul clarito.",
+      "renglones": [
+        "El cielo sí trae violeta… pero llega poco, y tu ojo casi no le hace caso: lo ve azul clarito."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 73.167,
+      "fin": 80.356,
+      "tope": 80.36,
+      "palabras": [
+        {
+          "texto": "El",
+          "renglon": 0,
+          "inicio": 73.167,
+          "fin": 73.347,
+          "cuadroInicio": 2195,
+          "cuadroFin": 2200,
+          "dice": "El"
+        },
+        {
+          "texto": "cielo",
+          "renglon": 0,
+          "inicio": 73.347,
+          "fin": 73.647,
+          "cuadroInicio": 2200,
+          "cuadroFin": 2209,
+          "dice": "cielo"
+        },
+        {
+          "texto": "sí",
+          "renglon": 0,
+          "inicio": 73.647,
+          "fin": 73.847,
+          "cuadroInicio": 2209,
+          "cuadroFin": 2215,
+          "dice": "sí"
+        },
+        {
+          "texto": "trae",
+          "renglon": 0,
+          "inicio": 73.847,
+          "fin": 74.167,
+          "cuadroInicio": 2215,
+          "cuadroFin": 2225,
+          "dice": "trae"
+        },
+        {
+          "texto": "violeta…",
+          "renglon": 0,
+          "inicio": 74.167,
+          "fin": 74.967,
+          "cuadroInicio": 2225,
+          "cuadroFin": 2249,
+          "dice": "violeta"
+        },
+        {
+          "texto": "pero",
+          "renglon": 0,
+          "inicio": 74.967,
+          "fin": 75.507,
+          "cuadroInicio": 2249,
+          "cuadroFin": 2265,
+          "dice": "pero"
+        },
+        {
+          "texto": "llega",
+          "renglon": 0,
+          "inicio": 75.507,
+          "fin": 75.807,
+          "cuadroInicio": 2265,
+          "cuadroFin": 2274,
+          "dice": "llega"
+        },
+        {
+          "texto": "poco,",
+          "renglon": 0,
+          "inicio": 75.807,
+          "fin": 76.147,
+          "cuadroInicio": 2274,
+          "cuadroFin": 2284,
+          "dice": "poco"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 76.147,
+          "fin": 76.647,
+          "cuadroInicio": 2284,
+          "cuadroFin": 2299,
+          "dice": "y"
+        },
+        {
+          "texto": "tu",
+          "renglon": 0,
+          "inicio": 76.647,
+          "fin": 76.847,
+          "cuadroInicio": 2299,
+          "cuadroFin": 2305,
+          "dice": "tu"
+        },
+        {
+          "texto": "ojo",
+          "renglon": 0,
+          "inicio": 76.847,
+          "fin": 77.167,
+          "cuadroInicio": 2305,
+          "cuadroFin": 2315,
+          "dice": "ojo"
+        },
+        {
+          "texto": "casi",
+          "renglon": 0,
+          "inicio": 77.167,
+          "fin": 77.507,
+          "cuadroInicio": 2315,
+          "cuadroFin": 2325,
+          "dice": "casi"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 77.507,
+          "fin": 77.747,
+          "cuadroInicio": 2325,
+          "cuadroFin": 2332,
+          "dice": "no"
+        },
+        {
+          "texto": "le",
+          "renglon": 0,
+          "inicio": 77.747,
+          "fin": 77.887,
+          "cuadroInicio": 2332,
+          "cuadroFin": 2336,
+          "dice": "le"
+        },
+        {
+          "texto": "hace",
+          "renglon": 0,
+          "inicio": 77.887,
+          "fin": 78.067,
+          "cuadroInicio": 2336,
+          "cuadroFin": 2342,
+          "dice": "hace"
+        },
+        {
+          "texto": "caso:",
+          "renglon": 0,
+          "inicio": 78.067,
+          "fin": 78.492,
+          "cuadroInicio": 2342,
+          "cuadroFin": 2354,
+          "dice": "caso"
+        },
+        {
+          "texto": "lo",
+          "renglon": 0,
+          "inicio": 78.927,
+          "fin": 79.127,
+          "cuadroInicio": 2367,
+          "cuadroFin": 2373,
+          "dice": "lo"
+        },
+        {
+          "texto": "ve",
+          "renglon": 0,
+          "inicio": 79.127,
+          "fin": 79.327,
+          "cuadroInicio": 2373,
+          "cuadroFin": 2379,
+          "dice": "ve"
+        },
+        {
+          "texto": "azul",
+          "renglon": 0,
+          "inicio": 79.327,
+          "fin": 79.787,
+          "cuadroInicio": 2379,
+          "cuadroFin": 2393,
+          "dice": "azul"
+        },
+        {
+          "texto": "clarito.",
+          "renglon": 0,
+          "inicio": 79.787,
+          "fin": 80.356,
+          "cuadroInicio": 2393,
+          "cuadroFin": 2410,
+          "dice": "clarito"
+        }
+      ]
+    },
+    {
+      "id": "N15",
+      "texto": "El cielo de Tilo: más violeta que nunca… y con nube nueva.",
+      "renglones": [
+        "El cielo de Tilo: más violeta que nunca… y con nube nueva."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 90.432,
+      "fin": 94.415,
+      "tope": 94.42,
+      "palabras": [
+        {
+          "texto": "El",
+          "renglon": 0,
+          "inicio": 90.432,
+          "fin": 90.632,
+          "cuadroInicio": 2712,
+          "cuadroFin": 2718,
+          "dice": "El"
+        },
+        {
+          "texto": "cielo",
+          "renglon": 0,
+          "inicio": 90.632,
+          "fin": 90.972,
+          "cuadroInicio": 2718,
+          "cuadroFin": 2729,
+          "dice": "cielo"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 90.972,
+          "fin": 91.167,
+          "cuadroInicio": 2729,
+          "cuadroFin": 2735,
+          "dice": "de"
+        },
+        {
+          "texto": "Tilo:",
+          "renglon": 0,
+          "inicio": 91.192,
+          "fin": 91.587,
+          "cuadroInicio": 2735,
+          "cuadroFin": 2747,
+          "dice": "Tilo"
+        },
+        {
+          "texto": "más",
+          "renglon": 0,
+          "inicio": 91.692,
+          "fin": 92.072,
+          "cuadroInicio": 2750,
+          "cuadroFin": 2762,
+          "dice": "más"
+        },
+        {
+          "texto": "violeta",
+          "renglon": 0,
+          "inicio": 92.072,
+          "fin": 92.512,
+          "cuadroInicio": 2762,
+          "cuadroFin": 2775,
+          "dice": "violeta"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 92.512,
+          "fin": 92.632,
+          "cuadroInicio": 2775,
+          "cuadroFin": 2778,
+          "dice": "que"
+        },
+        {
+          "texto": "nunca…",
+          "renglon": 0,
+          "inicio": 92.632,
+          "fin": 92.952,
+          "cuadroInicio": 2778,
+          "cuadroFin": 2788,
+          "dice": "nunca"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 92.952,
+          "fin": 93.452,
+          "cuadroInicio": 2788,
+          "cuadroFin": 2803,
+          "dice": "y"
+        },
+        {
+          "texto": "con",
+          "renglon": 0,
+          "inicio": 93.452,
+          "fin": 93.732,
+          "cuadroInicio": 2803,
+          "cuadroFin": 2811,
+          "dice": "con"
+        },
+        {
+          "texto": "nube",
+          "renglon": 0,
+          "inicio": 93.732,
+          "fin": 93.972,
+          "cuadroInicio": 2811,
+          "cuadroFin": 2819,
+          "dice": "nube"
+        },
+        {
+          "texto": "nueva.",
+          "renglon": 0,
+          "inicio": 93.972,
+          "fin": 94.415,
+          "cuadroInicio": 2819,
+          "cuadroFin": 2832,
+          "dice": "nueva"
+        }
+      ]
+    }
+  ]
+}

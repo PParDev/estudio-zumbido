@@ -1,0 +1,125 @@
+{
+  "duracion": 95.24,
+  "frases": [
+    {
+      "id": "N1",
+      "inicio": 0.2,
+      "fin": 3.24
+    },
+    {
+      "id": "N2",
+      "inicio": 4.54,
+      "fin": 8.71
+    },
+    {
+      "id": "N3",
+      "inicio": 9.31,
+      "fin": 12.05
+    },
+    {
+      "id": "N4",
+      "inicio": 13.15,
+      "fin": 15.85
+    },
+    {
+      "id": "N5",
+      "inicio": 17.45,
+      "fin": 18.85
+    },
+    {
+      "id": "N6",
+      "inicio": 19.55,
+      "fin": 23.99
+    },
+    {
+      "id": "N7",
+      "inicio": 24.4,
+      "fin": 31.45
+    },
+    {
+      "id": "N8",
+      "inicio": 31.95,
+      "fin": 35.12
+    },
+    {
+      "id": "N9",
+      "inicio": 36.12,
+      "fin": 42.91
+    },
+    {
+      "id": "N10",
+      "inicio": 43.52,
+      "fin": 49.59
+    },
+    {
+      "id": "N11",
+      "inicio": 50.1,
+      "fin": 53.35
+    },
+    {
+      "id": "N12",
+      "inicio": 54.55,
+      "fin": 57.49
+    },
+    {
+      "id": "N13",
+      "inicio": 58.99,
+      "fin": 63.58
+    },
+    {
+      "id": "N14",
+      "inicio": 64.39,
+      "fin": 69.91
+    },
+    {
+      "id": "N15",
+      "inicio": 70.82,
+      "fin": 74.99
+    },
+    {
+      "id": "N16",
+      "inicio": 91,
+      "fin": 93.43
+    }
+  ],
+  "sonido": {
+    "marEntra": 3.54,
+    "mm": 4.14,
+    "pregunta": 4.54,
+    "shh": 12.35,
+    "congelado": 12.65,
+    "cuartoCalladoHasta": 40.13,
+    "capaRefri": 40.13,
+    "capaViento": 41.11,
+    "capaTubos": 41.99,
+    "resonar": 49.02,
+    "olas": 53.01,
+    "nubeSopla": 57.84,
+    "vaso": 59.12,
+    "mano": 59.78,
+    "respuestaHueco": 74.57,
+    "descongelado": 76.79,
+    "arrozCae": 80.99,
+    "mecer": 81.99,
+    "olaArroz": 86.79,
+    "castillo": 89.79
+  },
+  "sellos": [
+    [
+      "S1 poco ruido = poco mar",
+      34.8
+    ],
+    [
+      "S2 cualquier hueco",
+      63.02
+    ],
+    [
+      "S3 2.5 cm",
+      67.23
+    ],
+    [
+      "S4 RUIDO + HUECO",
+      74.57
+    ]
+  ]
+}

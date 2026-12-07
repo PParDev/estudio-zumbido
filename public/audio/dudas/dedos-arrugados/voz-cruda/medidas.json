@@ -1,0 +1,4968 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de plancton_ref.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-05T09:33:38",
+ "medidas": [
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "Tilo lleva media hora en la tina… y sus dedos ya parecen pasitas.",
+   "hueco": 5,
+   "total": 3.84,
+   "inicio": 0.03,
+   "voz": 3.735,
+   "sobra": 1.265,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "lleva",
+     "t": 0.22,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "media",
+     "t": 0.5,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "hora",
+     "t": 0.76,
+     "pos": 17,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 1.0,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.12,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "tina",
+     "t": 1.22,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.48,
+     "pos": 34,
+     "largo": 1
+    },
+    {
+     "texto": "sus",
+     "t": 1.96,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "dedos",
+     "t": 2.14,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "ya",
+     "t": 2.48,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "parecen",
+     "t": 2.66,
+     "pos": 49,
+     "largo": 7
+    },
+    {
+     "texto": "pasitas",
+     "t": 3.06,
+     "pos": 57,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo lleva media hora en la tina y sus dedos ya parecen pasitas."
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "Tilo lleva media hora en la tina… y sus dedos ya parecen pasitas.",
+   "hueco": 5,
+   "total": 3.4347,
+   "inicio": 0.02,
+   "voz": 3.355,
+   "sobra": 1.645,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "lleva",
+     "t": 0.1964,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "media",
+     "t": 0.4464,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "hora",
+     "t": 0.6786,
+     "pos": 17,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.8929,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.0,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "tina",
+     "t": 1.0893,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.3214,
+     "pos": 34,
+     "largo": 1
+    },
+    {
+     "texto": "sus",
+     "t": 1.75,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "dedos",
+     "t": 1.9107,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "ya",
+     "t": 2.2143,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "parecen",
+     "t": 2.375,
+     "pos": 49,
+     "largo": 7
+    },
+    {
+     "texto": "pasitas",
+     "t": 2.7321,
+     "pos": 57,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo lleva media hora en la tina y sus dedos ya parecen pasitas."
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "Tilo lleva media hora en la tina… y sus dedos ya parecen pasitas.",
+   "hueco": 5,
+   "total": 3.0803,
+   "inicio": 0.02,
+   "voz": 3.0,
+   "sobra": 2.0,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "lleva",
+     "t": 0.176,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "media",
+     "t": 0.4,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "hora",
+     "t": 0.608,
+     "pos": 17,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.8,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.896,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "tina",
+     "t": 0.976,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.184,
+     "pos": 34,
+     "largo": 1
+    },
+    {
+     "texto": "sus",
+     "t": 1.568,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "dedos",
+     "t": 1.712,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "ya",
+     "t": 1.984,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "parecen",
+     "t": 2.128,
+     "pos": 49,
+     "largo": 7
+    },
+    {
+     "texto": "pasitas",
+     "t": 2.448,
+     "pos": 57,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo lleva media hora en la tina y sus dedos ya parecen pasitas."
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "Los de los pies, igual. Pero los cachetes… lisitos. ¿Por qué solo ahí?",
+   "hueco": 5,
+   "total": 5.32,
+   "inicio": 0.03,
+   "voz": 5.225,
+   "sobra": -0.225,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "Los",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 0.18,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "los",
+     "t": 0.28,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "pies",
+     "t": 0.44,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "igual",
+     "t": 0.94,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "Pero",
+     "t": 1.68,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "los",
+     "t": 2.12,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "cachetes",
+     "t": 2.3,
+     "pos": 33,
+     "largo": 8
+    },
+    {
+     "texto": "lisitos",
+     "t": 3.14,
+     "pos": 43,
+     "largo": 7
+    },
+    {
+     "texto": "Por",
+     "t": 4.4,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "qué",
+     "t": 4.56,
+     "pos": 57,
+     "largo": 3
+    },
+    {
+     "texto": "solo",
+     "t": 4.68,
+     "pos": 61,
+     "largo": 4
+    },
+    {
+     "texto": "ahí",
+     "t": 4.94,
+     "pos": 66,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Los de los pies, igual, pero los cachetes, lisitos, ¿por qué solo ahí?"
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "Los de los pies, igual. Pero los cachetes… lisitos. ¿Por qué solo ahí?",
+   "hueco": 5,
+   "total": 4.7505,
+   "inicio": 0.015,
+   "voz": 4.675,
+   "sobra": 0.325,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "Los",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 0.1607,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "los",
+     "t": 0.25,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "pies",
+     "t": 0.3929,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "igual",
+     "t": 0.8393,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "Pero",
+     "t": 1.5,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "los",
+     "t": 1.8929,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "cachetes",
+     "t": 2.0536,
+     "pos": 33,
+     "largo": 8
+    },
+    {
+     "texto": "lisitos",
+     "t": 2.8036,
+     "pos": 43,
+     "largo": 7
+    },
+    {
+     "texto": "Por",
+     "t": 3.9286,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "qué",
+     "t": 4.0714,
+     "pos": 57,
+     "largo": 3
+    },
+    {
+     "texto": "solo",
+     "t": 4.1786,
+     "pos": 61,
+     "largo": 4
+    },
+    {
+     "texto": "ahí",
+     "t": 4.4107,
+     "pos": 66,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Los de los pies, igual, pero los cachetes, lisitos, ¿por qué solo ahí?"
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "Los de los pies, igual. Pero los cachetes… lisitos. ¿Por qué solo ahí?",
+   "hueco": 5,
+   "total": 4.2605,
+   "inicio": 0.015,
+   "voz": 4.19,
+   "sobra": 0.81,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "Los",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 0.144,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "los",
+     "t": 0.224,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "pies",
+     "t": 0.352,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "igual",
+     "t": 0.752,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "Pero",
+     "t": 1.344,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "los",
+     "t": 1.696,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "cachetes",
+     "t": 1.84,
+     "pos": 33,
+     "largo": 8
+    },
+    {
+     "texto": "lisitos",
+     "t": 2.512,
+     "pos": 43,
+     "largo": 7
+    },
+    {
+     "texto": "Por",
+     "t": 3.52,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "qué",
+     "t": 3.648,
+     "pos": 57,
+     "largo": 3
+    },
+    {
+     "texto": "solo",
+     "t": 3.744,
+     "pos": 61,
+     "largo": 4
+    },
+    {
+     "texto": "ahí",
+     "t": 3.952,
+     "pos": 66,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Los de los pies, igual, pero los cachetes, lisitos, ¿por qué solo ahí?"
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "A ver: que se quede quieta esa gota… y miremos de cerquita.",
+   "hueco": 5,
+   "total": 3.915,
+   "inicio": 0.03,
+   "voz": 3.765,
+   "sobra": 1.235,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "A",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "ver",
+     "t": 0.16,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.62,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.84,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "quede",
+     "t": 1.0,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "quieta",
+     "t": 1.26,
+     "pos": 20,
+     "largo": 6
+    },
+    {
+     "texto": "esa",
+     "t": 1.68,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "gota",
+     "t": 1.86,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 2.3,
+     "pos": 37,
+     "largo": 1
+    },
+    {
+     "texto": "miremos",
+     "t": 2.66,
+     "pos": 39,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 3.12,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "cerquita",
+     "t": 3.26,
+     "pos": 50,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "A ver, que se quede quieta esa gota y miremos de cerquita."
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "A ver: que se quede quieta esa gota… y miremos de cerquita.",
+   "hueco": 5,
+   "total": 3.5033,
+   "inicio": 0.02,
+   "voz": 3.375,
+   "sobra": 1.625,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "A",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "ver",
+     "t": 0.1429,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.5536,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.75,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "quede",
+     "t": 0.8929,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "quieta",
+     "t": 1.125,
+     "pos": 20,
+     "largo": 6
+    },
+    {
+     "texto": "esa",
+     "t": 1.5,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "gota",
+     "t": 1.6607,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 2.0536,
+     "pos": 37,
+     "largo": 1
+    },
+    {
+     "texto": "miremos",
+     "t": 2.375,
+     "pos": 39,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 2.7857,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "cerquita",
+     "t": 2.9107,
+     "pos": 50,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "A ver, que se quede quieta esa gota y miremos de cerquita."
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "A ver: que se quede quieta esa gota… y miremos de cerquita.",
+   "hueco": 5,
+   "total": 3.141,
+   "inicio": 0.02,
+   "voz": 3.025,
+   "sobra": 1.975,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "A",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "ver",
+     "t": 0.128,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.496,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.672,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "quede",
+     "t": 0.8,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "quieta",
+     "t": 1.008,
+     "pos": 20,
+     "largo": 6
+    },
+    {
+     "texto": "esa",
+     "t": 1.344,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "gota",
+     "t": 1.488,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.84,
+     "pos": 37,
+     "largo": 1
+    },
+    {
+     "texto": "miremos",
+     "t": 2.128,
+     "pos": 39,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 2.496,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "cerquita",
+     "t": 2.608,
+     "pos": 50,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "A ver, que se quede quieta esa gota y miremos de cerquita."
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "Esta es la yema de su dedo. Las rayas son la huella, y están llenas de poros: por ahí sale el sudor.",
+   "hueco": 5,
+   "total": 5.92,
+   "inicio": 0.03,
+   "voz": 5.835,
+   "sobra": -0.835,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "Esta",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 0.24,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.38,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "yema",
+     "t": 0.5,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 0.8,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "su",
+     "t": 0.92,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "dedo",
+     "t": 1.1,
+     "pos": 22,
+     "largo": 4
+    },
+    {
+     "texto": "Las",
+     "t": 1.62,
+     "pos": 28,
+     "largo": 3
+    },
+    {
+     "texto": "rayas",
+     "t": 2.0,
+     "pos": 32,
+     "largo": 5
+    },
+    {
+     "texto": "son",
+     "t": 2.4,
+     "pos": 38,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 2.6,
+     "pos": 42,
+     "largo": 2
+    },
+    {
+     "texto": "huella",
+     "t": 2.74,
+     "pos": 45,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 3.08,
+     "pos": 53,
+     "largo": 1
+    },
+    {
+     "texto": "están",
+     "t": 3.32,
+     "pos": 55,
+     "largo": 5
+    },
+    {
+     "texto": "llenas",
+     "t": 3.58,
+     "pos": 61,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 3.96,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "poros",
+     "t": 4.08,
+     "pos": 71,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 4.74,
+     "pos": 78,
+     "largo": 3
+    },
+    {
+     "texto": "ahí",
+     "t": 4.92,
+     "pos": 82,
+     "largo": 3
+    },
+    {
+     "texto": "sale",
+     "t": 5.1,
+     "pos": 86,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 5.38,
+     "pos": 91,
+     "largo": 2
+    },
+    {
+     "texto": "sudor",
+     "t": 5.5,
+     "pos": 94,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Esta es la yema de su dedo, las rayas son la huella y están llenas de poros, por ahí sale el sudor."
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "Esta es la yema de su dedo. Las rayas son la huella, y están llenas de poros: por ahí sale el sudor.",
+   "hueco": 5,
+   "total": 5.2619,
+   "inicio": 0.015,
+   "voz": 5.225,
+   "sobra": -0.225,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "Esta",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 0.2143,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.3393,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "yema",
+     "t": 0.4464,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 0.7143,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "su",
+     "t": 0.8214,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "dedo",
+     "t": 0.9821,
+     "pos": 22,
+     "largo": 4
+    },
+    {
+     "texto": "Las",
+     "t": 1.4464,
+     "pos": 28,
+     "largo": 3
+    },
+    {
+     "texto": "rayas",
+     "t": 1.7857,
+     "pos": 32,
+     "largo": 5
+    },
+    {
+     "texto": "son",
+     "t": 2.1429,
+     "pos": 38,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 2.3214,
+     "pos": 42,
+     "largo": 2
+    },
+    {
+     "texto": "huella",
+     "t": 2.4464,
+     "pos": 45,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 2.75,
+     "pos": 53,
+     "largo": 1
+    },
+    {
+     "texto": "están",
+     "t": 2.9643,
+     "pos": 55,
+     "largo": 5
+    },
+    {
+     "texto": "llenas",
+     "t": 3.1964,
+     "pos": 61,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 3.5357,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "poros",
+     "t": 3.6429,
+     "pos": 71,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 4.2321,
+     "pos": 78,
+     "largo": 3
+    },
+    {
+     "texto": "ahí",
+     "t": 4.3929,
+     "pos": 82,
+     "largo": 3
+    },
+    {
+     "texto": "sale",
+     "t": 4.5536,
+     "pos": 86,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 4.8036,
+     "pos": 91,
+     "largo": 2
+    },
+    {
+     "texto": "sudor",
+     "t": 4.9107,
+     "pos": 94,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Esta es la yema de su dedo, las rayas son la huella y están llenas de poros, por ahí sale el sudor."
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "Esta es la yema de su dedo. Las rayas son la huella, y están llenas de poros: por ahí sale el sudor.",
+   "hueco": 5,
+   "total": 4.7147,
+   "inicio": 0.015,
+   "voz": 4.685,
+   "sobra": 0.315,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "Esta",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 0.192,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.304,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "yema",
+     "t": 0.4,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 0.64,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "su",
+     "t": 0.736,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "dedo",
+     "t": 0.88,
+     "pos": 22,
+     "largo": 4
+    },
+    {
+     "texto": "Las",
+     "t": 1.296,
+     "pos": 28,
+     "largo": 3
+    },
+    {
+     "texto": "rayas",
+     "t": 1.6,
+     "pos": 32,
+     "largo": 5
+    },
+    {
+     "texto": "son",
+     "t": 1.92,
+     "pos": 38,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 2.08,
+     "pos": 42,
+     "largo": 2
+    },
+    {
+     "texto": "huella",
+     "t": 2.192,
+     "pos": 45,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 2.464,
+     "pos": 53,
+     "largo": 1
+    },
+    {
+     "texto": "están",
+     "t": 2.656,
+     "pos": 55,
+     "largo": 5
+    },
+    {
+     "texto": "llenas",
+     "t": 2.864,
+     "pos": 61,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 3.168,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "poros",
+     "t": 3.264,
+     "pos": 71,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 3.792,
+     "pos": 78,
+     "largo": 3
+    },
+    {
+     "texto": "ahí",
+     "t": 3.936,
+     "pos": 82,
+     "largo": 3
+    },
+    {
+     "texto": "sale",
+     "t": 4.08,
+     "pos": 86,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 4.304,
+     "pos": 91,
+     "largo": 2
+    },
+    {
+     "texto": "sudor",
+     "t": 4.4,
+     "pos": 94,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Esta es la yema de su dedo, las rayas son la huella y están llenas de poros, por ahí sale el sudor."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "¿Será que la piel se hincha de agua, como esponja? Con eso no alcanza.",
+   "hueco": 5,
+   "total": 3.72,
+   "inicio": 0.03,
+   "voz": 3.66,
+   "sobra": 1.34,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "Será",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.2,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.36,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 0.46,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 0.68,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "hincha",
+     "t": 0.84,
+     "pos": 21,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 1.12,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.24,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "como",
+     "t": 1.48,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "esponja",
+     "t": 1.72,
+     "pos": 42,
+     "largo": 7
+    },
+    {
+     "texto": "Con",
+     "t": 2.14,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "eso",
+     "t": 2.92,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 3.08,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "alcanza",
+     "t": 3.22,
+     "pos": 62,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "será que la piel se hincha de agua como esponja con eso no alcanza"
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "¿Será que la piel se hincha de agua, como esponja? Con eso no alcanza.",
+   "hueco": 5,
+   "total": 3.3217,
+   "inicio": 0.03,
+   "voz": 3.28,
+   "sobra": 1.72,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "Será",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.1786,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.3214,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 0.4107,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 0.6071,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "hincha",
+     "t": 0.75,
+     "pos": 21,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 1.0,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.1071,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "como",
+     "t": 1.3214,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "esponja",
+     "t": 1.5357,
+     "pos": 42,
+     "largo": 7
+    },
+    {
+     "texto": "Con",
+     "t": 1.9107,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "eso",
+     "t": 2.6071,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 2.75,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "alcanza",
+     "t": 2.875,
+     "pos": 62,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "será que la piel se hincha de agua como esponja con eso no alcanza"
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "¿Será que la piel se hincha de agua, como esponja? Con eso no alcanza.",
+   "hueco": 5,
+   "total": 2.9857,
+   "inicio": 0.02,
+   "voz": 2.935,
+   "sobra": 2.065,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "Será",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.16,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.288,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 0.368,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 0.544,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "hincha",
+     "t": 0.672,
+     "pos": 21,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.896,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.992,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "como",
+     "t": 1.184,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "esponja",
+     "t": 1.376,
+     "pos": 42,
+     "largo": 7
+    },
+    {
+     "texto": "Con",
+     "t": 1.712,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "eso",
+     "t": 2.336,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 2.464,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "alcanza",
+     "t": 2.576,
+     "pos": 62,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "será que la piel se hincha de agua como esponja con eso no alcanza"
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "En mil novecientos treinta y seis, unos médicos vieron algo raro: si el nervio de un dedo estaba dañado, ese dedo no se arrugaba. Ni con horas de agua.",
+   "hueco": 8,
+   "total": 8.72,
+   "inicio": 0.025,
+   "voz": 8.605,
+   "sobra": -0.605,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.025,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "mil",
+     "t": 0.1994,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "novecientos",
+     "t": 0.432,
+     "pos": 7,
+     "largo": 11
+    },
+    {
+     "texto": "treinta",
+     "t": 1.1297,
+     "pos": 19,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 1.5948,
+     "pos": 27,
+     "largo": 1
+    },
+    {
+     "texto": "seis",
+     "t": 1.7693,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "unos",
+     "t": 2.06,
+     "pos": 35,
+     "largo": 4
+    },
+    {
+     "texto": "médicos",
+     "t": 2.3507,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "vieron",
+     "t": 2.8158,
+     "pos": 48,
+     "largo": 6
+    },
+    {
+     "texto": "algo",
+     "t": 3.2228,
+     "pos": 55,
+     "largo": 4
+    },
+    {
+     "texto": "raro",
+     "t": 3.5135,
+     "pos": 60,
+     "largo": 4
+    },
+    {
+     "texto": "si",
+     "t": 3.8042,
+     "pos": 66,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 3.9786,
+     "pos": 69,
+     "largo": 2
+    },
+    {
+     "texto": "nervio",
+     "t": 4.1531,
+     "pos": 72,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 4.5601,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 4.7345,
+     "pos": 82,
+     "largo": 2
+    },
+    {
+     "texto": "dedo",
+     "t": 4.9089,
+     "pos": 85,
+     "largo": 4
+    },
+    {
+     "texto": "estaba",
+     "t": 5.1996,
+     "pos": 90,
+     "largo": 6
+    },
+    {
+     "texto": "dañado",
+     "t": 5.6066,
+     "pos": 97,
+     "largo": 6
+    },
+    {
+     "texto": "ese",
+     "t": 6.0136,
+     "pos": 105,
+     "largo": 3
+    },
+    {
+     "texto": "dedo",
+     "t": 6.2462,
+     "pos": 109,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 6.5369,
+     "pos": 114,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 6.7113,
+     "pos": 117,
+     "largo": 2
+    },
+    {
+     "texto": "arrugaba",
+     "t": 6.8857,
+     "pos": 120,
+     "largo": 8
+    },
+    {
+     "texto": "Ni",
+     "t": 7.409,
+     "pos": 130,
+     "largo": 2
+    },
+    {
+     "texto": "con",
+     "t": 7.5834,
+     "pos": 133,
+     "largo": 3
+    },
+    {
+     "texto": "horas",
+     "t": 7.816,
+     "pos": 137,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 8.1649,
+     "pos": 143,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 8.3393,
+     "pos": 146,
+     "largo": 4
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "En 1936, unos médicos vieron algo raro. Si el nervio de un dedo estaba dañado, ese dedo no se arrugaba, ni con horas de agua."
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "En mil novecientos treinta y seis, unos médicos vieron algo raro: si el nervio de un dedo estaba dañado, ese dedo no se arrugaba. Ni con horas de agua.",
+   "hueco": 8,
+   "total": 7.791,
+   "inicio": 0.01,
+   "voz": 7.71,
+   "sobra": 0.29,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0223,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "mil",
+     "t": 0.178,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "novecientos",
+     "t": 0.3857,
+     "pos": 7,
+     "largo": 11
+    },
+    {
+     "texto": "treinta",
+     "t": 1.0087,
+     "pos": 19,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 1.4239,
+     "pos": 27,
+     "largo": 1
+    },
+    {
+     "texto": "seis",
+     "t": 1.5797,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "unos",
+     "t": 1.8393,
+     "pos": 35,
+     "largo": 4
+    },
+    {
+     "texto": "médicos",
+     "t": 2.0988,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "vieron",
+     "t": 2.5141,
+     "pos": 48,
+     "largo": 6
+    },
+    {
+     "texto": "algo",
+     "t": 2.8775,
+     "pos": 55,
+     "largo": 4
+    },
+    {
+     "texto": "raro",
+     "t": 3.1371,
+     "pos": 60,
+     "largo": 4
+    },
+    {
+     "texto": "si",
+     "t": 3.3966,
+     "pos": 66,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 3.5523,
+     "pos": 69,
+     "largo": 2
+    },
+    {
+     "texto": "nervio",
+     "t": 3.7081,
+     "pos": 72,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 4.0715,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 4.2272,
+     "pos": 82,
+     "largo": 2
+    },
+    {
+     "texto": "dedo",
+     "t": 4.3829,
+     "pos": 85,
+     "largo": 4
+    },
+    {
+     "texto": "estaba",
+     "t": 4.6425,
+     "pos": 90,
+     "largo": 6
+    },
+    {
+     "texto": "dañado",
+     "t": 5.0059,
+     "pos": 97,
+     "largo": 6
+    },
+    {
+     "texto": "ese",
+     "t": 5.3693,
+     "pos": 105,
+     "largo": 3
+    },
+    {
+     "texto": "dedo",
+     "t": 5.577,
+     "pos": 109,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 5.8365,
+     "pos": 114,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 5.9922,
+     "pos": 117,
+     "largo": 2
+    },
+    {
+     "texto": "arrugaba",
+     "t": 6.1479,
+     "pos": 120,
+     "largo": 8
+    },
+    {
+     "texto": "Ni",
+     "t": 6.6152,
+     "pos": 130,
+     "largo": 2
+    },
+    {
+     "texto": "con",
+     "t": 6.7709,
+     "pos": 133,
+     "largo": 3
+    },
+    {
+     "texto": "horas",
+     "t": 6.9786,
+     "pos": 137,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 7.2901,
+     "pos": 143,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 7.4458,
+     "pos": 146,
+     "largo": 4
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "En 1936, unos médicos vieron algo raro. Si el nervio de un dedo estaba dañado, ese dedo no se arrugaba, ni con horas de agua."
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "En mil novecientos treinta y seis, unos médicos vieron algo raro: si el nervio de un dedo estaba dañado, ese dedo no se arrugaba. Ni con horas de agua.",
+   "hueco": 8,
+   "total": 6.9829,
+   "inicio": 0.01,
+   "voz": 6.895,
+   "sobra": 1.105,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.02,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "mil",
+     "t": 0.1595,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "novecientos",
+     "t": 0.3456,
+     "pos": 7,
+     "largo": 11
+    },
+    {
+     "texto": "treinta",
+     "t": 0.9038,
+     "pos": 19,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 1.2758,
+     "pos": 27,
+     "largo": 1
+    },
+    {
+     "texto": "seis",
+     "t": 1.4154,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "unos",
+     "t": 1.648,
+     "pos": 35,
+     "largo": 4
+    },
+    {
+     "texto": "médicos",
+     "t": 1.8806,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "vieron",
+     "t": 2.2526,
+     "pos": 48,
+     "largo": 6
+    },
+    {
+     "texto": "algo",
+     "t": 2.5782,
+     "pos": 55,
+     "largo": 4
+    },
+    {
+     "texto": "raro",
+     "t": 2.8108,
+     "pos": 60,
+     "largo": 4
+    },
+    {
+     "texto": "si",
+     "t": 3.0434,
+     "pos": 66,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 3.1829,
+     "pos": 69,
+     "largo": 2
+    },
+    {
+     "texto": "nervio",
+     "t": 3.3225,
+     "pos": 72,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 3.6481,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 3.7876,
+     "pos": 82,
+     "largo": 2
+    },
+    {
+     "texto": "dedo",
+     "t": 3.9271,
+     "pos": 85,
+     "largo": 4
+    },
+    {
+     "texto": "estaba",
+     "t": 4.1597,
+     "pos": 90,
+     "largo": 6
+    },
+    {
+     "texto": "dañado",
+     "t": 4.4853,
+     "pos": 97,
+     "largo": 6
+    },
+    {
+     "texto": "ese",
+     "t": 4.8109,
+     "pos": 105,
+     "largo": 3
+    },
+    {
+     "texto": "dedo",
+     "t": 4.997,
+     "pos": 109,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 5.2295,
+     "pos": 114,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 5.369,
+     "pos": 117,
+     "largo": 2
+    },
+    {
+     "texto": "arrugaba",
+     "t": 5.5086,
+     "pos": 120,
+     "largo": 8
+    },
+    {
+     "texto": "Ni",
+     "t": 5.9272,
+     "pos": 130,
+     "largo": 2
+    },
+    {
+     "texto": "con",
+     "t": 6.0667,
+     "pos": 133,
+     "largo": 3
+    },
+    {
+     "texto": "horas",
+     "t": 6.2528,
+     "pos": 137,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 6.5319,
+     "pos": 143,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 6.6714,
+     "pos": 146,
+     "largo": 4
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "En 1936, unos médicos vieron algo raro. Si el nervio de un dedo estaba dañado, ese dedo no se arrugaba, ni con horas de agua."
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "O sea: no lo hace el agua sola. Lo hace el cuerpo, solito, sin preguntarle a nadie.",
+   "hueco": 5,
+   "total": 6.135,
+   "inicio": 0.03,
+   "voz": 6.085,
+   "sobra": -1.085,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "O",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "sea",
+     "t": 0.16,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 0.58,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "lo",
+     "t": 0.9,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 1.06,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.26,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.4,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "sola",
+     "t": 1.56,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "Lo",
+     "t": 2.18,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 2.52,
+     "pos": 35,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 2.72,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "cuerpo",
+     "t": 2.84,
+     "pos": 43,
+     "largo": 6
+    },
+    {
+     "texto": "solito",
+     "t": 3.44,
+     "pos": 51,
+     "largo": 6
+    },
+    {
+     "texto": "sin",
+     "t": 4.5,
+     "pos": 59,
+     "largo": 3
+    },
+    {
+     "texto": "preguntarle",
+     "t": 4.7,
+     "pos": 63,
+     "largo": 11
+    },
+    {
+     "texto": "a",
+     "t": 5.42,
+     "pos": 75,
+     "largo": 1
+    },
+    {
+     "texto": "nadie",
+     "t": 5.68,
+     "pos": 77,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "O sea, no lo hace el agua sola, lo hace el cuerpo, solito, sin preguntarle a nadie."
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "O sea: no lo hace el agua sola. Lo hace el cuerpo, solito, sin preguntarle a nadie.",
+   "hueco": 5,
+   "total": 5.4748,
+   "inicio": 0.015,
+   "voz": 5.45,
+   "sobra": -0.45,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "O",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "sea",
+     "t": 0.1429,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 0.5179,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "lo",
+     "t": 0.8036,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 0.9464,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.125,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.25,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "sola",
+     "t": 1.3929,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "Lo",
+     "t": 1.9464,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 2.25,
+     "pos": 35,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 2.4286,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "cuerpo",
+     "t": 2.5357,
+     "pos": 43,
+     "largo": 6
+    },
+    {
+     "texto": "solito",
+     "t": 3.0714,
+     "pos": 51,
+     "largo": 6
+    },
+    {
+     "texto": "sin",
+     "t": 4.0179,
+     "pos": 59,
+     "largo": 3
+    },
+    {
+     "texto": "preguntarle",
+     "t": 4.1964,
+     "pos": 63,
+     "largo": 11
+    },
+    {
+     "texto": "a",
+     "t": 4.8393,
+     "pos": 75,
+     "largo": 1
+    },
+    {
+     "texto": "nadie",
+     "t": 5.0714,
+     "pos": 77,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "O sea, no lo hace el agua sola, lo hace el cuerpo, solito, sin preguntarle a nadie."
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "O sea: no lo hace el agua sola. Lo hace el cuerpo, solito, sin preguntarle a nadie.",
+   "hueco": 5,
+   "total": 4.9085,
+   "inicio": 0.015,
+   "voz": 4.88,
+   "sobra": 0.12,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "O",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "sea",
+     "t": 0.128,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 0.464,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "lo",
+     "t": 0.72,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 0.848,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 1.008,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.12,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "sola",
+     "t": 1.248,
+     "pos": 26,
+     "largo": 4
+    },
+    {
+     "texto": "Lo",
+     "t": 1.744,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 2.016,
+     "pos": 35,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 2.176,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "cuerpo",
+     "t": 2.272,
+     "pos": 43,
+     "largo": 6
+    },
+    {
+     "texto": "solito",
+     "t": 2.752,
+     "pos": 51,
+     "largo": 6
+    },
+    {
+     "texto": "sin",
+     "t": 3.6,
+     "pos": 59,
+     "largo": 3
+    },
+    {
+     "texto": "preguntarle",
+     "t": 3.76,
+     "pos": 63,
+     "largo": 11
+    },
+    {
+     "texto": "a",
+     "t": 4.336,
+     "pos": 75,
+     "largo": 1
+    },
+    {
+     "texto": "nadie",
+     "t": 4.544,
+     "pos": 77,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "O sea, no lo hace el agua sola, lo hace el cuerpo, solito, sin preguntarle a nadie."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "La idea más aceptada: el agua entra por los poros, le baja la sal a la piel… y los nervios dan el aviso.",
+   "hueco": 5,
+   "total": 6.27,
+   "inicio": 0.03,
+   "voz": 6.1,
+   "sobra": -1.1,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "idea",
+     "t": 0.14,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 0.4,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "aceptada",
+     "t": 0.66,
+     "pos": 12,
+     "largo": 8
+    },
+    {
+     "texto": "el",
+     "t": 1.42,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.66,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "entra",
+     "t": 1.9,
+     "pos": 30,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 2.24,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "los",
+     "t": 2.42,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "poros",
+     "t": 2.62,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "le",
+     "t": 3.22,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "baja",
+     "t": 3.44,
+     "pos": 54,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 3.68,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "sal",
+     "t": 3.82,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "a",
+     "t": 4.04,
+     "pos": 66,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 4.12,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 4.2,
+     "pos": 71,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 4.48,
+     "pos": 77,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 4.86,
+     "pos": 79,
+     "largo": 3
+    },
+    {
+     "texto": "nervios",
+     "t": 5.04,
+     "pos": 83,
+     "largo": 7
+    },
+    {
+     "texto": "dan",
+     "t": 5.42,
+     "pos": 91,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 5.56,
+     "pos": 95,
+     "largo": 2
+    },
+    {
+     "texto": "aviso",
+     "t": 5.72,
+     "pos": 98,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "La idea más aceptada, el agua entra por los poros, le baja la sal a la piel y los nervios dan el aviso."
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "La idea más aceptada: el agua entra por los poros, le baja la sal a la piel… y los nervios dan el aviso.",
+   "hueco": 5,
+   "total": 5.578,
+   "inicio": 0.02,
+   "voz": 5.465,
+   "sobra": -0.465,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "idea",
+     "t": 0.125,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 0.3571,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "aceptada",
+     "t": 0.5893,
+     "pos": 12,
+     "largo": 8
+    },
+    {
+     "texto": "el",
+     "t": 1.2679,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.4821,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "entra",
+     "t": 1.6964,
+     "pos": 30,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 2.0,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "los",
+     "t": 2.1607,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "poros",
+     "t": 2.3393,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "le",
+     "t": 2.875,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "baja",
+     "t": 3.0714,
+     "pos": 54,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 3.2857,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "sal",
+     "t": 3.4107,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "a",
+     "t": 3.6071,
+     "pos": 66,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 3.6786,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 3.75,
+     "pos": 71,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 4.0,
+     "pos": 77,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 4.3393,
+     "pos": 79,
+     "largo": 3
+    },
+    {
+     "texto": "nervios",
+     "t": 4.5,
+     "pos": 83,
+     "largo": 7
+    },
+    {
+     "texto": "dan",
+     "t": 4.8393,
+     "pos": 91,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 4.9643,
+     "pos": 95,
+     "largo": 2
+    },
+    {
+     "texto": "aviso",
+     "t": 5.1071,
+     "pos": 98,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "La idea más aceptada, el agua entra por los poros, le baja la sal a la piel y los nervios dan el aviso."
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "La idea más aceptada: el agua entra por los poros, le baja la sal a la piel… y los nervios dan el aviso.",
+   "hueco": 5,
+   "total": 5.0092,
+   "inicio": 0.02,
+   "voz": 4.895,
+   "sobra": 0.105,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "idea",
+     "t": 0.112,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 0.32,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "aceptada",
+     "t": 0.528,
+     "pos": 12,
+     "largo": 8
+    },
+    {
+     "texto": "el",
+     "t": 1.136,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.328,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "entra",
+     "t": 1.52,
+     "pos": 30,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 1.792,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "los",
+     "t": 1.936,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "poros",
+     "t": 2.096,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "le",
+     "t": 2.576,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "baja",
+     "t": 2.752,
+     "pos": 54,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 2.944,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "sal",
+     "t": 3.056,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "a",
+     "t": 3.232,
+     "pos": 66,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 3.296,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 3.36,
+     "pos": 71,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 3.584,
+     "pos": 77,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 3.888,
+     "pos": 79,
+     "largo": 3
+    },
+    {
+     "texto": "nervios",
+     "t": 4.032,
+     "pos": 83,
+     "largo": 7
+    },
+    {
+     "texto": "dan",
+     "t": 4.336,
+     "pos": 91,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 4.448,
+     "pos": 95,
+     "largo": 2
+    },
+    {
+     "texto": "aviso",
+     "t": 4.576,
+     "pos": 98,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "La idea más aceptada, el agua entra por los poros, le baja la sal a la piel y los nervios dan el aviso."
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "Y aquí está la respuesta: las venitas de abajo se aprietan, el dedo se desinfla un poquito… y la piel de arriba, que no se encoge, se tiene que doblar.",
+   "hueco": 8,
+   "total": 8.38,
+   "inicio": 0.03,
+   "voz": 8.21,
+   "sobra": -0.21,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "aquí",
+     "t": 0.12,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "está",
+     "t": 0.34,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 0.62,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "respuesta",
+     "t": 0.78,
+     "pos": 15,
+     "largo": 9
+    },
+    {
+     "texto": "las",
+     "t": 1.68,
+     "pos": 26,
+     "largo": 3
+    },
+    {
+     "texto": "venitas",
+     "t": 1.8,
+     "pos": 30,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 2.14,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "abajo",
+     "t": 2.26,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 2.5,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "aprietan",
+     "t": 2.68,
+     "pos": 50,
+     "largo": 8
+    },
+    {
+     "texto": "el",
+     "t": 3.3,
+     "pos": 60,
+     "largo": 2
+    },
+    {
+     "texto": "dedo",
+     "t": 3.5,
+     "pos": 63,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 3.76,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "desinfla",
+     "t": 3.9,
+     "pos": 71,
+     "largo": 8
+    },
+    {
+     "texto": "un",
+     "t": 4.36,
+     "pos": 80,
+     "largo": 2
+    },
+    {
+     "texto": "poquito",
+     "t": 4.52,
+     "pos": 83,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 5.12,
+     "pos": 92,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 5.4,
+     "pos": 94,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 5.52,
+     "pos": 97,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 5.76,
+     "pos": 102,
+     "largo": 2
+    },
+    {
+     "texto": "arriba",
+     "t": 5.86,
+     "pos": 105,
+     "largo": 6
+    },
+    {
+     "texto": "que",
+     "t": 6.3,
+     "pos": 113,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 6.58,
+     "pos": 117,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 6.72,
+     "pos": 120,
+     "largo": 2
+    },
+    {
+     "texto": "encoge",
+     "t": 6.84,
+     "pos": 123,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 7.34,
+     "pos": 131,
+     "largo": 2
+    },
+    {
+     "texto": "tiene",
+     "t": 7.44,
+     "pos": 134,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 7.66,
+     "pos": 140,
+     "largo": 3
+    },
+    {
+     "texto": "doblar",
+     "t": 7.8,
+     "pos": 144,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y aquí está la respuesta. Las venitas de abajo se aprietan, el dedo se desinfla un poquito y la piel de arriba, que no se encoge, se tiene que doblar."
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "Y aquí está la respuesta: las venitas de abajo se aprietan, el dedo se desinfla un poquito… y la piel de arriba, que no se encoge, se tiene que doblar.",
+   "hueco": 8,
+   "total": 7.4538,
+   "inicio": 0.015,
+   "voz": 7.345,
+   "sobra": 0.655,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "aquí",
+     "t": 0.1071,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "está",
+     "t": 0.3036,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 0.5536,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "respuesta",
+     "t": 0.6964,
+     "pos": 15,
+     "largo": 9
+    },
+    {
+     "texto": "las",
+     "t": 1.5,
+     "pos": 26,
+     "largo": 3
+    },
+    {
+     "texto": "venitas",
+     "t": 1.6071,
+     "pos": 30,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 1.9107,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "abajo",
+     "t": 2.0179,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 2.2321,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "aprietan",
+     "t": 2.3929,
+     "pos": 50,
+     "largo": 8
+    },
+    {
+     "texto": "el",
+     "t": 2.9464,
+     "pos": 60,
+     "largo": 2
+    },
+    {
+     "texto": "dedo",
+     "t": 3.125,
+     "pos": 63,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 3.3571,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "desinfla",
+     "t": 3.4821,
+     "pos": 71,
+     "largo": 8
+    },
+    {
+     "texto": "un",
+     "t": 3.8929,
+     "pos": 80,
+     "largo": 2
+    },
+    {
+     "texto": "poquito",
+     "t": 4.0357,
+     "pos": 83,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 4.5714,
+     "pos": 92,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 4.8214,
+     "pos": 94,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 4.9286,
+     "pos": 97,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 5.1429,
+     "pos": 102,
+     "largo": 2
+    },
+    {
+     "texto": "arriba",
+     "t": 5.2321,
+     "pos": 105,
+     "largo": 6
+    },
+    {
+     "texto": "que",
+     "t": 5.625,
+     "pos": 113,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 5.875,
+     "pos": 117,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 6.0,
+     "pos": 120,
+     "largo": 2
+    },
+    {
+     "texto": "encoge",
+     "t": 6.1071,
+     "pos": 123,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 6.5536,
+     "pos": 131,
+     "largo": 2
+    },
+    {
+     "texto": "tiene",
+     "t": 6.6429,
+     "pos": 134,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 6.8393,
+     "pos": 140,
+     "largo": 3
+    },
+    {
+     "texto": "doblar",
+     "t": 6.9643,
+     "pos": 144,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y aquí está la respuesta. Las venitas de abajo se aprietan, el dedo se desinfla un poquito y la piel de arriba, que no se encoge, se tiene que doblar."
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "Y aquí está la respuesta: las venitas de abajo se aprietan, el dedo se desinfla un poquito… y la piel de arriba, que no se encoge, se tiene que doblar.",
+   "hueco": 8,
+   "total": 6.669,
+   "inicio": 0.015,
+   "voz": 6.585,
+   "sobra": 1.415,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "aquí",
+     "t": 0.096,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "está",
+     "t": 0.272,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 0.496,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "respuesta",
+     "t": 0.624,
+     "pos": 15,
+     "largo": 9
+    },
+    {
+     "texto": "las",
+     "t": 1.344,
+     "pos": 26,
+     "largo": 3
+    },
+    {
+     "texto": "venitas",
+     "t": 1.44,
+     "pos": 30,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 1.712,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "abajo",
+     "t": 1.808,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 2.0,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "aprietan",
+     "t": 2.144,
+     "pos": 50,
+     "largo": 8
+    },
+    {
+     "texto": "el",
+     "t": 2.64,
+     "pos": 60,
+     "largo": 2
+    },
+    {
+     "texto": "dedo",
+     "t": 2.8,
+     "pos": 63,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 3.008,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "desinfla",
+     "t": 3.12,
+     "pos": 71,
+     "largo": 8
+    },
+    {
+     "texto": "un",
+     "t": 3.488,
+     "pos": 80,
+     "largo": 2
+    },
+    {
+     "texto": "poquito",
+     "t": 3.616,
+     "pos": 83,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 4.096,
+     "pos": 92,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 4.32,
+     "pos": 94,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 4.416,
+     "pos": 97,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 4.608,
+     "pos": 102,
+     "largo": 2
+    },
+    {
+     "texto": "arriba",
+     "t": 4.688,
+     "pos": 105,
+     "largo": 6
+    },
+    {
+     "texto": "que",
+     "t": 5.04,
+     "pos": 113,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 5.264,
+     "pos": 117,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 5.376,
+     "pos": 120,
+     "largo": 2
+    },
+    {
+     "texto": "encoge",
+     "t": 5.472,
+     "pos": 123,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 5.872,
+     "pos": 131,
+     "largo": 2
+    },
+    {
+     "texto": "tiene",
+     "t": 5.952,
+     "pos": 134,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 6.128,
+     "pos": 140,
+     "largo": 3
+    },
+    {
+     "texto": "doblar",
+     "t": 6.24,
+     "pos": 144,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y aquí está la respuesta. Las venitas de abajo se aprietan, el dedo se desinfla un poquito y la piel de arriba, que no se encoge, se tiene que doblar."
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "Solo pasa en palmas y plantas, la piel sin pelo. Y en agua tibia, empieza a los pocos minutos.",
+   "hueco": 5,
+   "total": 6.47,
+   "inicio": 0.03,
+   "voz": 6.405,
+   "sobra": -1.405,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "Solo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "pasa",
+     "t": 0.44,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.78,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "palmas",
+     "t": 0.92,
+     "pos": 13,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.3,
+     "pos": 20,
+     "largo": 1
+    },
+    {
+     "texto": "plantas",
+     "t": 1.44,
+     "pos": 22,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 1.98,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 2.5,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "sin",
+     "t": 2.76,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "pelo",
+     "t": 3.02,
+     "pos": 43,
+     "largo": 4
+    },
+    {
+     "texto": "Y",
+     "t": 3.3,
+     "pos": 49,
+     "largo": 1
+    },
+    {
+     "texto": "en",
+     "t": 3.98,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 4.12,
+     "pos": 54,
+     "largo": 4
+    },
+    {
+     "texto": "tibia",
+     "t": 4.32,
+     "pos": 59,
+     "largo": 5
+    },
+    {
+     "texto": "empieza",
+     "t": 4.74,
+     "pos": 66,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 5.36,
+     "pos": 74,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 5.5,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "pocos",
+     "t": 5.58,
+     "pos": 80,
+     "largo": 5
+    },
+    {
+     "texto": "minutos",
+     "t": 5.9,
+     "pos": 86,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Solo pasa en palmas y plantas la piel sin pelo y en agua tibia empieza a los pocos minutos."
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "Solo pasa en palmas y plantas, la piel sin pelo. Y en agua tibia, empieza a los pocos minutos.",
+   "hueco": 5,
+   "total": 5.7812,
+   "inicio": 0.025,
+   "voz": 5.735,
+   "sobra": -0.735,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "Solo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "pasa",
+     "t": 0.3929,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.6964,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "palmas",
+     "t": 0.8214,
+     "pos": 13,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.1607,
+     "pos": 20,
+     "largo": 1
+    },
+    {
+     "texto": "plantas",
+     "t": 1.2857,
+     "pos": 22,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 1.7679,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 2.2321,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "sin",
+     "t": 2.4643,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "pelo",
+     "t": 2.6964,
+     "pos": 43,
+     "largo": 4
+    },
+    {
+     "texto": "Y",
+     "t": 2.9464,
+     "pos": 49,
+     "largo": 1
+    },
+    {
+     "texto": "en",
+     "t": 3.5536,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 3.6786,
+     "pos": 54,
+     "largo": 4
+    },
+    {
+     "texto": "tibia",
+     "t": 3.8571,
+     "pos": 59,
+     "largo": 5
+    },
+    {
+     "texto": "empieza",
+     "t": 4.2321,
+     "pos": 66,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 4.7857,
+     "pos": 74,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 4.9107,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "pocos",
+     "t": 4.9821,
+     "pos": 80,
+     "largo": 5
+    },
+    {
+     "texto": "minutos",
+     "t": 5.2679,
+     "pos": 86,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Solo pasa en palmas y plantas la piel sin pelo y en agua tibia empieza a los pocos minutos."
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "Solo pasa en palmas y plantas, la piel sin pelo. Y en agua tibia, empieza a los pocos minutos.",
+   "hueco": 5,
+   "total": 5.1627,
+   "inicio": 0.02,
+   "voz": 5.135,
+   "sobra": -0.135,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "Solo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "pasa",
+     "t": 0.352,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.624,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "palmas",
+     "t": 0.736,
+     "pos": 13,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.04,
+     "pos": 20,
+     "largo": 1
+    },
+    {
+     "texto": "plantas",
+     "t": 1.152,
+     "pos": 22,
+     "largo": 7
+    },
+    {
+     "texto": "la",
+     "t": 1.584,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 2.0,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "sin",
+     "t": 2.208,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "pelo",
+     "t": 2.416,
+     "pos": 43,
+     "largo": 4
+    },
+    {
+     "texto": "Y",
+     "t": 2.64,
+     "pos": 49,
+     "largo": 1
+    },
+    {
+     "texto": "en",
+     "t": 3.184,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 3.296,
+     "pos": 54,
+     "largo": 4
+    },
+    {
+     "texto": "tibia",
+     "t": 3.456,
+     "pos": 59,
+     "largo": 5
+    },
+    {
+     "texto": "empieza",
+     "t": 3.792,
+     "pos": 66,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 4.288,
+     "pos": 74,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 4.4,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "pocos",
+     "t": 4.464,
+     "pos": 80,
+     "largo": 5
+    },
+    {
+     "texto": "minutos",
+     "t": 4.72,
+     "pos": 86,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Solo pasa en palmas y plantas la piel sin pelo y en agua tibia empieza a los pocos minutos."
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "¿Y para qué? Una idea: son llantas para lo mojado. En dos mil trece, con dedos arrugados, unas personas pasaron canicas mojadas doce por ciento más rápido.",
+   "hueco": 8,
+   "total": 9.755,
+   "inicio": 0.03,
+   "voz": 9.69,
+   "sobra": -1.69,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.03,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "para",
+     "t": 0.2238,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "qué",
+     "t": 0.5468,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "Una",
+     "t": 0.8052,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "idea",
+     "t": 1.0636,
+     "pos": 17,
+     "largo": 4
+    },
+    {
+     "texto": "son",
+     "t": 1.3866,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "llantas",
+     "t": 1.645,
+     "pos": 27,
+     "largo": 7
+    },
+    {
+     "texto": "para",
+     "t": 2.1618,
+     "pos": 35,
+     "largo": 4
+    },
+    {
+     "texto": "lo",
+     "t": 2.4848,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "mojado",
+     "t": 2.6786,
+     "pos": 43,
+     "largo": 6
+    },
+    {
+     "texto": "En",
+     "t": 3.1308,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "dos",
+     "t": 3.3246,
+     "pos": 54,
+     "largo": 3
+    },
+    {
+     "texto": "mil",
+     "t": 3.583,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "trece",
+     "t": 3.8414,
+     "pos": 62,
+     "largo": 5
+    },
+    {
+     "texto": "con",
+     "t": 4.229,
+     "pos": 69,
+     "largo": 3
+    },
+    {
+     "texto": "dedos",
+     "t": 4.4874,
+     "pos": 73,
+     "largo": 5
+    },
+    {
+     "texto": "arrugados",
+     "t": 4.875,
+     "pos": 79,
+     "largo": 9
+    },
+    {
+     "texto": "unas",
+     "t": 5.521,
+     "pos": 90,
+     "largo": 4
+    },
+    {
+     "texto": "personas",
+     "t": 5.844,
+     "pos": 95,
+     "largo": 8
+    },
+    {
+     "texto": "pasaron",
+     "t": 6.4254,
+     "pos": 104,
+     "largo": 7
+    },
+    {
+     "texto": "canicas",
+     "t": 6.9422,
+     "pos": 112,
+     "largo": 7
+    },
+    {
+     "texto": "mojadas",
+     "t": 7.459,
+     "pos": 120,
+     "largo": 7
+    },
+    {
+     "texto": "doce",
+     "t": 7.9758,
+     "pos": 128,
+     "largo": 4
+    },
+    {
+     "texto": "por",
+     "t": 8.2988,
+     "pos": 133,
+     "largo": 3
+    },
+    {
+     "texto": "ciento",
+     "t": 8.5572,
+     "pos": 137,
+     "largo": 6
+    },
+    {
+     "texto": "más",
+     "t": 9.0094,
+     "pos": 144,
+     "largo": 3
+    },
+    {
+     "texto": "rápido",
+     "t": 9.2678,
+     "pos": 148,
+     "largo": 6
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "¿Y para qué? Una idea. Son llantas para lo mojado. En 2013, con dedos arrugados, unas personas pasaron canicas mojadas 12% más rápido."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "¿Y para qué? Una idea: son llantas para lo mojado. En dos mil trece, con dedos arrugados, unas personas pasaron canicas mojadas doce por ciento más rápido.",
+   "hueco": 8,
+   "total": 8.7117,
+   "inicio": 0.015,
+   "voz": 8.67,
+   "sobra": -0.67,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0268,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "para",
+     "t": 0.1998,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "qué",
+     "t": 0.4882,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "Una",
+     "t": 0.7189,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "idea",
+     "t": 0.9496,
+     "pos": 17,
+     "largo": 4
+    },
+    {
+     "texto": "son",
+     "t": 1.238,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "llantas",
+     "t": 1.4687,
+     "pos": 27,
+     "largo": 7
+    },
+    {
+     "texto": "para",
+     "t": 1.9302,
+     "pos": 35,
+     "largo": 4
+    },
+    {
+     "texto": "lo",
+     "t": 2.2186,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "mojado",
+     "t": 2.3916,
+     "pos": 43,
+     "largo": 6
+    },
+    {
+     "texto": "En",
+     "t": 2.7954,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "dos",
+     "t": 2.9684,
+     "pos": 54,
+     "largo": 3
+    },
+    {
+     "texto": "mil",
+     "t": 3.1991,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "trece",
+     "t": 3.4298,
+     "pos": 62,
+     "largo": 5
+    },
+    {
+     "texto": "con",
+     "t": 3.7759,
+     "pos": 69,
+     "largo": 3
+    },
+    {
+     "texto": "dedos",
+     "t": 4.0066,
+     "pos": 73,
+     "largo": 5
+    },
+    {
+     "texto": "arrugados",
+     "t": 4.3527,
+     "pos": 79,
+     "largo": 9
+    },
+    {
+     "texto": "unas",
+     "t": 4.9295,
+     "pos": 90,
+     "largo": 4
+    },
+    {
+     "texto": "personas",
+     "t": 5.2179,
+     "pos": 95,
+     "largo": 8
+    },
+    {
+     "texto": "pasaron",
+     "t": 5.737,
+     "pos": 104,
+     "largo": 7
+    },
+    {
+     "texto": "canicas",
+     "t": 6.1984,
+     "pos": 112,
+     "largo": 7
+    },
+    {
+     "texto": "mojadas",
+     "t": 6.6598,
+     "pos": 120,
+     "largo": 7
+    },
+    {
+     "texto": "doce",
+     "t": 7.1212,
+     "pos": 128,
+     "largo": 4
+    },
+    {
+     "texto": "por",
+     "t": 7.4096,
+     "pos": 133,
+     "largo": 3
+    },
+    {
+     "texto": "ciento",
+     "t": 7.6404,
+     "pos": 137,
+     "largo": 6
+    },
+    {
+     "texto": "más",
+     "t": 8.0441,
+     "pos": 144,
+     "largo": 3
+    },
+    {
+     "texto": "rápido",
+     "t": 8.2748,
+     "pos": 148,
+     "largo": 6
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "¿Y para qué? Una idea. Son llantas para lo mojado. En 2013, con dedos arrugados, unas personas pasaron canicas mojadas 12% más rápido."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "¿Y para qué? Una idea: son llantas para lo mojado. En dos mil trece, con dedos arrugados, unas personas pasaron canicas mojadas doce por ciento más rápido.",
+   "hueco": 8,
+   "total": 7.7898,
+   "inicio": 0.015,
+   "voz": 7.765,
+   "sobra": 0.235,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.024,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "para",
+     "t": 0.179,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "qué",
+     "t": 0.4374,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "Una",
+     "t": 0.6442,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "idea",
+     "t": 0.8509,
+     "pos": 17,
+     "largo": 4
+    },
+    {
+     "texto": "son",
+     "t": 1.1093,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "llantas",
+     "t": 1.316,
+     "pos": 27,
+     "largo": 7
+    },
+    {
+     "texto": "para",
+     "t": 1.7294,
+     "pos": 35,
+     "largo": 4
+    },
+    {
+     "texto": "lo",
+     "t": 1.9878,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "mojado",
+     "t": 2.1429,
+     "pos": 43,
+     "largo": 6
+    },
+    {
+     "texto": "En",
+     "t": 2.5046,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "dos",
+     "t": 2.6597,
+     "pos": 54,
+     "largo": 3
+    },
+    {
+     "texto": "mil",
+     "t": 2.8664,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "trece",
+     "t": 3.0731,
+     "pos": 62,
+     "largo": 5
+    },
+    {
+     "texto": "con",
+     "t": 3.3832,
+     "pos": 69,
+     "largo": 3
+    },
+    {
+     "texto": "dedos",
+     "t": 3.5899,
+     "pos": 73,
+     "largo": 5
+    },
+    {
+     "texto": "arrugados",
+     "t": 3.9,
+     "pos": 79,
+     "largo": 9
+    },
+    {
+     "texto": "unas",
+     "t": 4.4168,
+     "pos": 90,
+     "largo": 4
+    },
+    {
+     "texto": "personas",
+     "t": 4.6752,
+     "pos": 95,
+     "largo": 8
+    },
+    {
+     "texto": "pasaron",
+     "t": 5.1403,
+     "pos": 104,
+     "largo": 7
+    },
+    {
+     "texto": "canicas",
+     "t": 5.5538,
+     "pos": 112,
+     "largo": 7
+    },
+    {
+     "texto": "mojadas",
+     "t": 5.9672,
+     "pos": 120,
+     "largo": 7
+    },
+    {
+     "texto": "doce",
+     "t": 6.3806,
+     "pos": 128,
+     "largo": 4
+    },
+    {
+     "texto": "por",
+     "t": 6.639,
+     "pos": 133,
+     "largo": 3
+    },
+    {
+     "texto": "ciento",
+     "t": 6.8458,
+     "pos": 137,
+     "largo": 6
+    },
+    {
+     "texto": "más",
+     "t": 7.2075,
+     "pos": 144,
+     "largo": 3
+    },
+    {
+     "texto": "rápido",
+     "t": 7.4142,
+     "pos": 148,
+     "largo": 6
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "¿Y para qué? Una idea. Son llantas para lo mojado. En 2013, con dedos arrugados, unas personas pasaron canicas mojadas 12% más rápido."
+  },
+  {
+   "id": "n12",
+   "rate": 0,
+   "texto": "Pero en dos mil catorce, otro equipo probó con cuarenta personas… y no vio diferencia. Eso todavía se discute.",
+   "hueco": 6,
+   "total": 6.92,
+   "inicio": 0.03,
+   "voz": 6.84,
+   "sobra": -0.84,
+   "archivo": "rate-0/n12.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.03,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.3467,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "dos",
+     "t": 0.5367,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "mil",
+     "t": 0.79,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "catorce",
+     "t": 1.0433,
+     "pos": 16,
+     "largo": 7
+    },
+    {
+     "texto": "otro",
+     "t": 1.55,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "equipo",
+     "t": 1.8667,
+     "pos": 30,
+     "largo": 6
+    },
+    {
+     "texto": "probó",
+     "t": 2.31,
+     "pos": 37,
+     "largo": 5
+    },
+    {
+     "texto": "con",
+     "t": 2.69,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "cuarenta",
+     "t": 2.9433,
+     "pos": 47,
+     "largo": 8
+    },
+    {
+     "texto": "personas",
+     "t": 3.5133,
+     "pos": 56,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 4.0833,
+     "pos": 66,
+     "largo": 1
+    },
+    {
+     "texto": "no",
+     "t": 4.2733,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "vio",
+     "t": 4.4633,
+     "pos": 71,
+     "largo": 3
+    },
+    {
+     "texto": "diferencia",
+     "t": 4.7167,
+     "pos": 75,
+     "largo": 10
+    },
+    {
+     "texto": "Eso",
+     "t": 5.4133,
+     "pos": 87,
+     "largo": 3
+    },
+    {
+     "texto": "todavía",
+     "t": 5.6667,
+     "pos": 91,
+     "largo": 7
+    },
+    {
+     "texto": "se",
+     "t": 6.1733,
+     "pos": 99,
+     "largo": 2
+    },
+    {
+     "texto": "discute",
+     "t": 6.3633,
+     "pos": 102,
+     "largo": 7
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Pero en 2014, otro equipo probó con 40 personas y no vio diferencia. Eso todavía se discute."
+  },
+  {
+   "id": "n12",
+   "rate": 1,
+   "texto": "Pero en dos mil catorce, otro equipo probó con cuarenta personas… y no vio diferencia. Eso todavía se discute.",
+   "hueco": 6,
+   "total": 6.1623,
+   "inicio": 0.02,
+   "voz": 6.12,
+   "sobra": -0.12,
+   "archivo": "rate-1/n12.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0268,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.3096,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "dos",
+     "t": 0.4792,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "mil",
+     "t": 0.7054,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "catorce",
+     "t": 0.9315,
+     "pos": 16,
+     "largo": 7
+    },
+    {
+     "texto": "otro",
+     "t": 1.3839,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "equipo",
+     "t": 1.6667,
+     "pos": 30,
+     "largo": 6
+    },
+    {
+     "texto": "probó",
+     "t": 2.0625,
+     "pos": 37,
+     "largo": 5
+    },
+    {
+     "texto": "con",
+     "t": 2.4018,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "cuarenta",
+     "t": 2.6279,
+     "pos": 47,
+     "largo": 8
+    },
+    {
+     "texto": "personas",
+     "t": 3.1369,
+     "pos": 56,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 3.6458,
+     "pos": 66,
+     "largo": 1
+    },
+    {
+     "texto": "no",
+     "t": 3.8154,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "vio",
+     "t": 3.9851,
+     "pos": 71,
+     "largo": 3
+    },
+    {
+     "texto": "diferencia",
+     "t": 4.2113,
+     "pos": 75,
+     "largo": 10
+    },
+    {
+     "texto": "Eso",
+     "t": 4.8333,
+     "pos": 87,
+     "largo": 3
+    },
+    {
+     "texto": "todavía",
+     "t": 5.0596,
+     "pos": 91,
+     "largo": 7
+    },
+    {
+     "texto": "se",
+     "t": 5.5119,
+     "pos": 99,
+     "largo": 2
+    },
+    {
+     "texto": "discute",
+     "t": 5.6815,
+     "pos": 102,
+     "largo": 7
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Pero en 2014, otro equipo probó con 40 personas y no vio diferencia. Eso todavía se discute."
+  },
+  {
+   "id": "n12",
+   "rate": 2,
+   "texto": "Pero en dos mil catorce, otro equipo probó con cuarenta personas… y no vio diferencia. Eso todavía se discute.",
+   "hueco": 6,
+   "total": 5.504,
+   "inicio": 0.015,
+   "voz": 5.485,
+   "sobra": 0.515,
+   "archivo": "rate-2/n12.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.024,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.2774,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "dos",
+     "t": 0.4294,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "mil",
+     "t": 0.632,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "catorce",
+     "t": 0.8346,
+     "pos": 16,
+     "largo": 7
+    },
+    {
+     "texto": "otro",
+     "t": 1.24,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "equipo",
+     "t": 1.4934,
+     "pos": 30,
+     "largo": 6
+    },
+    {
+     "texto": "probó",
+     "t": 1.848,
+     "pos": 37,
+     "largo": 5
+    },
+    {
+     "texto": "con",
+     "t": 2.152,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "cuarenta",
+     "t": 2.3546,
+     "pos": 47,
+     "largo": 8
+    },
+    {
+     "texto": "personas",
+     "t": 2.8106,
+     "pos": 56,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 3.2666,
+     "pos": 66,
+     "largo": 1
+    },
+    {
+     "texto": "no",
+     "t": 3.4186,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "vio",
+     "t": 3.5706,
+     "pos": 71,
+     "largo": 3
+    },
+    {
+     "texto": "diferencia",
+     "t": 3.7734,
+     "pos": 75,
+     "largo": 10
+    },
+    {
+     "texto": "Eso",
+     "t": 4.3306,
+     "pos": 87,
+     "largo": 3
+    },
+    {
+     "texto": "todavía",
+     "t": 4.5334,
+     "pos": 91,
+     "largo": 7
+    },
+    {
+     "texto": "se",
+     "t": 4.9386,
+     "pos": 99,
+     "largo": 2
+    },
+    {
+     "texto": "discute",
+     "t": 5.0906,
+     "pos": 102,
+     "largo": 7
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Pero en 2014, otro equipo probó con 40 personas y no vio diferencia. Eso todavía se discute."
+  },
+  {
+   "id": "n13",
+   "rate": 0,
+   "texto": "Agarre: buenísimo. Puntería… todavía no.",
+   "hueco": 3,
+   "total": 3.42,
+   "inicio": 0.03,
+   "voz": 3.36,
+   "sobra": -0.36,
+   "archivo": "rate-0/n13.wav",
+   "palabras": [
+    {
+     "texto": "Agarre",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "buenísimo",
+     "t": 0.66,
+     "pos": 8,
+     "largo": 9
+    },
+    {
+     "texto": "Puntería",
+     "t": 1.74,
+     "pos": 19,
+     "largo": 8
+    },
+    {
+     "texto": "todavía",
+     "t": 2.56,
+     "pos": 29,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 2.88,
+     "pos": 37,
+     "largo": 2
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Agarre, buenísimo. Puntería, todavía no."
+  },
+  {
+   "id": "n13",
+   "rate": 1,
+   "texto": "Agarre: buenísimo. Puntería… todavía no.",
+   "hueco": 3,
+   "total": 3.0674,
+   "inicio": 0.02,
+   "voz": 3.015,
+   "sobra": -0.015,
+   "archivo": "rate-1/n13.wav",
+   "palabras": [
+    {
+     "texto": "Agarre",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "buenísimo",
+     "t": 0.5893,
+     "pos": 8,
+     "largo": 9
+    },
+    {
+     "texto": "Puntería",
+     "t": 1.5536,
+     "pos": 19,
+     "largo": 8
+    },
+    {
+     "texto": "todavía",
+     "t": 2.2857,
+     "pos": 29,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 2.5714,
+     "pos": 37,
+     "largo": 2
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Agarre, buenísimo. Puntería, todavía no."
+  },
+  {
+   "id": "n13",
+   "rate": 2,
+   "texto": "Agarre: buenísimo. Puntería… todavía no.",
+   "hueco": 3,
+   "total": 2.7435,
+   "inicio": 0.02,
+   "voz": 2.705,
+   "sobra": 0.295,
+   "archivo": "rate-2/n13.wav",
+   "palabras": [
+    {
+     "texto": "Agarre",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "buenísimo",
+     "t": 0.528,
+     "pos": 8,
+     "largo": 9
+    },
+    {
+     "texto": "Puntería",
+     "t": 1.392,
+     "pos": 19,
+     "largo": 8
+    },
+    {
+     "texto": "todavía",
+     "t": 2.048,
+     "pos": 29,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 2.304,
+     "pos": 37,
+     "largo": 2
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Agarre, buenísimo. Puntería, todavía no."
+  }
+ ]
+}

@@ -20,3 +20,6 @@ herramientas/qwen3tts/hf/
 # Python
 __pycache__/
 *.pyc
+
+# Portal: proyectos fuera del estudio (rutas locales)
+herramientas/portal/*.local.json

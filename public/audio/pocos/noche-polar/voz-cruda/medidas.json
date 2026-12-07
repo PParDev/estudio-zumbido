@@ -1,0 +1,4392 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de plancton_ref.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-03T23:18:33",
+ "medidas": [
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "¡Aquí la noche dura seis meses... y esta es la luz que te toca!",
+   "hueco": null,
+   "total": 3.735,
+   "inicio": 0.03,
+   "voz": 3.68,
+   "sobra": -3.68,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Aquí",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 0.28,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "noche",
+     "t": 0.42,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "dura",
+     "t": 0.7,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "seis",
+     "t": 0.96,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "meses",
+     "t": 1.26,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.7,
+     "pos": 34,
+     "largo": 1
+    },
+    {
+     "texto": "esta",
+     "t": 2.34,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 2.58,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 2.72,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "luz",
+     "t": 2.82,
+     "pos": 47,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 3.06,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "te",
+     "t": 3.2,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "toca",
+     "t": 3.36,
+     "pos": 58,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Aquí la noche dura seis meses y esta es la luz que te toca."
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "¡Aquí la noche dura seis meses... y esta es la luz que te toca!",
+   "hueco": null,
+   "total": 3.3432,
+   "inicio": 0.03,
+   "voz": 3.29,
+   "sobra": -3.29,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Aquí",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 0.25,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "noche",
+     "t": 0.375,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "dura",
+     "t": 0.625,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "seis",
+     "t": 0.8571,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "meses",
+     "t": 1.125,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.5179,
+     "pos": 34,
+     "largo": 1
+    },
+    {
+     "texto": "esta",
+     "t": 2.0893,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 2.3036,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 2.4286,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "luz",
+     "t": 2.5179,
+     "pos": 47,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.7321,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "te",
+     "t": 2.8571,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "toca",
+     "t": 3.0,
+     "pos": 58,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Aquí la noche dura seis meses y esta es la luz que te toca."
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "¡Aquí la noche dura seis meses... y esta es la luz que te toca!",
+   "hueco": null,
+   "total": 3.007,
+   "inicio": 0.025,
+   "voz": 2.955,
+   "sobra": -2.955,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Aquí",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 0.224,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "noche",
+     "t": 0.336,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "dura",
+     "t": 0.56,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "seis",
+     "t": 0.768,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "meses",
+     "t": 1.008,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.36,
+     "pos": 34,
+     "largo": 1
+    },
+    {
+     "texto": "esta",
+     "t": 1.872,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 2.064,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 2.176,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "luz",
+     "t": 2.256,
+     "pos": 47,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.448,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "te",
+     "t": 2.56,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "toca",
+     "t": 2.688,
+     "pos": 58,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Aquí la noche dura seis meses y esta es la luz que te toca."
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "Pero vamos desde adentro: antes de salir, te pones capa sobre capa... sobre capa.",
+   "hueco": null,
+   "total": 5.35,
+   "inicio": 0.03,
+   "voz": 5.17,
+   "sobra": -5.17,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "vamos",
+     "t": 0.16,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "desde",
+     "t": 0.42,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "adentro",
+     "t": 0.68,
+     "pos": 17,
+     "largo": 7
+    },
+    {
+     "texto": "antes",
+     "t": 1.56,
+     "pos": 26,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.68,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "salir",
+     "t": 1.84,
+     "pos": 35,
+     "largo": 5
+    },
+    {
+     "texto": "te",
+     "t": 2.28,
+     "pos": 42,
+     "largo": 2
+    },
+    {
+     "texto": "pones",
+     "t": 2.48,
+     "pos": 45,
+     "largo": 5
+    },
+    {
+     "texto": "capa",
+     "t": 2.82,
+     "pos": 51,
+     "largo": 4
+    },
+    {
+     "texto": "sobre",
+     "t": 3.16,
+     "pos": 56,
+     "largo": 5
+    },
+    {
+     "texto": "capa",
+     "t": 3.38,
+     "pos": 62,
+     "largo": 4
+    },
+    {
+     "texto": "sobre",
+     "t": 4.38,
+     "pos": 70,
+     "largo": 5
+    },
+    {
+     "texto": "capa",
+     "t": 4.8,
+     "pos": 76,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero vamos desde adentro. Antes de salir, te pones capa sobre capa. Sobre capa."
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "Pero vamos desde adentro: antes de salir, te pones capa sobre capa... sobre capa.",
+   "hueco": null,
+   "total": 4.7578,
+   "inicio": 0.01,
+   "voz": 4.64,
+   "sobra": -4.64,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "vamos",
+     "t": 0.1429,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "desde",
+     "t": 0.375,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "adentro",
+     "t": 0.6071,
+     "pos": 17,
+     "largo": 7
+    },
+    {
+     "texto": "antes",
+     "t": 1.3929,
+     "pos": 26,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.5,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "salir",
+     "t": 1.6429,
+     "pos": 35,
+     "largo": 5
+    },
+    {
+     "texto": "te",
+     "t": 2.0357,
+     "pos": 42,
+     "largo": 2
+    },
+    {
+     "texto": "pones",
+     "t": 2.2143,
+     "pos": 45,
+     "largo": 5
+    },
+    {
+     "texto": "capa",
+     "t": 2.5179,
+     "pos": 51,
+     "largo": 4
+    },
+    {
+     "texto": "sobre",
+     "t": 2.8214,
+     "pos": 56,
+     "largo": 5
+    },
+    {
+     "texto": "capa",
+     "t": 3.0179,
+     "pos": 62,
+     "largo": 4
+    },
+    {
+     "texto": "sobre",
+     "t": 3.9107,
+     "pos": 70,
+     "largo": 5
+    },
+    {
+     "texto": "capa",
+     "t": 4.2857,
+     "pos": 76,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero vamos desde adentro. Antes de salir, te pones capa sobre capa. Sobre capa."
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "Pero vamos desde adentro: antes de salir, te pones capa sobre capa... sobre capa.",
+   "hueco": null,
+   "total": 4.262,
+   "inicio": 0.01,
+   "voz": 4.155,
+   "sobra": -4.155,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "vamos",
+     "t": 0.128,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "desde",
+     "t": 0.336,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "adentro",
+     "t": 0.544,
+     "pos": 17,
+     "largo": 7
+    },
+    {
+     "texto": "antes",
+     "t": 1.248,
+     "pos": 26,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.344,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "salir",
+     "t": 1.472,
+     "pos": 35,
+     "largo": 5
+    },
+    {
+     "texto": "te",
+     "t": 1.824,
+     "pos": 42,
+     "largo": 2
+    },
+    {
+     "texto": "pones",
+     "t": 1.984,
+     "pos": 45,
+     "largo": 5
+    },
+    {
+     "texto": "capa",
+     "t": 2.256,
+     "pos": 51,
+     "largo": 4
+    },
+    {
+     "texto": "sobre",
+     "t": 2.528,
+     "pos": 56,
+     "largo": 5
+    },
+    {
+     "texto": "capa",
+     "t": 2.704,
+     "pos": 62,
+     "largo": 4
+    },
+    {
+     "texto": "sobre",
+     "t": 3.504,
+     "pos": 70,
+     "largo": 5
+    },
+    {
+     "texto": "capa",
+     "t": 3.84,
+     "pos": 76,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Pero vamos desde adentro. Antes de salir, te pones capa sobre capa. Sobre capa."
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "Guantes encima de los guantes, gogles, la cara tapada. ¡Ni un pedacito de piel afuera!",
+   "hueco": null,
+   "total": 5.52,
+   "inicio": 0.025,
+   "voz": 5.425,
+   "sobra": -5.425,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "Guantes",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "encima",
+     "t": 0.46,
+     "pos": 8,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.88,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "los",
+     "t": 1.04,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "guantes",
+     "t": 1.18,
+     "pos": 22,
+     "largo": 7
+    },
+    {
+     "texto": "gogles",
+     "t": 1.86,
+     "pos": 31,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 2.4,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "cara",
+     "t": 2.6,
+     "pos": 42,
+     "largo": 4
+    },
+    {
+     "texto": "tapada",
+     "t": 2.92,
+     "pos": 47,
+     "largo": 6
+    },
+    {
+     "texto": "Ni",
+     "t": 3.7,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 4.04,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "pedacito",
+     "t": 4.22,
+     "pos": 62,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 4.72,
+     "pos": 71,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 4.84,
+     "pos": 74,
+     "largo": 4
+    },
+    {
+     "texto": "afuera",
+     "t": 5.06,
+     "pos": 79,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Guantes encima de los guantes, gogles, la cara tapada, ni un pedacito de piel afuera."
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "Guantes encima de los guantes, gogles, la cara tapada. ¡Ni un pedacito de piel afuera!",
+   "hueco": null,
+   "total": 4.9007,
+   "inicio": 0.025,
+   "voz": 4.85,
+   "sobra": -4.85,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "Guantes",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "encima",
+     "t": 0.4107,
+     "pos": 8,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.7857,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "los",
+     "t": 0.9286,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "guantes",
+     "t": 1.0536,
+     "pos": 22,
+     "largo": 7
+    },
+    {
+     "texto": "gogles",
+     "t": 1.6607,
+     "pos": 31,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 2.1429,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "cara",
+     "t": 2.3214,
+     "pos": 42,
+     "largo": 4
+    },
+    {
+     "texto": "tapada",
+     "t": 2.6071,
+     "pos": 47,
+     "largo": 6
+    },
+    {
+     "texto": "Ni",
+     "t": 3.3036,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 3.6071,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "pedacito",
+     "t": 3.7679,
+     "pos": 62,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 4.2143,
+     "pos": 71,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 4.3214,
+     "pos": 74,
+     "largo": 4
+    },
+    {
+     "texto": "afuera",
+     "t": 4.5179,
+     "pos": 79,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Guantes encima de los guantes, gogles, la cara tapada, ni un pedacito de piel afuera."
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "Guantes encima de los guantes, gogles, la cara tapada. ¡Ni un pedacito de piel afuera!",
+   "hueco": null,
+   "total": 4.4034,
+   "inicio": 0.005,
+   "voz": 4.37,
+   "sobra": -4.37,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "Guantes",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "encima",
+     "t": 0.368,
+     "pos": 8,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.704,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "los",
+     "t": 0.832,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "guantes",
+     "t": 0.944,
+     "pos": 22,
+     "largo": 7
+    },
+    {
+     "texto": "gogles",
+     "t": 1.488,
+     "pos": 31,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 1.92,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "cara",
+     "t": 2.08,
+     "pos": 42,
+     "largo": 4
+    },
+    {
+     "texto": "tapada",
+     "t": 2.336,
+     "pos": 47,
+     "largo": 6
+    },
+    {
+     "texto": "Ni",
+     "t": 2.96,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 3.232,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "pedacito",
+     "t": 3.376,
+     "pos": 62,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 3.776,
+     "pos": 71,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 3.872,
+     "pos": 74,
+     "largo": 4
+    },
+    {
+     "texto": "afuera",
+     "t": 4.048,
+     "pos": 79,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Guantes encima de los guantes, gogles, la cara tapada, ni un pedacito de piel afuera."
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "¿Por qué tanto? Porque allá afuera, en invierno, andan como a sesenta grados bajo cero.",
+   "hueco": null,
+   "total": 5.095,
+   "inicio": 0.03,
+   "voz": 5.045,
+   "sobra": -5.045,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "qué",
+     "t": 0.2,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "tanto",
+     "t": 0.34,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "Porque",
+     "t": 0.96,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "allá",
+     "t": 1.46,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "afuera",
+     "t": 1.7,
+     "pos": 28,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 2.1,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "invierno",
+     "t": 2.28,
+     "pos": 39,
+     "largo": 8
+    },
+    {
+     "texto": "andan",
+     "t": 2.78,
+     "pos": 49,
+     "largo": 5
+    },
+    {
+     "texto": "como",
+     "t": 3.28,
+     "pos": 55,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 3.5,
+     "pos": 60,
+     "largo": 1
+    },
+    {
+     "texto": "sesenta",
+     "t": 3.64,
+     "pos": 62,
+     "largo": 7
+    },
+    {
+     "texto": "grados",
+     "t": 3.98,
+     "pos": 70,
+     "largo": 6
+    },
+    {
+     "texto": "bajo",
+     "t": 4.44,
+     "pos": 77,
+     "largo": 4
+    },
+    {
+     "texto": "cero",
+     "t": 4.72,
+     "pos": 82,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Por qué tanto? Porque allá afuera en invierno andan como a 60 grados bajo cero."
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "¿Por qué tanto? Porque allá afuera, en invierno, andan como a sesenta grados bajo cero.",
+   "hueco": null,
+   "total": 4.5628,
+   "inicio": 0.02,
+   "voz": 4.52,
+   "sobra": -4.52,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "qué",
+     "t": 0.1786,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "tanto",
+     "t": 0.3036,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "Porque",
+     "t": 0.8571,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "allá",
+     "t": 1.3036,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "afuera",
+     "t": 1.5179,
+     "pos": 28,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 1.875,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "invierno",
+     "t": 2.0357,
+     "pos": 39,
+     "largo": 8
+    },
+    {
+     "texto": "andan",
+     "t": 2.4821,
+     "pos": 49,
+     "largo": 5
+    },
+    {
+     "texto": "como",
+     "t": 2.9286,
+     "pos": 55,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 3.125,
+     "pos": 60,
+     "largo": 1
+    },
+    {
+     "texto": "sesenta",
+     "t": 3.25,
+     "pos": 62,
+     "largo": 7
+    },
+    {
+     "texto": "grados",
+     "t": 3.5536,
+     "pos": 70,
+     "largo": 6
+    },
+    {
+     "texto": "bajo",
+     "t": 3.9643,
+     "pos": 77,
+     "largo": 4
+    },
+    {
+     "texto": "cero",
+     "t": 4.2143,
+     "pos": 82,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Por qué tanto? Porque allá afuera en invierno andan como a 60 grados bajo cero."
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "¿Por qué tanto? Porque allá afuera, en invierno, andan como a sesenta grados bajo cero.",
+   "hueco": null,
+   "total": 4.0785,
+   "inicio": 0.015,
+   "voz": 4.055,
+   "sobra": -4.055,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "qué",
+     "t": 0.16,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "tanto",
+     "t": 0.272,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "Porque",
+     "t": 0.768,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "allá",
+     "t": 1.168,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "afuera",
+     "t": 1.36,
+     "pos": 28,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 1.68,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "invierno",
+     "t": 1.824,
+     "pos": 39,
+     "largo": 8
+    },
+    {
+     "texto": "andan",
+     "t": 2.224,
+     "pos": 49,
+     "largo": 5
+    },
+    {
+     "texto": "como",
+     "t": 2.624,
+     "pos": 55,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 2.8,
+     "pos": 60,
+     "largo": 1
+    },
+    {
+     "texto": "sesenta",
+     "t": 2.912,
+     "pos": 62,
+     "largo": 7
+    },
+    {
+     "texto": "grados",
+     "t": 3.184,
+     "pos": 70,
+     "largo": 6
+    },
+    {
+     "texto": "bajo",
+     "t": 3.552,
+     "pos": 77,
+     "largo": 4
+    },
+    {
+     "texto": "cero",
+     "t": 3.776,
+     "pos": 82,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Por qué tanto? Porque allá afuera en invierno andan como a 60 grados bajo cero."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "Abres la puerta... ¡y el frío te pega como una pared!",
+   "hueco": null,
+   "total": 3.095,
+   "inicio": 0.03,
+   "voz": 2.94,
+   "sobra": -2.94,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "Abres",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 0.32,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "puerta",
+     "t": 0.44,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 0.78,
+     "pos": 19,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 1.26,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "frío",
+     "t": 1.38,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "te",
+     "t": 1.66,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "pega",
+     "t": 1.88,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "como",
+     "t": 2.18,
+     "pos": 38,
+     "largo": 4
+    },
+    {
+     "texto": "una",
+     "t": 2.4,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "pared",
+     "t": 2.6,
+     "pos": 47,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Abres la puerta y el frío te pega como una pared."
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "Abres la puerta... ¡y el frío te pega como una pared!",
+   "hueco": null,
+   "total": 2.7463,
+   "inicio": 0.015,
+   "voz": 2.64,
+   "sobra": -2.64,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "Abres",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 0.2857,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "puerta",
+     "t": 0.3929,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 0.6964,
+     "pos": 19,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 1.125,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "frío",
+     "t": 1.2321,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "te",
+     "t": 1.4821,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "pega",
+     "t": 1.6786,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "como",
+     "t": 1.9464,
+     "pos": 38,
+     "largo": 4
+    },
+    {
+     "texto": "una",
+     "t": 2.1429,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "pared",
+     "t": 2.3214,
+     "pos": 47,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Abres la puerta y el frío te pega como una pared."
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "Abres la puerta... ¡y el frío te pega como una pared!",
+   "hueco": null,
+   "total": 2.4628,
+   "inicio": 0.015,
+   "voz": 2.375,
+   "sobra": -2.375,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "Abres",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 0.256,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "puerta",
+     "t": 0.352,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 0.624,
+     "pos": 19,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 1.008,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "frío",
+     "t": 1.104,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "te",
+     "t": 1.328,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "pega",
+     "t": 1.504,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "como",
+     "t": 1.744,
+     "pos": 38,
+     "largo": 4
+    },
+    {
+     "texto": "una",
+     "t": 1.92,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "pared",
+     "t": 2.08,
+     "pos": 47,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Abres la puerta y el frío te pega como una pared."
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "Con este frío, la piel que dejes destapada se te congela en un par de minutos.",
+   "hueco": null,
+   "total": 4.24,
+   "inicio": 0.025,
+   "voz": 4.08,
+   "sobra": -4.08,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "Con",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "este",
+     "t": 0.14,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "frío",
+     "t": 0.34,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 0.96,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 1.1,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 1.38,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "dejes",
+     "t": 1.54,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "destapada",
+     "t": 1.84,
+     "pos": 33,
+     "largo": 9
+    },
+    {
+     "texto": "se",
+     "t": 2.4,
+     "pos": 43,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 2.58,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "congela",
+     "t": 2.68,
+     "pos": 49,
+     "largo": 7
+    },
+    {
+     "texto": "en",
+     "t": 3.12,
+     "pos": 57,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 3.24,
+     "pos": 60,
+     "largo": 2
+    },
+    {
+     "texto": "par",
+     "t": 3.32,
+     "pos": 63,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 3.5,
+     "pos": 67,
+     "largo": 2
+    },
+    {
+     "texto": "minutos",
+     "t": 3.62,
+     "pos": 70,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Con este frío, la piel que dejes destapada se te congela en un par de minutos."
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "Con este frío, la piel que dejes destapada se te congela en un par de minutos.",
+   "hueco": null,
+   "total": 3.7681,
+   "inicio": 0.015,
+   "voz": 3.665,
+   "sobra": -3.665,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "Con",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "este",
+     "t": 0.125,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "frío",
+     "t": 0.3036,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 0.8571,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 0.9821,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 1.2321,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "dejes",
+     "t": 1.375,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "destapada",
+     "t": 1.6429,
+     "pos": 33,
+     "largo": 9
+    },
+    {
+     "texto": "se",
+     "t": 2.1429,
+     "pos": 43,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 2.3036,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "congela",
+     "t": 2.3929,
+     "pos": 49,
+     "largo": 7
+    },
+    {
+     "texto": "en",
+     "t": 2.7857,
+     "pos": 57,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 2.8929,
+     "pos": 60,
+     "largo": 2
+    },
+    {
+     "texto": "par",
+     "t": 2.9643,
+     "pos": 63,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 3.125,
+     "pos": 67,
+     "largo": 2
+    },
+    {
+     "texto": "minutos",
+     "t": 3.2321,
+     "pos": 70,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Con este frío, la piel que dejes destapada se te congela en un par de minutos."
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "Con este frío, la piel que dejes destapada se te congela en un par de minutos.",
+   "hueco": null,
+   "total": 3.376,
+   "inicio": 0.015,
+   "voz": 3.28,
+   "sobra": -3.28,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "Con",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "este",
+     "t": 0.112,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "frío",
+     "t": 0.272,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 0.768,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 0.88,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 1.104,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "dejes",
+     "t": 1.232,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "destapada",
+     "t": 1.472,
+     "pos": 33,
+     "largo": 9
+    },
+    {
+     "texto": "se",
+     "t": 1.92,
+     "pos": 43,
+     "largo": 2
+    },
+    {
+     "texto": "te",
+     "t": 2.064,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "congela",
+     "t": 2.144,
+     "pos": 49,
+     "largo": 7
+    },
+    {
+     "texto": "en",
+     "t": 2.496,
+     "pos": 57,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 2.592,
+     "pos": 60,
+     "largo": 2
+    },
+    {
+     "texto": "par",
+     "t": 2.656,
+     "pos": 63,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 2.8,
+     "pos": 67,
+     "largo": 2
+    },
+    {
+     "texto": "minutos",
+     "t": 2.896,
+     "pos": 70,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Con este frío, la piel que dejes destapada se te congela en un par de minutos."
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "¿Ves esas luces rojas allá lejos? Son rojas a propósito: cualquier otra luz les estorba a los que estudian el cielo.",
+   "hueco": null,
+   "total": 6.84,
+   "inicio": 0.03,
+   "voz": 6.755,
+   "sobra": -6.755,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "Ves",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "esas",
+     "t": 0.38,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "luces",
+     "t": 0.68,
+     "pos": 10,
+     "largo": 5
+    },
+    {
+     "texto": "rojas",
+     "t": 1.02,
+     "pos": 16,
+     "largo": 5
+    },
+    {
+     "texto": "allá",
+     "t": 1.48,
+     "pos": 22,
+     "largo": 4
+    },
+    {
+     "texto": "lejos",
+     "t": 1.72,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "Son",
+     "t": 2.68,
+     "pos": 34,
+     "largo": 3
+    },
+    {
+     "texto": "rojas",
+     "t": 2.74,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 3.1,
+     "pos": 44,
+     "largo": 1
+    },
+    {
+     "texto": "propósito",
+     "t": 3.22,
+     "pos": 46,
+     "largo": 9
+    },
+    {
+     "texto": "cualquier",
+     "t": 4.22,
+     "pos": 57,
+     "largo": 9
+    },
+    {
+     "texto": "otra",
+     "t": 4.54,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "luz",
+     "t": 4.72,
+     "pos": 72,
+     "largo": 3
+    },
+    {
+     "texto": "les",
+     "t": 4.94,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "estorba",
+     "t": 5.14,
+     "pos": 80,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 5.56,
+     "pos": 88,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 5.66,
+     "pos": 90,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 5.76,
+     "pos": 94,
+     "largo": 3
+    },
+    {
+     "texto": "estudian",
+     "t": 5.88,
+     "pos": 98,
+     "largo": 8
+    },
+    {
+     "texto": "el",
+     "t": 6.26,
+     "pos": 107,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 6.4,
+     "pos": 110,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Ves esas luces rojas allá lejos? Son rojas a propósito. Cualquier otra luz les estorba a los que estudian el cielo."
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "¿Ves esas luces rojas allá lejos? Son rojas a propósito: cualquier otra luz les estorba a los que estudian el cielo.",
+   "hueco": null,
+   "total": 6.0933,
+   "inicio": 0.01,
+   "voz": 6.055,
+   "sobra": -6.055,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "Ves",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "esas",
+     "t": 0.3393,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "luces",
+     "t": 0.6071,
+     "pos": 10,
+     "largo": 5
+    },
+    {
+     "texto": "rojas",
+     "t": 0.9107,
+     "pos": 16,
+     "largo": 5
+    },
+    {
+     "texto": "allá",
+     "t": 1.3214,
+     "pos": 22,
+     "largo": 4
+    },
+    {
+     "texto": "lejos",
+     "t": 1.5357,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "Son",
+     "t": 2.3929,
+     "pos": 34,
+     "largo": 3
+    },
+    {
+     "texto": "rojas",
+     "t": 2.4464,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 2.7679,
+     "pos": 44,
+     "largo": 1
+    },
+    {
+     "texto": "propósito",
+     "t": 2.875,
+     "pos": 46,
+     "largo": 9
+    },
+    {
+     "texto": "cualquier",
+     "t": 3.7679,
+     "pos": 57,
+     "largo": 9
+    },
+    {
+     "texto": "otra",
+     "t": 4.0536,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "luz",
+     "t": 4.2143,
+     "pos": 72,
+     "largo": 3
+    },
+    {
+     "texto": "les",
+     "t": 4.4107,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "estorba",
+     "t": 4.5893,
+     "pos": 80,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 4.9643,
+     "pos": 88,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 5.0536,
+     "pos": 90,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 5.1429,
+     "pos": 94,
+     "largo": 3
+    },
+    {
+     "texto": "estudian",
+     "t": 5.25,
+     "pos": 98,
+     "largo": 8
+    },
+    {
+     "texto": "el",
+     "t": 5.5893,
+     "pos": 107,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 5.7143,
+     "pos": 110,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Ves esas luces rojas allá lejos? Son rojas a propósito. Cualquier otra luz les estorba a los que estudian el cielo."
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "¿Ves esas luces rojas allá lejos? Son rojas a propósito: cualquier otra luz les estorba a los que estudian el cielo.",
+   "hueco": null,
+   "total": 5.4572,
+   "inicio": 0.01,
+   "voz": 5.425,
+   "sobra": -5.425,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "Ves",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "esas",
+     "t": 0.304,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "luces",
+     "t": 0.544,
+     "pos": 10,
+     "largo": 5
+    },
+    {
+     "texto": "rojas",
+     "t": 0.816,
+     "pos": 16,
+     "largo": 5
+    },
+    {
+     "texto": "allá",
+     "t": 1.184,
+     "pos": 22,
+     "largo": 4
+    },
+    {
+     "texto": "lejos",
+     "t": 1.376,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "Son",
+     "t": 2.144,
+     "pos": 34,
+     "largo": 3
+    },
+    {
+     "texto": "rojas",
+     "t": 2.192,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 2.48,
+     "pos": 44,
+     "largo": 1
+    },
+    {
+     "texto": "propósito",
+     "t": 2.576,
+     "pos": 46,
+     "largo": 9
+    },
+    {
+     "texto": "cualquier",
+     "t": 3.376,
+     "pos": 57,
+     "largo": 9
+    },
+    {
+     "texto": "otra",
+     "t": 3.632,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "luz",
+     "t": 3.776,
+     "pos": 72,
+     "largo": 3
+    },
+    {
+     "texto": "les",
+     "t": 3.952,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "estorba",
+     "t": 4.112,
+     "pos": 80,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 4.448,
+     "pos": 88,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 4.528,
+     "pos": 90,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 4.608,
+     "pos": 94,
+     "largo": 3
+    },
+    {
+     "texto": "estudian",
+     "t": 4.704,
+     "pos": 98,
+     "largo": 8
+    },
+    {
+     "texto": "el",
+     "t": 5.008,
+     "pos": 107,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 5.12,
+     "pos": 110,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Ves esas luces rojas allá lejos? Son rojas a propósito. Cualquier otra luz les estorba a los que estudian el cielo."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "En todo el invierno aquí viven unas cincuenta personas... ¡y nadie puede irse!",
+   "hueco": null,
+   "total": 4.335,
+   "inicio": 0.005,
+   "voz": 4.18,
+   "sobra": -4.18,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "todo",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 0.46,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "invierno",
+     "t": 0.6,
+     "pos": 11,
+     "largo": 8
+    },
+    {
+     "texto": "aquí",
+     "t": 0.96,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "viven",
+     "t": 1.18,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "unas",
+     "t": 1.48,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "cincuenta",
+     "t": 1.66,
+     "pos": 36,
+     "largo": 9
+    },
+    {
+     "texto": "personas",
+     "t": 1.98,
+     "pos": 46,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 2.74,
+     "pos": 58,
+     "largo": 1
+    },
+    {
+     "texto": "nadie",
+     "t": 3.16,
+     "pos": 61,
+     "largo": 5
+    },
+    {
+     "texto": "puede",
+     "t": 3.48,
+     "pos": 67,
+     "largo": 5
+    },
+    {
+     "texto": "irse",
+     "t": 3.78,
+     "pos": 73,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "En todo el invierno aquí viven unas 50 personas, y nadie puede irse."
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "En todo el invierno aquí viven unas cincuenta personas... ¡y nadie puede irse!",
+   "hueco": null,
+   "total": 3.8802,
+   "inicio": 0.005,
+   "voz": 3.745,
+   "sobra": -3.745,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "todo",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 0.4107,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "invierno",
+     "t": 0.5357,
+     "pos": 11,
+     "largo": 8
+    },
+    {
+     "texto": "aquí",
+     "t": 0.8571,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "viven",
+     "t": 1.0536,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "unas",
+     "t": 1.3214,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "cincuenta",
+     "t": 1.4821,
+     "pos": 36,
+     "largo": 9
+    },
+    {
+     "texto": "personas",
+     "t": 1.7679,
+     "pos": 46,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 2.4464,
+     "pos": 58,
+     "largo": 1
+    },
+    {
+     "texto": "nadie",
+     "t": 2.8214,
+     "pos": 61,
+     "largo": 5
+    },
+    {
+     "texto": "puede",
+     "t": 3.1071,
+     "pos": 67,
+     "largo": 5
+    },
+    {
+     "texto": "irse",
+     "t": 3.375,
+     "pos": 73,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "En todo el invierno aquí viven unas 50 personas, y nadie puede irse."
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "En todo el invierno aquí viven unas cincuenta personas... ¡y nadie puede irse!",
+   "hueco": null,
+   "total": 3.4702,
+   "inicio": 0.005,
+   "voz": 3.35,
+   "sobra": -3.35,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "todo",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 0.368,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "invierno",
+     "t": 0.48,
+     "pos": 11,
+     "largo": 8
+    },
+    {
+     "texto": "aquí",
+     "t": 0.768,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "viven",
+     "t": 0.944,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "unas",
+     "t": 1.184,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "cincuenta",
+     "t": 1.328,
+     "pos": 36,
+     "largo": 9
+    },
+    {
+     "texto": "personas",
+     "t": 1.584,
+     "pos": 46,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 2.192,
+     "pos": 58,
+     "largo": 1
+    },
+    {
+     "texto": "nadie",
+     "t": 2.528,
+     "pos": 61,
+     "largo": 5
+    },
+    {
+     "texto": "puede",
+     "t": 2.784,
+     "pos": 67,
+     "largo": 5
+    },
+    {
+     "texto": "irse",
+     "t": 3.024,
+     "pos": 73,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "En todo el invierno aquí viven unas 50 personas, y nadie puede irse."
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "Hace tanto frío que ningún avión puede aterrizar hasta que regrese el sol.",
+   "hueco": null,
+   "total": 3.64,
+   "inicio": 0.03,
+   "voz": 3.595,
+   "sobra": -3.595,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "Hace",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "tanto",
+     "t": 0.26,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "frío",
+     "t": 0.54,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.86,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "ningún",
+     "t": 1.02,
+     "pos": 20,
+     "largo": 6
+    },
+    {
+     "texto": "avión",
+     "t": 1.26,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "puede",
+     "t": 1.6,
+     "pos": 33,
+     "largo": 5
+    },
+    {
+     "texto": "aterrizar",
+     "t": 1.86,
+     "pos": 39,
+     "largo": 9
+    },
+    {
+     "texto": "hasta",
+     "t": 2.4,
+     "pos": 49,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 2.68,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "regrese",
+     "t": 2.86,
+     "pos": 59,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 3.24,
+     "pos": 67,
+     "largo": 2
+    },
+    {
+     "texto": "sol",
+     "t": 3.36,
+     "pos": 70,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Hace tanto frío que ningún avión puede aterrizar hasta que regrese el sol."
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "Hace tanto frío que ningún avión puede aterrizar hasta que regrese el sol.",
+   "hueco": null,
+   "total": 3.2585,
+   "inicio": 0.015,
+   "voz": 3.225,
+   "sobra": -3.225,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "Hace",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "tanto",
+     "t": 0.2321,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "frío",
+     "t": 0.4821,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.7679,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "ningún",
+     "t": 0.9107,
+     "pos": 20,
+     "largo": 6
+    },
+    {
+     "texto": "avión",
+     "t": 1.125,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "puede",
+     "t": 1.4286,
+     "pos": 33,
+     "largo": 5
+    },
+    {
+     "texto": "aterrizar",
+     "t": 1.6607,
+     "pos": 39,
+     "largo": 9
+    },
+    {
+     "texto": "hasta",
+     "t": 2.1429,
+     "pos": 49,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 2.3929,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "regrese",
+     "t": 2.5536,
+     "pos": 59,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 2.8929,
+     "pos": 67,
+     "largo": 2
+    },
+    {
+     "texto": "sol",
+     "t": 3.0,
+     "pos": 70,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Hace tanto frío que ningún avión puede aterrizar hasta que regrese el sol."
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "Hace tanto frío que ningún avión puede aterrizar hasta que regrese el sol.",
+   "hueco": null,
+   "total": 2.9093,
+   "inicio": 0.015,
+   "voz": 2.89,
+   "sobra": -2.89,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "Hace",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "tanto",
+     "t": 0.208,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "frío",
+     "t": 0.432,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.688,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "ningún",
+     "t": 0.816,
+     "pos": 20,
+     "largo": 6
+    },
+    {
+     "texto": "avión",
+     "t": 1.008,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "puede",
+     "t": 1.28,
+     "pos": 33,
+     "largo": 5
+    },
+    {
+     "texto": "aterrizar",
+     "t": 1.488,
+     "pos": 39,
+     "largo": 9
+    },
+    {
+     "texto": "hasta",
+     "t": 1.92,
+     "pos": 49,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 2.144,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "regrese",
+     "t": 2.288,
+     "pos": 59,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 2.592,
+     "pos": 67,
+     "largo": 2
+    },
+    {
+     "texto": "sol",
+     "t": 2.688,
+     "pos": 70,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Hace tanto frío que ningún avión puede aterrizar hasta que regrese el sol."
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "Ahora haz algo... apaga tu lámpara.",
+   "hueco": null,
+   "total": 2.68,
+   "inicio": 0.03,
+   "voz": 2.5,
+   "sobra": -2.5,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "Ahora",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "haz",
+     "t": 0.36,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "algo",
+     "t": 0.68,
+     "pos": 10,
+     "largo": 4
+    },
+    {
+     "texto": "apaga",
+     "t": 1.16,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "tu",
+     "t": 1.88,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "lámpara",
+     "t": 2.04,
+     "pos": 27,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Ahora haz algo? Apaga tu lámpara."
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "Ahora haz algo... apaga tu lámpara.",
+   "hueco": null,
+   "total": 2.4056,
+   "inicio": 0.015,
+   "voz": 2.255,
+   "sobra": -2.255,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "Ahora",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "haz",
+     "t": 0.3214,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "algo",
+     "t": 0.6071,
+     "pos": 10,
+     "largo": 4
+    },
+    {
+     "texto": "apaga",
+     "t": 1.0357,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "tu",
+     "t": 1.6786,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "lámpara",
+     "t": 1.8214,
+     "pos": 27,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Ahora haz algo? Apaga tu lámpara."
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "Ahora haz algo... apaga tu lámpara.",
+   "hueco": null,
+   "total": 2.1559,
+   "inicio": 0.015,
+   "voz": 2.015,
+   "sobra": -2.015,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "Ahora",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "haz",
+     "t": 0.288,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "algo",
+     "t": 0.544,
+     "pos": 10,
+     "largo": 4
+    },
+    {
+     "texto": "apaga",
+     "t": 0.928,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "tu",
+     "t": 1.504,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "lámpara",
+     "t": 1.632,
+     "pos": 27,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¿Ahora haz algo? Apaga tu lámpara."
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "¡Ahí está! Una aurora... cortinas verdes moviéndose encima de ti.",
+   "hueco": null,
+   "total": 4.56,
+   "inicio": 0.025,
+   "voz": 4.475,
+   "sobra": -4.475,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "Ahí",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "está",
+     "t": 0.22,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "Una",
+     "t": 1.04,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "aurora",
+     "t": 1.46,
+     "pos": 15,
+     "largo": 6
+    },
+    {
+     "texto": "cortinas",
+     "t": 2.1,
+     "pos": 25,
+     "largo": 8
+    },
+    {
+     "texto": "verdes",
+     "t": 2.72,
+     "pos": 34,
+     "largo": 6
+    },
+    {
+     "texto": "moviéndose",
+     "t": 3.12,
+     "pos": 41,
+     "largo": 10
+    },
+    {
+     "texto": "encima",
+     "t": 3.68,
+     "pos": 52,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 4.08,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "ti",
+     "t": 4.24,
+     "pos": 62,
+     "largo": 2
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¡Ahí está! Una aurora, cortinas verdes moviéndose encima de ti."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "¡Ahí está! Una aurora... cortinas verdes moviéndose encima de ti.",
+   "hueco": null,
+   "total": 4.0419,
+   "inicio": 0.015,
+   "voz": 4.01,
+   "sobra": -4.01,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "Ahí",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "está",
+     "t": 0.1964,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "Una",
+     "t": 0.9286,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "aurora",
+     "t": 1.3036,
+     "pos": 15,
+     "largo": 6
+    },
+    {
+     "texto": "cortinas",
+     "t": 1.875,
+     "pos": 25,
+     "largo": 8
+    },
+    {
+     "texto": "verdes",
+     "t": 2.4286,
+     "pos": 34,
+     "largo": 6
+    },
+    {
+     "texto": "moviéndose",
+     "t": 2.7857,
+     "pos": 41,
+     "largo": 10
+    },
+    {
+     "texto": "encima",
+     "t": 3.2857,
+     "pos": 52,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 3.6429,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "ti",
+     "t": 3.7857,
+     "pos": 62,
+     "largo": 2
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¡Ahí está! Una aurora, cortinas verdes moviéndose encima de ti."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "¡Ahí está! Una aurora... cortinas verdes moviéndose encima de ti.",
+   "hueco": null,
+   "total": 3.6161,
+   "inicio": 0.015,
+   "voz": 3.59,
+   "sobra": -3.59,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "Ahí",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "está",
+     "t": 0.176,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "Una",
+     "t": 0.832,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "aurora",
+     "t": 1.168,
+     "pos": 15,
+     "largo": 6
+    },
+    {
+     "texto": "cortinas",
+     "t": 1.68,
+     "pos": 25,
+     "largo": 8
+    },
+    {
+     "texto": "verdes",
+     "t": 2.176,
+     "pos": 34,
+     "largo": 6
+    },
+    {
+     "texto": "moviéndose",
+     "t": 2.496,
+     "pos": 41,
+     "largo": 10
+    },
+    {
+     "texto": "encima",
+     "t": 2.944,
+     "pos": 52,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 3.264,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "ti",
+     "t": 3.392,
+     "pos": 62,
+     "largo": 2
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "¡Ahí está! Una aurora, cortinas verdes moviéndose encima de ti."
+  },
+  {
+   "id": "n12",
+   "rate": 0,
+   "texto": "Seis meses de noche... y de vez en cuando, el cielo te regala esto.",
+   "hueco": null,
+   "total": 3.335,
+   "inicio": 0.03,
+   "voz": 3.285,
+   "sobra": -3.285,
+   "archivo": "rate-0/n12.wav",
+   "palabras": [
+    {
+     "texto": "Seis",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "meses",
+     "t": 0.32,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.62,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "noche",
+     "t": 0.78,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.08,
+     "pos": 23,
+     "largo": 1
+    },
+    {
+     "texto": "de",
+     "t": 1.48,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "vez",
+     "t": 1.58,
+     "pos": 28,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 1.72,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "cuando",
+     "t": 1.86,
+     "pos": 35,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 2.1,
+     "pos": 43,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 2.34,
+     "pos": 46,
+     "largo": 5
+    },
+    {
+     "texto": "te",
+     "t": 2.56,
+     "pos": 52,
+     "largo": 2
+    },
+    {
+     "texto": "regala",
+     "t": 2.7,
+     "pos": 55,
+     "largo": 6
+    },
+    {
+     "texto": "esto",
+     "t": 3.02,
+     "pos": 62,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "seis meses de noche y de vez en cuando el cielo te regala esto."
+  },
+  {
+   "id": "n12",
+   "rate": 1,
+   "texto": "Seis meses de noche... y de vez en cuando, el cielo te regala esto.",
+   "hueco": null,
+   "total": 2.979,
+   "inicio": 0.03,
+   "voz": 2.94,
+   "sobra": -2.94,
+   "archivo": "rate-1/n12.wav",
+   "palabras": [
+    {
+     "texto": "Seis",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "meses",
+     "t": 0.2857,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.5536,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "noche",
+     "t": 0.6964,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 0.9643,
+     "pos": 23,
+     "largo": 1
+    },
+    {
+     "texto": "de",
+     "t": 1.3214,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "vez",
+     "t": 1.4107,
+     "pos": 28,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 1.5357,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "cuando",
+     "t": 1.6607,
+     "pos": 35,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 1.875,
+     "pos": 43,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 2.0893,
+     "pos": 46,
+     "largo": 5
+    },
+    {
+     "texto": "te",
+     "t": 2.2857,
+     "pos": 52,
+     "largo": 2
+    },
+    {
+     "texto": "regala",
+     "t": 2.4107,
+     "pos": 55,
+     "largo": 6
+    },
+    {
+     "texto": "esto",
+     "t": 2.6964,
+     "pos": 62,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "seis meses de noche y de vez en cuando el cielo te regala esto."
+  },
+  {
+   "id": "n12",
+   "rate": 2,
+   "texto": "Seis meses de noche... y de vez en cuando, el cielo te regala esto.",
+   "hueco": null,
+   "total": 2.674,
+   "inicio": 0.03,
+   "voz": 2.63,
+   "sobra": -2.63,
+   "archivo": "rate-2/n12.wav",
+   "palabras": [
+    {
+     "texto": "Seis",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "meses",
+     "t": 0.256,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.496,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "noche",
+     "t": 0.624,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 0.864,
+     "pos": 23,
+     "largo": 1
+    },
+    {
+     "texto": "de",
+     "t": 1.184,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "vez",
+     "t": 1.264,
+     "pos": 28,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 1.376,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "cuando",
+     "t": 1.488,
+     "pos": 35,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 1.68,
+     "pos": 43,
+     "largo": 2
+    },
+    {
+     "texto": "cielo",
+     "t": 1.872,
+     "pos": 46,
+     "largo": 5
+    },
+    {
+     "texto": "te",
+     "t": 2.048,
+     "pos": 52,
+     "largo": 2
+    },
+    {
+     "texto": "regala",
+     "t": 2.16,
+     "pos": 55,
+     "largo": 6
+    },
+    {
+     "texto": "esto",
+     "t": 2.416,
+     "pos": 62,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "seis meses de noche y de vez en cuando el cielo te regala esto."
+  },
+  {
+   "id": "n13",
+   "rate": 0,
+   "texto": "Y ahora mira para abajo: estás parado sobre hielo de casi tres kilómetros de grueso.",
+   "hueco": null,
+   "total": 4.88,
+   "inicio": 0.015,
+   "voz": 4.845,
+   "sobra": -4.845,
+   "archivo": "rate-0/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "ahora",
+     "t": 0.1,
+     "pos": 2,
+     "largo": 5
+    },
+    {
+     "texto": "mira",
+     "t": 0.34,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "para",
+     "t": 0.64,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "abajo",
+     "t": 0.88,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "estás",
+     "t": 1.56,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "parado",
+     "t": 2.1,
+     "pos": 31,
+     "largo": 6
+    },
+    {
+     "texto": "sobre",
+     "t": 2.48,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "hielo",
+     "t": 2.76,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 3.1,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "casi",
+     "t": 3.22,
+     "pos": 53,
+     "largo": 4
+    },
+    {
+     "texto": "tres",
+     "t": 3.54,
+     "pos": 58,
+     "largo": 4
+    },
+    {
+     "texto": "kilómetros",
+     "t": 3.82,
+     "pos": 63,
+     "largo": 10
+    },
+    {
+     "texto": "de",
+     "t": 4.32,
+     "pos": 74,
+     "largo": 2
+    },
+    {
+     "texto": "grueso",
+     "t": 4.46,
+     "pos": 77,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y ahora mira para abajo. Estás parado sobre hielo de casi 3 kilómetros de grueso."
+  },
+  {
+   "id": "n13",
+   "rate": 1,
+   "texto": "Y ahora mira para abajo: estás parado sobre hielo de casi tres kilómetros de grueso.",
+   "hueco": null,
+   "total": 4.3701,
+   "inicio": 0.015,
+   "voz": 4.335,
+   "sobra": -4.335,
+   "archivo": "rate-1/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "ahora",
+     "t": 0.0893,
+     "pos": 2,
+     "largo": 5
+    },
+    {
+     "texto": "mira",
+     "t": 0.3036,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "para",
+     "t": 0.5714,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "abajo",
+     "t": 0.7857,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "estás",
+     "t": 1.3929,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "parado",
+     "t": 1.875,
+     "pos": 31,
+     "largo": 6
+    },
+    {
+     "texto": "sobre",
+     "t": 2.2143,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "hielo",
+     "t": 2.4643,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.7679,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "casi",
+     "t": 2.875,
+     "pos": 53,
+     "largo": 4
+    },
+    {
+     "texto": "tres",
+     "t": 3.1607,
+     "pos": 58,
+     "largo": 4
+    },
+    {
+     "texto": "kilómetros",
+     "t": 3.4107,
+     "pos": 63,
+     "largo": 10
+    },
+    {
+     "texto": "de",
+     "t": 3.8571,
+     "pos": 74,
+     "largo": 2
+    },
+    {
+     "texto": "grueso",
+     "t": 3.9821,
+     "pos": 77,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y ahora mira para abajo. Estás parado sobre hielo de casi 3 kilómetros de grueso."
+  },
+  {
+   "id": "n13",
+   "rate": 2,
+   "texto": "Y ahora mira para abajo: estás parado sobre hielo de casi tres kilómetros de grueso.",
+   "hueco": null,
+   "total": 3.8947,
+   "inicio": 0.015,
+   "voz": 3.87,
+   "sobra": -3.87,
+   "archivo": "rate-2/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "ahora",
+     "t": 0.08,
+     "pos": 2,
+     "largo": 5
+    },
+    {
+     "texto": "mira",
+     "t": 0.272,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "para",
+     "t": 0.512,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "abajo",
+     "t": 0.704,
+     "pos": 18,
+     "largo": 5
+    },
+    {
+     "texto": "estás",
+     "t": 1.248,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "parado",
+     "t": 1.68,
+     "pos": 31,
+     "largo": 6
+    },
+    {
+     "texto": "sobre",
+     "t": 1.984,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "hielo",
+     "t": 2.208,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.48,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "casi",
+     "t": 2.576,
+     "pos": 53,
+     "largo": 4
+    },
+    {
+     "texto": "tres",
+     "t": 2.832,
+     "pos": 58,
+     "largo": 4
+    },
+    {
+     "texto": "kilómetros",
+     "t": 3.056,
+     "pos": 63,
+     "largo": 10
+    },
+    {
+     "texto": "de",
+     "t": 3.456,
+     "pos": 74,
+     "largo": 2
+    },
+    {
+     "texto": "grueso",
+     "t": 3.568,
+     "pos": 77,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y ahora mira para abajo. Estás parado sobre hielo de casi 3 kilómetros de grueso."
+  },
+  {
+   "id": "n14",
+   "rate": 0,
+   "texto": "Y ese hielo camina: se mueve unos diez metros cada año.",
+   "hueco": null,
+   "total": 3.42,
+   "inicio": 0.03,
+   "voz": 3.325,
+   "sobra": -3.325,
+   "archivo": "rate-0/n14.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "ese",
+     "t": 0.12,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "hielo",
+     "t": 0.38,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "camina",
+     "t": 0.7,
+     "pos": 12,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 1.28,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "mueve",
+     "t": 1.62,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 1.92,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "diez",
+     "t": 2.14,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "metros",
+     "t": 2.36,
+     "pos": 39,
+     "largo": 6
+    },
+    {
+     "texto": "cada",
+     "t": 2.76,
+     "pos": 46,
+     "largo": 4
+    },
+    {
+     "texto": "año",
+     "t": 3.04,
+     "pos": 51,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y ese hielo camina. Se mueve unos 10 metros cada año."
+  },
+  {
+   "id": "n14",
+   "rate": 1,
+   "texto": "Y ese hielo camina: se mueve unos diez metros cada año.",
+   "hueco": null,
+   "total": 3.0545,
+   "inicio": 0.03,
+   "voz": 2.975,
+   "sobra": -2.975,
+   "archivo": "rate-1/n14.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "ese",
+     "t": 0.1071,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "hielo",
+     "t": 0.3393,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "camina",
+     "t": 0.625,
+     "pos": 12,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 1.1429,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "mueve",
+     "t": 1.4464,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 1.7143,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "diez",
+     "t": 1.9107,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "metros",
+     "t": 2.1071,
+     "pos": 39,
+     "largo": 6
+    },
+    {
+     "texto": "cada",
+     "t": 2.4643,
+     "pos": 46,
+     "largo": 4
+    },
+    {
+     "texto": "año",
+     "t": 2.7143,
+     "pos": 51,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y ese hielo camina. Se mueve unos 10 metros cada año."
+  },
+  {
+   "id": "n14",
+   "rate": 2,
+   "texto": "Y ese hielo camina: se mueve unos diez metros cada año.",
+   "hueco": null,
+   "total": 2.7293,
+   "inicio": 0.01,
+   "voz": 2.68,
+   "sobra": -2.68,
+   "archivo": "rate-2/n14.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "ese",
+     "t": 0.096,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "hielo",
+     "t": 0.304,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "camina",
+     "t": 0.56,
+     "pos": 12,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 1.024,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "mueve",
+     "t": 1.296,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 1.536,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "diez",
+     "t": 1.712,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "metros",
+     "t": 1.888,
+     "pos": 39,
+     "largo": 6
+    },
+    {
+     "texto": "cada",
+     "t": 2.208,
+     "pos": 46,
+     "largo": 4
+    },
+    {
+     "texto": "año",
+     "t": 2.432,
+     "pos": 51,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "Y ese hielo camina. Se mueve unos 10 metros cada año."
+  },
+  {
+   "id": "n15",
+   "rate": 0,
+   "texto": "O sea que la base entera, con todo y tú adentro... ¡va de viaje, y nadie lo siente!",
+   "hueco": null,
+   "total": 5.335,
+   "inicio": 0.03,
+   "voz": 5.26,
+   "sobra": -5.26,
+   "archivo": "rate-0/n15.wav",
+   "palabras": [
+    {
+     "texto": "O",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "sea",
+     "t": 0.16,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.26,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.42,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "base",
+     "t": 0.52,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "entera",
+     "t": 0.74,
+     "pos": 18,
+     "largo": 6
+    },
+    {
+     "texto": "con",
+     "t": 1.32,
+     "pos": 26,
+     "largo": 3
+    },
+    {
+     "texto": "todo",
+     "t": 1.68,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.96,
+     "pos": 35,
+     "largo": 1
+    },
+    {
+     "texto": "tú",
+     "t": 2.26,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "adentro",
+     "t": 2.44,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "va",
+     "t": 3.14,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 3.58,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "viaje",
+     "t": 3.74,
+     "pos": 58,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 4.06,
+     "pos": 65,
+     "largo": 1
+    },
+    {
+     "texto": "nadie",
+     "t": 4.38,
+     "pos": 67,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 4.68,
+     "pos": 73,
+     "largo": 2
+    },
+    {
+     "texto": "siente",
+     "t": 4.86,
+     "pos": 76,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "O sea que la base entera, con todo y tú adentro, va de viaje y nadie lo siente."
+  },
+  {
+   "id": "n15",
+   "rate": 1,
+   "texto": "O sea que la base entera, con todo y tú adentro... ¡va de viaje, y nadie lo siente!",
+   "hueco": null,
+   "total": 4.7737,
+   "inicio": 0.015,
+   "voz": 4.715,
+   "sobra": -4.715,
+   "archivo": "rate-1/n15.wav",
+   "palabras": [
+    {
+     "texto": "O",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "sea",
+     "t": 0.1429,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.2321,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.375,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "base",
+     "t": 0.4643,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "entera",
+     "t": 0.6607,
+     "pos": 18,
+     "largo": 6
+    },
+    {
+     "texto": "con",
+     "t": 1.1786,
+     "pos": 26,
+     "largo": 3
+    },
+    {
+     "texto": "todo",
+     "t": 1.5,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.75,
+     "pos": 35,
+     "largo": 1
+    },
+    {
+     "texto": "tú",
+     "t": 2.0179,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "adentro",
+     "t": 2.1786,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "va",
+     "t": 2.8036,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 3.1964,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "viaje",
+     "t": 3.3393,
+     "pos": 58,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 3.625,
+     "pos": 65,
+     "largo": 1
+    },
+    {
+     "texto": "nadie",
+     "t": 3.9107,
+     "pos": 67,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 4.1786,
+     "pos": 73,
+     "largo": 2
+    },
+    {
+     "texto": "siente",
+     "t": 4.3393,
+     "pos": 76,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "O sea que la base entera, con todo y tú adentro, va de viaje y nadie lo siente."
+  },
+  {
+   "id": "n15",
+   "rate": 2,
+   "texto": "O sea que la base entera, con todo y tú adentro... ¡va de viaje, y nadie lo siente!",
+   "hueco": null,
+   "total": 4.2687,
+   "inicio": 0.015,
+   "voz": 4.22,
+   "sobra": -4.22,
+   "archivo": "rate-2/n15.wav",
+   "palabras": [
+    {
+     "texto": "O",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "sea",
+     "t": 0.128,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.208,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.336,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "base",
+     "t": 0.416,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "entera",
+     "t": 0.592,
+     "pos": 18,
+     "largo": 6
+    },
+    {
+     "texto": "con",
+     "t": 1.056,
+     "pos": 26,
+     "largo": 3
+    },
+    {
+     "texto": "todo",
+     "t": 1.344,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.568,
+     "pos": 35,
+     "largo": 1
+    },
+    {
+     "texto": "tú",
+     "t": 1.808,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "adentro",
+     "t": 1.952,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "va",
+     "t": 2.512,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 2.864,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "viaje",
+     "t": 2.992,
+     "pos": 58,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 3.248,
+     "pos": 65,
+     "largo": 1
+    },
+    {
+     "texto": "nadie",
+     "t": 3.504,
+     "pos": 67,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 3.744,
+     "pos": 73,
+     "largo": 2
+    },
+    {
+     "texto": "siente",
+     "t": 3.888,
+     "pos": 76,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper alineado",
+   "oido": "O sea que la base entera, con todo y tú adentro, va de viaje y nadie lo siente."
+  }
+ ]
+}

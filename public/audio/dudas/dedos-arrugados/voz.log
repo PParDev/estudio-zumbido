@@ -1,0 +1,58 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|##########| 4/4 [00:00<00:00, 254.36it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 96 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 101 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 64 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 91 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 53 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 145 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 79 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 74 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 86 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 62 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 103 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 122 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 53 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n1 voz 3.73 s (hueco 5) [whisper] oído: Tilo lleva media hora en la tina y sus dedos ya parecen pasitas.
+  n2 voz 5.22 s (hueco 5) [whisper] oído: Los de los pies, igual, pero los cachetes, lisitos, ¿por qué solo ahí?
+  n3 voz 3.77 s (hueco 5) [whisper] oído: A ver, que se quede quieta esa gota y miremos de cerquita.
+  n4 voz 5.83 s (hueco 5) [whisper] oído: Esta es la yema de su dedo, las rayas son la huella y están llenas de poros, por ahí sale el sudor.
+  n5 voz 3.66 s (hueco 5) [whisper] oído: será que la piel se hincha de agua como esponja con eso no alcanza
+  n6 voz 8.61 s (hueco 8) [estimado] oído: En 1936, unos médicos vieron algo raro. Si el nervio de un dedo estaba dañado, ese dedo no se arrugaba, ni con horas de agua.
+  n7 voz 6.08 s (hueco 5) [whisper] oído: O sea, no lo hace el agua sola, lo hace el cuerpo, solito, sin preguntarle a nadie.
+  n8 voz 6.10 s (hueco 5) [whisper] oído: La idea más aceptada, el agua entra por los poros, le baja la sal a la piel y los nervios dan el aviso.
+  n9 voz 8.21 s (hueco 8) [whisper] oído: Y aquí está la respuesta. Las venitas de abajo se aprietan, el dedo se desinfla un poquito y la piel de arriba, que no se encoge, se tiene que doblar.
+ n10 voz 6.40 s (hueco 5) [whisper] oído: Solo pasa en palmas y plantas la piel sin pelo y en agua tibia empieza a los pocos minutos.
+ n11 voz 9.69 s (hueco 8) [estimado] oído: ¿Y para qué? Una idea. Son llantas para lo mojado. En 2013, con dedos arrugados, unas personas pasaron canicas mojadas 12% más rápido.
+ n12 voz 6.84 s (hueco 6) [estimado] oído: Pero en 2014, otro equipo probó con 40 personas y no vio diferencia. Eso todavía se discute.
+ n13 voz 3.36 s (hueco 3) [whisper] oído: Agarre, buenísimo. Puntería, todavía no.
+listo en 1535 s -> ..\..\public\audio\dudas\dedos-arrugados\voz-cruda\medidas.json

@@ -1,0 +1,58 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|##########| 4/4 [00:00<00:00, 363.43it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 87 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 53 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 58 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 130 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 81 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 82 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 99 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 121 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 125 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 118 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 52 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 63 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 100 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n1 voz 3.02 s (hueco 5) [whisper] oído: Tilo avienta la pelota para arriba y siempre regresa.
+  n2 voz 4.46 s (hueco 5) [whisper] oído: Pero la luna lleva toda la tarde ahí, colgada de nada. ¿Quién la sostiene?
+  n3 voz 3.14 s (hueco 5) [whisper] oído: ¡Alto ahí! ¡Pelota! Y que el patio se haga chiquito.
+  n4 voz 7.19 s (hueco 5) [whisper] oído: Primero, un mito. Que allá arriba no hay gravedad. Sí hay. Más débil, pero la Tierra jala a la Luna igual que a la pelota.
+  n5 voz 5.79 s (hueco 5) [estimado] oído: No más que está lejísimos a unos 384,000 kilómetros. Caben 30 tierras en fila.
+  n6 voz 5.92 s (hueco 5) [whisper] oído: Entonces, ¿por qué no se viene para acá? Hace siglos, un científico se imaginó esto.
+  n7 voz 7.29 s (hueco 5) [whisper] oído: Una montaña altísima y algo que sale disparado de lado. Despacito, cae cerca. Más fuerte, más lejos.
+  n8 voz 4.76 s (hueco 5) [estimado] oído: Y a casi 8 kilómetros por segundo, sin aire que lo frene, cae y cae.
+  n9 voz 6.54 s (hueco 5) [whisper] oído: Eso es la luna. Sí se está cayendo, todo el tiempo, pero va tan rápido de lado que nunca le atina a la Tierra.
+ n10 voz 6.71 s (hueco 5) [whisper] oído: Va a un kilómetro por segundo, y en cada segundo cae poquito más de un milímetro, justo lo que se dobla su camino.
+ n11 voz 2.58 s (hueco 5) [whisper] oído: Así da la vuelta completa en unas 27 noches.
+ n12 voz 4.71 s (hueco 5) [whisper] oído: Y cada año se aleja casi 4 centímetros, más o menos lo que crece una uña.
+ n13 voz 4.96 s (hueco 5) [whisper] oído: La luna, más de 4 mil millones de años sin atinarle. La pelota, cuatro vueltas.
+listo en 1707 s -> ..\..\public\audio\dudas\luna\voz-cruda\medidas.json

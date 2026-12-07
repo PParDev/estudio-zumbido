@@ -1,0 +1,64 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|##########| 4/4 [00:00<00:00, 209.31it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 64 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 45 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 24 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 58 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 67 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 78 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 80 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 61 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 36 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 114 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 67 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 109 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 90 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n14 generada en 136 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n15 generada en 86 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n1 voz 3.31 s (hueco 5) [whisper] oído: Tilo pinta el cielo en la banqueta y se le acaba el azul.
+  n2 voz 3.25 s (hueco 5) [whisper] oído: Le queda el morado, ¿y por qué el cielo no escogió ese?
+  n3 voz 1.61 s (hueco 5) [whisper] oído: Quieto ahí, rayito de sol.
+  n4 voz 4.88 s (hueco 5) [whisper] oído: Primero, un mito. No es que refleje el mar. Aquí no hay mar.
+  n5 voz 5.53 s (hueco 5) [whisper] oído: La luz del sol parece blanca, pero trae todos los colores revueltos. Un prisma los separa.
+  n6 voz 7.75 s (hueco 5) [whisper] oído: Cada color es una onda, la del rojo mide unos 700 nanómetros, la del violeta unos 400, millonésimas de milímetro.
+  n7 voz 7.48 s (hueco 5) [whisper] oído: El aire son pedacitos muchísimo más chicos que esas ondas. Las largas pasan casi derecho. Las cortas rebotan para todos lados.
+  n8 voz 5.87 s (hueco 5) [whisper] oído: Las más cortas rebotan hasta 10 veces más que la roja. Mires a dónde mires, te llega azul.
+  n9 voz 3.22 s (hueco 5) [whisper] oído: En la luna, sin aire, el cielo es negro hasta de día.
+ n10 voz 6.64 s (hueco 5) [estimado] oído: Pero la más cortita es la violeta, el morado del arco iris. Rebota todavía más que el azul. ¿Entonces?
+ n11 voz 3.18 s (hueco 5) [whisper] oído: Primera trampa. El sol manda menos violeta que azul.
+ n12 voz 5.24 s (hueco 5) [whisper] oído: Segunda, tu ojo, al violeta de la orilla es unas 100 veces menos sensible que al azul.
+ n13 voz 4.75 s (hueco 5) [whisper] oído: Y tus conos, los sensores de color, ven violeta con azul igual que azul con blanco.
+ n14 voz 7.16 s (hueco 5) [whisper] oído: El cielo sí trae violeta, pero llega poco y tu ojo casi no le hace caso. Lo ve azul clarito.
+ n15 voz 3.96 s (hueco 5) [whisper] oído: El cielo de Tilo, más violeta que nunca y con nube nueva.
+listo en 1569 s -> ..\..\public\audio\dudas\cielo\voz-cruda\medidas.json

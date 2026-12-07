@@ -1,0 +1,64 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|##########| 4/4 [00:00<00:00, 83.66it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 481 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 645 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 507 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 501 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 285 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 489 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 706 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 256 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 226 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 426 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 240 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 226 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 566 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n14 generada en 433 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n15 generada en 135 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n1 voz 3.68 s (hueco None) [whisper] oído: Aquí la noche dura seis meses y esta es la luz que te toca.
+  n2 voz 5.17 s (hueco None) [whisper] oído: Pero vamos desde adentro. Antes de salir, te pones capa sobre capa. Sobre capa.
+  n3 voz 5.42 s (hueco None) [whisper] oído: Guantes encima de los guantes, gogles, la cara tapada, ni un pedacito de piel afuera.
+  n4 voz 5.04 s (hueco None) [whisper] oído: ¿Por qué tanto? Porque allá afuera en invierno andan como a 60 grados bajo cero.
+  n5 voz 2.94 s (hueco None) [whisper] oído: Abres la puerta y el frío te pega como una pared.
+  n6 voz 4.08 s (hueco None) [whisper] oído: Con este frío, la piel que dejes destapada se te congela en un par de minutos.
+  n7 voz 6.75 s (hueco None) [whisper] oído: ¿Ves esas luces rojas allá lejos? Son rojas a propósito. Cualquier otra luz les estorba a los que estudian el cielo.
+  n8 voz 4.18 s (hueco None) [whisper] oído: En todo el invierno aquí viven unas 50 personas, y nadie puede irse.
+  n9 voz 3.60 s (hueco None) [whisper] oído: Hace tanto frío que ningún avión puede aterrizar hasta que regrese el sol.
+ n10 voz 2.50 s (hueco None) [whisper] oído: ¿Ahora haz algo? Apaga tu lámpara.
+ n11 voz 4.47 s (hueco None) [whisper] oído: ¡Ahí está! Una aurora, cortinas verdes moviéndose encima de ti.
+ n12 voz 3.29 s (hueco None) [whisper] oído: seis meses de noche y de vez en cuando el cielo te regala esto.
+ n13 voz 4.85 s (hueco None) [whisper] oído: Y ahora mira para abajo. Estás parado sobre hielo de casi 3 kilómetros de grueso.
+ n14 voz 3.33 s (hueco None) [whisper] oído: Y ese hielo camina. Se mueve unos 10 metros cada año.
+ n15 voz 5.26 s (hueco None) [whisper] oído: O sea que la base entera, con todo y tú adentro, va de viaje y nadie lo siente.
+listo en 7074 s -> public\audio\pocos\noche-polar\voz-cruda\medidas.json

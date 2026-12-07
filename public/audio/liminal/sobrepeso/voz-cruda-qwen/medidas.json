@@ -1,0 +1,3789 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de voz_ejemplo_12s.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-03T23:30:03",
+ "medidas": [
+  {
+   "id": "n0",
+   "rate": 0,
+   "texto": "No mires el espejo.",
+   "hueco": 2.6,
+   "total": 1.115,
+   "inicio": 0.03,
+   "voz": 0.935,
+   "sobra": 1.665,
+   "archivo": "rate-0/n0.wav",
+   "palabras": [
+    {
+     "texto": "No",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "mires",
+     "t": 0.12,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.4,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "espejo",
+     "t": 0.54,
+     "pos": 12,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "No mires el espejo."
+  },
+  {
+   "id": "n0",
+   "rate": 1,
+   "texto": "No mires el espejo.",
+   "hueco": 2.6,
+   "total": 1.0107,
+   "inicio": 0.025,
+   "voz": 0.84,
+   "sobra": 1.76,
+   "archivo": "rate-1/n0.wav",
+   "palabras": [
+    {
+     "texto": "No",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "mires",
+     "t": 0.1071,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.3571,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "espejo",
+     "t": 0.4821,
+     "pos": 12,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "No mires el espejo."
+  },
+  {
+   "id": "n0",
+   "rate": 2,
+   "texto": "No mires el espejo.",
+   "hueco": 2.6,
+   "total": 0.8935,
+   "inicio": 0.025,
+   "voz": 0.76,
+   "sobra": 1.84,
+   "archivo": "rate-2/n0.wav",
+   "palabras": [
+    {
+     "texto": "No",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "mires",
+     "t": 0.096,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.32,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "espejo",
+     "t": 0.432,
+     "pos": 12,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "No mires el espejo."
+  },
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "Es la una y doce de la mañana.",
+   "hueco": 2.65,
+   "total": 2.01,
+   "inicio": 0.03,
+   "voz": 1.83,
+   "sobra": 0.82,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Es",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 0.32,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "y",
+     "t": 0.56,
+     "pos": 10,
+     "largo": 1
+    },
+    {
+     "texto": "doce",
+     "t": 0.96,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 1.18,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.32,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "mañana",
+     "t": 1.44,
+     "pos": 23,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Es la 1 y 12 de la mañana."
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "Es la una y doce de la mañana.",
+   "hueco": 2.65,
+   "total": 1.8063,
+   "inicio": 0.03,
+   "voz": 1.64,
+   "sobra": 1.01,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Es",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 0.2857,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "y",
+     "t": 0.5,
+     "pos": 10,
+     "largo": 1
+    },
+    {
+     "texto": "doce",
+     "t": 0.8571,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 1.0536,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.1786,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "mañana",
+     "t": 1.2857,
+     "pos": 23,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Es la 1 y 12 de la mañana."
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "Es la una y doce de la mañana.",
+   "hueco": 2.65,
+   "total": 1.6203,
+   "inicio": 0.03,
+   "voz": 1.47,
+   "sobra": 1.18,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Es",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 0.256,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "y",
+     "t": 0.448,
+     "pos": 10,
+     "largo": 1
+    },
+    {
+     "texto": "doce",
+     "t": 0.768,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 0.944,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.056,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "mañana",
+     "t": 1.152,
+     "pos": 23,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Es la 1 y 12 de la mañana."
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "Sales tarde de la oficina.",
+   "hueco": 2.25,
+   "total": 1.575,
+   "inicio": 0.03,
+   "voz": 1.395,
+   "sobra": 0.855,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "Sales",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "tarde",
+     "t": 0.34,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.62,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.78,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "oficina",
+     "t": 0.88,
+     "pos": 18,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Sales tarde de la oficina."
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "Sales tarde de la oficina.",
+   "hueco": 2.25,
+   "total": 1.4089,
+   "inicio": 0.03,
+   "voz": 1.25,
+   "sobra": 1.0,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "Sales",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "tarde",
+     "t": 0.3036,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.5536,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.6964,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "oficina",
+     "t": 0.7857,
+     "pos": 18,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Sales tarde de la oficina."
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "Sales tarde de la oficina.",
+   "hueco": 2.25,
+   "total": 1.2582,
+   "inicio": 0.03,
+   "voz": 1.115,
+   "sobra": 1.135,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "Sales",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "tarde",
+     "t": 0.272,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.496,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.624,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "oficina",
+     "t": 0.704,
+     "pos": 18,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Sales tarde de la oficina."
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "Eres el último del edificio.",
+   "hueco": 2.65,
+   "total": 1.835,
+   "inicio": 0.03,
+   "voz": 1.785,
+   "sobra": 0.865,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "Eres",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 0.34,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "último",
+     "t": 0.62,
+     "pos": 8,
+     "largo": 6
+    },
+    {
+     "texto": "del",
+     "t": 1.02,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "edificio",
+     "t": 1.28,
+     "pos": 19,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Eres el último del edificio."
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "Eres el último del edificio.",
+   "hueco": 2.65,
+   "total": 1.6437,
+   "inicio": 0.03,
+   "voz": 1.6,
+   "sobra": 1.05,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "Eres",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 0.3036,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "último",
+     "t": 0.5536,
+     "pos": 8,
+     "largo": 6
+    },
+    {
+     "texto": "del",
+     "t": 0.9107,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "edificio",
+     "t": 1.1429,
+     "pos": 19,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Eres el último del edificio."
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "Eres el último del edificio.",
+   "hueco": 2.65,
+   "total": 1.4746,
+   "inicio": 0.03,
+   "voz": 1.43,
+   "sobra": 1.22,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "Eres",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 0.272,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "último",
+     "t": 0.496,
+     "pos": 8,
+     "largo": 6
+    },
+    {
+     "texto": "del",
+     "t": 0.816,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "edificio",
+     "t": 1.024,
+     "pos": 19,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Eres el último del edificio."
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "Aprietas planta baja.",
+   "hueco": 2.05,
+   "total": 1.27,
+   "inicio": 0.03,
+   "voz": 1.09,
+   "sobra": 0.96,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "Aprietas",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 8
+    },
+    {
+     "texto": "planta",
+     "t": 0.46,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "baja",
+     "t": 0.8,
+     "pos": 16,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Aprietas planta baja."
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "Aprietas planta baja.",
+   "hueco": 2.05,
+   "total": 1.1496,
+   "inicio": 0.03,
+   "voz": 0.985,
+   "sobra": 1.065,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "Aprietas",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 8
+    },
+    {
+     "texto": "planta",
+     "t": 0.4107,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "baja",
+     "t": 0.7143,
+     "pos": 16,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Aprietas planta baja."
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "Aprietas planta baja.",
+   "hueco": 2.05,
+   "total": 1.0119,
+   "inicio": 0.03,
+   "voz": 0.875,
+   "sobra": 1.175,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "Aprietas",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 8
+    },
+    {
+     "texto": "planta",
+     "t": 0.368,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "baja",
+     "t": 0.64,
+     "pos": 16,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Aprietas planta baja."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "La pantalla marca el peso.",
+   "hueco": 2.15,
+   "total": 1.455,
+   "inicio": 0.03,
+   "voz": 1.35,
+   "sobra": 0.8,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "pantalla",
+     "t": 0.14,
+     "pos": 3,
+     "largo": 8
+    },
+    {
+     "texto": "marca",
+     "t": 0.56,
+     "pos": 12,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.9,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "peso",
+     "t": 1.04,
+     "pos": 21,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "la pantalla marca el peso."
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "La pantalla marca el peso.",
+   "hueco": 2.15,
+   "total": 1.3046,
+   "inicio": 0.03,
+   "voz": 1.215,
+   "sobra": 0.935,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "pantalla",
+     "t": 0.125,
+     "pos": 3,
+     "largo": 8
+    },
+    {
+     "texto": "marca",
+     "t": 0.5,
+     "pos": 12,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.8036,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "peso",
+     "t": 0.9286,
+     "pos": 21,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "la pantalla marca el peso."
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "La pantalla marca el peso.",
+   "hueco": 2.15,
+   "total": 1.1597,
+   "inicio": 0.03,
+   "voz": 1.08,
+   "sobra": 1.07,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "pantalla",
+     "t": 0.112,
+     "pos": 3,
+     "largo": 8
+    },
+    {
+     "texto": "marca",
+     "t": 0.448,
+     "pos": 12,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.72,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "peso",
+     "t": 0.832,
+     "pos": 21,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "la pantalla marca el peso."
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "Ciento cuarenta y un kilos.",
+   "hueco": 2.75,
+   "total": 1.73,
+   "inicio": 0.03,
+   "voz": 1.55,
+   "sobra": 1.2,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "Ciento",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "cuarenta",
+     "t": 0.44,
+     "pos": 7,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 0.84,
+     "pos": 16,
+     "largo": 1
+    },
+    {
+     "texto": "un",
+     "t": 1.0,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "kilos",
+     "t": 1.06,
+     "pos": 21,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ciento cuarenta y un kilos."
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "Ciento cuarenta y un kilos.",
+   "hueco": 2.75,
+   "total": 1.5501,
+   "inicio": 0.03,
+   "voz": 1.39,
+   "sobra": 1.36,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "Ciento",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "cuarenta",
+     "t": 0.3929,
+     "pos": 7,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 0.75,
+     "pos": 16,
+     "largo": 1
+    },
+    {
+     "texto": "un",
+     "t": 0.8929,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "kilos",
+     "t": 0.9464,
+     "pos": 21,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ciento cuarenta y un kilos."
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "Ciento cuarenta y un kilos.",
+   "hueco": 2.75,
+   "total": 1.3971,
+   "inicio": 0.03,
+   "voz": 1.235,
+   "sobra": 1.515,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "Ciento",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "cuarenta",
+     "t": 0.352,
+     "pos": 7,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 0.672,
+     "pos": 16,
+     "largo": 1
+    },
+    {
+     "texto": "un",
+     "t": 0.8,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "kilos",
+     "t": 0.848,
+     "pos": 21,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ciento cuarenta y un kilos."
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "Tú pesas setenta.",
+   "hueco": 2.45,
+   "total": 0.985,
+   "inicio": 0.03,
+   "voz": 0.91,
+   "sobra": 1.54,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "Tú",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "pesas",
+     "t": 0.12,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "setenta",
+     "t": 0.46,
+     "pos": 9,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tú pesas 70."
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "Tú pesas setenta.",
+   "hueco": 2.45,
+   "total": 0.8882,
+   "inicio": 0.03,
+   "voz": 0.825,
+   "sobra": 1.625,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "Tú",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "pesas",
+     "t": 0.1071,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "setenta",
+     "t": 0.4107,
+     "pos": 9,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tú pesas 70."
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "Tú pesas setenta.",
+   "hueco": 2.45,
+   "total": 0.7698,
+   "inicio": 0.01,
+   "voz": 0.745,
+   "sobra": 1.705,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "Tú",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "pesas",
+     "t": 0.096,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "setenta",
+     "t": 0.368,
+     "pos": 9,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tú pesas 70."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "Junto a los botones hay una hoja.",
+   "hueco": 2.65,
+   "total": 1.78,
+   "inicio": 0.03,
+   "voz": 1.69,
+   "sobra": 0.96,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "Junto",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 0.36,
+     "pos": 6,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 0.44,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "botones",
+     "t": 0.58,
+     "pos": 12,
+     "largo": 7
+    },
+    {
+     "texto": "hay",
+     "t": 0.98,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "una",
+     "t": 1.18,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "hoja",
+     "t": 1.36,
+     "pos": 28,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Junto a los botones hay una hoja."
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "Junto a los botones hay una hoja.",
+   "hueco": 2.65,
+   "total": 1.5729,
+   "inicio": 0.03,
+   "voz": 1.515,
+   "sobra": 1.135,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "Junto",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 0.3214,
+     "pos": 6,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 0.3929,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "botones",
+     "t": 0.5179,
+     "pos": 12,
+     "largo": 7
+    },
+    {
+     "texto": "hay",
+     "t": 0.875,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "una",
+     "t": 1.0536,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "hoja",
+     "t": 1.2143,
+     "pos": 28,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Junto a los botones hay una hoja."
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "Junto a los botones hay una hoja.",
+   "hueco": 2.65,
+   "total": 1.4025,
+   "inicio": 0.03,
+   "voz": 1.35,
+   "sobra": 1.3,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "Junto",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 0.288,
+     "pos": 6,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 0.352,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "botones",
+     "t": 0.464,
+     "pos": 12,
+     "largo": 7
+    },
+    {
+     "texto": "hay",
+     "t": 0.784,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "una",
+     "t": 0.944,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "hoja",
+     "t": 1.088,
+     "pos": 28,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Junto a los botones hay una hoja."
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "Dos. Si la pantalla indica más peso del que usted lleva,",
+   "hueco": 4.25,
+   "total": 3.99,
+   "inicio": 0.03,
+   "voz": 3.825,
+   "sobra": 0.425,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "Dos",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "Si",
+     "t": 0.72,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.28,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "pantalla",
+     "t": 1.42,
+     "pos": 11,
+     "largo": 8
+    },
+    {
+     "texto": "indica",
+     "t": 1.86,
+     "pos": 20,
+     "largo": 6
+    },
+    {
+     "texto": "más",
+     "t": 2.24,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "peso",
+     "t": 2.46,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "del",
+     "t": 2.8,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.98,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "usted",
+     "t": 3.16,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "lleva",
+     "t": 3.38,
+     "pos": 50,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "2. Si la pantalla indica más peso del que usted lleva,"
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "Dos. Si la pantalla indica más peso del que usted lleva,",
+   "hueco": 4.25,
+   "total": 3.571,
+   "inicio": 0.015,
+   "voz": 3.43,
+   "sobra": 0.82,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "Dos",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "Si",
+     "t": 0.6429,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.1429,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "pantalla",
+     "t": 1.2679,
+     "pos": 11,
+     "largo": 8
+    },
+    {
+     "texto": "indica",
+     "t": 1.6607,
+     "pos": 20,
+     "largo": 6
+    },
+    {
+     "texto": "más",
+     "t": 2.0,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "peso",
+     "t": 2.1964,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "del",
+     "t": 2.5,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.6607,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "usted",
+     "t": 2.8214,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "lleva",
+     "t": 3.0179,
+     "pos": 50,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "2. Si la pantalla indica más peso del que usted lleva,"
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "Dos. Si la pantalla indica más peso del que usted lleva,",
+   "hueco": 4.25,
+   "total": 3.1949,
+   "inicio": 0.01,
+   "voz": 3.075,
+   "sobra": 1.175,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "Dos",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "Si",
+     "t": 0.576,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.024,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "pantalla",
+     "t": 1.136,
+     "pos": 11,
+     "largo": 8
+    },
+    {
+     "texto": "indica",
+     "t": 1.488,
+     "pos": 20,
+     "largo": 6
+    },
+    {
+     "texto": "más",
+     "t": 1.792,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "peso",
+     "t": 1.968,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "del",
+     "t": 2.24,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.384,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "usted",
+     "t": 2.528,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "lleva",
+     "t": 2.704,
+     "pos": 50,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "2. Si la pantalla indica más peso del que usted lleva,"
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "no mire el espejo.",
+   "hueco": 1.85,
+   "total": 1.14,
+   "inicio": 0.03,
+   "voz": 0.96,
+   "sobra": 0.89,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "no",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "mire",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 0.42,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "espejo",
+     "t": 0.52,
+     "pos": 11,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "no mire el espejo."
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "no mire el espejo.",
+   "hueco": 1.85,
+   "total": 1.0172,
+   "inicio": 0.03,
+   "voz": 0.87,
+   "sobra": 0.98,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "no",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "mire",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 0.375,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "espejo",
+     "t": 0.4643,
+     "pos": 11,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "no mire el espejo."
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "no mire el espejo.",
+   "hueco": 1.85,
+   "total": 0.9103,
+   "inicio": 0.03,
+   "voz": 0.77,
+   "sobra": 1.08,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "no",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "mire",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 0.336,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "espejo",
+     "t": 0.416,
+     "pos": 11,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "no mire el espejo."
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "Tres. No baje antes de llegar a su piso.",
+   "hueco": 3.25,
+   "total": 2.805,
+   "inicio": 0.03,
+   "voz": 2.625,
+   "sobra": 0.625,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "Tres",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "No",
+     "t": 0.64,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "baje",
+     "t": 1.16,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "antes",
+     "t": 1.44,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.66,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "llegar",
+     "t": 1.8,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 2.06,
+     "pos": 30,
+     "largo": 1
+    },
+    {
+     "texto": "su",
+     "t": 2.18,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "piso",
+     "t": 2.28,
+     "pos": 35,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "3. No baje antes de llegar a su piso."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "Tres. No baje antes de llegar a su piso.",
+   "hueco": 3.25,
+   "total": 2.516,
+   "inicio": 0.02,
+   "voz": 2.365,
+   "sobra": 0.885,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "Tres",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "No",
+     "t": 0.5714,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "baje",
+     "t": 1.0357,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "antes",
+     "t": 1.2857,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.4821,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "llegar",
+     "t": 1.6071,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 1.8393,
+     "pos": 30,
+     "largo": 1
+    },
+    {
+     "texto": "su",
+     "t": 1.9464,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "piso",
+     "t": 2.0357,
+     "pos": 35,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "3. No baje antes de llegar a su piso."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "Tres. No baje antes de llegar a su piso.",
+   "hueco": 3.25,
+   "total": 2.245,
+   "inicio": 0.02,
+   "voz": 2.115,
+   "sobra": 1.135,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "Tres",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "No",
+     "t": 0.512,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "baje",
+     "t": 0.928,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "antes",
+     "t": 1.152,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.328,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "llegar",
+     "t": 1.44,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 1.648,
+     "pos": 30,
+     "largo": 1
+    },
+    {
+     "texto": "su",
+     "t": 1.744,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "piso",
+     "t": 1.824,
+     "pos": 35,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "3. No baje antes de llegar a su piso."
+  },
+  {
+   "id": "n12",
+   "rate": 0,
+   "texto": "Bajas. Nueve. Ocho.",
+   "hueco": 3.45,
+   "total": 2.21,
+   "inicio": 0.03,
+   "voz": 2.03,
+   "sobra": 1.42,
+   "archivo": "rate-0/n12.wav",
+   "palabras": [
+    {
+     "texto": "Bajas",
+     "t": 0.03,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "Nueve",
+     "t": 0.7465,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "Ocho",
+     "t": 1.4629,
+     "pos": 14,
+     "largo": 4
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Bajas, 9, 8."
+  },
+  {
+   "id": "n12",
+   "rate": 1,
+   "texto": "Bajas. Nueve. Ocho.",
+   "hueco": 3.45,
+   "total": 1.9778,
+   "inicio": 0.025,
+   "voz": 1.82,
+   "sobra": 1.63,
+   "archivo": "rate-1/n12.wav",
+   "palabras": [
+    {
+     "texto": "Bajas",
+     "t": 0.0268,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "Nueve",
+     "t": 0.6665,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "Ocho",
+     "t": 1.3062,
+     "pos": 14,
+     "largo": 4
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Bajas, 9, 8."
+  },
+  {
+   "id": "n12",
+   "rate": 2,
+   "texto": "Bajas. Nueve. Ocho.",
+   "hueco": 3.45,
+   "total": 1.7797,
+   "inicio": 0.025,
+   "voz": 1.63,
+   "sobra": 1.82,
+   "archivo": "rate-2/n12.wav",
+   "palabras": [
+    {
+     "texto": "Bajas",
+     "t": 0.024,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "Nueve",
+     "t": 0.5972,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "Ocho",
+     "t": 1.1703,
+     "pos": 14,
+     "largo": 4
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Bajas, 9, 8."
+  },
+  {
+   "id": "n13",
+   "rate": 0,
+   "texto": "El peso sube en cada piso.",
+   "hueco": 3.05,
+   "total": 1.415,
+   "inicio": 0.03,
+   "voz": 1.235,
+   "sobra": 1.815,
+   "archivo": "rate-0/n13.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "peso",
+     "t": 0.14,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "sube",
+     "t": 0.38,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.66,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 0.78,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "piso",
+     "t": 0.92,
+     "pos": 21,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El peso sube en cada piso."
+  },
+  {
+   "id": "n13",
+   "rate": 1,
+   "texto": "El peso sube en cada piso.",
+   "hueco": 3.05,
+   "total": 1.2789,
+   "inicio": 0.035,
+   "voz": 1.11,
+   "sobra": 1.94,
+   "archivo": "rate-1/n13.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "peso",
+     "t": 0.125,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "sube",
+     "t": 0.3393,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.5893,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 0.6964,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "piso",
+     "t": 0.8214,
+     "pos": 21,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El peso sube en cada piso."
+  },
+  {
+   "id": "n13",
+   "rate": 2,
+   "texto": "El peso sube en cada piso.",
+   "hueco": 3.05,
+   "total": 1.1407,
+   "inicio": 0.035,
+   "voz": 0.975,
+   "sobra": 2.075,
+   "archivo": "rate-2/n13.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "peso",
+     "t": 0.112,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "sube",
+     "t": 0.304,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.528,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 0.624,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "piso",
+     "t": 0.736,
+     "pos": 21,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El peso sube en cada piso."
+  },
+  {
+   "id": "n14",
+   "rate": 0,
+   "texto": "Ciento noventa.",
+   "hueco": 2.85,
+   "total": 0.855,
+   "inicio": 0.03,
+   "voz": 0.78,
+   "sobra": 2.07,
+   "archivo": "rate-0/n14.wav",
+   "palabras": [
+    {
+     "texto": "Ciento",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "noventa",
+     "t": 0.38,
+     "pos": 7,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ciento noventa."
+  },
+  {
+   "id": "n14",
+   "rate": 1,
+   "texto": "Ciento noventa.",
+   "hueco": 2.85,
+   "total": 0.7508,
+   "inicio": 0.03,
+   "voz": 0.7,
+   "sobra": 2.15,
+   "archivo": "rate-1/n14.wav",
+   "palabras": [
+    {
+     "texto": "Ciento",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "noventa",
+     "t": 0.3393,
+     "pos": 7,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ciento noventa."
+  },
+  {
+   "id": "n14",
+   "rate": 2,
+   "texto": "Ciento noventa.",
+   "hueco": 2.85,
+   "total": 0.6734,
+   "inicio": 0.03,
+   "voz": 0.625,
+   "sobra": 2.225,
+   "archivo": "rate-2/n14.wav",
+   "palabras": [
+    {
+     "texto": "Ciento",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "noventa",
+     "t": 0.304,
+     "pos": 7,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ciento noventa."
+  },
+  {
+   "id": "n15",
+   "rate": 0,
+   "texto": "El espejo está a tu espalda.",
+   "hueco": 3.65,
+   "total": 1.485,
+   "inicio": 0.03,
+   "voz": 1.305,
+   "sobra": 2.345,
+   "archivo": "rate-0/n15.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "espejo",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "está",
+     "t": 0.54,
+     "pos": 10,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 0.72,
+     "pos": 15,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 0.84,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "espalda",
+     "t": 0.92,
+     "pos": 20,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El espejo está a tu espalda."
+  },
+  {
+   "id": "n15",
+   "rate": 1,
+   "texto": "El espejo está a tu espalda.",
+   "hueco": 3.65,
+   "total": 1.3199,
+   "inicio": 0.025,
+   "voz": 1.18,
+   "sobra": 2.47,
+   "archivo": "rate-1/n15.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "espejo",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "está",
+     "t": 0.4821,
+     "pos": 10,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 0.6429,
+     "pos": 15,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 0.75,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "espalda",
+     "t": 0.8214,
+     "pos": 20,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El espejo está a tu espalda."
+  },
+  {
+   "id": "n15",
+   "rate": 2,
+   "texto": "El espejo está a tu espalda.",
+   "hueco": 3.65,
+   "total": 1.1623,
+   "inicio": 0.025,
+   "voz": 1.055,
+   "sobra": 2.595,
+   "archivo": "rate-2/n15.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "espejo",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "está",
+     "t": 0.432,
+     "pos": 10,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 0.576,
+     "pos": 15,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 0.672,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "espalda",
+     "t": 0.736,
+     "pos": 20,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El espejo está a tu espalda."
+  },
+  {
+   "id": "n16",
+   "rate": 0,
+   "texto": "En el acero de las puertas te ves borroso.",
+   "hueco": 3.45,
+   "total": 2.36,
+   "inicio": 0.03,
+   "voz": 2.185,
+   "sobra": 1.265,
+   "archivo": "rate-0/n16.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "acero",
+     "t": 0.32,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.58,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 0.7,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "puertas",
+     "t": 0.84,
+     "pos": 19,
+     "largo": 7
+    },
+    {
+     "texto": "te",
+     "t": 1.24,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "ves",
+     "t": 1.46,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "borroso",
+     "t": 1.66,
+     "pos": 34,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "En el acero de las puertas te ves borroso."
+  },
+  {
+   "id": "n16",
+   "rate": 1,
+   "texto": "En el acero de las puertas te ves borroso.",
+   "hueco": 3.45,
+   "total": 2.1203,
+   "inicio": 0.025,
+   "voz": 1.97,
+   "sobra": 1.48,
+   "archivo": "rate-1/n16.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "acero",
+     "t": 0.2857,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.5179,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 0.625,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "puertas",
+     "t": 0.75,
+     "pos": 19,
+     "largo": 7
+    },
+    {
+     "texto": "te",
+     "t": 1.1071,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "ves",
+     "t": 1.3036,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "borroso",
+     "t": 1.4821,
+     "pos": 34,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "En el acero de las puertas te ves borroso."
+  },
+  {
+   "id": "n16",
+   "rate": 2,
+   "texto": "En el acero de las puertas te ves borroso.",
+   "hueco": 3.45,
+   "total": 1.8918,
+   "inicio": 0.015,
+   "voz": 1.745,
+   "sobra": 1.705,
+   "archivo": "rate-2/n16.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "acero",
+     "t": 0.256,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.464,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 0.56,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "puertas",
+     "t": 0.672,
+     "pos": 19,
+     "largo": 7
+    },
+    {
+     "texto": "te",
+     "t": 0.992,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "ves",
+     "t": 1.168,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "borroso",
+     "t": 1.328,
+     "pos": 34,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "En el acero de las puertas te ves borroso."
+  },
+  {
+   "id": "n17",
+   "rate": 0,
+   "texto": "Y a tu lado, otra mancha.",
+   "hueco": 2.65,
+   "total": 2.015,
+   "inicio": 0.03,
+   "voz": 1.86,
+   "sobra": 0.79,
+   "archivo": "rate-0/n17.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "a",
+     "t": 0.1,
+     "pos": 2,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 0.2,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "lado",
+     "t": 0.3,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "otra",
+     "t": 0.86,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "mancha",
+     "t": 1.42,
+     "pos": 18,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y a tu lado, otra mancha."
+  },
+  {
+   "id": "n17",
+   "rate": 1,
+   "texto": "Y a tu lado, otra mancha.",
+   "hueco": 2.65,
+   "total": 1.7986,
+   "inicio": 0.03,
+   "voz": 1.675,
+   "sobra": 0.975,
+   "archivo": "rate-1/n17.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "a",
+     "t": 0.0893,
+     "pos": 2,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 0.1786,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "lado",
+     "t": 0.2679,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "otra",
+     "t": 0.7679,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "mancha",
+     "t": 1.2679,
+     "pos": 18,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y a tu lado, otra mancha."
+  },
+  {
+   "id": "n17",
+   "rate": 2,
+   "texto": "Y a tu lado, otra mancha.",
+   "hueco": 2.65,
+   "total": 1.6202,
+   "inicio": 0.03,
+   "voz": 1.495,
+   "sobra": 1.155,
+   "archivo": "rate-2/n17.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "a",
+     "t": 0.08,
+     "pos": 2,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 0.16,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "lado",
+     "t": 0.24,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "otra",
+     "t": 0.688,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "mancha",
+     "t": 1.136,
+     "pos": 18,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y a tu lado, otra mancha."
+  },
+  {
+   "id": "n18",
+   "rate": 0,
+   "texto": "Más alta que tú.",
+   "hueco": 1.9,
+   "total": 0.975,
+   "inicio": 0.03,
+   "voz": 0.88,
+   "sobra": 1.02,
+   "archivo": "rate-0/n18.wav",
+   "palabras": [
+    {
+     "texto": "Más",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "alta",
+     "t": 0.28,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.52,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "tú",
+     "t": 0.68,
+     "pos": 13,
+     "largo": 2
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Más alta que tú."
+  },
+  {
+   "id": "n18",
+   "rate": 1,
+   "texto": "Más alta que tú.",
+   "hueco": 1.9,
+   "total": 0.8819,
+   "inicio": 0.03,
+   "voz": 0.79,
+   "sobra": 1.11,
+   "archivo": "rate-1/n18.wav",
+   "palabras": [
+    {
+     "texto": "Más",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "alta",
+     "t": 0.25,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.4643,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "tú",
+     "t": 0.6071,
+     "pos": 13,
+     "largo": 2
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Más alta que tú."
+  },
+  {
+   "id": "n18",
+   "rate": 2,
+   "texto": "Más alta que tú.",
+   "hueco": 1.9,
+   "total": 0.785,
+   "inicio": 0.03,
+   "voz": 0.705,
+   "sobra": 1.195,
+   "archivo": "rate-2/n18.wav",
+   "palabras": [
+    {
+     "texto": "Más",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "alta",
+     "t": 0.224,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.416,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "tú",
+     "t": 0.544,
+     "pos": 13,
+     "largo": 2
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Más alta que tú."
+  },
+  {
+   "id": "n19",
+   "rate": 0,
+   "texto": "Se detiene.",
+   "hueco": 2.45,
+   "total": 0.66,
+   "inicio": 0.03,
+   "voz": 0.59,
+   "sobra": 1.86,
+   "archivo": "rate-0/n19.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "detiene",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se detiene."
+  },
+  {
+   "id": "n19",
+   "rate": 1,
+   "texto": "Se detiene.",
+   "hueco": 2.45,
+   "total": 0.5827,
+   "inicio": 0.03,
+   "voz": 0.54,
+   "sobra": 1.91,
+   "archivo": "rate-1/n19.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "detiene",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se detiene."
+  },
+  {
+   "id": "n19",
+   "rate": 2,
+   "texto": "Se detiene.",
+   "hueco": 2.45,
+   "total": 0.5171,
+   "inicio": 0.03,
+   "voz": 0.475,
+   "sobra": 1.975,
+   "archivo": "rate-2/n19.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "detiene",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se detiene."
+  },
+  {
+   "id": "n20",
+   "rate": 0,
+   "texto": "Las puertas se abren.",
+   "hueco": 2.25,
+   "total": 1.005,
+   "inicio": 0.03,
+   "voz": 0.945,
+   "sobra": 1.305,
+   "archivo": "rate-0/n20.wav",
+   "palabras": [
+    {
+     "texto": "Las",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "puertas",
+     "t": 0.2,
+     "pos": 4,
+     "largo": 7
+    },
+    {
+     "texto": "se",
+     "t": 0.5,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "abren",
+     "t": 0.7,
+     "pos": 15,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Las puertas se abren."
+  },
+  {
+   "id": "n20",
+   "rate": 1,
+   "texto": "Las puertas se abren.",
+   "hueco": 2.25,
+   "total": 0.9123,
+   "inicio": 0.03,
+   "voz": 0.85,
+   "sobra": 1.4,
+   "archivo": "rate-1/n20.wav",
+   "palabras": [
+    {
+     "texto": "Las",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "puertas",
+     "t": 0.1786,
+     "pos": 4,
+     "largo": 7
+    },
+    {
+     "texto": "se",
+     "t": 0.4464,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "abren",
+     "t": 0.625,
+     "pos": 15,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Las puertas se abren."
+  },
+  {
+   "id": "n20",
+   "rate": 2,
+   "texto": "Las puertas se abren.",
+   "hueco": 2.25,
+   "total": 0.8101,
+   "inicio": 0.03,
+   "voz": 0.755,
+   "sobra": 1.495,
+   "archivo": "rate-2/n20.wav",
+   "palabras": [
+    {
+     "texto": "Las",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "puertas",
+     "t": 0.16,
+     "pos": 4,
+     "largo": 7
+    },
+    {
+     "texto": "se",
+     "t": 0.4,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "abren",
+     "t": 0.56,
+     "pos": 15,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Las puertas se abren."
+  },
+  {
+   "id": "n21",
+   "rate": 0,
+   "texto": "Afuera no hay número de piso.",
+   "hueco": 2.85,
+   "total": 1.69,
+   "inicio": 0.03,
+   "voz": 1.51,
+   "sobra": 1.34,
+   "archivo": "rate-0/n21.wav",
+   "palabras": [
+    {
+     "texto": "Afuera",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "no",
+     "t": 0.44,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.6,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "número",
+     "t": 0.72,
+     "pos": 14,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.98,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "piso",
+     "t": 1.2,
+     "pos": 24,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Afuera no hay número de piso."
+  },
+  {
+   "id": "n21",
+   "rate": 1,
+   "texto": "Afuera no hay número de piso.",
+   "hueco": 2.85,
+   "total": 1.5239,
+   "inicio": 0.03,
+   "voz": 1.36,
+   "sobra": 1.49,
+   "archivo": "rate-1/n21.wav",
+   "palabras": [
+    {
+     "texto": "Afuera",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "no",
+     "t": 0.3929,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.5357,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "número",
+     "t": 0.6429,
+     "pos": 14,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.875,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "piso",
+     "t": 1.0714,
+     "pos": 24,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Afuera no hay número de piso."
+  },
+  {
+   "id": "n21",
+   "rate": 2,
+   "texto": "Afuera no hay número de piso.",
+   "hueco": 2.85,
+   "total": 1.3591,
+   "inicio": 0.03,
+   "voz": 1.215,
+   "sobra": 1.635,
+   "archivo": "rate-2/n21.wav",
+   "palabras": [
+    {
+     "texto": "Afuera",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "no",
+     "t": 0.352,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.48,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "número",
+     "t": 0.576,
+     "pos": 14,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.784,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "piso",
+     "t": 0.96,
+     "pos": 24,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Afuera no hay número de piso."
+  },
+  {
+   "id": "n22",
+   "rate": 0,
+   "texto": "Regla cuatro. Esperas a que se cierren.",
+   "hueco": 2.9,
+   "total": 2.41,
+   "inicio": 0.03,
+   "voz": 2.355,
+   "sobra": 0.545,
+   "archivo": "rate-0/n22.wav",
+   "palabras": [
+    {
+     "texto": "Regla",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "cuatro",
+     "t": 0.32,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "Esperas",
+     "t": 0.92,
+     "pos": 14,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 1.62,
+     "pos": 22,
+     "largo": 1
+    },
+    {
+     "texto": "que",
+     "t": 1.7,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 1.8,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "cierren",
+     "t": 1.96,
+     "pos": 31,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Regla 4. Esperas a que se cierren."
+  },
+  {
+   "id": "n22",
+   "rate": 1,
+   "texto": "Regla cuatro. Esperas a que se cierren.",
+   "hueco": 2.9,
+   "total": 2.1656,
+   "inicio": 0.03,
+   "voz": 2.11,
+   "sobra": 0.79,
+   "archivo": "rate-1/n22.wav",
+   "palabras": [
+    {
+     "texto": "Regla",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "cuatro",
+     "t": 0.2857,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "Esperas",
+     "t": 0.8214,
+     "pos": 14,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 1.4464,
+     "pos": 22,
+     "largo": 1
+    },
+    {
+     "texto": "que",
+     "t": 1.5179,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 1.6071,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "cierren",
+     "t": 1.75,
+     "pos": 31,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Regla 4. Esperas a que se cierren."
+  },
+  {
+   "id": "n22",
+   "rate": 2,
+   "texto": "Regla cuatro. Esperas a que se cierren.",
+   "hueco": 2.9,
+   "total": 1.928,
+   "inicio": 0.03,
+   "voz": 1.89,
+   "sobra": 1.01,
+   "archivo": "rate-2/n22.wav",
+   "palabras": [
+    {
+     "texto": "Regla",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "cuatro",
+     "t": 0.256,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "Esperas",
+     "t": 0.736,
+     "pos": 14,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 1.296,
+     "pos": 22,
+     "largo": 1
+    },
+    {
+     "texto": "que",
+     "t": 1.36,
+     "pos": 24,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 1.44,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "cierren",
+     "t": 1.568,
+     "pos": 31,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Regla 4. Esperas a que se cierren."
+  },
+  {
+   "id": "n23",
+   "rate": 0,
+   "texto": "El peso baja.",
+   "hueco": 2.85,
+   "total": 0.975,
+   "inicio": 0.03,
+   "voz": 0.795,
+   "sobra": 2.055,
+   "archivo": "rate-0/n23.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "peso",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "baja",
+     "t": 0.42,
+     "pos": 8,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El peso baja."
+  },
+  {
+   "id": "n23",
+   "rate": 1,
+   "texto": "El peso baja.",
+   "hueco": 2.85,
+   "total": 0.8707,
+   "inicio": 0.03,
+   "voz": 0.71,
+   "sobra": 2.14,
+   "archivo": "rate-1/n23.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "peso",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "baja",
+     "t": 0.375,
+     "pos": 8,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El peso baja."
+  },
+  {
+   "id": "n23",
+   "rate": 2,
+   "texto": "El peso baja.",
+   "hueco": 2.85,
+   "total": 0.7798,
+   "inicio": 0.03,
+   "voz": 0.64,
+   "sobra": 2.21,
+   "archivo": "rate-2/n23.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "peso",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "baja",
+     "t": 0.336,
+     "pos": 8,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El peso baja."
+  },
+  {
+   "id": "n24",
+   "rate": 0,
+   "texto": "Setenta.",
+   "hueco": 3.45,
+   "total": 0.985,
+   "inicio": 0.03,
+   "voz": 0.805,
+   "sobra": 2.645,
+   "archivo": "rate-0/n24.wav",
+   "palabras": [
+    {
+     "texto": "Setenta",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Setenta."
+  },
+  {
+   "id": "n24",
+   "rate": 1,
+   "texto": "Setenta.",
+   "hueco": 3.45,
+   "total": 0.8928,
+   "inicio": 0.03,
+   "voz": 0.725,
+   "sobra": 2.725,
+   "archivo": "rate-1/n24.wav",
+   "palabras": [
+    {
+     "texto": "Setenta",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Setenta."
+  },
+  {
+   "id": "n24",
+   "rate": 2,
+   "texto": "Setenta.",
+   "hueco": 3.45,
+   "total": 0.8043,
+   "inicio": 0.015,
+   "voz": 0.655,
+   "sobra": 2.795,
+   "archivo": "rate-2/n24.wav",
+   "palabras": [
+    {
+     "texto": "Setenta",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Setenta."
+  },
+  {
+   "id": "n25",
+   "rate": 0,
+   "texto": "Sigues bajando.",
+   "hueco": 1.85,
+   "total": 0.835,
+   "inicio": 0.03,
+   "voz": 0.785,
+   "sobra": 1.065,
+   "archivo": "rate-0/n25.wav",
+   "palabras": [
+    {
+     "texto": "Sigues",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "bajando",
+     "t": 0.36,
+     "pos": 7,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Sigues bajando."
+  },
+  {
+   "id": "n25",
+   "rate": 1,
+   "texto": "Sigues bajando.",
+   "hueco": 1.85,
+   "total": 0.7628,
+   "inicio": 0.03,
+   "voz": 0.71,
+   "sobra": 1.14,
+   "archivo": "rate-1/n25.wav",
+   "palabras": [
+    {
+     "texto": "Sigues",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "bajando",
+     "t": 0.3214,
+     "pos": 7,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Sigues bajando."
+  },
+  {
+   "id": "n25",
+   "rate": 2,
+   "texto": "Sigues bajando.",
+   "hueco": 1.85,
+   "total": 0.6805,
+   "inicio": 0.03,
+   "voz": 0.63,
+   "sobra": 1.22,
+   "archivo": "rate-2/n25.wav",
+   "palabras": [
+    {
+     "texto": "Sigues",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "bajando",
+     "t": 0.288,
+     "pos": 7,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Sigues bajando."
+  },
+  {
+   "id": "n26",
+   "rate": 0,
+   "texto": "En el acero de las puertas,",
+   "hueco": 1.85,
+   "total": 1.5,
+   "inicio": 0.03,
+   "voz": 1.325,
+   "sobra": 0.525,
+   "archivo": "rate-0/n26.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "acero",
+     "t": 0.26,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.62,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 0.72,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "puertas",
+     "t": 0.88,
+     "pos": 19,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "en el acero de las puertas?"
+  },
+  {
+   "id": "n26",
+   "rate": 1,
+   "texto": "En el acero de las puertas,",
+   "hueco": 1.85,
+   "total": 1.3534,
+   "inicio": 0.03,
+   "voz": 1.195,
+   "sobra": 0.655,
+   "archivo": "rate-1/n26.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "acero",
+     "t": 0.2321,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.5536,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 0.6429,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "puertas",
+     "t": 0.7857,
+     "pos": 19,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "en el acero de las puertas?"
+  },
+  {
+   "id": "n26",
+   "rate": 2,
+   "texto": "En el acero de las puertas,",
+   "hueco": 1.85,
+   "total": 1.2008,
+   "inicio": 0.03,
+   "voz": 1.06,
+   "sobra": 0.79,
+   "archivo": "rate-2/n26.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "acero",
+     "t": 0.208,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.496,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 0.576,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "puertas",
+     "t": 0.704,
+     "pos": 19,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "en el acero de las puertas?"
+  },
+  {
+   "id": "n27",
+   "rate": 0,
+   "texto": "ya no hay nadie.",
+   "hueco": 1.45,
+   "total": 0.82,
+   "inicio": 0.03,
+   "voz": 0.725,
+   "sobra": 0.725,
+   "archivo": "rate-0/n27.wav",
+   "palabras": [
+    {
+     "texto": "ya",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "no",
+     "t": 0.14,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.3,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "nadie",
+     "t": 0.44,
+     "pos": 10,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ya no hay nadie."
+  },
+  {
+   "id": "n27",
+   "rate": 1,
+   "texto": "ya no hay nadie.",
+   "hueco": 1.45,
+   "total": 0.723,
+   "inicio": 0.03,
+   "voz": 0.655,
+   "sobra": 0.795,
+   "archivo": "rate-1/n27.wav",
+   "palabras": [
+    {
+     "texto": "ya",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "no",
+     "t": 0.125,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.2679,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "nadie",
+     "t": 0.3929,
+     "pos": 10,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ya no hay nadie."
+  },
+  {
+   "id": "n27",
+   "rate": 2,
+   "texto": "ya no hay nadie.",
+   "hueco": 1.45,
+   "total": 0.6404,
+   "inicio": 0.03,
+   "voz": 0.585,
+   "sobra": 0.865,
+   "archivo": "rate-2/n27.wav",
+   "palabras": [
+    {
+     "texto": "ya",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "no",
+     "t": 0.112,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 0.24,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "nadie",
+     "t": 0.352,
+     "pos": 10,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ya no hay nadie."
+  }
+ ]
+}

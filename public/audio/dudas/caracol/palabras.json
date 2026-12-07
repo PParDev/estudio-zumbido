@@ -1,0 +1,2031 @@
+{
+  "video": "caracol (prueba, 95.24 s)",
+  "generado": "2026-12-07T04:26:06.564Z",
+  "tiempo": "segundos del video (95.24 s = 2857 cuadros a 30 fps)",
+  "nota": "inicio = Whisper alineado sobre la toma, colocado donde el guion pone el inicio de la frase. cuadro = floor(t × 30).",
+  "voz": "plancton, Qwen3-TTS local",
+  "frases": [
+    {
+      "id": "N1",
+      "texto": "Tilo sacude el librero… y encuentra un caracol enorme.",
+      "renglones": [
+        "Tilo sacude el librero… y encuentra un caracol enorme."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 0.169,
+      "fin": 3.242,
+      "tope": 3.245,
+      "palabras": [
+        {
+          "texto": "Tilo",
+          "renglon": 0,
+          "inicio": 0.169,
+          "fin": 0.389,
+          "cuadroInicio": 5,
+          "cuadroFin": 11,
+          "dice": "Tilo"
+        },
+        {
+          "texto": "sacude",
+          "renglon": 0,
+          "inicio": 0.389,
+          "fin": 0.869,
+          "cuadroInicio": 11,
+          "cuadroFin": 26,
+          "dice": "sacude"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 0.869,
+          "fin": 0.989,
+          "cuadroInicio": 26,
+          "cuadroFin": 29,
+          "dice": "el"
+        },
+        {
+          "texto": "librero…",
+          "renglon": 0,
+          "inicio": 0.989,
+          "fin": 1.389,
+          "cuadroInicio": 29,
+          "cuadroFin": 41,
+          "dice": "librero"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 1.389,
+          "fin": 1.809,
+          "cuadroInicio": 41,
+          "cuadroFin": 54,
+          "dice": "y"
+        },
+        {
+          "texto": "encuentra",
+          "renglon": 0,
+          "inicio": 1.809,
+          "fin": 2.189,
+          "cuadroInicio": 54,
+          "cuadroFin": 65,
+          "dice": "encuentra"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 2.189,
+          "fin": 2.329,
+          "cuadroInicio": 65,
+          "cuadroFin": 69,
+          "dice": "un"
+        },
+        {
+          "texto": "caracol",
+          "renglon": 0,
+          "inicio": 2.329,
+          "fin": 2.789,
+          "cuadroInicio": 69,
+          "cuadroFin": 83,
+          "dice": "caracol"
+        },
+        {
+          "texto": "enorme.",
+          "renglon": 0,
+          "inicio": 2.789,
+          "fin": 3.242,
+          "cuadroInicio": 83,
+          "cuadroFin": 97,
+          "dice": "enorme"
+        }
+      ]
+    },
+    {
+      "id": "N2",
+      "texto": "Se lo acerca a la oreja… y se oye el mar. Aquí. En una sala.",
+      "renglones": [
+        "Se lo acerca a la oreja… y se oye el mar. Aquí. En una sala."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 4.532,
+      "fin": 8.711,
+      "tope": 8.715,
+      "palabras": [
+        {
+          "texto": "Se",
+          "renglon": 0,
+          "inicio": 4.532,
+          "fin": 4.692,
+          "cuadroInicio": 135,
+          "cuadroFin": 140,
+          "dice": "Se"
+        },
+        {
+          "texto": "lo",
+          "renglon": 0,
+          "inicio": 4.692,
+          "fin": 4.812,
+          "cuadroInicio": 140,
+          "cuadroFin": 144,
+          "dice": "lo"
+        },
+        {
+          "texto": "acerca",
+          "renglon": 0,
+          "inicio": 4.812,
+          "fin": 5.172,
+          "cuadroInicio": 144,
+          "cuadroFin": 155,
+          "dice": "acerca"
+        },
+        {
+          "texto": "a",
+          "renglon": 0,
+          "inicio": 5.172,
+          "fin": 5.332,
+          "cuadroInicio": 155,
+          "cuadroFin": 159,
+          "dice": "a"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 5.332,
+          "fin": 5.392,
+          "cuadroInicio": 159,
+          "cuadroFin": 161,
+          "dice": "la"
+        },
+        {
+          "texto": "oreja…",
+          "renglon": 0,
+          "inicio": 5.392,
+          "fin": 5.792,
+          "cuadroInicio": 161,
+          "cuadroFin": 173,
+          "dice": "oreja"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 5.792,
+          "fin": 6.212,
+          "cuadroInicio": 173,
+          "cuadroFin": 186,
+          "dice": "y"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 6.212,
+          "fin": 6.452,
+          "cuadroInicio": 186,
+          "cuadroFin": 193,
+          "dice": "se"
+        },
+        {
+          "texto": "oye",
+          "renglon": 0,
+          "inicio": 6.452,
+          "fin": 6.712,
+          "cuadroInicio": 193,
+          "cuadroFin": 201,
+          "dice": "oye"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 6.712,
+          "fin": 6.892,
+          "cuadroInicio": 201,
+          "cuadroFin": 206,
+          "dice": "el"
+        },
+        {
+          "texto": "mar.",
+          "renglon": 0,
+          "inicio": 6.892,
+          "fin": 7.292,
+          "cuadroInicio": 206,
+          "cuadroFin": 218,
+          "dice": "mar"
+        },
+        {
+          "texto": "Aquí.",
+          "renglon": 0,
+          "inicio": 7.292,
+          "fin": 7.902,
+          "cuadroInicio": 218,
+          "cuadroFin": 237,
+          "dice": "Aquí"
+        },
+        {
+          "texto": "En",
+          "renglon": 0,
+          "inicio": 7.932,
+          "fin": 8.172,
+          "cuadroInicio": 237,
+          "cuadroFin": 245,
+          "dice": "En"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 8.172,
+          "fin": 8.352,
+          "cuadroInicio": 245,
+          "cuadroFin": 250,
+          "dice": "una"
+        },
+        {
+          "texto": "sala.",
+          "renglon": 0,
+          "inicio": 8.352,
+          "fin": 8.711,
+          "cuadroInicio": 250,
+          "cuadroFin": 261,
+          "dice": "sala"
+        }
+      ]
+    },
+    {
+      "id": "N3",
+      "texto": "Quiere oírlo mejor, pero la casa hace ruido.",
+      "renglones": [
+        "Quiere oírlo mejor, pero la casa hace ruido."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 9.282,
+      "fin": 12.051,
+      "tope": 12.055,
+      "palabras": [
+        {
+          "texto": "Quiere",
+          "renglon": 0,
+          "inicio": 9.282,
+          "fin": 9.502,
+          "cuadroInicio": 278,
+          "cuadroFin": 285,
+          "dice": "Quiere"
+        },
+        {
+          "texto": "oírlo",
+          "renglon": 0,
+          "inicio": 9.502,
+          "fin": 9.862,
+          "cuadroInicio": 285,
+          "cuadroFin": 295,
+          "dice": "oírlo"
+        },
+        {
+          "texto": "mejor,",
+          "renglon": 0,
+          "inicio": 9.862,
+          "fin": 10.247,
+          "cuadroInicio": 295,
+          "cuadroFin": 307,
+          "dice": "mejor"
+        },
+        {
+          "texto": "pero",
+          "renglon": 0,
+          "inicio": 10.442,
+          "fin": 10.982,
+          "cuadroInicio": 313,
+          "cuadroFin": 329,
+          "dice": "pero"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 10.982,
+          "fin": 11.142,
+          "cuadroInicio": 329,
+          "cuadroFin": 334,
+          "dice": "la"
+        },
+        {
+          "texto": "casa",
+          "renglon": 0,
+          "inicio": 11.142,
+          "fin": 11.402,
+          "cuadroInicio": 334,
+          "cuadroFin": 342,
+          "dice": "casa"
+        },
+        {
+          "texto": "hace",
+          "renglon": 0,
+          "inicio": 11.402,
+          "fin": 11.642,
+          "cuadroInicio": 342,
+          "cuadroFin": 349,
+          "dice": "hace"
+        },
+        {
+          "texto": "ruido.",
+          "renglon": 0,
+          "inicio": 11.642,
+          "fin": 12.051,
+          "cuadroInicio": 349,
+          "cuadroFin": 361,
+          "dice": "ruido"
+        }
+      ]
+    },
+    {
+      "id": "N4",
+      "texto": "Tilo pide silencio… y la casa le hace caso.",
+      "renglones": [
+        "Tilo pide silencio… y la casa le hace caso."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 13.128,
+      "fin": 15.847,
+      "tope": 15.85,
+      "palabras": [
+        {
+          "texto": "Tilo",
+          "renglon": 0,
+          "inicio": 13.128,
+          "fin": 13.388,
+          "cuadroInicio": 393,
+          "cuadroFin": 401,
+          "dice": "Tilo"
+        },
+        {
+          "texto": "pide",
+          "renglon": 0,
+          "inicio": 13.388,
+          "fin": 13.688,
+          "cuadroInicio": 401,
+          "cuadroFin": 410,
+          "dice": "pide"
+        },
+        {
+          "texto": "silencio…",
+          "renglon": 0,
+          "inicio": 13.688,
+          "fin": 14.208,
+          "cuadroInicio": 410,
+          "cuadroFin": 426,
+          "dice": "silencio"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 14.208,
+          "fin": 14.468,
+          "cuadroInicio": 426,
+          "cuadroFin": 434,
+          "dice": "y"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 14.468,
+          "fin": 14.608,
+          "cuadroInicio": 434,
+          "cuadroFin": 438,
+          "dice": "la"
+        },
+        {
+          "texto": "casa",
+          "renglon": 0,
+          "inicio": 14.608,
+          "fin": 14.908,
+          "cuadroInicio": 438,
+          "cuadroFin": 447,
+          "dice": "casa"
+        },
+        {
+          "texto": "le",
+          "renglon": 0,
+          "inicio": 14.908,
+          "fin": 15.208,
+          "cuadroInicio": 447,
+          "cuadroFin": 456,
+          "dice": "le"
+        },
+        {
+          "texto": "hace",
+          "renglon": 0,
+          "inicio": 15.208,
+          "fin": 15.448,
+          "cuadroInicio": 456,
+          "cuadroFin": 463,
+          "dice": "hace"
+        },
+        {
+          "texto": "caso.",
+          "renglon": 0,
+          "inicio": 15.448,
+          "fin": 15.847,
+          "cuadroInicio": 463,
+          "cuadroFin": 475,
+          "dice": "caso"
+        }
+      ]
+    },
+    {
+      "id": "N5",
+      "texto": "Y el mar… se apagó.",
+      "renglones": [
+        "Y el mar… se apagó."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 17.418,
+      "fin": 18.852,
+      "tope": 18.855,
+      "palabras": [
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 17.418,
+          "fin": 17.578,
+          "cuadroInicio": 522,
+          "cuadroFin": 527,
+          "dice": "Y"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 17.578,
+          "fin": 17.738,
+          "cuadroInicio": 527,
+          "cuadroFin": 532,
+          "dice": "el"
+        },
+        {
+          "texto": "mar…",
+          "renglon": 0,
+          "inicio": 17.738,
+          "fin": 17.958,
+          "cuadroInicio": 532,
+          "cuadroFin": 538,
+          "dice": "mar"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 17.958,
+          "fin": 18.438,
+          "cuadroInicio": 538,
+          "cuadroFin": 553,
+          "dice": "se"
+        },
+        {
+          "texto": "apagó.",
+          "renglon": 0,
+          "inicio": 18.438,
+          "fin": 18.852,
+          "cuadroInicio": 553,
+          "cuadroFin": 565,
+          "dice": "apagó"
+        }
+      ]
+    },
+    {
+      "id": "N6",
+      "texto": "Primer mito: el caracol no guarda el mar. Adentro, nomás polvo.",
+      "renglones": [
+        "Primer mito: el caracol no guarda el mar. Adentro, nomás polvo."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 19.552,
+      "fin": 23.994,
+      "tope": 24,
+      "palabras": [
+        {
+          "texto": "Primer",
+          "renglon": 0,
+          "inicio": 19.552,
+          "fin": 20.07,
+          "cuadroInicio": 586,
+          "cuadroFin": 602,
+          "dice": "Primer"
+        },
+        {
+          "texto": "mito:",
+          "renglon": 0,
+          "inicio": 20.07,
+          "fin": 20.441,
+          "cuadroInicio": 602,
+          "cuadroFin": 613,
+          "dice": "mito"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 20.441,
+          "fin": 20.663,
+          "cuadroInicio": 613,
+          "cuadroFin": 619,
+          "dice": "el"
+        },
+        {
+          "texto": "caracol",
+          "renglon": 0,
+          "inicio": 20.663,
+          "fin": 21.256,
+          "cuadroInicio": 619,
+          "cuadroFin": 637,
+          "dice": "caracol"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 21.256,
+          "fin": 21.478,
+          "cuadroInicio": 637,
+          "cuadroFin": 644,
+          "dice": "no"
+        },
+        {
+          "texto": "guarda",
+          "renglon": 0,
+          "inicio": 21.478,
+          "fin": 21.997,
+          "cuadroInicio": 644,
+          "cuadroFin": 659,
+          "dice": "guarda"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 21.997,
+          "fin": 22.219,
+          "cuadroInicio": 659,
+          "cuadroFin": 666,
+          "dice": "el"
+        },
+        {
+          "texto": "mar.",
+          "renglon": 0,
+          "inicio": 22.219,
+          "fin": 22.465,
+          "cuadroInicio": 666,
+          "cuadroFin": 673,
+          "dice": "mar"
+        },
+        {
+          "texto": "Adentro,",
+          "renglon": 0,
+          "inicio": 22.515,
+          "fin": 23.108,
+          "cuadroInicio": 675,
+          "cuadroFin": 693,
+          "dice": "Adentro"
+        },
+        {
+          "texto": "nomás",
+          "renglon": 0,
+          "inicio": 23.108,
+          "fin": 23.552,
+          "cuadroInicio": 693,
+          "cuadroFin": 706,
+          "dice": "nomás"
+        },
+        {
+          "texto": "polvo.",
+          "renglon": 0,
+          "inicio": 23.552,
+          "fin": 23.994,
+          "cuadroInicio": 706,
+          "cuadroFin": 719,
+          "dice": "polvo"
+        }
+      ]
+    },
+    {
+      "id": "N7",
+      "texto": "Segundo mito: tu sangre. La de Tilo sigue corriendo, y más si brinca… y el caracol, callado.",
+      "renglones": [
+        "Segundo mito: tu sangre. La de Tilo sigue corriendo, y más si brinca… y el caracol, callado."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 24.368,
+      "fin": 31.452,
+      "tope": 31.455,
+      "palabras": [
+        {
+          "texto": "Segundo",
+          "renglon": 0,
+          "inicio": 24.368,
+          "fin": 24.808,
+          "cuadroInicio": 731,
+          "cuadroFin": 744,
+          "dice": "Segundo"
+        },
+        {
+          "texto": "mito:",
+          "renglon": 0,
+          "inicio": 24.808,
+          "fin": 25.218,
+          "cuadroInicio": 744,
+          "cuadroFin": 756,
+          "dice": "mito"
+        },
+        {
+          "texto": "tu",
+          "renglon": 0,
+          "inicio": 25.428,
+          "fin": 25.728,
+          "cuadroInicio": 762,
+          "cuadroFin": 771,
+          "dice": "tu"
+        },
+        {
+          "texto": "sangre.",
+          "renglon": 0,
+          "inicio": 25.728,
+          "fin": 26.608,
+          "cuadroInicio": 771,
+          "cuadroFin": 798,
+          "dice": "sangre"
+        },
+        {
+          "texto": "La",
+          "renglon": 0,
+          "inicio": 26.608,
+          "fin": 26.768,
+          "cuadroInicio": 798,
+          "cuadroFin": 803,
+          "dice": "La"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 26.768,
+          "fin": 26.933,
+          "cuadroInicio": 803,
+          "cuadroFin": 807,
+          "dice": "de"
+        },
+        {
+          "texto": "Tilo",
+          "renglon": 0,
+          "inicio": 26.968,
+          "fin": 27.188,
+          "cuadroInicio": 809,
+          "cuadroFin": 815,
+          "dice": "Tilo"
+        },
+        {
+          "texto": "sigue",
+          "renglon": 0,
+          "inicio": 27.188,
+          "fin": 27.448,
+          "cuadroInicio": 815,
+          "cuadroFin": 823,
+          "dice": "sigue"
+        },
+        {
+          "texto": "corriendo,",
+          "renglon": 0,
+          "inicio": 27.448,
+          "fin": 28.083,
+          "cuadroInicio": 823,
+          "cuadroFin": 842,
+          "dice": "corriendo"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 28.128,
+          "fin": 28.368,
+          "cuadroInicio": 843,
+          "cuadroFin": 851,
+          "dice": "y"
+        },
+        {
+          "texto": "más",
+          "renglon": 0,
+          "inicio": 28.368,
+          "fin": 28.648,
+          "cuadroInicio": 851,
+          "cuadroFin": 859,
+          "dice": "más"
+        },
+        {
+          "texto": "si",
+          "renglon": 0,
+          "inicio": 28.648,
+          "fin": 28.948,
+          "cuadroInicio": 859,
+          "cuadroFin": 868,
+          "dice": "si"
+        },
+        {
+          "texto": "brinca…",
+          "renglon": 0,
+          "inicio": 28.948,
+          "fin": 29.328,
+          "cuadroInicio": 868,
+          "cuadroFin": 879,
+          "dice": "brinca"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 29.328,
+          "fin": 29.908,
+          "cuadroInicio": 879,
+          "cuadroFin": 897,
+          "dice": "y"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 29.908,
+          "fin": 30.048,
+          "cuadroInicio": 897,
+          "cuadroFin": 901,
+          "dice": "el"
+        },
+        {
+          "texto": "caracol,",
+          "renglon": 0,
+          "inicio": 30.048,
+          "fin": 30.588,
+          "cuadroInicio": 901,
+          "cuadroFin": 917,
+          "dice": "caracol"
+        },
+        {
+          "texto": "callado.",
+          "renglon": 0,
+          "inicio": 30.588,
+          "fin": 31.452,
+          "cuadroInicio": 917,
+          "cuadroFin": 943,
+          "dice": "callado"
+        }
+      ]
+    },
+    {
+      "id": "N8",
+      "texto": "La pista es el silencio: con poco ruido, poco mar.",
+      "renglones": [
+        "La pista es el silencio: con poco ruido, poco mar."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 31.924,
+      "fin": 35.116,
+      "tope": 35.12,
+      "palabras": [
+        {
+          "texto": "La",
+          "renglon": 0,
+          "inicio": 31.924,
+          "fin": 32.104,
+          "cuadroInicio": 957,
+          "cuadroFin": 963,
+          "dice": "La"
+        },
+        {
+          "texto": "pista",
+          "renglon": 0,
+          "inicio": 32.104,
+          "fin": 32.384,
+          "cuadroInicio": 963,
+          "cuadroFin": 971,
+          "dice": "pista"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 32.384,
+          "fin": 32.584,
+          "cuadroInicio": 971,
+          "cuadroFin": 977,
+          "dice": "es"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 32.584,
+          "fin": 32.704,
+          "cuadroInicio": 977,
+          "cuadroFin": 981,
+          "dice": "el"
+        },
+        {
+          "texto": "silencio:",
+          "renglon": 0,
+          "inicio": 32.704,
+          "fin": 33.279,
+          "cuadroInicio": 981,
+          "cuadroFin": 998,
+          "dice": "silencio"
+        },
+        {
+          "texto": "con",
+          "renglon": 0,
+          "inicio": 33.364,
+          "fin": 33.604,
+          "cuadroInicio": 1000,
+          "cuadroFin": 1008,
+          "dice": "con"
+        },
+        {
+          "texto": "poco",
+          "renglon": 0,
+          "inicio": 33.604,
+          "fin": 33.904,
+          "cuadroInicio": 1008,
+          "cuadroFin": 1017,
+          "dice": "poco"
+        },
+        {
+          "texto": "ruido,",
+          "renglon": 0,
+          "inicio": 33.904,
+          "fin": 34.334,
+          "cuadroInicio": 1017,
+          "cuadroFin": 1030,
+          "dice": "ruido"
+        },
+        {
+          "texto": "poco",
+          "renglon": 0,
+          "inicio": 34.464,
+          "fin": 34.804,
+          "cuadroInicio": 1033,
+          "cuadroFin": 1044,
+          "dice": "poco"
+        },
+        {
+          "texto": "mar.",
+          "renglon": 0,
+          "inicio": 34.804,
+          "fin": 35.116,
+          "cuadroInicio": 1044,
+          "cuadroFin": 1053,
+          "dice": "mar"
+        }
+      ]
+    },
+    {
+      "id": "N9",
+      "texto": "El caracol no hace ruido: atrapa el que ya hay. El refri, el viento, los tubos del agua.",
+      "renglones": [
+        "El caracol no hace ruido: atrapa el que ya hay. El refri, el viento, los tubos del agua."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 36.087,
+      "fin": 42.908,
+      "tope": 42.915,
+      "palabras": [
+        {
+          "texto": "El",
+          "renglon": 0,
+          "inicio": 36.087,
+          "fin": 36.247,
+          "cuadroInicio": 1082,
+          "cuadroFin": 1087,
+          "dice": "El"
+        },
+        {
+          "texto": "caracol",
+          "renglon": 0,
+          "inicio": 36.247,
+          "fin": 36.707,
+          "cuadroInicio": 1087,
+          "cuadroFin": 1101,
+          "dice": "caracol"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 36.707,
+          "fin": 37.007,
+          "cuadroInicio": 1101,
+          "cuadroFin": 1110,
+          "dice": "no"
+        },
+        {
+          "texto": "hace",
+          "renglon": 0,
+          "inicio": 37.007,
+          "fin": 37.267,
+          "cuadroInicio": 1110,
+          "cuadroFin": 1118,
+          "dice": "hace"
+        },
+        {
+          "texto": "ruido:",
+          "renglon": 0,
+          "inicio": 37.267,
+          "fin": 37.967,
+          "cuadroInicio": 1118,
+          "cuadroFin": 1139,
+          "dice": "ruido"
+        },
+        {
+          "texto": "atrapa",
+          "renglon": 0,
+          "inicio": 37.967,
+          "fin": 38.547,
+          "cuadroInicio": 1139,
+          "cuadroFin": 1156,
+          "dice": "atrapa"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 38.547,
+          "fin": 38.767,
+          "cuadroInicio": 1156,
+          "cuadroFin": 1163,
+          "dice": "el"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 38.767,
+          "fin": 38.887,
+          "cuadroInicio": 1163,
+          "cuadroFin": 1166,
+          "dice": "que"
+        },
+        {
+          "texto": "ya",
+          "renglon": 0,
+          "inicio": 38.887,
+          "fin": 39.047,
+          "cuadroInicio": 1166,
+          "cuadroFin": 1171,
+          "dice": "ya"
+        },
+        {
+          "texto": "hay.",
+          "renglon": 0,
+          "inicio": 39.047,
+          "fin": 39.667,
+          "cuadroInicio": 1171,
+          "cuadroFin": 1190,
+          "dice": "hay"
+        },
+        {
+          "texto": "El",
+          "renglon": 0,
+          "inicio": 39.667,
+          "fin": 40.127,
+          "cuadroInicio": 1190,
+          "cuadroFin": 1203,
+          "dice": "El"
+        },
+        {
+          "texto": "refri,",
+          "renglon": 0,
+          "inicio": 40.127,
+          "fin": 40.767,
+          "cuadroInicio": 1203,
+          "cuadroFin": 1223,
+          "dice": "refri"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 40.767,
+          "fin": 41.107,
+          "cuadroInicio": 1223,
+          "cuadroFin": 1233,
+          "dice": "el"
+        },
+        {
+          "texto": "viento,",
+          "renglon": 0,
+          "inicio": 41.107,
+          "fin": 41.827,
+          "cuadroInicio": 1233,
+          "cuadroFin": 1254,
+          "dice": "viento"
+        },
+        {
+          "texto": "los",
+          "renglon": 0,
+          "inicio": 41.827,
+          "fin": 41.987,
+          "cuadroInicio": 1254,
+          "cuadroFin": 1259,
+          "dice": "los"
+        },
+        {
+          "texto": "tubos",
+          "renglon": 0,
+          "inicio": 41.987,
+          "fin": 42.387,
+          "cuadroInicio": 1259,
+          "cuadroFin": 1271,
+          "dice": "tubos"
+        },
+        {
+          "texto": "del",
+          "renglon": 0,
+          "inicio": 42.387,
+          "fin": 42.547,
+          "cuadroInicio": 1271,
+          "cuadroFin": 1276,
+          "dice": "del"
+        },
+        {
+          "texto": "agua.",
+          "renglon": 0,
+          "inicio": 42.547,
+          "fin": 42.908,
+          "cuadroInicio": 1276,
+          "cuadroFin": 1287,
+          "dice": "agua"
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "texto": "Ese ruido rebota en sus paredes duras: unos tonos se apagan y otros crecen. Eso es resonar.",
+      "renglones": [
+        "Ese ruido rebota en sus paredes duras: unos tonos se apagan y otros crecen. Eso es resonar."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 43.482,
+      "fin": 49.593,
+      "tope": 49.6,
+      "palabras": [
+        {
+          "texto": "Ese",
+          "renglon": 0,
+          "inicio": 43.482,
+          "fin": 43.762,
+          "cuadroInicio": 1304,
+          "cuadroFin": 1312,
+          "dice": "Ese"
+        },
+        {
+          "texto": "ruido",
+          "renglon": 0,
+          "inicio": 43.762,
+          "fin": 44.022,
+          "cuadroInicio": 1312,
+          "cuadroFin": 1320,
+          "dice": "ruido"
+        },
+        {
+          "texto": "rebota",
+          "renglon": 0,
+          "inicio": 44.022,
+          "fin": 44.482,
+          "cuadroInicio": 1320,
+          "cuadroFin": 1334,
+          "dice": "rebota"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 44.482,
+          "fin": 44.582,
+          "cuadroInicio": 1334,
+          "cuadroFin": 1337,
+          "dice": "en"
+        },
+        {
+          "texto": "sus",
+          "renglon": 0,
+          "inicio": 44.582,
+          "fin": 44.742,
+          "cuadroInicio": 1337,
+          "cuadroFin": 1342,
+          "dice": "sus"
+        },
+        {
+          "texto": "paredes",
+          "renglon": 0,
+          "inicio": 44.742,
+          "fin": 45.162,
+          "cuadroInicio": 1342,
+          "cuadroFin": 1354,
+          "dice": "paredes"
+        },
+        {
+          "texto": "duras:",
+          "renglon": 0,
+          "inicio": 45.162,
+          "fin": 45.942,
+          "cuadroInicio": 1354,
+          "cuadroFin": 1378,
+          "dice": "duras"
+        },
+        {
+          "texto": "unos",
+          "renglon": 0,
+          "inicio": 45.942,
+          "fin": 46.242,
+          "cuadroInicio": 1378,
+          "cuadroFin": 1387,
+          "dice": "unos"
+        },
+        {
+          "texto": "tonos",
+          "renglon": 0,
+          "inicio": 46.242,
+          "fin": 46.522,
+          "cuadroInicio": 1387,
+          "cuadroFin": 1395,
+          "dice": "tonos"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 46.522,
+          "fin": 46.662,
+          "cuadroInicio": 1395,
+          "cuadroFin": 1399,
+          "dice": "se"
+        },
+        {
+          "texto": "apagan",
+          "renglon": 0,
+          "inicio": 46.662,
+          "fin": 47.062,
+          "cuadroInicio": 1399,
+          "cuadroFin": 1411,
+          "dice": "apagan"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 47.062,
+          "fin": 47.362,
+          "cuadroInicio": 1411,
+          "cuadroFin": 1420,
+          "dice": "y"
+        },
+        {
+          "texto": "otros",
+          "renglon": 0,
+          "inicio": 47.362,
+          "fin": 47.642,
+          "cuadroInicio": 1420,
+          "cuadroFin": 1429,
+          "dice": "otros"
+        },
+        {
+          "texto": "crecen.",
+          "renglon": 0,
+          "inicio": 47.642,
+          "fin": 48.662,
+          "cuadroInicio": 1429,
+          "cuadroFin": 1459,
+          "dice": "crecen"
+        },
+        {
+          "texto": "Eso",
+          "renglon": 0,
+          "inicio": 48.662,
+          "fin": 48.842,
+          "cuadroInicio": 1459,
+          "cuadroFin": 1465,
+          "dice": "Eso"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 48.842,
+          "fin": 49.022,
+          "cuadroInicio": 1465,
+          "cuadroFin": 1470,
+          "dice": "es"
+        },
+        {
+          "texto": "resonar.",
+          "renglon": 0,
+          "inicio": 49.022,
+          "fin": 49.593,
+          "cuadroInicio": 1470,
+          "cuadroFin": 1487,
+          "dice": "resonar"
+        }
+      ]
+    },
+    {
+      "id": "N11",
+      "texto": "Y los que crecen suelen ser graves, como el rumor de las olas.",
+      "renglones": [
+        "Y los que crecen suelen ser graves, como el rumor de las olas."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 50.069,
+      "fin": 53.354,
+      "tope": 53.355,
+      "palabras": [
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 50.069,
+          "fin": 50.169,
+          "cuadroInicio": 1502,
+          "cuadroFin": 1505,
+          "dice": "Y"
+        },
+        {
+          "texto": "los",
+          "renglon": 0,
+          "inicio": 50.169,
+          "fin": 50.349,
+          "cuadroInicio": 1505,
+          "cuadroFin": 1510,
+          "dice": "los"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 50.349,
+          "fin": 50.489,
+          "cuadroInicio": 1510,
+          "cuadroFin": 1514,
+          "dice": "que"
+        },
+        {
+          "texto": "crecen",
+          "renglon": 0,
+          "inicio": 50.489,
+          "fin": 50.869,
+          "cuadroInicio": 1514,
+          "cuadroFin": 1526,
+          "dice": "crecen"
+        },
+        {
+          "texto": "suelen",
+          "renglon": 0,
+          "inicio": 50.869,
+          "fin": 51.209,
+          "cuadroInicio": 1526,
+          "cuadroFin": 1536,
+          "dice": "suelen"
+        },
+        {
+          "texto": "ser",
+          "renglon": 0,
+          "inicio": 51.209,
+          "fin": 51.469,
+          "cuadroInicio": 1536,
+          "cuadroFin": 1544,
+          "dice": "ser"
+        },
+        {
+          "texto": "graves,",
+          "renglon": 0,
+          "inicio": 51.469,
+          "fin": 52.059,
+          "cuadroInicio": 1544,
+          "cuadroFin": 1561,
+          "dice": "graves"
+        },
+        {
+          "texto": "como",
+          "renglon": 0,
+          "inicio": 52.069,
+          "fin": 52.349,
+          "cuadroInicio": 1562,
+          "cuadroFin": 1570,
+          "dice": "como"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 52.349,
+          "fin": 52.469,
+          "cuadroInicio": 1570,
+          "cuadroFin": 1574,
+          "dice": "el"
+        },
+        {
+          "texto": "rumor",
+          "renglon": 0,
+          "inicio": 52.469,
+          "fin": 52.709,
+          "cuadroInicio": 1574,
+          "cuadroFin": 1581,
+          "dice": "rumor"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 52.709,
+          "fin": 52.849,
+          "cuadroInicio": 1581,
+          "cuadroFin": 1585,
+          "dice": "de"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 52.849,
+          "fin": 53.009,
+          "cuadroInicio": 1585,
+          "cuadroFin": 1590,
+          "dice": "las"
+        },
+        {
+          "texto": "olas.",
+          "renglon": 0,
+          "inicio": 53.009,
+          "fin": 53.354,
+          "cuadroInicio": 1590,
+          "cuadroFin": 1600,
+          "dice": "olas"
+        }
+      ]
+    },
+    {
+      "id": "N12",
+      "texto": "Y como sabes que viene de la playa, tu cabeza pone el resto.",
+      "renglones": [
+        "Y como sabes que viene de la playa, tu cabeza pone el resto."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 54.524,
+      "fin": 57.489,
+      "tope": 57.49,
+      "palabras": [
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 54.524,
+          "fin": 54.624,
+          "cuadroInicio": 1635,
+          "cuadroFin": 1638,
+          "dice": "Y"
+        },
+        {
+          "texto": "como",
+          "renglon": 0,
+          "inicio": 54.624,
+          "fin": 54.864,
+          "cuadroInicio": 1638,
+          "cuadroFin": 1645,
+          "dice": "como"
+        },
+        {
+          "texto": "sabes",
+          "renglon": 0,
+          "inicio": 54.864,
+          "fin": 55.204,
+          "cuadroInicio": 1645,
+          "cuadroFin": 1656,
+          "dice": "sabes"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 55.204,
+          "fin": 55.364,
+          "cuadroInicio": 1656,
+          "cuadroFin": 1660,
+          "dice": "que"
+        },
+        {
+          "texto": "viene",
+          "renglon": 0,
+          "inicio": 55.364,
+          "fin": 55.564,
+          "cuadroInicio": 1660,
+          "cuadroFin": 1666,
+          "dice": "viene"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 55.564,
+          "fin": 55.684,
+          "cuadroInicio": 1666,
+          "cuadroFin": 1670,
+          "dice": "de"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 55.684,
+          "fin": 55.784,
+          "cuadroInicio": 1670,
+          "cuadroFin": 1673,
+          "dice": "la"
+        },
+        {
+          "texto": "playa,",
+          "renglon": 0,
+          "inicio": 55.784,
+          "fin": 56.149,
+          "cuadroInicio": 1673,
+          "cuadroFin": 1684,
+          "dice": "playa"
+        },
+        {
+          "texto": "tu",
+          "renglon": 0,
+          "inicio": 56.204,
+          "fin": 56.264,
+          "cuadroInicio": 1686,
+          "cuadroFin": 1687,
+          "dice": "tu"
+        },
+        {
+          "texto": "cabeza",
+          "renglon": 0,
+          "inicio": 56.264,
+          "fin": 56.624,
+          "cuadroInicio": 1687,
+          "cuadroFin": 1698,
+          "dice": "cabeza"
+        },
+        {
+          "texto": "pone",
+          "renglon": 0,
+          "inicio": 56.624,
+          "fin": 56.984,
+          "cuadroInicio": 1698,
+          "cuadroFin": 1709,
+          "dice": "pone"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 56.984,
+          "fin": 57.184,
+          "cuadroInicio": 1709,
+          "cuadroFin": 1715,
+          "dice": "el"
+        },
+        {
+          "texto": "resto.",
+          "renglon": 0,
+          "inicio": 57.184,
+          "fin": 57.489,
+          "cuadroInicio": 1715,
+          "cuadroFin": 1724,
+          "dice": "resto"
+        }
+      ]
+    },
+    {
+      "id": "N13",
+      "texto": "Un vaso o tu mano ahuecada hacen lo mismo. Cada hueco suena distinto.",
+      "renglones": [
+        "Un vaso o tu mano ahuecada hacen lo mismo. Cada hueco suena distinto."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 58.961,
+      "fin": 63.579,
+      "tope": 63.585,
+      "palabras": [
+        {
+          "texto": "Un",
+          "renglon": 0,
+          "inicio": 58.961,
+          "fin": 59.121,
+          "cuadroInicio": 1768,
+          "cuadroFin": 1773,
+          "dice": "Un"
+        },
+        {
+          "texto": "vaso",
+          "renglon": 0,
+          "inicio": 59.121,
+          "fin": 59.501,
+          "cuadroInicio": 1773,
+          "cuadroFin": 1785,
+          "dice": "vaso"
+        },
+        {
+          "texto": "o",
+          "renglon": 0,
+          "inicio": 59.501,
+          "fin": 59.681,
+          "cuadroInicio": 1785,
+          "cuadroFin": 1790,
+          "dice": "o"
+        },
+        {
+          "texto": "tu",
+          "renglon": 0,
+          "inicio": 59.681,
+          "fin": 59.781,
+          "cuadroInicio": 1790,
+          "cuadroFin": 1793,
+          "dice": "tu"
+        },
+        {
+          "texto": "mano",
+          "renglon": 0,
+          "inicio": 59.781,
+          "fin": 60.001,
+          "cuadroInicio": 1793,
+          "cuadroFin": 1800,
+          "dice": "mano"
+        },
+        {
+          "texto": "ahuecada",
+          "renglon": 0,
+          "inicio": 60.001,
+          "fin": 60.541,
+          "cuadroInicio": 1800,
+          "cuadroFin": 1816,
+          "dice": "ahuecada"
+        },
+        {
+          "texto": "hacen",
+          "renglon": 0,
+          "inicio": 60.541,
+          "fin": 60.901,
+          "cuadroInicio": 1816,
+          "cuadroFin": 1827,
+          "dice": "hacen"
+        },
+        {
+          "texto": "lo",
+          "renglon": 0,
+          "inicio": 60.901,
+          "fin": 61.041,
+          "cuadroInicio": 1827,
+          "cuadroFin": 1831,
+          "dice": "lo"
+        },
+        {
+          "texto": "mismo.",
+          "renglon": 0,
+          "inicio": 61.041,
+          "fin": 61.406,
+          "cuadroInicio": 1831,
+          "cuadroFin": 1842,
+          "dice": "mismo"
+        },
+        {
+          "texto": "Cada",
+          "renglon": 0,
+          "inicio": 61.861,
+          "fin": 62.141,
+          "cuadroInicio": 1855,
+          "cuadroFin": 1864,
+          "dice": "Cada"
+        },
+        {
+          "texto": "hueco",
+          "renglon": 0,
+          "inicio": 62.141,
+          "fin": 62.521,
+          "cuadroInicio": 1864,
+          "cuadroFin": 1875,
+          "dice": "hueco"
+        },
+        {
+          "texto": "suena",
+          "renglon": 0,
+          "inicio": 62.521,
+          "fin": 63.021,
+          "cuadroInicio": 1875,
+          "cuadroFin": 1890,
+          "dice": "suena"
+        },
+        {
+          "texto": "distinto.",
+          "renglon": 0,
+          "inicio": 63.021,
+          "fin": 63.579,
+          "cuadroInicio": 1890,
+          "cuadroFin": 1907,
+          "dice": "distinto"
+        }
+      ]
+    },
+    {
+      "id": "N14",
+      "texto": "Hasta tu oreja: su tubito, de unos dos centímetros y medio, refuerza los tonos con que entiendes la voz.",
+      "renglones": [
+        "Hasta tu oreja: su tubito, de unos dos centímetros y medio, refuerza los tonos con que entiendes la voz."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 64.352,
+      "fin": 69.914,
+      "tope": 69.92,
+      "palabras": [
+        {
+          "texto": "Hasta",
+          "renglon": 0,
+          "inicio": 64.352,
+          "fin": 64.552,
+          "cuadroInicio": 1930,
+          "cuadroFin": 1936,
+          "dice": "Hasta"
+        },
+        {
+          "texto": "tu",
+          "renglon": 0,
+          "inicio": 64.552,
+          "fin": 64.692,
+          "cuadroInicio": 1936,
+          "cuadroFin": 1940,
+          "dice": "tu"
+        },
+        {
+          "texto": "oreja:",
+          "renglon": 0,
+          "inicio": 64.692,
+          "fin": 65.172,
+          "cuadroInicio": 1940,
+          "cuadroFin": 1955,
+          "dice": "oreja"
+        },
+        {
+          "texto": "su",
+          "renglon": 0,
+          "inicio": 65.172,
+          "fin": 65.432,
+          "cuadroInicio": 1955,
+          "cuadroFin": 1962,
+          "dice": "su"
+        },
+        {
+          "texto": "tubito,",
+          "renglon": 0,
+          "inicio": 65.432,
+          "fin": 65.892,
+          "cuadroInicio": 1962,
+          "cuadroFin": 1976,
+          "dice": "tubito"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 65.892,
+          "fin": 66.072,
+          "cuadroInicio": 1976,
+          "cuadroFin": 1982,
+          "dice": "de"
+        },
+        {
+          "texto": "unos",
+          "renglon": 0,
+          "inicio": 66.072,
+          "fin": 66.292,
+          "cuadroInicio": 1982,
+          "cuadroFin": 1988,
+          "dice": "unos"
+        },
+        {
+          "texto": "dos",
+          "renglon": 0,
+          "inicio": 66.292,
+          "fin": 66.472,
+          "cuadroInicio": 1988,
+          "cuadroFin": 1994,
+          "dice": "dos"
+        },
+        {
+          "texto": "centímetros",
+          "renglon": 0,
+          "inicio": 66.472,
+          "fin": 67.052,
+          "cuadroInicio": 1994,
+          "cuadroFin": 2011,
+          "dice": "centímetros"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 67.052,
+          "fin": 67.232,
+          "cuadroInicio": 2011,
+          "cuadroFin": 2016,
+          "dice": "y"
+        },
+        {
+          "texto": "medio,",
+          "renglon": 0,
+          "inicio": 67.232,
+          "fin": 67.472,
+          "cuadroInicio": 2016,
+          "cuadroFin": 2024,
+          "dice": "medio"
+        },
+        {
+          "texto": "refuerza",
+          "renglon": 0,
+          "inicio": 67.472,
+          "fin": 68.172,
+          "cuadroInicio": 2024,
+          "cuadroFin": 2045,
+          "dice": "refuerza"
+        },
+        {
+          "texto": "los",
+          "renglon": 0,
+          "inicio": 68.172,
+          "fin": 68.312,
+          "cuadroInicio": 2045,
+          "cuadroFin": 2049,
+          "dice": "los"
+        },
+        {
+          "texto": "tonos",
+          "renglon": 0,
+          "inicio": 68.312,
+          "fin": 68.612,
+          "cuadroInicio": 2049,
+          "cuadroFin": 2058,
+          "dice": "tonos"
+        },
+        {
+          "texto": "con",
+          "renglon": 0,
+          "inicio": 68.612,
+          "fin": 68.752,
+          "cuadroInicio": 2058,
+          "cuadroFin": 2062,
+          "dice": "con"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 68.752,
+          "fin": 68.912,
+          "cuadroInicio": 2062,
+          "cuadroFin": 2067,
+          "dice": "que"
+        },
+        {
+          "texto": "entiendes",
+          "renglon": 0,
+          "inicio": 68.912,
+          "fin": 69.392,
+          "cuadroInicio": 2067,
+          "cuadroFin": 2081,
+          "dice": "entiendes"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 69.392,
+          "fin": 69.552,
+          "cuadroInicio": 2081,
+          "cuadroFin": 2086,
+          "dice": "la"
+        },
+        {
+          "texto": "voz.",
+          "renglon": 0,
+          "inicio": 69.552,
+          "fin": 69.914,
+          "cuadroInicio": 2086,
+          "cuadroFin": 2097,
+          "dice": "voz"
+        }
+      ]
+    },
+    {
+      "id": "N15",
+      "texto": "¿Se oye el mar? No: se oye tu casa, rebotando en un hueco.",
+      "renglones": [
+        "¿Se oye el mar? No: se oye tu casa, rebotando en un hueco."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 70.814,
+      "fin": 74.995,
+      "tope": 75,
+      "palabras": [
+        {
+          "texto": "¿Se",
+          "renglon": 0,
+          "inicio": 70.814,
+          "fin": 71.074,
+          "cuadroInicio": 2124,
+          "cuadroFin": 2132,
+          "dice": "Se"
+        },
+        {
+          "texto": "oye",
+          "renglon": 0,
+          "inicio": 71.074,
+          "fin": 71.294,
+          "cuadroInicio": 2132,
+          "cuadroFin": 2138,
+          "dice": "oye"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 71.294,
+          "fin": 71.434,
+          "cuadroInicio": 2138,
+          "cuadroFin": 2143,
+          "dice": "el"
+        },
+        {
+          "texto": "mar?",
+          "renglon": 0,
+          "inicio": 71.434,
+          "fin": 71.854,
+          "cuadroInicio": 2143,
+          "cuadroFin": 2155,
+          "dice": "mar"
+        },
+        {
+          "texto": "No:",
+          "renglon": 0,
+          "inicio": 71.854,
+          "fin": 72.674,
+          "cuadroInicio": 2155,
+          "cuadroFin": 2180,
+          "dice": "No"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 72.674,
+          "fin": 72.934,
+          "cuadroInicio": 2180,
+          "cuadroFin": 2188,
+          "dice": "se"
+        },
+        {
+          "texto": "oye",
+          "renglon": 0,
+          "inicio": 72.934,
+          "fin": 73.154,
+          "cuadroInicio": 2188,
+          "cuadroFin": 2194,
+          "dice": "oye"
+        },
+        {
+          "texto": "tu",
+          "renglon": 0,
+          "inicio": 73.154,
+          "fin": 73.314,
+          "cuadroInicio": 2194,
+          "cuadroFin": 2199,
+          "dice": "tu"
+        },
+        {
+          "texto": "casa,",
+          "renglon": 0,
+          "inicio": 73.314,
+          "fin": 73.614,
+          "cuadroInicio": 2199,
+          "cuadroFin": 2208,
+          "dice": "casa"
+        },
+        {
+          "texto": "rebotando",
+          "renglon": 0,
+          "inicio": 73.614,
+          "fin": 74.334,
+          "cuadroInicio": 2208,
+          "cuadroFin": 2230,
+          "dice": "rebotando"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 74.334,
+          "fin": 74.454,
+          "cuadroInicio": 2230,
+          "cuadroFin": 2233,
+          "dice": "en"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 74.454,
+          "fin": 74.574,
+          "cuadroInicio": 2233,
+          "cuadroFin": 2237,
+          "dice": "un"
+        },
+        {
+          "texto": "hueco.",
+          "renglon": 0,
+          "inicio": 74.574,
+          "fin": 74.995,
+          "cuadroInicio": 2237,
+          "cuadroFin": 2249,
+          "dice": "hueco"
+        }
+      ]
+    },
+    {
+      "id": "N16",
+      "texto": "Mar en la sala… con todo y arena.",
+      "renglones": [
+        "Mar en la sala… con todo y arena."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 90.987,
+      "fin": 93.434,
+      "tope": 93.44,
+      "palabras": [
+        {
+          "texto": "Mar",
+          "renglon": 0,
+          "inicio": 90.987,
+          "fin": 91.427,
+          "cuadroInicio": 2729,
+          "cuadroFin": 2742,
+          "dice": "Mar"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 91.427,
+          "fin": 91.527,
+          "cuadroInicio": 2742,
+          "cuadroFin": 2745,
+          "dice": "en"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 91.527,
+          "fin": 91.627,
+          "cuadroInicio": 2745,
+          "cuadroFin": 2748,
+          "dice": "la"
+        },
+        {
+          "texto": "sala…",
+          "renglon": 0,
+          "inicio": 91.627,
+          "fin": 92.147,
+          "cuadroInicio": 2748,
+          "cuadroFin": 2764,
+          "dice": "sala"
+        },
+        {
+          "texto": "con",
+          "renglon": 0,
+          "inicio": 92.147,
+          "fin": 92.487,
+          "cuadroInicio": 2764,
+          "cuadroFin": 2774,
+          "dice": "con"
+        },
+        {
+          "texto": "todo",
+          "renglon": 0,
+          "inicio": 92.487,
+          "fin": 92.867,
+          "cuadroInicio": 2774,
+          "cuadroFin": 2786,
+          "dice": "todo"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 92.867,
+          "fin": 93.027,
+          "cuadroInicio": 2786,
+          "cuadroFin": 2790,
+          "dice": "y"
+        },
+        {
+          "texto": "arena.",
+          "renglon": 0,
+          "inicio": 93.027,
+          "fin": 93.434,
+          "cuadroInicio": 2790,
+          "cuadroFin": 2803,
+          "dice": "arena"
+        }
+      ]
+    }
+  ]
+}
