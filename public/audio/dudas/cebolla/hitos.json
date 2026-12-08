@@ -1,0 +1,317 @@
+{
+  "video": "cebolla",
+  "nota": "segundos del video; mandan palabras.json para la voz y estos hitos para los efectos",
+  "duracion": 92,
+  "clang": 10.64,
+  "descongelado": 80.65,
+  "inicios": {
+    "N1": 0.2,
+    "N2": 4.6,
+    "N3": 8.2,
+    "N5": 12,
+    "N6": 17.11,
+    "N8": 25.96,
+    "N9": 33.235,
+    "N10": 36.71,
+    "N11": 41.405,
+    "N12": 46.26,
+    "N13": 49.75,
+    "N14": 55.27,
+    "N15": 61.075,
+    "N16": 67.035,
+    "N17": 73.6,
+    "N18": 81.6
+  },
+  "sellos": {
+    "S1": 30.967,
+    "S2": 47.867,
+    "S3": 53.535,
+    "S4": 69.242,
+    "S4-chico": 71.722
+  },
+  "remate": {
+    "avienta": 80.8,
+    "gota1": 82.39999999999999,
+    "gota2": 83.2,
+    "esconde": 84,
+    "reves": 84.7,
+    "ping": 85.39999999999999,
+    "quita": 87.8,
+    "huacal": 89.2,
+    "escurre": 89.8
+  },
+  "ping": [
+    {
+      "t0": 80.8,
+      "t1": 81.6,
+      "haciaElla": true
+    },
+    {
+      "t0": 84.7,
+      "t1": 85.3,
+      "haciaElla": false
+    },
+    {
+      "t0": 85.4,
+      "t1": 85.95,
+      "haciaElla": true
+    },
+    {
+      "t0": 86,
+      "t1": 86.451,
+      "haciaElla": false
+    },
+    {
+      "t0": 86.501,
+      "t1": 86.871,
+      "haciaElla": true
+    },
+    {
+      "t0": 86.921,
+      "t1": 87.224,
+      "haciaElla": false
+    },
+    {
+      "t0": 87.274,
+      "t1": 87.523,
+      "haciaElla": true
+    }
+  ],
+  "hitos": [
+    {
+      "id": "lagrimas",
+      "t": 2,
+      "que": "saltan los dos chorritos"
+    },
+    {
+      "id": "Tilo T1",
+      "t": 4.018,
+      "que": "sonido de Tilo T1"
+    },
+    {
+      "id": "boing-?",
+      "t": 4.118,
+      "que": "boing-?"
+    },
+    {
+      "id": "golpe-pregunta",
+      "t": 4.418,
+      "que": "golpe-pregunta"
+    },
+    {
+      "id": "Tilo T2",
+      "t": 7.4,
+      "que": "sonido de Tilo T2"
+    },
+    {
+      "id": "clang",
+      "t": 10.64,
+      "que": "clang"
+    },
+    {
+      "id": "silencio-de-golpe",
+      "t": 10.64,
+      "que": "se corta la musica y el murmullo"
+    },
+    {
+      "id": "musica-corta",
+      "t": 10.64,
+      "que": "silencio de golpe"
+    },
+    {
+      "id": "congelado",
+      "t": 10.66,
+      "que": "congelado"
+    },
+    {
+      "id": "tin-lagrima",
+      "t": 11.89,
+      "que": "tin-lagrima"
+    },
+    {
+      "id": "huacal-cae",
+      "t": 16.207,
+      "que": "huacal-cae"
+    },
+    {
+      "id": "huacal-cae",
+      "t": 16.207,
+      "que": "golpe hueco: cae el huacal de gis"
+    },
+    {
+      "id": "crujido-gis",
+      "t": 27.617,
+      "que": "crujido-gis"
+    },
+    {
+      "id": "ñam-ptu",
+      "t": 29.187,
+      "que": "ñam-ptu"
+    },
+    {
+      "id": "boing-fsss",
+      "t": 30.667,
+      "que": "boing-fsss"
+    },
+    {
+      "id": "S1",
+      "t": 30.967,
+      "que": "S1"
+    },
+    {
+      "id": "Tilo T3",
+      "t": 35.91,
+      "que": "sonido de Tilo T3"
+    },
+    {
+      "id": "tache",
+      "t": 38.558,
+      "que": "tache"
+    },
+    {
+      "id": "mordisco",
+      "t": 44.891,
+      "que": "mordisco"
+    },
+    {
+      "id": "puf-conejo",
+      "t": 45.191,
+      "que": "puf-conejo"
+    },
+    {
+      "id": "Tilo T4",
+      "t": 45.66,
+      "que": "sonido de Tilo T4"
+    },
+    {
+      "id": "nube-fuuu",
+      "t": 47.567,
+      "que": "nube-fuuu"
+    },
+    {
+      "id": "S2",
+      "t": 47.867,
+      "que": "S2"
+    },
+    {
+      "id": "pfssht",
+      "t": 51.125,
+      "que": "pfssht"
+    },
+    {
+      "id": "S3",
+      "t": 53.535,
+      "que": "S3"
+    },
+    {
+      "id": "Tilo T5",
+      "t": 54.67,
+      "que": "sonido de Tilo T5"
+    },
+    {
+      "id": "nervios-rojos",
+      "t": 59.256,
+      "que": "palomitas de nervio"
+    },
+    {
+      "id": "campana",
+      "t": 62.125,
+      "que": "campana"
+    },
+    {
+      "id": "chorro-agua",
+      "t": 65.685,
+      "que": "chorro-agua"
+    },
+    {
+      "id": "boing-!",
+      "t": 69.192,
+      "que": "boing-!"
+    },
+    {
+      "id": "S4",
+      "t": 69.242,
+      "que": "S4"
+    },
+    {
+      "id": "acorde-completo",
+      "t": 69.242,
+      "que": "acorde de si bemol mayor"
+    },
+    {
+      "id": "S4-chico",
+      "t": 71.722,
+      "que": "S4-chico"
+    },
+    {
+      "id": "Tilo T6",
+      "t": 72.163,
+      "que": "sonido de Tilo T6"
+    },
+    {
+      "id": "viento-gis",
+      "t": 74.775,
+      "que": "viento-gis"
+    },
+    {
+      "id": "descongelado",
+      "t": 80.25,
+      "que": "descongelado"
+    },
+    {
+      "id": "motivo-vuelve",
+      "t": 80.65,
+      "que": "regresa el motivo"
+    },
+    {
+      "id": "aventones",
+      "t": 80.8,
+      "que": "primer aventon"
+    },
+    {
+      "id": "gotas",
+      "t": 82.4,
+      "que": "plic de la marchanta"
+    },
+    {
+      "id": "Tilo T7",
+      "t": 84.2,
+      "que": "sonido de Tilo T7"
+    },
+    {
+      "id": "Tilo T8",
+      "t": 88.6,
+      "que": "sonido de Tilo T8"
+    },
+    {
+      "id": "huacal-golpe",
+      "t": 89.2,
+      "que": "huacal-golpe"
+    },
+    {
+      "id": "huacal-golpe",
+      "t": 89.2,
+      "que": "golpe sordo del huacal"
+    },
+    {
+      "id": "remolino-escurrido",
+      "t": 89.8,
+      "que": "remolino-escurrido"
+    },
+    {
+      "id": "Tilo T9",
+      "t": 90.4,
+      "que": "sonido de Tilo T9"
+    },
+    {
+      "id": "cierre-bajada",
+      "t": 90.4,
+      "que": "bajada de medios tonos con el sorbido"
+    },
+    {
+      "id": "cierre-si-bemol",
+      "t": 91.6,
+      "que": "cierra en si bemol"
+    }
+  ]
+}

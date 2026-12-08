@@ -1,0 +1,2334 @@
+{
+  "video": "hielo (prueba, 98.93 s)",
+  "generado": "2026-12-08T02:23:51.397Z",
+  "tiempo": "segundos del video (98.93333333333334 s = 2968 cuadros a 30 fps)",
+  "nota": "inicio = Whisper alineado sobre la toma, colocado donde el guion pone el inicio de la frase. cuadro = floor(t × 30).",
+  "voz": "plancton, Qwen3-TTS local",
+  "frases": [
+    {
+      "id": "N1",
+      "texto": "Día de calor, y el hielo de Tilo… no se hunde.",
+      "renglones": [
+        "Día de calor, y el hielo de Tilo… no se hunde."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 0.165,
+      "fin": 2.937,
+      "tope": 4.4,
+      "palabras": [
+        {
+          "texto": "Día",
+          "renglon": 0,
+          "inicio": 0.165,
+          "fin": 0.465,
+          "cuadroInicio": 4,
+          "cuadroFin": 13,
+          "dice": "Día"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 0.465,
+          "fin": 0.605,
+          "cuadroInicio": 13,
+          "cuadroFin": 18,
+          "dice": "de"
+        },
+        {
+          "texto": "calor,",
+          "renglon": 0,
+          "inicio": 0.605,
+          "fin": 0.925,
+          "cuadroInicio": 18,
+          "cuadroFin": 27,
+          "dice": "calor"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 0.925,
+          "fin": 1.165,
+          "cuadroInicio": 27,
+          "cuadroFin": 34,
+          "dice": "y"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 1.165,
+          "fin": 1.265,
+          "cuadroInicio": 34,
+          "cuadroFin": 37,
+          "dice": "el"
+        },
+        {
+          "texto": "hielo",
+          "renglon": 0,
+          "inicio": 1.265,
+          "fin": 1.525,
+          "cuadroInicio": 37,
+          "cuadroFin": 45,
+          "dice": "hielo"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 1.525,
+          "fin": 1.64,
+          "cuadroInicio": 45,
+          "cuadroFin": 49,
+          "dice": "de"
+        },
+        {
+          "texto": "Tilo…",
+          "renglon": 0,
+          "inicio": 1.645,
+          "fin": 1.925,
+          "cuadroInicio": 49,
+          "cuadroFin": 57,
+          "dice": "Tilo"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 1.925,
+          "fin": 2.425,
+          "cuadroInicio": 57,
+          "cuadroFin": 72,
+          "dice": "no"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 2.425,
+          "fin": 2.665,
+          "cuadroInicio": 72,
+          "cuadroFin": 79,
+          "dice": "se"
+        },
+        {
+          "texto": "hunde.",
+          "renglon": 0,
+          "inicio": 2.665,
+          "fin": 2.937,
+          "cuadroInicio": 79,
+          "cuadroFin": 88,
+          "dice": "hunde"
+        }
+      ]
+    },
+    {
+      "id": "N2",
+      "texto": "Lo hunde con el dedo… y sale solito. Si el hielo es agua dura, ¿por qué no se va al fondo?",
+      "renglones": [
+        "Lo hunde con el dedo… y sale solito. Si el hielo es agua dura, ¿por qué no se va al fondo?"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 4.369,
+      "fin": 10.026,
+      "tope": 11,
+      "palabras": [
+        {
+          "texto": "Lo",
+          "renglon": 0,
+          "inicio": 4.369,
+          "fin": 4.589,
+          "cuadroInicio": 131,
+          "cuadroFin": 137,
+          "dice": "Lo"
+        },
+        {
+          "texto": "hunde",
+          "renglon": 0,
+          "inicio": 4.589,
+          "fin": 4.889,
+          "cuadroInicio": 137,
+          "cuadroFin": 146,
+          "dice": "hunde"
+        },
+        {
+          "texto": "con",
+          "renglon": 0,
+          "inicio": 4.889,
+          "fin": 5.109,
+          "cuadroInicio": 146,
+          "cuadroFin": 153,
+          "dice": "con"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 5.109,
+          "fin": 5.249,
+          "cuadroInicio": 153,
+          "cuadroFin": 157,
+          "dice": "el"
+        },
+        {
+          "texto": "dedo…",
+          "renglon": 0,
+          "inicio": 5.249,
+          "fin": 5.589,
+          "cuadroInicio": 157,
+          "cuadroFin": 167,
+          "dice": "dedo"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 5.589,
+          "fin": 6.049,
+          "cuadroInicio": 167,
+          "cuadroFin": 181,
+          "dice": "y"
+        },
+        {
+          "texto": "sale",
+          "renglon": 0,
+          "inicio": 6.049,
+          "fin": 6.369,
+          "cuadroInicio": 181,
+          "cuadroFin": 191,
+          "dice": "sale"
+        },
+        {
+          "texto": "solito.",
+          "renglon": 0,
+          "inicio": 6.369,
+          "fin": 7.509,
+          "cuadroInicio": 191,
+          "cuadroFin": 225,
+          "dice": "solito"
+        },
+        {
+          "texto": "Si",
+          "renglon": 0,
+          "inicio": 7.509,
+          "fin": 7.669,
+          "cuadroInicio": 225,
+          "cuadroFin": 230,
+          "dice": "Si"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 7.669,
+          "fin": 7.789,
+          "cuadroInicio": 230,
+          "cuadroFin": 233,
+          "dice": "el"
+        },
+        {
+          "texto": "hielo",
+          "renglon": 0,
+          "inicio": 7.789,
+          "fin": 8.009,
+          "cuadroInicio": 233,
+          "cuadroFin": 240,
+          "dice": "hielo"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 8.009,
+          "fin": 8.129,
+          "cuadroInicio": 240,
+          "cuadroFin": 243,
+          "dice": "es"
+        },
+        {
+          "texto": "agua",
+          "renglon": 0,
+          "inicio": 8.129,
+          "fin": 8.309,
+          "cuadroInicio": 243,
+          "cuadroFin": 249,
+          "dice": "agua"
+        },
+        {
+          "texto": "dura,",
+          "renglon": 0,
+          "inicio": 8.309,
+          "fin": 8.669,
+          "cuadroInicio": 249,
+          "cuadroFin": 260,
+          "dice": "dura"
+        },
+        {
+          "texto": "¿por",
+          "renglon": 0,
+          "inicio": 8.769,
+          "fin": 9.149,
+          "cuadroInicio": 263,
+          "cuadroFin": 274,
+          "dice": "por"
+        },
+        {
+          "texto": "qué",
+          "renglon": 0,
+          "inicio": 9.149,
+          "fin": 9.249,
+          "cuadroInicio": 274,
+          "cuadroFin": 277,
+          "dice": "qué"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 9.249,
+          "fin": 9.389,
+          "cuadroInicio": 277,
+          "cuadroFin": 281,
+          "dice": "no"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 9.389,
+          "fin": 9.489,
+          "cuadroInicio": 281,
+          "cuadroFin": 284,
+          "dice": "se"
+        },
+        {
+          "texto": "va",
+          "renglon": 0,
+          "inicio": 9.489,
+          "fin": 9.589,
+          "cuadroInicio": 284,
+          "cuadroFin": 287,
+          "dice": "va"
+        },
+        {
+          "texto": "al",
+          "renglon": 0,
+          "inicio": 9.589,
+          "fin": 9.689,
+          "cuadroInicio": 287,
+          "cuadroFin": 290,
+          "dice": "al"
+        },
+        {
+          "texto": "fondo?",
+          "renglon": 0,
+          "inicio": 9.689,
+          "fin": 10.026,
+          "cuadroInicio": 290,
+          "cuadroFin": 300,
+          "dice": "fondo"
+        }
+      ]
+    },
+    {
+      "id": "N3",
+      "texto": "Pausa. Hay que ver ese hielo por dentro.",
+      "renglones": [
+        "Pausa. Hay que ver ese hielo por dentro."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 10.967,
+      "fin": 13.377,
+      "tope": 14.8,
+      "palabras": [
+        {
+          "texto": "Pausa.",
+          "renglon": 0,
+          "inicio": 10.967,
+          "fin": 11.437,
+          "cuadroInicio": 329,
+          "cuadroFin": 343,
+          "dice": "Pausa"
+        },
+        {
+          "texto": "Hay",
+          "renglon": 0,
+          "inicio": 11.627,
+          "fin": 12.047,
+          "cuadroInicio": 348,
+          "cuadroFin": 361,
+          "dice": "Hay"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 12.047,
+          "fin": 12.187,
+          "cuadroInicio": 361,
+          "cuadroFin": 365,
+          "dice": "que"
+        },
+        {
+          "texto": "ver",
+          "renglon": 0,
+          "inicio": 12.187,
+          "fin": 12.387,
+          "cuadroInicio": 365,
+          "cuadroFin": 371,
+          "dice": "ver"
+        },
+        {
+          "texto": "ese",
+          "renglon": 0,
+          "inicio": 12.387,
+          "fin": 12.567,
+          "cuadroInicio": 371,
+          "cuadroFin": 377,
+          "dice": "ese"
+        },
+        {
+          "texto": "hielo",
+          "renglon": 0,
+          "inicio": 12.567,
+          "fin": 12.867,
+          "cuadroInicio": 377,
+          "cuadroFin": 386,
+          "dice": "hielo"
+        },
+        {
+          "texto": "por",
+          "renglon": 0,
+          "inicio": 12.867,
+          "fin": 13.087,
+          "cuadroInicio": 386,
+          "cuadroFin": 392,
+          "dice": "por"
+        },
+        {
+          "texto": "dentro.",
+          "renglon": 0,
+          "inicio": 13.087,
+          "fin": 13.377,
+          "cuadroInicio": 392,
+          "cuadroFin": 401,
+          "dice": "dentro"
+        }
+      ]
+    },
+    {
+      "id": "N4",
+      "texto": "Y no es por las burbujitas: un hielo transparente, sin aire, flota igual.",
+      "renglones": [
+        "Y no es por las burbujitas: un hielo transparente, sin aire, flota igual."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 14.768,
+      "fin": 19.439,
+      "tope": 19.98,
+      "palabras": [
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 14.768,
+          "fin": 14.888,
+          "cuadroInicio": 443,
+          "cuadroFin": 446,
+          "dice": "Y"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 14.888,
+          "fin": 15.048,
+          "cuadroInicio": 446,
+          "cuadroFin": 451,
+          "dice": "no"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 15.048,
+          "fin": 15.228,
+          "cuadroInicio": 451,
+          "cuadroFin": 456,
+          "dice": "es"
+        },
+        {
+          "texto": "por",
+          "renglon": 0,
+          "inicio": 15.228,
+          "fin": 15.368,
+          "cuadroInicio": 456,
+          "cuadroFin": 461,
+          "dice": "por"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 15.368,
+          "fin": 15.548,
+          "cuadroInicio": 461,
+          "cuadroFin": 466,
+          "dice": "las"
+        },
+        {
+          "texto": "burbujitas:",
+          "renglon": 0,
+          "inicio": 15.548,
+          "fin": 16.328,
+          "cuadroInicio": 466,
+          "cuadroFin": 489,
+          "dice": "burbujitas"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 16.448,
+          "fin": 16.708,
+          "cuadroInicio": 493,
+          "cuadroFin": 501,
+          "dice": "un"
+        },
+        {
+          "texto": "hielo",
+          "renglon": 0,
+          "inicio": 16.708,
+          "fin": 17.008,
+          "cuadroInicio": 501,
+          "cuadroFin": 510,
+          "dice": "hielo"
+        },
+        {
+          "texto": "transparente,",
+          "renglon": 0,
+          "inicio": 17.008,
+          "fin": 17.778,
+          "cuadroInicio": 510,
+          "cuadroFin": 533,
+          "dice": "transparente"
+        },
+        {
+          "texto": "sin",
+          "renglon": 0,
+          "inicio": 17.848,
+          "fin": 18.148,
+          "cuadroInicio": 535,
+          "cuadroFin": 544,
+          "dice": "sin"
+        },
+        {
+          "texto": "aire,",
+          "renglon": 0,
+          "inicio": 18.148,
+          "fin": 18.598,
+          "cuadroInicio": 544,
+          "cuadroFin": 557,
+          "dice": "aire"
+        },
+        {
+          "texto": "flota",
+          "renglon": 0,
+          "inicio": 18.668,
+          "fin": 19.028,
+          "cuadroInicio": 560,
+          "cuadroFin": 570,
+          "dice": "flota"
+        },
+        {
+          "texto": "igual.",
+          "renglon": 0,
+          "inicio": 19.028,
+          "fin": 19.439,
+          "cuadroInicio": 570,
+          "cuadroFin": 583,
+          "dice": "igual"
+        }
+      ]
+    },
+    {
+      "id": "N5",
+      "texto": "Flotar es pesar menos que el agua en el mismo espacio. Un litro de agua: un kilo. Un litro de hielo: unos novecientos veinte gramos.",
+      "renglones": [
+        "Flotar es pesar menos que el agua en el mismo espacio. Un litro de agua: un kilo. Un litro de hielo: unos novecientos veinte gramos."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 19.978,
+      "fin": 27.641,
+      "tope": 28.4,
+      "palabras": [
+        {
+          "texto": "Flotar",
+          "renglon": 0,
+          "inicio": 19.978,
+          "fin": 20.397,
+          "cuadroInicio": 599,
+          "cuadroFin": 611,
+          "dice": "Flotar"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 20.397,
+          "fin": 20.577,
+          "cuadroInicio": 611,
+          "cuadroFin": 617,
+          "dice": "es"
+        },
+        {
+          "texto": "pesar",
+          "renglon": 0,
+          "inicio": 20.577,
+          "fin": 20.936,
+          "cuadroInicio": 617,
+          "cuadroFin": 628,
+          "dice": "pesar"
+        },
+        {
+          "texto": "menos",
+          "renglon": 0,
+          "inicio": 20.936,
+          "fin": 21.295,
+          "cuadroInicio": 628,
+          "cuadroFin": 638,
+          "dice": "menos"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 21.295,
+          "fin": 21.535,
+          "cuadroInicio": 638,
+          "cuadroFin": 646,
+          "dice": "que"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 21.535,
+          "fin": 21.715,
+          "cuadroInicio": 646,
+          "cuadroFin": 651,
+          "dice": "el"
+        },
+        {
+          "texto": "agua",
+          "renglon": 0,
+          "inicio": 21.715,
+          "fin": 22.014,
+          "cuadroInicio": 651,
+          "cuadroFin": 660,
+          "dice": "agua"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 22.014,
+          "fin": 22.194,
+          "cuadroInicio": 660,
+          "cuadroFin": 665,
+          "dice": "en"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 22.194,
+          "fin": 22.373,
+          "cuadroInicio": 665,
+          "cuadroFin": 671,
+          "dice": "el"
+        },
+        {
+          "texto": "mismo",
+          "renglon": 0,
+          "inicio": 22.373,
+          "fin": 22.733,
+          "cuadroInicio": 671,
+          "cuadroFin": 681,
+          "dice": "mismo"
+        },
+        {
+          "texto": "espacio.",
+          "renglon": 0,
+          "inicio": 22.733,
+          "fin": 23.212,
+          "cuadroInicio": 681,
+          "cuadroFin": 696,
+          "dice": "espacio"
+        },
+        {
+          "texto": "Un",
+          "renglon": 0,
+          "inicio": 23.212,
+          "fin": 23.391,
+          "cuadroInicio": 696,
+          "cuadroFin": 701,
+          "dice": "Un"
+        },
+        {
+          "texto": "litro",
+          "renglon": 0,
+          "inicio": 23.391,
+          "fin": 23.751,
+          "cuadroInicio": 701,
+          "cuadroFin": 712,
+          "dice": "litro"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 23.751,
+          "fin": 23.82,
+          "cuadroInicio": 712,
+          "cuadroFin": 714,
+          "dice": "de"
+        },
+        {
+          "texto": "agua:",
+          "renglon": 0,
+          "inicio": 23.93,
+          "fin": 24.23,
+          "cuadroInicio": 717,
+          "cuadroFin": 726,
+          "dice": "agua"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 24.23,
+          "fin": 24.409,
+          "cuadroInicio": 726,
+          "cuadroFin": 732,
+          "dice": "un"
+        },
+        {
+          "texto": "kilo.",
+          "renglon": 0,
+          "inicio": 24.409,
+          "fin": 24.574,
+          "cuadroInicio": 732,
+          "cuadroFin": 737,
+          "dice": "kilo"
+        },
+        {
+          "texto": "Un",
+          "renglon": 0,
+          "inicio": 24.709,
+          "fin": 24.888,
+          "cuadroInicio": 741,
+          "cuadroFin": 746,
+          "dice": "Un"
+        },
+        {
+          "texto": "litro",
+          "renglon": 0,
+          "inicio": 24.888,
+          "fin": 25.248,
+          "cuadroInicio": 746,
+          "cuadroFin": 757,
+          "dice": "litro"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 25.248,
+          "fin": 25.427,
+          "cuadroInicio": 757,
+          "cuadroFin": 762,
+          "dice": "de"
+        },
+        {
+          "texto": "hielo:",
+          "renglon": 0,
+          "inicio": 25.427,
+          "fin": 25.767,
+          "cuadroInicio": 762,
+          "cuadroFin": 773,
+          "dice": "hielo"
+        },
+        {
+          "texto": "unos",
+          "renglon": 0,
+          "inicio": 25.787,
+          "fin": 26.086,
+          "cuadroInicio": 773,
+          "cuadroFin": 782,
+          "dice": "unos"
+        },
+        {
+          "texto": "novecientos",
+          "renglon": 0,
+          "inicio": 26.086,
+          "fin": 26.805,
+          "cuadroInicio": 782,
+          "cuadroFin": 804,
+          "dice": "novecientos"
+        },
+        {
+          "texto": "veinte",
+          "renglon": 0,
+          "inicio": 26.805,
+          "fin": 27.224,
+          "cuadroInicio": 804,
+          "cuadroFin": 816,
+          "dice": "veinte"
+        },
+        {
+          "texto": "gramos.",
+          "renglon": 0,
+          "inicio": 27.224,
+          "fin": 27.641,
+          "cuadroInicio": 816,
+          "cuadroFin": 829,
+          "dice": "gramos"
+        }
+      ]
+    },
+    {
+      "id": "N6",
+      "texto": "Cada pedacito de agua es un oxígeno con dos hidrógenos: como cabecita con dos orejas. Mientras es líquida, andan revueltos, empujándose, bien apretados.",
+      "renglones": [
+        "Cada pedacito de agua es un oxígeno con dos hidrógenos: como cabecita con dos orejas. Mientras es líquida, andan revueltos, empujándose, bien apretados."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 28.367,
+      "fin": 38.528,
+      "tope": 39.035,
+      "palabras": [
+        {
+          "texto": "Cada",
+          "renglon": 0,
+          "inicio": 28.367,
+          "fin": 28.647,
+          "cuadroInicio": 851,
+          "cuadroFin": 859,
+          "dice": "Cada"
+        },
+        {
+          "texto": "pedacito",
+          "renglon": 0,
+          "inicio": 28.647,
+          "fin": 29.167,
+          "cuadroInicio": 859,
+          "cuadroFin": 875,
+          "dice": "pedacito"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 29.167,
+          "fin": 29.287,
+          "cuadroInicio": 875,
+          "cuadroFin": 878,
+          "dice": "de"
+        },
+        {
+          "texto": "agua",
+          "renglon": 0,
+          "inicio": 29.287,
+          "fin": 29.567,
+          "cuadroInicio": 878,
+          "cuadroFin": 887,
+          "dice": "agua"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 29.567,
+          "fin": 29.847,
+          "cuadroInicio": 887,
+          "cuadroFin": 895,
+          "dice": "es"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 29.847,
+          "fin": 29.987,
+          "cuadroInicio": 895,
+          "cuadroFin": 899,
+          "dice": "un"
+        },
+        {
+          "texto": "oxígeno",
+          "renglon": 0,
+          "inicio": 29.987,
+          "fin": 30.507,
+          "cuadroInicio": 899,
+          "cuadroFin": 915,
+          "dice": "oxígeno"
+        },
+        {
+          "texto": "con",
+          "renglon": 0,
+          "inicio": 30.507,
+          "fin": 30.727,
+          "cuadroInicio": 915,
+          "cuadroFin": 921,
+          "dice": "con"
+        },
+        {
+          "texto": "dos",
+          "renglon": 0,
+          "inicio": 30.727,
+          "fin": 30.947,
+          "cuadroInicio": 921,
+          "cuadroFin": 928,
+          "dice": "dos"
+        },
+        {
+          "texto": "hidrógenos:",
+          "renglon": 0,
+          "inicio": 30.947,
+          "fin": 31.782,
+          "cuadroInicio": 928,
+          "cuadroFin": 953,
+          "dice": "hidrógenos"
+        },
+        {
+          "texto": "como",
+          "renglon": 0,
+          "inicio": 31.787,
+          "fin": 32.207,
+          "cuadroInicio": 953,
+          "cuadroFin": 966,
+          "dice": "como"
+        },
+        {
+          "texto": "cabecita",
+          "renglon": 0,
+          "inicio": 32.207,
+          "fin": 32.767,
+          "cuadroInicio": 966,
+          "cuadroFin": 983,
+          "dice": "cabecita"
+        },
+        {
+          "texto": "con",
+          "renglon": 0,
+          "inicio": 32.767,
+          "fin": 33.007,
+          "cuadroInicio": 983,
+          "cuadroFin": 990,
+          "dice": "con"
+        },
+        {
+          "texto": "dos",
+          "renglon": 0,
+          "inicio": 33.007,
+          "fin": 33.287,
+          "cuadroInicio": 990,
+          "cuadroFin": 998,
+          "dice": "dos"
+        },
+        {
+          "texto": "orejas.",
+          "renglon": 0,
+          "inicio": 33.287,
+          "fin": 34.212,
+          "cuadroInicio": 998,
+          "cuadroFin": 1026,
+          "dice": "orejas"
+        },
+        {
+          "texto": "Mientras",
+          "renglon": 0,
+          "inicio": 34.267,
+          "fin": 34.627,
+          "cuadroInicio": 1028,
+          "cuadroFin": 1038,
+          "dice": "Mientras"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 34.627,
+          "fin": 34.887,
+          "cuadroInicio": 1038,
+          "cuadroFin": 1046,
+          "dice": "es"
+        },
+        {
+          "texto": "líquida,",
+          "renglon": 0,
+          "inicio": 34.887,
+          "fin": 35.667,
+          "cuadroInicio": 1046,
+          "cuadroFin": 1070,
+          "dice": "líquida"
+        },
+        {
+          "texto": "andan",
+          "renglon": 0,
+          "inicio": 35.667,
+          "fin": 35.907,
+          "cuadroInicio": 1070,
+          "cuadroFin": 1077,
+          "dice": "andan"
+        },
+        {
+          "texto": "revueltos,",
+          "renglon": 0,
+          "inicio": 35.907,
+          "fin": 36.617,
+          "cuadroInicio": 1077,
+          "cuadroFin": 1098,
+          "dice": "revueltos"
+        },
+        {
+          "texto": "empujándose,",
+          "renglon": 0,
+          "inicio": 36.667,
+          "fin": 37.467,
+          "cuadroInicio": 1100,
+          "cuadroFin": 1124,
+          "dice": "empujándose"
+        },
+        {
+          "texto": "bien",
+          "renglon": 0,
+          "inicio": 37.467,
+          "fin": 37.867,
+          "cuadroInicio": 1124,
+          "cuadroFin": 1136,
+          "dice": "bien"
+        },
+        {
+          "texto": "apretados.",
+          "renglon": 0,
+          "inicio": 37.867,
+          "fin": 38.528,
+          "cuadroInicio": 1136,
+          "cuadroFin": 1155,
+          "dice": "apretados"
+        }
+      ]
+    },
+    {
+      "id": "N7",
+      "texto": "Al congelarse, cada uno se agarra de cuatro vecinos: son los puentes de hidrógeno, como manitas.",
+      "renglones": [
+        "Al congelarse, cada uno se agarra de cuatro vecinos: son los puentes de hidrógeno, como manitas."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 39.003,
+      "fin": 44.471,
+      "tope": 45.02,
+      "palabras": [
+        {
+          "texto": "Al",
+          "renglon": 0,
+          "inicio": 39.003,
+          "fin": 39.203,
+          "cuadroInicio": 1170,
+          "cuadroFin": 1176,
+          "dice": "Al"
+        },
+        {
+          "texto": "congelarse,",
+          "renglon": 0,
+          "inicio": 39.203,
+          "fin": 39.883,
+          "cuadroInicio": 1176,
+          "cuadroFin": 1196,
+          "dice": "congelarse"
+        },
+        {
+          "texto": "cada",
+          "renglon": 0,
+          "inicio": 39.883,
+          "fin": 40.223,
+          "cuadroInicio": 1196,
+          "cuadroFin": 1206,
+          "dice": "cada"
+        },
+        {
+          "texto": "uno",
+          "renglon": 0,
+          "inicio": 40.223,
+          "fin": 40.463,
+          "cuadroInicio": 1206,
+          "cuadroFin": 1213,
+          "dice": "uno"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 40.463,
+          "fin": 40.623,
+          "cuadroInicio": 1213,
+          "cuadroFin": 1218,
+          "dice": "se"
+        },
+        {
+          "texto": "agarra",
+          "renglon": 0,
+          "inicio": 40.623,
+          "fin": 40.903,
+          "cuadroInicio": 1218,
+          "cuadroFin": 1227,
+          "dice": "agarra"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 40.903,
+          "fin": 41.023,
+          "cuadroInicio": 1227,
+          "cuadroFin": 1230,
+          "dice": "de"
+        },
+        {
+          "texto": "cuatro",
+          "renglon": 0,
+          "inicio": 41.023,
+          "fin": 41.363,
+          "cuadroInicio": 1230,
+          "cuadroFin": 1240,
+          "dice": "cuatro"
+        },
+        {
+          "texto": "vecinos:",
+          "renglon": 0,
+          "inicio": 41.363,
+          "fin": 41.933,
+          "cuadroInicio": 1240,
+          "cuadroFin": 1257,
+          "dice": "vecinos"
+        },
+        {
+          "texto": "son",
+          "renglon": 0,
+          "inicio": 41.983,
+          "fin": 42.223,
+          "cuadroInicio": 1259,
+          "cuadroFin": 1266,
+          "dice": "son"
+        },
+        {
+          "texto": "los",
+          "renglon": 0,
+          "inicio": 42.223,
+          "fin": 42.423,
+          "cuadroInicio": 1266,
+          "cuadroFin": 1272,
+          "dice": "los"
+        },
+        {
+          "texto": "puentes",
+          "renglon": 0,
+          "inicio": 42.423,
+          "fin": 42.823,
+          "cuadroInicio": 1272,
+          "cuadroFin": 1284,
+          "dice": "puentes"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 42.823,
+          "fin": 42.963,
+          "cuadroInicio": 1284,
+          "cuadroFin": 1288,
+          "dice": "de"
+        },
+        {
+          "texto": "hidrógeno,",
+          "renglon": 0,
+          "inicio": 42.963,
+          "fin": 43.543,
+          "cuadroInicio": 1288,
+          "cuadroFin": 1306,
+          "dice": "hidrógeno"
+        },
+        {
+          "texto": "como",
+          "renglon": 0,
+          "inicio": 43.643,
+          "fin": 43.843,
+          "cuadroInicio": 1309,
+          "cuadroFin": 1315,
+          "dice": "como"
+        },
+        {
+          "texto": "manitas.",
+          "renglon": 0,
+          "inicio": 43.843,
+          "fin": 44.471,
+          "cuadroInicio": 1315,
+          "cuadroFin": 1334,
+          "dice": "manitas"
+        }
+      ]
+    },
+    {
+      "id": "N8",
+      "texto": "Y así agarrados forman anillos de seis, con un hueco en medio. Ya no caben tan apretados.",
+      "renglones": [
+        "Y así agarrados forman anillos de seis, con un hueco en medio. Ya no caben tan apretados."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 44.997,
+      "fin": 50.281,
+      "tope": 50.78,
+      "palabras": [
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 44.997,
+          "fin": 45.097,
+          "cuadroInicio": 1349,
+          "cuadroFin": 1352,
+          "dice": "Y"
+        },
+        {
+          "texto": "así",
+          "renglon": 0,
+          "inicio": 45.097,
+          "fin": 45.277,
+          "cuadroInicio": 1352,
+          "cuadroFin": 1358,
+          "dice": "así"
+        },
+        {
+          "texto": "agarrados",
+          "renglon": 0,
+          "inicio": 45.277,
+          "fin": 45.777,
+          "cuadroInicio": 1358,
+          "cuadroFin": 1373,
+          "dice": "agarrados"
+        },
+        {
+          "texto": "forman",
+          "renglon": 0,
+          "inicio": 45.777,
+          "fin": 46.177,
+          "cuadroInicio": 1373,
+          "cuadroFin": 1385,
+          "dice": "forman"
+        },
+        {
+          "texto": "anillos",
+          "renglon": 0,
+          "inicio": 46.177,
+          "fin": 46.517,
+          "cuadroInicio": 1385,
+          "cuadroFin": 1395,
+          "dice": "anillos"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 46.517,
+          "fin": 46.677,
+          "cuadroInicio": 1395,
+          "cuadroFin": 1400,
+          "dice": "de"
+        },
+        {
+          "texto": "seis,",
+          "renglon": 0,
+          "inicio": 46.677,
+          "fin": 47.177,
+          "cuadroInicio": 1400,
+          "cuadroFin": 1415,
+          "dice": "seis"
+        },
+        {
+          "texto": "con",
+          "renglon": 0,
+          "inicio": 47.177,
+          "fin": 47.437,
+          "cuadroInicio": 1415,
+          "cuadroFin": 1423,
+          "dice": "con"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 47.437,
+          "fin": 47.577,
+          "cuadroInicio": 1423,
+          "cuadroFin": 1427,
+          "dice": "un"
+        },
+        {
+          "texto": "hueco",
+          "renglon": 0,
+          "inicio": 47.577,
+          "fin": 47.857,
+          "cuadroInicio": 1427,
+          "cuadroFin": 1435,
+          "dice": "hueco"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 47.857,
+          "fin": 47.977,
+          "cuadroInicio": 1435,
+          "cuadroFin": 1439,
+          "dice": "en"
+        },
+        {
+          "texto": "medio.",
+          "renglon": 0,
+          "inicio": 47.977,
+          "fin": 48.327,
+          "cuadroInicio": 1439,
+          "cuadroFin": 1449,
+          "dice": "medio"
+        },
+        {
+          "texto": "Ya",
+          "renglon": 0,
+          "inicio": 48.797,
+          "fin": 48.997,
+          "cuadroInicio": 1463,
+          "cuadroFin": 1469,
+          "dice": "Ya"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 48.997,
+          "fin": 49.137,
+          "cuadroInicio": 1469,
+          "cuadroFin": 1474,
+          "dice": "no"
+        },
+        {
+          "texto": "caben",
+          "renglon": 0,
+          "inicio": 49.137,
+          "fin": 49.417,
+          "cuadroInicio": 1474,
+          "cuadroFin": 1482,
+          "dice": "caben"
+        },
+        {
+          "texto": "tan",
+          "renglon": 0,
+          "inicio": 49.417,
+          "fin": 49.577,
+          "cuadroInicio": 1482,
+          "cuadroFin": 1487,
+          "dice": "tan"
+        },
+        {
+          "texto": "apretados.",
+          "renglon": 0,
+          "inicio": 49.577,
+          "fin": 50.281,
+          "cuadroInicio": 1487,
+          "cuadroFin": 1508,
+          "dice": "apretados"
+        }
+      ]
+    },
+    {
+      "id": "N9",
+      "texto": "Por eso el agua, al congelarse, crece: más o menos un nueve por ciento. Mismo peso, más espacio… y el hielo flota.",
+      "renglones": [
+        "Por eso el agua, al congelarse, crece: más o menos un nueve por ciento. Mismo peso, más espacio… y el hielo flota."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 50.777,
+      "fin": 58.889,
+      "tope": 59.46,
+      "palabras": [
+        {
+          "texto": "Por",
+          "renglon": 0,
+          "inicio": 50.777,
+          "fin": 51.042,
+          "cuadroInicio": 1523,
+          "cuadroFin": 1531,
+          "dice": "Por"
+        },
+        {
+          "texto": "eso",
+          "renglon": 0,
+          "inicio": 51.072,
+          "fin": 51.367,
+          "cuadroInicio": 1532,
+          "cuadroFin": 1541,
+          "dice": "eso"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 51.367,
+          "fin": 51.588,
+          "cuadroInicio": 1541,
+          "cuadroFin": 1547,
+          "dice": "el"
+        },
+        {
+          "texto": "agua,",
+          "renglon": 0,
+          "inicio": 51.588,
+          "fin": 51.957,
+          "cuadroInicio": 1547,
+          "cuadroFin": 1558,
+          "dice": "agua"
+        },
+        {
+          "texto": "al",
+          "renglon": 0,
+          "inicio": 51.957,
+          "fin": 52.168,
+          "cuadroInicio": 1558,
+          "cuadroFin": 1565,
+          "dice": "al"
+        },
+        {
+          "texto": "congelarse,",
+          "renglon": 0,
+          "inicio": 52.178,
+          "fin": 52.99,
+          "cuadroInicio": 1565,
+          "cuadroFin": 1589,
+          "dice": "congelarse"
+        },
+        {
+          "texto": "crece:",
+          "renglon": 0,
+          "inicio": 52.99,
+          "fin": 53.433,
+          "cuadroInicio": 1589,
+          "cuadroFin": 1602,
+          "dice": "crece"
+        },
+        {
+          "texto": "más",
+          "renglon": 0,
+          "inicio": 53.433,
+          "fin": 53.728,
+          "cuadroInicio": 1602,
+          "cuadroFin": 1611,
+          "dice": "más"
+        },
+        {
+          "texto": "o",
+          "renglon": 0,
+          "inicio": 53.728,
+          "fin": 53.944,
+          "cuadroInicio": 1611,
+          "cuadroFin": 1618,
+          "dice": "o"
+        },
+        {
+          "texto": "menos",
+          "renglon": 0,
+          "inicio": 53.949,
+          "fin": 54.392,
+          "cuadroInicio": 1618,
+          "cuadroFin": 1631,
+          "dice": "menos"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 54.392,
+          "fin": 54.613,
+          "cuadroInicio": 1631,
+          "cuadroFin": 1638,
+          "dice": "un"
+        },
+        {
+          "texto": "nueve",
+          "renglon": 0,
+          "inicio": 54.613,
+          "fin": 55.056,
+          "cuadroInicio": 1638,
+          "cuadroFin": 1651,
+          "dice": "nueve"
+        },
+        {
+          "texto": "por",
+          "renglon": 0,
+          "inicio": 55.056,
+          "fin": 55.351,
+          "cuadroInicio": 1651,
+          "cuadroFin": 1660,
+          "dice": "por"
+        },
+        {
+          "texto": "ciento.",
+          "renglon": 0,
+          "inicio": 55.351,
+          "fin": 55.797,
+          "cuadroInicio": 1660,
+          "cuadroFin": 1673,
+          "dice": "ciento"
+        },
+        {
+          "texto": "Mismo",
+          "renglon": 0,
+          "inicio": 55.867,
+          "fin": 56.31,
+          "cuadroInicio": 1676,
+          "cuadroFin": 1689,
+          "dice": "Mismo"
+        },
+        {
+          "texto": "peso,",
+          "renglon": 0,
+          "inicio": 56.31,
+          "fin": 56.679,
+          "cuadroInicio": 1689,
+          "cuadroFin": 1700,
+          "dice": "peso"
+        },
+        {
+          "texto": "más",
+          "renglon": 0,
+          "inicio": 56.679,
+          "fin": 56.939,
+          "cuadroInicio": 1700,
+          "cuadroFin": 1708,
+          "dice": "más"
+        },
+        {
+          "texto": "espacio…",
+          "renglon": 0,
+          "inicio": 56.974,
+          "fin": 57.564,
+          "cuadroInicio": 1709,
+          "cuadroFin": 1726,
+          "dice": "espacio"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 57.564,
+          "fin": 57.785,
+          "cuadroInicio": 1726,
+          "cuadroFin": 1733,
+          "dice": "y"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 57.785,
+          "fin": 57.806,
+          "cuadroInicio": 1733,
+          "cuadroFin": 1734,
+          "dice": "el"
+        },
+        {
+          "texto": "hielo",
+          "renglon": 0,
+          "inicio": 58.006,
+          "fin": 58.449,
+          "cuadroInicio": 1740,
+          "cuadroFin": 1753,
+          "dice": "hielo"
+        },
+        {
+          "texto": "flota.",
+          "renglon": 0,
+          "inicio": 58.449,
+          "fin": 58.889,
+          "cuadroInicio": 1753,
+          "cuadroFin": 1766,
+          "dice": "flota"
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "texto": "Y eso es rarísimo: casi todo lo demás se encoge al volverse sólido, y se hunde en su propio líquido.",
+      "renglones": [
+        "Y eso es rarísimo: casi todo lo demás se encoge al volverse sólido, y se hunde en su propio líquido."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 59.425,
+      "fin": 65.97,
+      "tope": 66.555,
+      "palabras": [
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 59.425,
+          "fin": 59.565,
+          "cuadroInicio": 1782,
+          "cuadroFin": 1786,
+          "dice": "Y"
+        },
+        {
+          "texto": "eso",
+          "renglon": 0,
+          "inicio": 59.565,
+          "fin": 59.805,
+          "cuadroInicio": 1786,
+          "cuadroFin": 1794,
+          "dice": "eso"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 59.805,
+          "fin": 59.985,
+          "cuadroInicio": 1794,
+          "cuadroFin": 1799,
+          "dice": "es"
+        },
+        {
+          "texto": "rarísimo:",
+          "renglon": 0,
+          "inicio": 59.985,
+          "fin": 60.64,
+          "cuadroInicio": 1799,
+          "cuadroFin": 1819,
+          "dice": "rarísimo"
+        },
+        {
+          "texto": "casi",
+          "renglon": 0,
+          "inicio": 60.805,
+          "fin": 61.225,
+          "cuadroInicio": 1824,
+          "cuadroFin": 1836,
+          "dice": "casi"
+        },
+        {
+          "texto": "todo",
+          "renglon": 0,
+          "inicio": 61.225,
+          "fin": 61.485,
+          "cuadroInicio": 1836,
+          "cuadroFin": 1844,
+          "dice": "todo"
+        },
+        {
+          "texto": "lo",
+          "renglon": 0,
+          "inicio": 61.485,
+          "fin": 61.645,
+          "cuadroInicio": 1844,
+          "cuadroFin": 1849,
+          "dice": "lo"
+        },
+        {
+          "texto": "demás",
+          "renglon": 0,
+          "inicio": 61.645,
+          "fin": 61.985,
+          "cuadroInicio": 1849,
+          "cuadroFin": 1859,
+          "dice": "demás"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 61.985,
+          "fin": 62.285,
+          "cuadroInicio": 1859,
+          "cuadroFin": 1868,
+          "dice": "se"
+        },
+        {
+          "texto": "encoge",
+          "renglon": 0,
+          "inicio": 62.285,
+          "fin": 62.665,
+          "cuadroInicio": 1868,
+          "cuadroFin": 1879,
+          "dice": "encoge"
+        },
+        {
+          "texto": "al",
+          "renglon": 0,
+          "inicio": 62.665,
+          "fin": 62.805,
+          "cuadroInicio": 1879,
+          "cuadroFin": 1884,
+          "dice": "al"
+        },
+        {
+          "texto": "volverse",
+          "renglon": 0,
+          "inicio": 62.805,
+          "fin": 63.265,
+          "cuadroInicio": 1884,
+          "cuadroFin": 1897,
+          "dice": "volverse"
+        },
+        {
+          "texto": "sólido,",
+          "renglon": 0,
+          "inicio": 63.265,
+          "fin": 63.745,
+          "cuadroInicio": 1897,
+          "cuadroFin": 1912,
+          "dice": "sólido"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 63.745,
+          "fin": 64.245,
+          "cuadroInicio": 1912,
+          "cuadroFin": 1927,
+          "dice": "y"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 64.245,
+          "fin": 64.445,
+          "cuadroInicio": 1927,
+          "cuadroFin": 1933,
+          "dice": "se"
+        },
+        {
+          "texto": "hunde",
+          "renglon": 0,
+          "inicio": 64.445,
+          "fin": 64.665,
+          "cuadroInicio": 1933,
+          "cuadroFin": 1939,
+          "dice": "hunde"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 64.665,
+          "fin": 64.905,
+          "cuadroInicio": 1939,
+          "cuadroFin": 1947,
+          "dice": "en"
+        },
+        {
+          "texto": "su",
+          "renglon": 0,
+          "inicio": 64.905,
+          "fin": 65.065,
+          "cuadroInicio": 1947,
+          "cuadroFin": 1951,
+          "dice": "su"
+        },
+        {
+          "texto": "propio",
+          "renglon": 0,
+          "inicio": 65.065,
+          "fin": 65.445,
+          "cuadroInicio": 1951,
+          "cuadroFin": 1963,
+          "dice": "propio"
+        },
+        {
+          "texto": "líquido.",
+          "renglon": 0,
+          "inicio": 65.445,
+          "fin": 65.97,
+          "cuadroInicio": 1963,
+          "cuadroFin": 1979,
+          "dice": "líquido"
+        }
+      ]
+    },
+    {
+      "id": "N11",
+      "texto": "Gracias a eso, los lagos se congelan por arriba: el hielo hace de tapa, y abajo, a unos cuatro grados, los peces pasan el invierno.",
+      "renglones": [
+        "Gracias a eso, los lagos se congelan por arriba: el hielo hace de tapa, y abajo, a unos cuatro grados, los peces pasan el invierno."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 66.522,
+      "fin": 74.594,
+      "tope": 75.18,
+      "palabras": [
+        {
+          "texto": "Gracias",
+          "renglon": 0,
+          "inicio": 66.522,
+          "fin": 66.802,
+          "cuadroInicio": 1995,
+          "cuadroFin": 2004,
+          "dice": "Gracias"
+        },
+        {
+          "texto": "a",
+          "renglon": 0,
+          "inicio": 66.802,
+          "fin": 67.002,
+          "cuadroInicio": 2004,
+          "cuadroFin": 2010,
+          "dice": "a"
+        },
+        {
+          "texto": "eso,",
+          "renglon": 0,
+          "inicio": 67.002,
+          "fin": 67.482,
+          "cuadroInicio": 2010,
+          "cuadroFin": 2024,
+          "dice": "eso"
+        },
+        {
+          "texto": "los",
+          "renglon": 0,
+          "inicio": 67.482,
+          "fin": 67.762,
+          "cuadroInicio": 2024,
+          "cuadroFin": 2032,
+          "dice": "los"
+        },
+        {
+          "texto": "lagos",
+          "renglon": 0,
+          "inicio": 67.762,
+          "fin": 68.062,
+          "cuadroInicio": 2032,
+          "cuadroFin": 2041,
+          "dice": "lagos"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 68.062,
+          "fin": 68.202,
+          "cuadroInicio": 2041,
+          "cuadroFin": 2046,
+          "dice": "se"
+        },
+        {
+          "texto": "congelan",
+          "renglon": 0,
+          "inicio": 68.202,
+          "fin": 68.602,
+          "cuadroInicio": 2046,
+          "cuadroFin": 2058,
+          "dice": "congelan"
+        },
+        {
+          "texto": "por",
+          "renglon": 0,
+          "inicio": 68.602,
+          "fin": 68.742,
+          "cuadroInicio": 2058,
+          "cuadroFin": 2062,
+          "dice": "por"
+        },
+        {
+          "texto": "arriba:",
+          "renglon": 0,
+          "inicio": 68.742,
+          "fin": 69.212,
+          "cuadroInicio": 2062,
+          "cuadroFin": 2076,
+          "dice": "arriba"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 69.362,
+          "fin": 69.662,
+          "cuadroInicio": 2080,
+          "cuadroFin": 2089,
+          "dice": "el"
+        },
+        {
+          "texto": "hielo",
+          "renglon": 0,
+          "inicio": 69.662,
+          "fin": 69.962,
+          "cuadroInicio": 2089,
+          "cuadroFin": 2098,
+          "dice": "hielo"
+        },
+        {
+          "texto": "hace",
+          "renglon": 0,
+          "inicio": 69.962,
+          "fin": 70.182,
+          "cuadroInicio": 2098,
+          "cuadroFin": 2105,
+          "dice": "hace"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 70.182,
+          "fin": 70.372,
+          "cuadroInicio": 2105,
+          "cuadroFin": 2111,
+          "dice": "de"
+        },
+        {
+          "texto": "tapa,",
+          "renglon": 0,
+          "inicio": 70.382,
+          "fin": 70.642,
+          "cuadroInicio": 2111,
+          "cuadroFin": 2119,
+          "dice": "tapa"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 70.642,
+          "fin": 71.082,
+          "cuadroInicio": 2119,
+          "cuadroFin": 2132,
+          "dice": "y"
+        },
+        {
+          "texto": "abajo,",
+          "renglon": 0,
+          "inicio": 71.082,
+          "fin": 71.507,
+          "cuadroInicio": 2132,
+          "cuadroFin": 2145,
+          "dice": "abajo"
+        },
+        {
+          "texto": "a",
+          "renglon": 0,
+          "inicio": 71.582,
+          "fin": 71.862,
+          "cuadroInicio": 2147,
+          "cuadroFin": 2155,
+          "dice": "a"
+        },
+        {
+          "texto": "unos",
+          "renglon": 0,
+          "inicio": 71.862,
+          "fin": 72.042,
+          "cuadroInicio": 2155,
+          "cuadroFin": 2161,
+          "dice": "unos"
+        },
+        {
+          "texto": "cuatro",
+          "renglon": 0,
+          "inicio": 72.042,
+          "fin": 72.322,
+          "cuadroInicio": 2161,
+          "cuadroFin": 2169,
+          "dice": "cuatro"
+        },
+        {
+          "texto": "grados,",
+          "renglon": 0,
+          "inicio": 72.322,
+          "fin": 72.817,
+          "cuadroInicio": 2169,
+          "cuadroFin": 2184,
+          "dice": "grados"
+        },
+        {
+          "texto": "los",
+          "renglon": 0,
+          "inicio": 72.942,
+          "fin": 73.202,
+          "cuadroInicio": 2188,
+          "cuadroFin": 2196,
+          "dice": "los"
+        },
+        {
+          "texto": "peces",
+          "renglon": 0,
+          "inicio": 73.202,
+          "fin": 73.562,
+          "cuadroInicio": 2196,
+          "cuadroFin": 2206,
+          "dice": "peces"
+        },
+        {
+          "texto": "pasan",
+          "renglon": 0,
+          "inicio": 73.562,
+          "fin": 74.002,
+          "cuadroInicio": 2206,
+          "cuadroFin": 2220,
+          "dice": "pasan"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 74.002,
+          "fin": 74.122,
+          "cuadroInicio": 2220,
+          "cuadroFin": 2223,
+          "dice": "el"
+        },
+        {
+          "texto": "invierno.",
+          "renglon": 0,
+          "inicio": 74.122,
+          "fin": 74.594,
+          "cuadroInicio": 2223,
+          "cuadroFin": 2237,
+          "dice": "invierno"
+        }
+      ]
+    },
+    {
+      "id": "N12",
+      "texto": "Y algo más: en un vaso lleno hasta el borde, el hielo que flota se derrite… sin tirar ni una gota. Su lugar ya estaba apartado.",
+      "renglones": [
+        "Y algo más: en un vaso lleno hasta el borde, el hielo que flota se derrite… sin tirar ni una gota. Su lugar ya estaba apartado."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 75.148,
+      "fin": 83.53,
+      "tope": 91.215,
+      "palabras": [
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 75.148,
+          "fin": 75.268,
+          "cuadroInicio": 2254,
+          "cuadroFin": 2258,
+          "dice": "Y"
+        },
+        {
+          "texto": "algo",
+          "renglon": 0,
+          "inicio": 75.268,
+          "fin": 75.488,
+          "cuadroInicio": 2258,
+          "cuadroFin": 2264,
+          "dice": "algo"
+        },
+        {
+          "texto": "más:",
+          "renglon": 0,
+          "inicio": 75.488,
+          "fin": 75.853,
+          "cuadroInicio": 2264,
+          "cuadroFin": 2275,
+          "dice": "más"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 75.988,
+          "fin": 76.368,
+          "cuadroInicio": 2279,
+          "cuadroFin": 2291,
+          "dice": "en"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 76.368,
+          "fin": 76.468,
+          "cuadroInicio": 2291,
+          "cuadroFin": 2294,
+          "dice": "un"
+        },
+        {
+          "texto": "vaso",
+          "renglon": 0,
+          "inicio": 76.468,
+          "fin": 76.808,
+          "cuadroInicio": 2294,
+          "cuadroFin": 2304,
+          "dice": "vaso"
+        },
+        {
+          "texto": "lleno",
+          "renglon": 0,
+          "inicio": 76.808,
+          "fin": 77.128,
+          "cuadroInicio": 2304,
+          "cuadroFin": 2313,
+          "dice": "lleno"
+        },
+        {
+          "texto": "hasta",
+          "renglon": 0,
+          "inicio": 77.128,
+          "fin": 77.308,
+          "cuadroInicio": 2313,
+          "cuadroFin": 2319,
+          "dice": "hasta"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 77.308,
+          "fin": 77.467,
+          "cuadroInicio": 2319,
+          "cuadroFin": 2324,
+          "dice": "el"
+        },
+        {
+          "texto": "borde,",
+          "renglon": 0,
+          "inicio": 77.468,
+          "fin": 77.928,
+          "cuadroInicio": 2324,
+          "cuadroFin": 2337,
+          "dice": "borde"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 77.928,
+          "fin": 78.248,
+          "cuadroInicio": 2337,
+          "cuadroFin": 2347,
+          "dice": "el"
+        },
+        {
+          "texto": "hielo",
+          "renglon": 0,
+          "inicio": 78.248,
+          "fin": 78.568,
+          "cuadroInicio": 2347,
+          "cuadroFin": 2357,
+          "dice": "hielo"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 78.568,
+          "fin": 78.688,
+          "cuadroInicio": 2357,
+          "cuadroFin": 2360,
+          "dice": "que"
+        },
+        {
+          "texto": "flota",
+          "renglon": 0,
+          "inicio": 78.688,
+          "fin": 79.048,
+          "cuadroInicio": 2360,
+          "cuadroFin": 2371,
+          "dice": "flota"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 79.048,
+          "fin": 79.188,
+          "cuadroInicio": 2371,
+          "cuadroFin": 2375,
+          "dice": "se"
+        },
+        {
+          "texto": "derrite…",
+          "renglon": 0,
+          "inicio": 79.188,
+          "fin": 80.223,
+          "cuadroInicio": 2375,
+          "cuadroFin": 2406,
+          "dice": "derrite"
+        },
+        {
+          "texto": "sin",
+          "renglon": 0,
+          "inicio": 80.228,
+          "fin": 80.488,
+          "cuadroInicio": 2406,
+          "cuadroFin": 2414,
+          "dice": "sin"
+        },
+        {
+          "texto": "tirar",
+          "renglon": 0,
+          "inicio": 80.488,
+          "fin": 80.808,
+          "cuadroInicio": 2414,
+          "cuadroFin": 2424,
+          "dice": "tirar"
+        },
+        {
+          "texto": "ni",
+          "renglon": 0,
+          "inicio": 80.808,
+          "fin": 81.128,
+          "cuadroInicio": 2424,
+          "cuadroFin": 2433,
+          "dice": "ni"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 81.128,
+          "fin": 81.368,
+          "cuadroInicio": 2433,
+          "cuadroFin": 2441,
+          "dice": "una"
+        },
+        {
+          "texto": "gota.",
+          "renglon": 0,
+          "inicio": 81.368,
+          "fin": 81.798,
+          "cuadroInicio": 2441,
+          "cuadroFin": 2453,
+          "dice": "gota"
+        },
+        {
+          "texto": "Su",
+          "renglon": 0,
+          "inicio": 81.928,
+          "fin": 82.248,
+          "cuadroInicio": 2457,
+          "cuadroFin": 2467,
+          "dice": "Su"
+        },
+        {
+          "texto": "lugar",
+          "renglon": 0,
+          "inicio": 82.248,
+          "fin": 82.508,
+          "cuadroInicio": 2467,
+          "cuadroFin": 2475,
+          "dice": "lugar"
+        },
+        {
+          "texto": "ya",
+          "renglon": 0,
+          "inicio": 82.508,
+          "fin": 82.668,
+          "cuadroInicio": 2475,
+          "cuadroFin": 2480,
+          "dice": "ya"
+        },
+        {
+          "texto": "estaba",
+          "renglon": 0,
+          "inicio": 82.668,
+          "fin": 82.928,
+          "cuadroInicio": 2480,
+          "cuadroFin": 2487,
+          "dice": "estaba"
+        },
+        {
+          "texto": "apartado.",
+          "renglon": 0,
+          "inicio": 82.928,
+          "fin": 83.53,
+          "cuadroInicio": 2487,
+          "cuadroFin": 2505,
+          "dice": "apartado"
+        }
+      ]
+    },
+    {
+      "id": "N13",
+      "texto": "Ni una gota.",
+      "renglones": [
+        "Ni una gota."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 91.182,
+      "fin": 92.027,
+      "tope": 93.815,
+      "palabras": [
+        {
+          "texto": "Ni",
+          "renglon": 0,
+          "inicio": 91.182,
+          "fin": 91.362,
+          "cuadroInicio": 2735,
+          "cuadroFin": 2740,
+          "dice": "Ni"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 91.362,
+          "fin": 91.602,
+          "cuadroInicio": 2740,
+          "cuadroFin": 2748,
+          "dice": "una"
+        },
+        {
+          "texto": "gota.",
+          "renglon": 0,
+          "inicio": 91.602,
+          "fin": 92.027,
+          "cuadroInicio": 2748,
+          "cuadroFin": 2760,
+          "dice": "gota"
+        }
+      ]
+    },
+    {
+      "id": "N14",
+      "texto": "…hasta que le echó otro.",
+      "renglones": [
+        "…hasta que le echó otro."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 93.781,
+      "fin": 94.876,
+      "tope": 98.93333333333334,
+      "palabras": [
+        {
+          "texto": "…hasta",
+          "renglon": 0,
+          "inicio": 93.781,
+          "fin": 94.061,
+          "cuadroInicio": 2813,
+          "cuadroFin": 2821,
+          "dice": "hasta"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 94.061,
+          "fin": 94.201,
+          "cuadroInicio": 2821,
+          "cuadroFin": 2826,
+          "dice": "que"
+        },
+        {
+          "texto": "le",
+          "renglon": 0,
+          "inicio": 94.201,
+          "fin": 94.321,
+          "cuadroInicio": 2826,
+          "cuadroFin": 2829,
+          "dice": "le"
+        },
+        {
+          "texto": "echó",
+          "renglon": 0,
+          "inicio": 94.321,
+          "fin": 94.541,
+          "cuadroInicio": 2829,
+          "cuadroFin": 2836,
+          "dice": "echó"
+        },
+        {
+          "texto": "otro.",
+          "renglon": 0,
+          "inicio": 94.541,
+          "fin": 94.876,
+          "cuadroInicio": 2836,
+          "cuadroFin": 2846,
+          "dice": "otro"
+        }
+      ]
+    }
+  ]
+}

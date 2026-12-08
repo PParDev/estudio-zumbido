@@ -3,73 +3,73 @@
 import type { Congelado } from '../../_base/motor/congelado';
 
 export const FPS = 30;
-export const DURACION = 95.0;
+export const DURACION = 98.933; // mezcla.wav
 export const CUADROS = Math.round(DURACION * FPS);
 
 export const T = {
-  n1: 0.2,
-  finN1: 2.6,
-  n2: 4.4,
-  hunde: 4.9, // "hunde"
-  sale: 5.9, // "sale"
-  fondo: 9.6, // "fondo"
-  pausa: 11.0, // "Pausa" (congelado)
-  finN3: 12.8,
-  n4: 14.8,
-  burbujitas: 15.6,
-  transparente: 17.0,
-  igual: 18.9,
-  n5: 19.6,
-  kilo: 23.6,
-  gramos: 27.4,
-  n6: 28.4,
-  orejas: 31.6,
-  revueltos: 33.0,
-  apretados: 35.4,
-  n7: 36.4,
-  vecinos: 38.6,
-  manitas: 41.4,
-  n8: 42.2,
-  anillos: 43.6,
-  hueco: 45.0,
-  caben: 46.8,
-  n9: 48.4,
-  crece: 50.4,
-  nueve: 51.8,
-  espacio: 53.8,
-  flota: 54.8,
-  n10: 57.0,
-  encoge: 60.2,
-  hunde10: 61.8,
-  n11: 63.8,
-  tapa: 66.8,
-  cuatroGrados: 69.0,
-  peces: 70.4,
-  n12: 72.6,
-  borde: 75.0,
-  derrite: 76.4,
-  gota: 78.2,
-  apartado: 79.6,
-  finN12: 80.8,
-  n13: 88.0,
-  n14: 90.6,
+  n1: 0.17,
+  finN1: 2.94,
+  n2: 4.37,
+  hunde: 4.59, // "hunde"
+  sale: 6.05, // "sale"
+  fondo: 9.69, // "fondo"
+  pausa: 10.97, // "Pausa" (congelado, hito 10.967)
+  finN3: 13.38,
+  n4: 14.77,
+  burbujitas: 15.55,
+  transparente: 17.01,
+  igual: 19.03,
+  n5: 19.98,
+  kilo: 24.41,
+  gramos: 27.22,
+  n6: 28.37,
+  orejas: 33.29,
+  revueltos: 35.91,
+  apretados: 37.87,
+  n7: 39.0,
+  vecinos: 41.36,
+  manitas: 43.84,
+  n8: 45.0,
+  anillos: 46.18,
+  hueco: 47.58,
+  caben: 49.14,
+  n9: 50.78,
+  crece: 52.99,
+  nueve: 54.61,
+  espacio: 56.97,
+  flota: 58.45,
+  n10: 59.42,
+  encoge: 62.28,
+  hunde10: 64.44,
+  n11: 66.52,
+  tapa: 70.38,
+  cuatroGrados: 72.32, // sello en "grados" (hito S5)
+  peces: 73.2,
+  n12: 75.15,
+  borde: 77.47,
+  derrite: 79.19, // raya punteada (hito)
+  gota: 81.37,
+  apartado: 82.93,
+  finN12: 83.53,
+  n13: 91.18,
+  n14: 93.78,
 };
 
 /** el "?" del remolino y la pregunta */
-export const DUDA = T.finN1 + 0.8;
-export const PREGUNTA = { entra: DUDA + 0.4, sale: T.pausa };
+export const DUDA = 3.4; // boing del remolino (hito)
+export const PREGUNTA = { entra: 3.8, sale: T.pausa };
 /** el mundo vuelve a correr */
-export const DESCONGELA = T.finN12 + 0.4;
+export const DESCONGELA = 84.415; // hito descongelado
 export const CONGELADO: Congelado[] = [{ desde: T.pausa, hasta: DESCONGELA, entra: 0.3, sale: 0.3 }];
 
 /** el mantel se vuelve pizarrón y baja al pasto */
 export const MANTEL = {
-  voltea: T.pausa + 2.3, // Tilo voltea el primer cuadrito
-  ola: 0.9, // lo que tarda la ola en cubrir el mantel
-  enrolla: T.pausa + 3.3, // empieza a resbalar (se enrolla sobre la madera)
-  cae: T.pausa + 3.8, // el rollo cae al pasto
-  desenrolla: T.pausa + 4.3, // se desenrolla sobre el pasto
-  listo: T.pausa + 5.2,
+  voltea: 12.9, // cascada de fichas (hito)
+  ola: 0.8, // lo que tarda la ola en cubrir el mantel
+  enrolla: 13.7, // fuup: resbala (se enrolla sobre la madera)
+  cae: 13.95, // el rollo cae al pasto
+  desenrolla: 14.2, // flap en el pasto
+  listo: 15.0,
   // regreso (al descongelar)
   regresa: DESCONGELA - 1.4,
   regresaListo: DESCONGELA + 0.3,
@@ -77,19 +77,20 @@ export const MANTEL = {
 
 /** remate: en el mundo que ya corre */
 export const REMATE = {
-  idea: DESCONGELA + 0.6,
-  saca: DESCONGELA + 1.0, // saca el hielo grande de la hielera
-  suelta: DESCONGELA + 1.9, // lo suelta en el vaso
-  jarra: DESCONGELA + 2.3, // toma la jarra
-  sirve: DESCONGELA + 2.7, // empieza a servir
-  lleno: DESCONGELA + 3.6, // al borde
-  rapida: DESCONGELA + 3.9, // empieza la cámara rápida
-  normal: T.n13 - 0.4, // vuelve la velocidad normal (festejo)
-  toca: T.n13 + 1.1, // toca el vaso: tibio
-  saca2: T.n13 + 1.6, // otro hielo
-  plop: T.n14 - 0.6, // lo suelta: se derrama
-  derrite: T.n14 + 0.4, // el "!" se cae
-  mira: T.n14 + 1.6, // mira sus tenis
-  alivio: T.n14 + 2.0,
-  chapotea: T.n14 + 2.6,
+  idea: DESCONGELA + 0.05,
+  saca: DESCONGELA + 0.1, // saca el hielo grande de la hielera
+  suelta: 85.715, // plop del hielo grande (hito)
+  jarra: 86.0, // toma la jarra
+  sirve: 86.3, // chorro de la jarra (hito)
+  lleno: 87.62, // tip de la última gota (hito 87.665)
+  rapida: 87.815, // cámara rápida (hito)
+  normal: 90.815, // festejo (hito)
+  toca: 91.35, // toca el vaso: tibio
+  saca2: 91.75, // otro hielo
+  plop: 93.215, // plop del derrame (hito)
+  derrite: 94.215, // el "!" se derrite (hito)
+  mira: 94.9, // mira sus tenis
+  alivio: 95.8, // "aaah" (hito)
+  chapotea: 96.3, // chapoteo (hito)
+  remolino: 96.615, // el remolino regresa (hito)
 };

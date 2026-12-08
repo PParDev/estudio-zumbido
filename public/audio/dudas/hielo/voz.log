@@ -1,0 +1,62 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|##########| 4/4 [00:00<00:00, 273.07it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 91 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 100 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 54 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 89 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 132 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 188 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 118 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 112 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 153 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 116 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 160 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 149 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 33 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n14 generada en 43 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n1 voz 2.75 s (hueco 0.2) [whisper] oído: Día de calor y el hielo de Tilo no se hunde.
+  n2 voz 5.63 s (hueco 0.2) [whisper] oído: Lo hunde con el dedo y sale solito. Si el hielo es agua dura, ¿por qué no se va al fondo?
+  n3 voz 2.38 s (hueco 0.2) [whisper] oído: Pausa. Hay que ver ese hielo por dentro.
+  n4 voz 4.64 s (hueco 0.2) [whisper] oído: Y no es por las burbujitas. Un hielo transparente, sin aire, flota igual.
+  n5 voz 7.67 s (hueco 0.2) [estimado] oído: Flotar es pesar menos que el agua en el mismo espacio. Un litro de agua, un kilo, un litro de hielo, unos 920 gramos.
+  n6 voz 10.14 s (hueco 0.2) [whisper] oído: Cada pedacito de agua es un oxígeno con dos hidrógenos, como cabecita con dos orejas. Mientras es líquida, andan revueltos, empujándose bien apretados.
+  n7 voz 5.44 s (hueco 0.2) [whisper] oído: Al congelarse cada uno se agarra de cuatro vecinos, son los puentes de hidrógeno, como manitas.
+  n8 voz 5.27 s (hueco 0.2) [whisper] oído: Y así agarrados forman anillos de seis, con un hueco en medio. Ya no caben tan apretados.
+  n9 voz 8.12 s (hueco 0.2) [estimado] oído: Por eso el agua, al congelarse, crece. Más o menos un 9%. Mismo peso, más espacio y el hielo flota.
+ n10 voz 6.52 s (hueco 0.2) [whisper] oído: Y eso es rarísimo. Casi todo lo demás se encoge al volverse sólido y se hunde en su propio líquido.
+ n11 voz 8.05 s (hueco 0.2) [whisper] oído: Gracias a eso, los lagos se congelan por arriba, el hielo hace de tapa y abajo, a unos 4 grados, los peces pasan el invierno.
+ n12 voz 8.36 s (hueco 0.2) [whisper] oído: Y algo más. En un vaso lleno hasta el borde, el hielo que flota se derrite. Sin tirar ni una gota. Su lugar ya estaba apartado.
+ n13 voz 0.82 s (hueco 0.2) [whisper] oído: Ni una gota.
+ n14 voz 1.06 s (hueco 0.2) [whisper] oído: hasta que le echó otro.
+listo en 2061 s -> ..\..\public\audio\dudas\hielo\voz-cruda\medidas.json
+FIN

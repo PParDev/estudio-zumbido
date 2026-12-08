@@ -51,7 +51,8 @@
     "sonido:luna": "node scripts/dudas/sonido-luna.cjs",
     "sonido:cielo": "node scripts/dudas/sonido-cielo.cjs",
     "sonido:caracol": "node scripts/dudas/sonido-caracol.cjs",
-    "sonido:hielo": "node scripts/dudas/sonido-hielo.cjs"
+    "sonido:hielo": "node scripts/dudas/sonido-hielo.cjs",
+    "sonido:cebolla": "node scripts/dudas/sonido-cebolla.cjs"
   },
   "allowScripts": {
     "esbuild": false

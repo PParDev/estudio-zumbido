@@ -1,0 +1,649 @@
+{
+  "video": "hielo",
+  "nota": "segundos del video; mandan palabras.json para la voz y estos hitos para los efectos",
+  "duracion": 98.933,
+  "descongelado": 84.415,
+  "inicios": {
+    "N1": 0.2,
+    "N2": 4.4,
+    "N3": 11,
+    "N4": 14.8,
+    "N5": 19.98,
+    "N6": 28.4,
+    "N7": 39.035,
+    "N8": 45.02,
+    "N9": 50.78,
+    "N10": 59.46,
+    "N11": 66.555,
+    "N12": 75.18,
+    "N13": 91.215,
+    "N14": 93.815
+  },
+  "hitos": [
+    {
+      "id": "musica-entra",
+      "t": 0,
+      "que": "entra el motivo de celesta"
+    },
+    {
+      "id": "N-inicios",
+      "t": 0,
+      "que": "N1=0.20 N2=4.40 N3=11.00 N4=14.80 N5=19.98 N6=28.40 N7=39.03 N8=45.02 N9=50.78 N10=59.46 N11=66.56 N12=75.18 N13=91.22 N14=93.81"
+    },
+    {
+      "id": "tilo-uf",
+      "t": 0.5,
+      "que": "sonido de Tilo"
+    },
+    {
+      "id": "plop-hielo",
+      "t": 1.2,
+      "que": "efecto"
+    },
+    {
+      "id": "tilo-mm",
+      "t": 3.4,
+      "que": "sonido de Tilo"
+    },
+    {
+      "id": "boing-remolino-?",
+      "t": 3.4,
+      "que": "efecto"
+    },
+    {
+      "id": "golpe-pregunta",
+      "t": 3.8,
+      "que": "efecto"
+    },
+    {
+      "id": "blub-hunde",
+      "t": 4.9,
+      "que": "efecto"
+    },
+    {
+      "id": "plop-sale",
+      "t": 5.8,
+      "que": "efecto"
+    },
+    {
+      "id": "blub-hunde",
+      "t": 7.1,
+      "que": "efecto"
+    },
+    {
+      "id": "plop-sale",
+      "t": 7.9,
+      "que": "efecto"
+    },
+    {
+      "id": "tilo-hm",
+      "t": 8.6,
+      "que": "sonido de Tilo"
+    },
+    {
+      "id": "blub-hunde",
+      "t": 10.45,
+      "que": "efecto"
+    },
+    {
+      "id": "congelado",
+      "t": 10.967,
+      "que": "silencio de golpe: se corta la musica y las chicharras"
+    },
+    {
+      "id": "congelado",
+      "t": 10.967,
+      "que": "efecto"
+    },
+    {
+      "id": "cascada-fichas",
+      "t": 12.9,
+      "que": "efecto"
+    },
+    {
+      "id": "fuup-mantel-resbala",
+      "t": 13.7,
+      "que": "efecto"
+    },
+    {
+      "id": "tilo-oh",
+      "t": 14,
+      "que": "sonido de Tilo"
+    },
+    {
+      "id": "flap-mantel-pasto",
+      "t": 14.2,
+      "que": "efecto"
+    },
+    {
+      "id": "fiu-hoja",
+      "t": 15,
+      "que": "efecto"
+    },
+    {
+      "id": "rasp-tache",
+      "t": 17.6,
+      "que": "efecto"
+    },
+    {
+      "id": "fiu-hoja",
+      "t": 19.8,
+      "que": "efecto"
+    },
+    {
+      "id": "rechinido-balanza",
+      "t": 21,
+      "que": "efecto"
+    },
+    {
+      "id": "sello-1kg",
+      "t": 24.409,
+      "que": "efecto"
+    },
+    {
+      "id": "S1",
+      "t": 24.409,
+      "que": "sello 1 kg"
+    },
+    {
+      "id": "rechinido-balanza",
+      "t": 24.6,
+      "que": "efecto"
+    },
+    {
+      "id": "sello-920g",
+      "t": 27.224,
+      "que": "efecto"
+    },
+    {
+      "id": "S2",
+      "t": 27.224,
+      "que": "sello 920 g"
+    },
+    {
+      "id": "fiu-hoja",
+      "t": 28.6,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 29.4,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 29.7,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 29.999,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 30.423,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 31.001,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 31.469,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 31.933,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 32.241,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 32.749,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 33.266,
+      "que": "efecto"
+    },
+    {
+      "id": "tilo-risita",
+      "t": 33.4,
+      "que": "sonido de Tilo"
+    },
+    {
+      "id": "bup-globo",
+      "t": 33.644,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 34.215,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 34.523,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 34.885,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 35.361,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 35.887,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 36.305,
+      "que": "efecto"
+    },
+    {
+      "id": "bup-globo",
+      "t": 36.787,
+      "que": "efecto"
+    },
+    {
+      "id": "escarcha",
+      "t": 37,
+      "que": "efecto"
+    },
+    {
+      "id": "clic-manita",
+      "t": 37.9,
+      "que": "efecto"
+    },
+    {
+      "id": "clic-manita",
+      "t": 38.073,
+      "que": "efecto"
+    },
+    {
+      "id": "clic-manita",
+      "t": 38.267,
+      "que": "efecto"
+    },
+    {
+      "id": "clic-manita",
+      "t": 38.525,
+      "que": "efecto"
+    },
+    {
+      "id": "clic-manita",
+      "t": 38.759,
+      "que": "efecto"
+    },
+    {
+      "id": "clic-manita",
+      "t": 38.943,
+      "que": "efecto"
+    },
+    {
+      "id": "clic-manita",
+      "t": 39.202,
+      "que": "efecto"
+    },
+    {
+      "id": "clic-manita",
+      "t": 39.423,
+      "que": "efecto"
+    },
+    {
+      "id": "clic-manita",
+      "t": 39.607,
+      "que": "efecto"
+    },
+    {
+      "id": "clic-manita",
+      "t": 39.778,
+      "que": "efecto"
+    },
+    {
+      "id": "sello-4vecinos",
+      "t": 41.363,
+      "que": "efecto"
+    },
+    {
+      "id": "S3",
+      "t": 41.363,
+      "que": "sello 4 vecinos"
+    },
+    {
+      "id": "anillo-seis-notas",
+      "t": 46.327,
+      "que": "seis tin en circulo (la do# mi la mi do#)"
+    },
+    {
+      "id": "tapa-rebota",
+      "t": 49.237,
+      "que": "efecto"
+    },
+    {
+      "id": "tapa-rebota",
+      "t": 49.587,
+      "que": "efecto"
+    },
+    {
+      "id": "pop-tapa",
+      "t": 53.49,
+      "que": "efecto"
+    },
+    {
+      "id": "regla-gis",
+      "t": 53.99,
+      "que": "efecto"
+    },
+    {
+      "id": "acorde-respuesta",
+      "t": 54.613,
+      "que": "acorde de La mayor con sexta en +9 %"
+    },
+    {
+      "id": "sello-+9%",
+      "t": 54.613,
+      "que": "efecto"
+    },
+    {
+      "id": "S4",
+      "t": 54.613,
+      "que": "sello +9 % (la respuesta)"
+    },
+    {
+      "id": "fiu-hoja",
+      "t": 57.2,
+      "que": "efecto"
+    },
+    {
+      "id": "tin-hielo",
+      "t": 57.9,
+      "que": "efecto"
+    },
+    {
+      "id": "plof-flota",
+      "t": 58.299,
+      "que": "efecto"
+    },
+    {
+      "id": "boing-remolino-!",
+      "t": 58.449,
+      "que": "efecto"
+    },
+    {
+      "id": "tilo-aaah",
+      "t": 58.999,
+      "que": "sonido de Tilo"
+    },
+    {
+      "id": "fiu-hoja",
+      "t": 64,
+      "que": "efecto"
+    },
+    {
+      "id": "clonc",
+      "t": 64.445,
+      "que": "efecto"
+    },
+    {
+      "id": "blub-apagado",
+      "t": 64.5,
+      "que": "efecto"
+    },
+    {
+      "id": "blub-apagado",
+      "t": 66,
+      "que": "efecto"
+    },
+    {
+      "id": "blub-apagado",
+      "t": 67.7,
+      "que": "efecto"
+    },
+    {
+      "id": "sello-4grados",
+      "t": 72.322,
+      "que": "efecto"
+    },
+    {
+      "id": "S5",
+      "t": 72.322,
+      "que": "sello 4 grados"
+    },
+    {
+      "id": "tilo-ooh",
+      "t": 73.502,
+      "que": "sonido de Tilo"
+    },
+    {
+      "id": "dibujos-se-acuestan",
+      "t": 75.28,
+      "que": "efecto"
+    },
+    {
+      "id": "gis-raya-punteada",
+      "t": 79.188,
+      "que": "efecto"
+    },
+    {
+      "id": "sello-0gotas",
+      "t": 81.368,
+      "que": "efecto"
+    },
+    {
+      "id": "S6",
+      "t": 81.368,
+      "que": "sello 0 gotas"
+    },
+    {
+      "id": "gotita-celesta-que-no-cae",
+      "t": 81.868,
+      "que": "efecto"
+    },
+    {
+      "id": "descongelado",
+      "t": 84.415,
+      "que": "efecto"
+    },
+    {
+      "id": "descongelado",
+      "t": 84.415,
+      "que": "regresa el color y la musica"
+    },
+    {
+      "id": "plop-hielo-grande",
+      "t": 85.715,
+      "que": "efecto"
+    },
+    {
+      "id": "tilo-mmm",
+      "t": 86.215,
+      "que": "sonido de Tilo"
+    },
+    {
+      "id": "chorro-jarra",
+      "t": 86.315,
+      "que": "efecto"
+    },
+    {
+      "id": "tip-ultima-gota",
+      "t": 87.665,
+      "que": "efecto"
+    },
+    {
+      "id": "tic-tac",
+      "t": 87.815,
+      "que": "efecto"
+    },
+    {
+      "id": "camara-rapida",
+      "t": 87.815,
+      "que": "musica al doble, tic-tac"
+    },
+    {
+      "id": "tic-tac",
+      "t": 88.127,
+      "que": "efecto"
+    },
+    {
+      "id": "tic-tac",
+      "t": 88.44,
+      "que": "efecto"
+    },
+    {
+      "id": "tic-tac",
+      "t": 88.752,
+      "que": "efecto"
+    },
+    {
+      "id": "tic-tac",
+      "t": 89.065,
+      "que": "efecto"
+    },
+    {
+      "id": "tic-tac",
+      "t": 89.377,
+      "que": "efecto"
+    },
+    {
+      "id": "tic-tac",
+      "t": 89.69,
+      "que": "efecto"
+    },
+    {
+      "id": "tic-tac",
+      "t": 90.002,
+      "que": "efecto"
+    },
+    {
+      "id": "tic-tac",
+      "t": 90.315,
+      "que": "efecto"
+    },
+    {
+      "id": "tic-tac",
+      "t": 90.627,
+      "que": "efecto"
+    },
+    {
+      "id": "tilo-ja",
+      "t": 90.815,
+      "que": "sonido de Tilo"
+    },
+    {
+      "id": "festejo",
+      "t": 90.815,
+      "que": "nota de arriba fuerte"
+    },
+    {
+      "id": "boing-remolino-!-alto",
+      "t": 91.165,
+      "que": "efecto"
+    },
+    {
+      "id": "plop-hielo-otro",
+      "t": 93.215,
+      "que": "efecto"
+    },
+    {
+      "id": "plop-derrame",
+      "t": 93.215,
+      "que": "mismo plop del inicio, a proposito"
+    },
+    {
+      "id": "glu-glu-derrame",
+      "t": 93.315,
+      "que": "efecto"
+    },
+    {
+      "id": "chorrito-mesa",
+      "t": 93.615,
+      "que": "efecto"
+    },
+    {
+      "id": "tip-tenis",
+      "t": 94.215,
+      "que": "efecto"
+    },
+    {
+      "id": "derretido-remolino",
+      "t": 94.215,
+      "que": "efecto"
+    },
+    {
+      "id": "derrite-remolino",
+      "t": 94.215,
+      "que": "el ! se derrite"
+    },
+    {
+      "id": "tip-tenis",
+      "t": 94.421,
+      "que": "efecto"
+    },
+    {
+      "id": "tip-tenis",
+      "t": 94.635,
+      "que": "efecto"
+    },
+    {
+      "id": "tip-tenis",
+      "t": 94.844,
+      "que": "efecto"
+    },
+    {
+      "id": "tip-tenis",
+      "t": 95.077,
+      "que": "efecto"
+    },
+    {
+      "id": "tilo-alivio",
+      "t": 95.815,
+      "que": "sonido de Tilo"
+    },
+    {
+      "id": "chapoteo",
+      "t": 96.315,
+      "que": "efecto"
+    },
+    {
+      "id": "chapoteo",
+      "t": 96.595,
+      "que": "efecto"
+    },
+    {
+      "id": "boing-remolino-regresa",
+      "t": 96.615,
+      "que": "efecto"
+    },
+    {
+      "id": "chapoteo",
+      "t": 96.875,
+      "que": "efecto"
+    },
+    {
+      "id": "tilo-risa",
+      "t": 97.015,
+      "que": "sonido de Tilo"
+    },
+    {
+      "id": "chapoteo",
+      "t": 97.155,
+      "que": "efecto"
+    }
+  ]
+}

@@ -1,0 +1,2247 @@
+{
+  "video": "cebolla (prueba, 92 s)",
+  "generado": "2026-12-08T03:06:34.719Z",
+  "tiempo": "segundos del video (92 s = 2760 cuadros a 30 fps)",
+  "nota": "inicio = Whisper alineado sobre la toma, colocado donde el guion pone el inicio de la frase. cuadro = floor(t × 30).",
+  "voz": "plancton, Qwen3-TTS local",
+  "frases": [
+    {
+      "id": "N1",
+      "texto": "Tilo ayuda en el puesto de verduras… y la cebolla lo hace llorar.",
+      "renglones": [
+        "Tilo ayuda en el puesto de verduras… y la cebolla lo hace llorar."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 0.169,
+      "fin": 3.818,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "Tilo",
+          "renglon": 0,
+          "inicio": 0.169,
+          "fin": 0.409,
+          "cuadroInicio": 5,
+          "cuadroFin": 12,
+          "dice": "Tilo"
+        },
+        {
+          "texto": "ayuda",
+          "renglon": 0,
+          "inicio": 0.409,
+          "fin": 0.669,
+          "cuadroInicio": 12,
+          "cuadroFin": 20,
+          "dice": "ayuda"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 0.669,
+          "fin": 0.829,
+          "cuadroInicio": 20,
+          "cuadroFin": 24,
+          "dice": "en"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 0.829,
+          "fin": 0.929,
+          "cuadroInicio": 24,
+          "cuadroFin": 27,
+          "dice": "el"
+        },
+        {
+          "texto": "puesto",
+          "renglon": 0,
+          "inicio": 0.929,
+          "fin": 1.209,
+          "cuadroInicio": 27,
+          "cuadroFin": 36,
+          "dice": "puesto"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 1.209,
+          "fin": 1.329,
+          "cuadroInicio": 36,
+          "cuadroFin": 39,
+          "dice": "de"
+        },
+        {
+          "texto": "verduras…",
+          "renglon": 0,
+          "inicio": 1.329,
+          "fin": 1.809,
+          "cuadroInicio": 39,
+          "cuadroFin": 54,
+          "dice": "verduras"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 1.809,
+          "fin": 2.269,
+          "cuadroInicio": 54,
+          "cuadroFin": 68,
+          "dice": "y"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 2.269,
+          "fin": 2.409,
+          "cuadroInicio": 68,
+          "cuadroFin": 72,
+          "dice": "la"
+        },
+        {
+          "texto": "cebolla",
+          "renglon": 0,
+          "inicio": 2.409,
+          "fin": 2.889,
+          "cuadroInicio": 72,
+          "cuadroFin": 86,
+          "dice": "cebolla"
+        },
+        {
+          "texto": "lo",
+          "renglon": 0,
+          "inicio": 2.889,
+          "fin": 3.189,
+          "cuadroInicio": 86,
+          "cuadroFin": 95,
+          "dice": "lo"
+        },
+        {
+          "texto": "hace",
+          "renglon": 0,
+          "inicio": 3.189,
+          "fin": 3.429,
+          "cuadroInicio": 95,
+          "cuadroFin": 102,
+          "dice": "hace"
+        },
+        {
+          "texto": "llorar.",
+          "renglon": 0,
+          "inicio": 3.429,
+          "fin": 3.818,
+          "cuadroInicio": 102,
+          "cuadroFin": 114,
+          "dice": "llorar"
+        }
+      ]
+    },
+    {
+      "id": "N2",
+      "texto": "Nadie lo regañó. ¿Qué le hizo esa cebolla?",
+      "renglones": [
+        "Nadie lo regañó. ¿Qué le hizo esa cebolla?"
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 4.565,
+      "fin": 7.306,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "Nadie",
+          "renglon": 0,
+          "inicio": 4.565,
+          "fin": 5.025,
+          "cuadroInicio": 136,
+          "cuadroFin": 150,
+          "dice": "Nadie"
+        },
+        {
+          "texto": "lo",
+          "renglon": 0,
+          "inicio": 5.025,
+          "fin": 5.165,
+          "cuadroInicio": 150,
+          "cuadroFin": 154,
+          "dice": "lo"
+        },
+        {
+          "texto": "regañó.",
+          "renglon": 0,
+          "inicio": 5.165,
+          "fin": 5.655,
+          "cuadroInicio": 154,
+          "cuadroFin": 169,
+          "dice": "regañó"
+        },
+        {
+          "texto": "¿Qué",
+          "renglon": 0,
+          "inicio": 6.005,
+          "fin": 6.205,
+          "cuadroInicio": 180,
+          "cuadroFin": 186,
+          "dice": "Qué"
+        },
+        {
+          "texto": "le",
+          "renglon": 0,
+          "inicio": 6.205,
+          "fin": 6.345,
+          "cuadroInicio": 186,
+          "cuadroFin": 190,
+          "dice": "le"
+        },
+        {
+          "texto": "hizo",
+          "renglon": 0,
+          "inicio": 6.345,
+          "fin": 6.585,
+          "cuadroInicio": 190,
+          "cuadroFin": 197,
+          "dice": "hizo"
+        },
+        {
+          "texto": "esa",
+          "renglon": 0,
+          "inicio": 6.585,
+          "fin": 6.805,
+          "cuadroInicio": 197,
+          "cuadroFin": 204,
+          "dice": "esa"
+        },
+        {
+          "texto": "cebolla?",
+          "renglon": 0,
+          "inicio": 6.805,
+          "fin": 7.306,
+          "cuadroInicio": 204,
+          "cuadroFin": 219,
+          "dice": "cebolla"
+        }
+      ]
+    },
+    {
+      "id": "N3",
+      "texto": "Se cierra el puesto: hora de investigar.",
+      "renglones": [
+        "Se cierra el puesto: hora de investigar."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 8.188,
+      "fin": 10.49,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "Se",
+          "renglon": 0,
+          "inicio": 8.188,
+          "fin": 8.348,
+          "cuadroInicio": 245,
+          "cuadroFin": 250,
+          "dice": "Se"
+        },
+        {
+          "texto": "cierra",
+          "renglon": 0,
+          "inicio": 8.348,
+          "fin": 8.668,
+          "cuadroInicio": 250,
+          "cuadroFin": 260,
+          "dice": "cierra"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 8.668,
+          "fin": 8.788,
+          "cuadroInicio": 260,
+          "cuadroFin": 263,
+          "dice": "el"
+        },
+        {
+          "texto": "puesto:",
+          "renglon": 0,
+          "inicio": 8.788,
+          "fin": 9.588,
+          "cuadroInicio": 263,
+          "cuadroFin": 287,
+          "dice": "puesto"
+        },
+        {
+          "texto": "hora",
+          "renglon": 0,
+          "inicio": 9.588,
+          "fin": 9.848,
+          "cuadroInicio": 287,
+          "cuadroFin": 295,
+          "dice": "hora"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 9.848,
+          "fin": 9.988,
+          "cuadroInicio": 295,
+          "cuadroFin": 299,
+          "dice": "de"
+        },
+        {
+          "texto": "investigar.",
+          "renglon": 0,
+          "inicio": 9.988,
+          "fin": 10.49,
+          "cuadroInicio": 299,
+          "cuadroFin": 314,
+          "dice": "investigar"
+        }
+      ]
+    },
+    {
+      "id": "N5",
+      "texto": "La cebolla está hecha de capas, y cada capa, de cajitas: sus células.",
+      "renglones": [
+        "La cebolla está hecha de capas, y cada capa, de cajitas: sus células."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 11.967,
+      "fin": 16.525,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "La",
+          "renglon": 0,
+          "inicio": 11.967,
+          "fin": 12.127,
+          "cuadroInicio": 359,
+          "cuadroFin": 363,
+          "dice": "La"
+        },
+        {
+          "texto": "cebolla",
+          "renglon": 0,
+          "inicio": 12.127,
+          "fin": 12.567,
+          "cuadroInicio": 363,
+          "cuadroFin": 377,
+          "dice": "cebolla"
+        },
+        {
+          "texto": "está",
+          "renglon": 0,
+          "inicio": 12.567,
+          "fin": 12.768,
+          "cuadroInicio": 377,
+          "cuadroFin": 383,
+          "dice": "está"
+        },
+        {
+          "texto": "hecha",
+          "renglon": 0,
+          "inicio": 12.768,
+          "fin": 12.987,
+          "cuadroInicio": 383,
+          "cuadroFin": 389,
+          "dice": "hecha"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 12.987,
+          "fin": 13.127,
+          "cuadroInicio": 389,
+          "cuadroFin": 393,
+          "dice": "de"
+        },
+        {
+          "texto": "capas,",
+          "renglon": 0,
+          "inicio": 13.127,
+          "fin": 13.627,
+          "cuadroInicio": 393,
+          "cuadroFin": 408,
+          "dice": "capas"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 13.627,
+          "fin": 13.867,
+          "cuadroInicio": 408,
+          "cuadroFin": 416,
+          "dice": "y"
+        },
+        {
+          "texto": "cada",
+          "renglon": 0,
+          "inicio": 13.867,
+          "fin": 14.107,
+          "cuadroInicio": 416,
+          "cuadroFin": 423,
+          "dice": "cada"
+        },
+        {
+          "texto": "capa,",
+          "renglon": 0,
+          "inicio": 14.107,
+          "fin": 14.547,
+          "cuadroInicio": 423,
+          "cuadroFin": 436,
+          "dice": "capa"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 14.547,
+          "fin": 14.807,
+          "cuadroInicio": 436,
+          "cuadroFin": 444,
+          "dice": "de"
+        },
+        {
+          "texto": "cajitas:",
+          "renglon": 0,
+          "inicio": 14.807,
+          "fin": 15.357,
+          "cuadroInicio": 444,
+          "cuadroFin": 460,
+          "dice": "cajitas"
+        },
+        {
+          "texto": "sus",
+          "renglon": 0,
+          "inicio": 15.508,
+          "fin": 15.927,
+          "cuadroInicio": 465,
+          "cuadroFin": 477,
+          "dice": "sus"
+        },
+        {
+          "texto": "células.",
+          "renglon": 0,
+          "inicio": 15.927,
+          "fin": 16.525,
+          "cuadroInicio": 477,
+          "cuadroFin": 495,
+          "dice": "células"
+        }
+      ]
+    },
+    {
+      "id": "N6",
+      "texto": "En cada una guarda moléculas con azufre y, en otro cajón, una enzima: una maquinita. Entera, las tiene separadas.",
+      "renglones": [
+        "En cada una guarda moléculas con azufre y, en otro cajón, una enzima: una maquinita. Entera, las tiene separadas."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 17.079,
+      "fin": 25.465,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "En",
+          "renglon": 0,
+          "inicio": 17.079,
+          "fin": 17.219,
+          "cuadroInicio": 512,
+          "cuadroFin": 516,
+          "dice": "En"
+        },
+        {
+          "texto": "cada",
+          "renglon": 0,
+          "inicio": 17.219,
+          "fin": 17.439,
+          "cuadroInicio": 516,
+          "cuadroFin": 523,
+          "dice": "cada"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 17.439,
+          "fin": 17.679,
+          "cuadroInicio": 523,
+          "cuadroFin": 530,
+          "dice": "una"
+        },
+        {
+          "texto": "guarda",
+          "renglon": 0,
+          "inicio": 17.679,
+          "fin": 18.039,
+          "cuadroInicio": 530,
+          "cuadroFin": 541,
+          "dice": "guarda"
+        },
+        {
+          "texto": "moléculas",
+          "renglon": 0,
+          "inicio": 18.039,
+          "fin": 18.599,
+          "cuadroInicio": 541,
+          "cuadroFin": 557,
+          "dice": "moléculas"
+        },
+        {
+          "texto": "con",
+          "renglon": 0,
+          "inicio": 18.599,
+          "fin": 18.779,
+          "cuadroInicio": 557,
+          "cuadroFin": 563,
+          "dice": "con"
+        },
+        {
+          "texto": "azufre",
+          "renglon": 0,
+          "inicio": 18.779,
+          "fin": 19.259,
+          "cuadroInicio": 563,
+          "cuadroFin": 577,
+          "dice": "azufre"
+        },
+        {
+          "texto": "y,",
+          "renglon": 0,
+          "inicio": 19.259,
+          "fin": 19.519,
+          "cuadroInicio": 577,
+          "cuadroFin": 585,
+          "dice": "y"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 19.519,
+          "fin": 19.679,
+          "cuadroInicio": 585,
+          "cuadroFin": 590,
+          "dice": "en"
+        },
+        {
+          "texto": "otro",
+          "renglon": 0,
+          "inicio": 19.679,
+          "fin": 19.859,
+          "cuadroInicio": 590,
+          "cuadroFin": 595,
+          "dice": "otro"
+        },
+        {
+          "texto": "cajón,",
+          "renglon": 0,
+          "inicio": 19.859,
+          "fin": 20.314,
+          "cuadroInicio": 595,
+          "cuadroFin": 609,
+          "dice": "cajón"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 20.439,
+          "fin": 20.859,
+          "cuadroInicio": 613,
+          "cuadroFin": 625,
+          "dice": "una"
+        },
+        {
+          "texto": "enzima:",
+          "renglon": 0,
+          "inicio": 20.859,
+          "fin": 21.439,
+          "cuadroInicio": 625,
+          "cuadroFin": 643,
+          "dice": "enzima"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 21.619,
+          "fin": 22.119,
+          "cuadroInicio": 648,
+          "cuadroFin": 663,
+          "dice": "una"
+        },
+        {
+          "texto": "maquinita.",
+          "renglon": 0,
+          "inicio": 22.119,
+          "fin": 23.659,
+          "cuadroInicio": 663,
+          "cuadroFin": 709,
+          "dice": "maquinita"
+        },
+        {
+          "texto": "Entera,",
+          "renglon": 0,
+          "inicio": 23.659,
+          "fin": 24.179,
+          "cuadroInicio": 709,
+          "cuadroFin": 725,
+          "dice": "Entera"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 24.179,
+          "fin": 24.499,
+          "cuadroInicio": 725,
+          "cuadroFin": 734,
+          "dice": "las"
+        },
+        {
+          "texto": "tiene",
+          "renglon": 0,
+          "inicio": 24.499,
+          "fin": 24.759,
+          "cuadroInicio": 734,
+          "cuadroFin": 742,
+          "dice": "tiene"
+        },
+        {
+          "texto": "separadas.",
+          "renglon": 0,
+          "inicio": 24.759,
+          "fin": 25.465,
+          "cuadroInicio": 742,
+          "cuadroFin": 763,
+          "dice": "separadas"
+        }
+      ]
+    },
+    {
+      "id": "N8",
+      "texto": "Al picarla, las cajitas se rompen: la enzima cambia esas moléculas… y una segunda enzima las vuelve gas.",
+      "renglones": [
+        "Al picarla, las cajitas se rompen: la enzima cambia esas moléculas… y una segunda enzima las vuelve gas."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 25.927,
+      "fin": 32.734,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "Al",
+          "renglon": 0,
+          "inicio": 25.927,
+          "fin": 26.107,
+          "cuadroInicio": 777,
+          "cuadroFin": 783,
+          "dice": "Al"
+        },
+        {
+          "texto": "picarla,",
+          "renglon": 0,
+          "inicio": 26.107,
+          "fin": 26.682,
+          "cuadroInicio": 783,
+          "cuadroFin": 800,
+          "dice": "picarla"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 26.767,
+          "fin": 27.047,
+          "cuadroInicio": 803,
+          "cuadroFin": 811,
+          "dice": "las"
+        },
+        {
+          "texto": "cajitas",
+          "renglon": 0,
+          "inicio": 27.047,
+          "fin": 27.487,
+          "cuadroInicio": 811,
+          "cuadroFin": 824,
+          "dice": "cajitas"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 27.487,
+          "fin": 27.667,
+          "cuadroInicio": 824,
+          "cuadroFin": 830,
+          "dice": "se"
+        },
+        {
+          "texto": "rompen:",
+          "renglon": 0,
+          "inicio": 27.667,
+          "fin": 28.492,
+          "cuadroInicio": 830,
+          "cuadroFin": 854,
+          "dice": "rompen"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 28.667,
+          "fin": 28.847,
+          "cuadroInicio": 860,
+          "cuadroFin": 865,
+          "dice": "la"
+        },
+        {
+          "texto": "enzima",
+          "renglon": 0,
+          "inicio": 28.847,
+          "fin": 29.187,
+          "cuadroInicio": 865,
+          "cuadroFin": 875,
+          "dice": "enzima"
+        },
+        {
+          "texto": "cambia",
+          "renglon": 0,
+          "inicio": 29.187,
+          "fin": 29.547,
+          "cuadroInicio": 875,
+          "cuadroFin": 886,
+          "dice": "cambia"
+        },
+        {
+          "texto": "esas",
+          "renglon": 0,
+          "inicio": 29.547,
+          "fin": 29.767,
+          "cuadroInicio": 886,
+          "cuadroFin": 893,
+          "dice": "esas"
+        },
+        {
+          "texto": "moléculas…",
+          "renglon": 0,
+          "inicio": 29.767,
+          "fin": 30.347,
+          "cuadroInicio": 893,
+          "cuadroFin": 910,
+          "dice": "moléculas"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 30.347,
+          "fin": 30.747,
+          "cuadroInicio": 910,
+          "cuadroFin": 922,
+          "dice": "y"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 30.747,
+          "fin": 30.967,
+          "cuadroInicio": 922,
+          "cuadroFin": 929,
+          "dice": "una"
+        },
+        {
+          "texto": "segunda",
+          "renglon": 0,
+          "inicio": 30.967,
+          "fin": 31.327,
+          "cuadroInicio": 929,
+          "cuadroFin": 939,
+          "dice": "segunda"
+        },
+        {
+          "texto": "enzima",
+          "renglon": 0,
+          "inicio": 31.327,
+          "fin": 31.787,
+          "cuadroInicio": 939,
+          "cuadroFin": 953,
+          "dice": "enzima"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 31.787,
+          "fin": 32.087,
+          "cuadroInicio": 953,
+          "cuadroFin": 962,
+          "dice": "las"
+        },
+        {
+          "texto": "vuelve",
+          "renglon": 0,
+          "inicio": 32.087,
+          "fin": 32.407,
+          "cuadroInicio": 962,
+          "cuadroFin": 972,
+          "dice": "vuelve"
+        },
+        {
+          "texto": "gas.",
+          "renglon": 0,
+          "inicio": 32.407,
+          "fin": 32.734,
+          "cuadroInicio": 972,
+          "cuadroFin": 982,
+          "dice": "gas"
+        }
+      ]
+    },
+    {
+      "id": "N9",
+      "texto": "Se llama factor lacrimógeno: lo que hace llorar.",
+      "renglones": [
+        "Se llama factor lacrimógeno: lo que hace llorar."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 33.204,
+      "fin": 36.252,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "Se",
+          "renglon": 0,
+          "inicio": 33.204,
+          "fin": 33.384,
+          "cuadroInicio": 996,
+          "cuadroFin": 1001,
+          "dice": "Se"
+        },
+        {
+          "texto": "llama",
+          "renglon": 0,
+          "inicio": 33.384,
+          "fin": 33.604,
+          "cuadroInicio": 1001,
+          "cuadroFin": 1008,
+          "dice": "llama"
+        },
+        {
+          "texto": "factor",
+          "renglon": 0,
+          "inicio": 33.604,
+          "fin": 34.044,
+          "cuadroInicio": 1008,
+          "cuadroFin": 1021,
+          "dice": "factor"
+        },
+        {
+          "texto": "lacrimógeno:",
+          "renglon": 0,
+          "inicio": 34.044,
+          "fin": 35.104,
+          "cuadroInicio": 1021,
+          "cuadroFin": 1053,
+          "dice": "lacrimógeno"
+        },
+        {
+          "texto": "lo",
+          "renglon": 0,
+          "inicio": 35.244,
+          "fin": 35.584,
+          "cuadroInicio": 1057,
+          "cuadroFin": 1067,
+          "dice": "lo"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 35.584,
+          "fin": 35.684,
+          "cuadroInicio": 1067,
+          "cuadroFin": 1070,
+          "dice": "que"
+        },
+        {
+          "texto": "hace",
+          "renglon": 0,
+          "inicio": 35.684,
+          "fin": 35.904,
+          "cuadroInicio": 1070,
+          "cuadroFin": 1077,
+          "dice": "hace"
+        },
+        {
+          "texto": "llorar.",
+          "renglon": 0,
+          "inicio": 35.904,
+          "fin": 36.252,
+          "cuadroInicio": 1077,
+          "cuadroFin": 1087,
+          "dice": "llorar"
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "texto": "Su primo, el ajo, casi no tiene esa segunda enzima: por eso no hace llorar.",
+      "renglones": [
+        "Su primo, el ajo, casi no tiene esa segunda enzima: por eso no hace llorar."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 36.678,
+      "fin": 40.941,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "Su",
+          "renglon": 0,
+          "inicio": 36.678,
+          "fin": 36.938,
+          "cuadroInicio": 1100,
+          "cuadroFin": 1108,
+          "dice": "Su"
+        },
+        {
+          "texto": "primo,",
+          "renglon": 0,
+          "inicio": 36.938,
+          "fin": 37.418,
+          "cuadroInicio": 1108,
+          "cuadroFin": 1122,
+          "dice": "primo"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 37.418,
+          "fin": 37.498,
+          "cuadroInicio": 1122,
+          "cuadroFin": 1124,
+          "dice": "el"
+        },
+        {
+          "texto": "ajo,",
+          "renglon": 0,
+          "inicio": 37.498,
+          "fin": 37.858,
+          "cuadroInicio": 1124,
+          "cuadroFin": 1135,
+          "dice": "ajo"
+        },
+        {
+          "texto": "casi",
+          "renglon": 0,
+          "inicio": 37.858,
+          "fin": 38.118,
+          "cuadroInicio": 1135,
+          "cuadroFin": 1143,
+          "dice": "casi"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 38.118,
+          "fin": 38.278,
+          "cuadroInicio": 1143,
+          "cuadroFin": 1148,
+          "dice": "no"
+        },
+        {
+          "texto": "tiene",
+          "renglon": 0,
+          "inicio": 38.278,
+          "fin": 38.518,
+          "cuadroInicio": 1148,
+          "cuadroFin": 1155,
+          "dice": "tiene"
+        },
+        {
+          "texto": "esa",
+          "renglon": 0,
+          "inicio": 38.518,
+          "fin": 38.758,
+          "cuadroInicio": 1155,
+          "cuadroFin": 1162,
+          "dice": "esa"
+        },
+        {
+          "texto": "segunda",
+          "renglon": 0,
+          "inicio": 38.758,
+          "fin": 39.058,
+          "cuadroInicio": 1162,
+          "cuadroFin": 1171,
+          "dice": "segunda"
+        },
+        {
+          "texto": "enzima:",
+          "renglon": 0,
+          "inicio": 39.058,
+          "fin": 39.553,
+          "cuadroInicio": 1171,
+          "cuadroFin": 1186,
+          "dice": "enzima"
+        },
+        {
+          "texto": "por",
+          "renglon": 0,
+          "inicio": 39.638,
+          "fin": 39.918,
+          "cuadroInicio": 1189,
+          "cuadroFin": 1197,
+          "dice": "por"
+        },
+        {
+          "texto": "eso",
+          "renglon": 0,
+          "inicio": 39.918,
+          "fin": 40.138,
+          "cuadroInicio": 1197,
+          "cuadroFin": 1204,
+          "dice": "eso"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 40.138,
+          "fin": 40.358,
+          "cuadroInicio": 1204,
+          "cuadroFin": 1210,
+          "dice": "no"
+        },
+        {
+          "texto": "hace",
+          "renglon": 0,
+          "inicio": 40.358,
+          "fin": 40.558,
+          "cuadroInicio": 1210,
+          "cuadroFin": 1216,
+          "dice": "hace"
+        },
+        {
+          "texto": "llorar.",
+          "renglon": 0,
+          "inicio": 40.558,
+          "fin": 40.941,
+          "cuadroInicio": 1216,
+          "cuadroFin": 1228,
+          "dice": "llorar"
+        }
+      ]
+    },
+    {
+      "id": "N11",
+      "texto": "¿Y para qué? Es su defensa: espanta a los animales que la quieren morder.",
+      "renglones": [
+        "¿Y para qué? Es su defensa: espanta a los animales que la quieren morder."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 41.371,
+      "fin": 45.672,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "¿Y",
+          "renglon": 0,
+          "inicio": 41.371,
+          "fin": 41.551,
+          "cuadroInicio": 1241,
+          "cuadroFin": 1246,
+          "dice": "Y"
+        },
+        {
+          "texto": "para",
+          "renglon": 0,
+          "inicio": 41.551,
+          "fin": 41.771,
+          "cuadroInicio": 1246,
+          "cuadroFin": 1253,
+          "dice": "para"
+        },
+        {
+          "texto": "qué?",
+          "renglon": 0,
+          "inicio": 41.771,
+          "fin": 42.126,
+          "cuadroInicio": 1253,
+          "cuadroFin": 1263,
+          "dice": "qué"
+        },
+        {
+          "texto": "Es",
+          "renglon": 0,
+          "inicio": 42.191,
+          "fin": 42.651,
+          "cuadroInicio": 1265,
+          "cuadroFin": 1279,
+          "dice": "Es"
+        },
+        {
+          "texto": "su",
+          "renglon": 0,
+          "inicio": 42.651,
+          "fin": 42.771,
+          "cuadroInicio": 1279,
+          "cuadroFin": 1283,
+          "dice": "su"
+        },
+        {
+          "texto": "defensa:",
+          "renglon": 0,
+          "inicio": 42.771,
+          "fin": 43.531,
+          "cuadroInicio": 1283,
+          "cuadroFin": 1305,
+          "dice": "defensa"
+        },
+        {
+          "texto": "espanta",
+          "renglon": 0,
+          "inicio": 43.531,
+          "fin": 44.031,
+          "cuadroInicio": 1305,
+          "cuadroFin": 1320,
+          "dice": "espanta"
+        },
+        {
+          "texto": "a",
+          "renglon": 0,
+          "inicio": 44.031,
+          "fin": 44.151,
+          "cuadroInicio": 1320,
+          "cuadroFin": 1324,
+          "dice": "a"
+        },
+        {
+          "texto": "los",
+          "renglon": 0,
+          "inicio": 44.151,
+          "fin": 44.231,
+          "cuadroInicio": 1324,
+          "cuadroFin": 1326,
+          "dice": "los"
+        },
+        {
+          "texto": "animales",
+          "renglon": 0,
+          "inicio": 44.231,
+          "fin": 44.591,
+          "cuadroInicio": 1326,
+          "cuadroFin": 1337,
+          "dice": "animales"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 44.591,
+          "fin": 44.811,
+          "cuadroInicio": 1337,
+          "cuadroFin": 1344,
+          "dice": "que"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 44.811,
+          "fin": 44.911,
+          "cuadroInicio": 1344,
+          "cuadroFin": 1347,
+          "dice": "la"
+        },
+        {
+          "texto": "quieren",
+          "renglon": 0,
+          "inicio": 44.911,
+          "fin": 45.191,
+          "cuadroInicio": 1347,
+          "cuadroFin": 1355,
+          "dice": "quieren"
+        },
+        {
+          "texto": "morder.",
+          "renglon": 0,
+          "inicio": 45.191,
+          "fin": 45.672,
+          "cuadroInicio": 1355,
+          "cuadroFin": 1370,
+          "dice": "morder"
+        }
+      ]
+    },
+    {
+      "id": "N12",
+      "texto": "El gas llega a su máximo como a los treinta segundos de cortar.",
+      "renglones": [
+        "El gas llega a su máximo como a los treinta segundos de cortar."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 46.227,
+      "fin": 49.208,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "El",
+          "renglon": 0,
+          "inicio": 46.227,
+          "fin": 46.367,
+          "cuadroInicio": 1386,
+          "cuadroFin": 1391,
+          "dice": "El"
+        },
+        {
+          "texto": "gas",
+          "renglon": 0,
+          "inicio": 46.367,
+          "fin": 46.587,
+          "cuadroInicio": 1391,
+          "cuadroFin": 1397,
+          "dice": "gas"
+        },
+        {
+          "texto": "llega",
+          "renglon": 0,
+          "inicio": 46.587,
+          "fin": 46.867,
+          "cuadroInicio": 1397,
+          "cuadroFin": 1406,
+          "dice": "llega"
+        },
+        {
+          "texto": "a",
+          "renglon": 0,
+          "inicio": 46.867,
+          "fin": 46.967,
+          "cuadroInicio": 1406,
+          "cuadroFin": 1409,
+          "dice": "a"
+        },
+        {
+          "texto": "su",
+          "renglon": 0,
+          "inicio": 46.967,
+          "fin": 47.047,
+          "cuadroInicio": 1409,
+          "cuadroFin": 1411,
+          "dice": "su"
+        },
+        {
+          "texto": "máximo",
+          "renglon": 0,
+          "inicio": 47.047,
+          "fin": 47.387,
+          "cuadroInicio": 1411,
+          "cuadroFin": 1421,
+          "dice": "máximo"
+        },
+        {
+          "texto": "como",
+          "renglon": 0,
+          "inicio": 47.387,
+          "fin": 47.647,
+          "cuadroInicio": 1421,
+          "cuadroFin": 1429,
+          "dice": "como"
+        },
+        {
+          "texto": "a",
+          "renglon": 0,
+          "inicio": 47.647,
+          "fin": 47.727,
+          "cuadroInicio": 1429,
+          "cuadroFin": 1431,
+          "dice": "a"
+        },
+        {
+          "texto": "los",
+          "renglon": 0,
+          "inicio": 47.727,
+          "fin": 47.867,
+          "cuadroInicio": 1431,
+          "cuadroFin": 1436,
+          "dice": "los"
+        },
+        {
+          "texto": "treinta",
+          "renglon": 0,
+          "inicio": 47.867,
+          "fin": 48.162,
+          "cuadroInicio": 1436,
+          "cuadroFin": 1444,
+          "dice": "treinta"
+        },
+        {
+          "texto": "segundos",
+          "renglon": 0,
+          "inicio": 48.187,
+          "fin": 48.587,
+          "cuadroInicio": 1445,
+          "cuadroFin": 1457,
+          "dice": "segundos"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 48.587,
+          "fin": 48.767,
+          "cuadroInicio": 1457,
+          "cuadroFin": 1463,
+          "dice": "de"
+        },
+        {
+          "texto": "cortar.",
+          "renglon": 0,
+          "inicio": 48.767,
+          "fin": 49.208,
+          "cuadroInicio": 1463,
+          "cuadroFin": 1476,
+          "dice": "cortar"
+        }
+      ]
+    },
+    {
+      "id": "N13",
+      "texto": "Y al romperse, cada capa escupe gotitas de jugo que suben hasta unos sesenta centímetros.",
+      "renglones": [
+        "Y al romperse, cada capa escupe gotitas de jugo que suben hasta unos sesenta centímetros."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 49.735,
+      "fin": 54.779,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 49.735,
+          "fin": 49.855,
+          "cuadroInicio": 1492,
+          "cuadroFin": 1495,
+          "dice": "Y"
+        },
+        {
+          "texto": "al",
+          "renglon": 0,
+          "inicio": 49.855,
+          "fin": 49.995,
+          "cuadroInicio": 1495,
+          "cuadroFin": 1499,
+          "dice": "al"
+        },
+        {
+          "texto": "romperse,",
+          "renglon": 0,
+          "inicio": 49.995,
+          "fin": 50.715,
+          "cuadroInicio": 1499,
+          "cuadroFin": 1521,
+          "dice": "romperse"
+        },
+        {
+          "texto": "cada",
+          "renglon": 0,
+          "inicio": 50.715,
+          "fin": 50.895,
+          "cuadroInicio": 1521,
+          "cuadroFin": 1526,
+          "dice": "cada"
+        },
+        {
+          "texto": "capa",
+          "renglon": 0,
+          "inicio": 50.895,
+          "fin": 51.275,
+          "cuadroInicio": 1526,
+          "cuadroFin": 1538,
+          "dice": "capa"
+        },
+        {
+          "texto": "escupe",
+          "renglon": 0,
+          "inicio": 51.275,
+          "fin": 51.635,
+          "cuadroInicio": 1538,
+          "cuadroFin": 1549,
+          "dice": "escupe"
+        },
+        {
+          "texto": "gotitas",
+          "renglon": 0,
+          "inicio": 51.635,
+          "fin": 52.115,
+          "cuadroInicio": 1549,
+          "cuadroFin": 1563,
+          "dice": "gotitas"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 52.115,
+          "fin": 52.215,
+          "cuadroInicio": 1563,
+          "cuadroFin": 1566,
+          "dice": "de"
+        },
+        {
+          "texto": "jugo",
+          "renglon": 0,
+          "inicio": 52.215,
+          "fin": 52.535,
+          "cuadroInicio": 1566,
+          "cuadroFin": 1576,
+          "dice": "jugo"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 52.535,
+          "fin": 52.695,
+          "cuadroInicio": 1576,
+          "cuadroFin": 1580,
+          "dice": "que"
+        },
+        {
+          "texto": "suben",
+          "renglon": 0,
+          "inicio": 52.695,
+          "fin": 53.055,
+          "cuadroInicio": 1580,
+          "cuadroFin": 1591,
+          "dice": "suben"
+        },
+        {
+          "texto": "hasta",
+          "renglon": 0,
+          "inicio": 53.055,
+          "fin": 53.255,
+          "cuadroInicio": 1591,
+          "cuadroFin": 1597,
+          "dice": "hasta"
+        },
+        {
+          "texto": "unos",
+          "renglon": 0,
+          "inicio": 53.255,
+          "fin": 53.535,
+          "cuadroInicio": 1597,
+          "cuadroFin": 1606,
+          "dice": "unos"
+        },
+        {
+          "texto": "sesenta",
+          "renglon": 0,
+          "inicio": 53.535,
+          "fin": 53.995,
+          "cuadroInicio": 1606,
+          "cuadroFin": 1619,
+          "dice": "sesenta"
+        },
+        {
+          "texto": "centímetros.",
+          "renglon": 0,
+          "inicio": 53.995,
+          "fin": 54.779,
+          "cuadroInicio": 1619,
+          "cuadroFin": 1643,
+          "dice": "centímetros"
+        }
+      ]
+    },
+    {
+      "id": "N14",
+      "texto": "Llega al ojo. Su capa del frente, la córnea, está llena de nervios que sienten ardor.",
+      "renglones": [
+        "Llega al ojo. Su capa del frente, la córnea, está llena de nervios que sienten ardor."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 55.236,
+      "fin": 60.574,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "Llega",
+          "renglon": 0,
+          "inicio": 55.236,
+          "fin": 55.596,
+          "cuadroInicio": 1657,
+          "cuadroFin": 1667,
+          "dice": "Llega"
+        },
+        {
+          "texto": "al",
+          "renglon": 0,
+          "inicio": 55.596,
+          "fin": 55.776,
+          "cuadroInicio": 1667,
+          "cuadroFin": 1673,
+          "dice": "al"
+        },
+        {
+          "texto": "ojo.",
+          "renglon": 0,
+          "inicio": 55.776,
+          "fin": 56.256,
+          "cuadroInicio": 1673,
+          "cuadroFin": 1687,
+          "dice": "ojo"
+        },
+        {
+          "texto": "Su",
+          "renglon": 0,
+          "inicio": 56.256,
+          "fin": 56.676,
+          "cuadroInicio": 1687,
+          "cuadroFin": 1700,
+          "dice": "Su"
+        },
+        {
+          "texto": "capa",
+          "renglon": 0,
+          "inicio": 56.676,
+          "fin": 56.976,
+          "cuadroInicio": 1700,
+          "cuadroFin": 1709,
+          "dice": "capa"
+        },
+        {
+          "texto": "del",
+          "renglon": 0,
+          "inicio": 56.976,
+          "fin": 57.116,
+          "cuadroInicio": 1709,
+          "cuadroFin": 1713,
+          "dice": "del"
+        },
+        {
+          "texto": "frente,",
+          "renglon": 0,
+          "inicio": 57.116,
+          "fin": 57.566,
+          "cuadroInicio": 1713,
+          "cuadroFin": 1726,
+          "dice": "frente"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 57.696,
+          "fin": 57.956,
+          "cuadroInicio": 1730,
+          "cuadroFin": 1738,
+          "dice": "la"
+        },
+        {
+          "texto": "córnea,",
+          "renglon": 0,
+          "inicio": 57.956,
+          "fin": 58.576,
+          "cuadroInicio": 1738,
+          "cuadroFin": 1757,
+          "dice": "córnea"
+        },
+        {
+          "texto": "está",
+          "renglon": 0,
+          "inicio": 58.576,
+          "fin": 58.716,
+          "cuadroInicio": 1757,
+          "cuadroFin": 1761,
+          "dice": "está"
+        },
+        {
+          "texto": "llena",
+          "renglon": 0,
+          "inicio": 58.716,
+          "fin": 59.116,
+          "cuadroInicio": 1761,
+          "cuadroFin": 1773,
+          "dice": "llena"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 59.116,
+          "fin": 59.256,
+          "cuadroInicio": 1773,
+          "cuadroFin": 1777,
+          "dice": "de"
+        },
+        {
+          "texto": "nervios",
+          "renglon": 0,
+          "inicio": 59.256,
+          "fin": 59.596,
+          "cuadroInicio": 1777,
+          "cuadroFin": 1787,
+          "dice": "nervios"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 59.596,
+          "fin": 59.716,
+          "cuadroInicio": 1787,
+          "cuadroFin": 1791,
+          "dice": "que"
+        },
+        {
+          "texto": "sienten",
+          "renglon": 0,
+          "inicio": 59.716,
+          "fin": 60.156,
+          "cuadroInicio": 1791,
+          "cuadroFin": 1804,
+          "dice": "sienten"
+        },
+        {
+          "texto": "ardor.",
+          "renglon": 0,
+          "inicio": 60.156,
+          "fin": 60.574,
+          "cuadroInicio": 1804,
+          "cuadroFin": 1817,
+          "dice": "ardor"
+        }
+      ]
+    },
+    {
+      "id": "N15",
+      "texto": "Los nervios dan la alarma… y el ojo abre la llave: lágrimas para lavar el gas.",
+      "renglones": [
+        "Los nervios dan la alarma… y el ojo abre la llave: lágrimas para lavar el gas."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 61.045,
+      "fin": 66.454,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "Los",
+          "renglon": 0,
+          "inicio": 61.045,
+          "fin": 61.325,
+          "cuadroInicio": 1831,
+          "cuadroFin": 1839,
+          "dice": "Los"
+        },
+        {
+          "texto": "nervios",
+          "renglon": 0,
+          "inicio": 61.325,
+          "fin": 61.765,
+          "cuadroInicio": 1839,
+          "cuadroFin": 1852,
+          "dice": "nervios"
+        },
+        {
+          "texto": "dan",
+          "renglon": 0,
+          "inicio": 61.765,
+          "fin": 61.965,
+          "cuadroInicio": 1852,
+          "cuadroFin": 1858,
+          "dice": "dan"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 61.965,
+          "fin": 62.125,
+          "cuadroInicio": 1858,
+          "cuadroFin": 1863,
+          "dice": "la"
+        },
+        {
+          "texto": "alarma…",
+          "renglon": 0,
+          "inicio": 62.125,
+          "fin": 62.605,
+          "cuadroInicio": 1863,
+          "cuadroFin": 1878,
+          "dice": "alarma"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 62.605,
+          "fin": 63.205,
+          "cuadroInicio": 1878,
+          "cuadroFin": 1896,
+          "dice": "y"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 63.205,
+          "fin": 63.385,
+          "cuadroInicio": 1896,
+          "cuadroFin": 1901,
+          "dice": "el"
+        },
+        {
+          "texto": "ojo",
+          "renglon": 0,
+          "inicio": 63.385,
+          "fin": 63.705,
+          "cuadroInicio": 1901,
+          "cuadroFin": 1911,
+          "dice": "ojo"
+        },
+        {
+          "texto": "abre",
+          "renglon": 0,
+          "inicio": 63.705,
+          "fin": 64.105,
+          "cuadroInicio": 1911,
+          "cuadroFin": 1923,
+          "dice": "abre"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 64.105,
+          "fin": 64.265,
+          "cuadroInicio": 1923,
+          "cuadroFin": 1927,
+          "dice": "la"
+        },
+        {
+          "texto": "llave:",
+          "renglon": 0,
+          "inicio": 64.265,
+          "fin": 64.945,
+          "cuadroInicio": 1927,
+          "cuadroFin": 1948,
+          "dice": "llave"
+        },
+        {
+          "texto": "lágrimas",
+          "renglon": 0,
+          "inicio": 64.945,
+          "fin": 65.485,
+          "cuadroInicio": 1948,
+          "cuadroFin": 1964,
+          "dice": "lágrimas"
+        },
+        {
+          "texto": "para",
+          "renglon": 0,
+          "inicio": 65.485,
+          "fin": 65.685,
+          "cuadroInicio": 1964,
+          "cuadroFin": 1970,
+          "dice": "para"
+        },
+        {
+          "texto": "lavar",
+          "renglon": 0,
+          "inicio": 65.685,
+          "fin": 65.985,
+          "cuadroInicio": 1970,
+          "cuadroFin": 1979,
+          "dice": "lavar"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 65.985,
+          "fin": 66.125,
+          "cuadroInicio": 1979,
+          "cuadroFin": 1983,
+          "dice": "el"
+        },
+        {
+          "texto": "gas.",
+          "renglon": 0,
+          "inicio": 66.125,
+          "fin": 66.454,
+          "cuadroInicio": 1983,
+          "cuadroFin": 1993,
+          "dice": "gas"
+        }
+      ]
+    },
+    {
+      "id": "N16",
+      "texto": "O sea: la cebolla se defiende con un gas que pica… y tu ojo, por si acaso, se lava.",
+      "renglones": [
+        "O sea: la cebolla se defiende con un gas que pica… y tu ojo, por si acaso, se lava."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 67.002,
+      "fin": 72.063,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "O",
+          "renglon": 0,
+          "inicio": 67.002,
+          "fin": 67.162,
+          "cuadroInicio": 2010,
+          "cuadroFin": 2014,
+          "dice": "O"
+        },
+        {
+          "texto": "sea:",
+          "renglon": 0,
+          "inicio": 67.162,
+          "fin": 67.577,
+          "cuadroInicio": 2014,
+          "cuadroFin": 2027,
+          "dice": "sea"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 67.582,
+          "fin": 67.762,
+          "cuadroInicio": 2027,
+          "cuadroFin": 2032,
+          "dice": "la"
+        },
+        {
+          "texto": "cebolla",
+          "renglon": 0,
+          "inicio": 67.762,
+          "fin": 68.122,
+          "cuadroInicio": 2032,
+          "cuadroFin": 2043,
+          "dice": "cebolla"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 68.122,
+          "fin": 68.282,
+          "cuadroInicio": 2043,
+          "cuadroFin": 2048,
+          "dice": "se"
+        },
+        {
+          "texto": "defiende",
+          "renglon": 0,
+          "inicio": 68.282,
+          "fin": 68.602,
+          "cuadroInicio": 2048,
+          "cuadroFin": 2058,
+          "dice": "defiende"
+        },
+        {
+          "texto": "con",
+          "renglon": 0,
+          "inicio": 68.602,
+          "fin": 68.762,
+          "cuadroInicio": 2058,
+          "cuadroFin": 2062,
+          "dice": "con"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 68.762,
+          "fin": 68.922,
+          "cuadroInicio": 2062,
+          "cuadroFin": 2067,
+          "dice": "un"
+        },
+        {
+          "texto": "gas",
+          "renglon": 0,
+          "inicio": 68.922,
+          "fin": 69.102,
+          "cuadroInicio": 2067,
+          "cuadroFin": 2073,
+          "dice": "gas"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 69.102,
+          "fin": 69.242,
+          "cuadroInicio": 2073,
+          "cuadroFin": 2077,
+          "dice": "que"
+        },
+        {
+          "texto": "pica…",
+          "renglon": 0,
+          "inicio": 69.242,
+          "fin": 69.562,
+          "cuadroInicio": 2077,
+          "cuadroFin": 2086,
+          "dice": "pica"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 69.562,
+          "fin": 70.142,
+          "cuadroInicio": 2086,
+          "cuadroFin": 2104,
+          "dice": "y"
+        },
+        {
+          "texto": "tu",
+          "renglon": 0,
+          "inicio": 70.142,
+          "fin": 70.322,
+          "cuadroInicio": 2104,
+          "cuadroFin": 2109,
+          "dice": "tu"
+        },
+        {
+          "texto": "ojo,",
+          "renglon": 0,
+          "inicio": 70.322,
+          "fin": 70.762,
+          "cuadroInicio": 2109,
+          "cuadroFin": 2122,
+          "dice": "ojo"
+        },
+        {
+          "texto": "por",
+          "renglon": 0,
+          "inicio": 70.762,
+          "fin": 70.862,
+          "cuadroInicio": 2122,
+          "cuadroFin": 2125,
+          "dice": "por"
+        },
+        {
+          "texto": "si",
+          "renglon": 0,
+          "inicio": 70.862,
+          "fin": 71.002,
+          "cuadroInicio": 2125,
+          "cuadroFin": 2130,
+          "dice": "si"
+        },
+        {
+          "texto": "acaso,",
+          "renglon": 0,
+          "inicio": 71.002,
+          "fin": 71.502,
+          "cuadroInicio": 2130,
+          "cuadroFin": 2145,
+          "dice": "acaso"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 71.562,
+          "fin": 71.722,
+          "cuadroInicio": 2146,
+          "cuadroFin": 2151,
+          "dice": "se"
+        },
+        {
+          "texto": "lava.",
+          "renglon": 0,
+          "inicio": 71.722,
+          "fin": 72.063,
+          "cuadroInicio": 2151,
+          "cuadroFin": 2161,
+          "dice": "lava"
+        }
+      ]
+    },
+    {
+      "id": "N17",
+      "texto": "¿Trucos? Que el aire se lleve el gas, lejos de tu cara. ¿Enfriarla antes? Eso todavía se discute.",
+      "renglones": [
+        "¿Trucos? Que el aire se lleve el gas, lejos de tu cara. ¿Enfriarla antes? Eso todavía se discute."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 73.596,
+      "fin": 80.25,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "¿Trucos?",
+          "renglon": 0,
+          "inicio": 73.596,
+          "fin": 74.29,
+          "cuadroInicio": 2207,
+          "cuadroFin": 2228,
+          "dice": "Trucos"
+        },
+        {
+          "texto": "Que",
+          "renglon": 0,
+          "inicio": 74.395,
+          "fin": 74.835,
+          "cuadroInicio": 2231,
+          "cuadroFin": 2245,
+          "dice": "Que"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 74.835,
+          "fin": 74.975,
+          "cuadroInicio": 2245,
+          "cuadroFin": 2249,
+          "dice": "el"
+        },
+        {
+          "texto": "aire",
+          "renglon": 0,
+          "inicio": 74.975,
+          "fin": 75.156,
+          "cuadroInicio": 2249,
+          "cuadroFin": 2254,
+          "dice": "aire"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 75.156,
+          "fin": 75.316,
+          "cuadroInicio": 2254,
+          "cuadroFin": 2259,
+          "dice": "se"
+        },
+        {
+          "texto": "lleve",
+          "renglon": 0,
+          "inicio": 75.316,
+          "fin": 75.535,
+          "cuadroInicio": 2259,
+          "cuadroFin": 2266,
+          "dice": "lleve"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 75.535,
+          "fin": 75.636,
+          "cuadroInicio": 2266,
+          "cuadroFin": 2269,
+          "dice": "el"
+        },
+        {
+          "texto": "gas,",
+          "renglon": 0,
+          "inicio": 75.636,
+          "fin": 76.096,
+          "cuadroInicio": 2269,
+          "cuadroFin": 2282,
+          "dice": "gas"
+        },
+        {
+          "texto": "lejos",
+          "renglon": 0,
+          "inicio": 76.096,
+          "fin": 76.596,
+          "cuadroInicio": 2282,
+          "cuadroFin": 2297,
+          "dice": "lejos"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 76.596,
+          "fin": 76.695,
+          "cuadroInicio": 2297,
+          "cuadroFin": 2300,
+          "dice": "de"
+        },
+        {
+          "texto": "tu",
+          "renglon": 0,
+          "inicio": 76.695,
+          "fin": 76.816,
+          "cuadroInicio": 2300,
+          "cuadroFin": 2304,
+          "dice": "tu"
+        },
+        {
+          "texto": "cara.",
+          "renglon": 0,
+          "inicio": 76.816,
+          "fin": 77.555,
+          "cuadroInicio": 2304,
+          "cuadroFin": 2326,
+          "dice": "cara"
+        },
+        {
+          "texto": "¿Enfriarla",
+          "renglon": 0,
+          "inicio": 77.555,
+          "fin": 78.035,
+          "cuadroInicio": 2326,
+          "cuadroFin": 2341,
+          "dice": "Enfriarla"
+        },
+        {
+          "texto": "antes?",
+          "renglon": 0,
+          "inicio": 78.035,
+          "fin": 78.54,
+          "cuadroInicio": 2341,
+          "cuadroFin": 2356,
+          "dice": "antes"
+        },
+        {
+          "texto": "Eso",
+          "renglon": 0,
+          "inicio": 78.615,
+          "fin": 79.096,
+          "cuadroInicio": 2358,
+          "cuadroFin": 2372,
+          "dice": "Eso"
+        },
+        {
+          "texto": "todavía",
+          "renglon": 0,
+          "inicio": 79.096,
+          "fin": 79.395,
+          "cuadroInicio": 2372,
+          "cuadroFin": 2381,
+          "dice": "todavía"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 79.395,
+          "fin": 79.596,
+          "cuadroInicio": 2381,
+          "cuadroFin": 2387,
+          "dice": "se"
+        },
+        {
+          "texto": "discute.",
+          "renglon": 0,
+          "inicio": 79.596,
+          "fin": 80.25,
+          "cuadroInicio": 2387,
+          "cuadroFin": 2407,
+          "dice": "discute"
+        }
+      ]
+    },
+    {
+      "id": "N18",
+      "texto": "El aire sí se lleva el gas… a otro lado.",
+      "renglones": [
+        "El aire sí se lleva el gas… a otro lado."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 81.567,
+      "fin": 83.99,
+      "tope": 92,
+      "palabras": [
+        {
+          "texto": "El",
+          "renglon": 0,
+          "inicio": 81.567,
+          "fin": 81.747,
+          "cuadroInicio": 2447,
+          "cuadroFin": 2452,
+          "dice": "El"
+        },
+        {
+          "texto": "aire",
+          "renglon": 0,
+          "inicio": 81.747,
+          "fin": 82.007,
+          "cuadroInicio": 2452,
+          "cuadroFin": 2460,
+          "dice": "aire"
+        },
+        {
+          "texto": "sí",
+          "renglon": 0,
+          "inicio": 82.007,
+          "fin": 82.247,
+          "cuadroInicio": 2460,
+          "cuadroFin": 2467,
+          "dice": "sí"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 82.247,
+          "fin": 82.427,
+          "cuadroInicio": 2467,
+          "cuadroFin": 2472,
+          "dice": "se"
+        },
+        {
+          "texto": "lleva",
+          "renglon": 0,
+          "inicio": 82.427,
+          "fin": 82.647,
+          "cuadroInicio": 2472,
+          "cuadroFin": 2479,
+          "dice": "lleva"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 82.647,
+          "fin": 82.787,
+          "cuadroInicio": 2479,
+          "cuadroFin": 2483,
+          "dice": "el"
+        },
+        {
+          "texto": "gas…",
+          "renglon": 0,
+          "inicio": 82.787,
+          "fin": 83.047,
+          "cuadroInicio": 2483,
+          "cuadroFin": 2491,
+          "dice": "gas"
+        },
+        {
+          "texto": "a",
+          "renglon": 0,
+          "inicio": 83.047,
+          "fin": 83.427,
+          "cuadroInicio": 2491,
+          "cuadroFin": 2502,
+          "dice": "a"
+        },
+        {
+          "texto": "otro",
+          "renglon": 0,
+          "inicio": 83.427,
+          "fin": 83.687,
+          "cuadroInicio": 2502,
+          "cuadroFin": 2510,
+          "dice": "otro"
+        },
+        {
+          "texto": "lado.",
+          "renglon": 0,
+          "inicio": 83.687,
+          "fin": 83.99,
+          "cuadroInicio": 2510,
+          "cuadroFin": 2519,
+          "dice": "lado"
+        }
+      ]
+    }
+  ]
+}

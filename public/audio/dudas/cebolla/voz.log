@@ -1,0 +1,67 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|##########| 4/4 [00:00<?, ?it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 88 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 76 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 60 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 108 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 164 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 124 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 67 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 98 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 110 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 87 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 126 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n14 generada en 111 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n15 generada en 125 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n16 generada en 111 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n17 generada en 132 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n18 generada en 57 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n1 voz 3.62 s (hueco None) [whisper] oído: Tilo ayuda en el puesto de verduras y la cebolla lo hace llorar.
+  n2 voz 2.72 s (hueco None) [whisper] oído: Nadie lo regañó. ¿Qué le hizo esa cebolla?
+  n3 voz 2.29 s (hueco None) [whisper] oído: Se cierra el puesto. Hora de investigar.
+  n5 voz 4.53 s (hueco None) [whisper] oído: La cebolla está hecha de capas y cada capa de cajitas, sus células.
+  n6 voz 8.36 s (hueco None) [whisper] oído: En cada una guarda moléculas con azufre y en otro cajón, una enzima, una maquinita. Entera las tiene separadas.
+  n8 voz 6.78 s (hueco None) [whisper] oído: Al picarla, las cajitas se rompen. La enzima cambia esas moléculas y una segunda enzima las vuelve gas.
+  n9 voz 3.02 s (hueco None) [whisper] oído: Se llama factor lacrimógeno, lo que hace llorar.
+ n10 voz 4.23 s (hueco None) [whisper] oído: Su primo, el ajo, casi no tiene esa segunda enzima, por eso no hace llorar.
+ n11 voz 4.27 s (hueco None) [whisper] oído: ¿Y para qué? Es su defensa. Espanta a los animales que la quieren morder.
+ n12 voz 2.96 s (hueco None) [whisper] oído: El gas llega a su máximo como a los 30 segundos de cortar.
+ n13 voz 5.03 s (hueco None) [whisper] oído: Y al romperse, cada capa escupe gotitas de jugo que suben hasta unos 60 centímetros.
+ n14 voz 5.31 s (hueco None) [whisper] oído: Llega al ojo. Su capa del frente, la córnea, está llena de nervios que sienten ardor.
+ n15 voz 5.38 s (hueco None) [whisper] oído: Los nervios dan la alarma y el ojo abre la llave, lágrimas para lavar el gas,
+ n16 voz 5.03 s (hueco None) [whisper] oído: O sea, la cebolla se defiende con un gas que pica y tu ojo, por si acaso, se lava.
+ n17 voz 6.66 s (hueco None) [whisper] oído: ¿Trucos? Que el aire se lleve el gas, lejos de tu cara. ¿Enfriarla antes? Eso todavía se discute.
+ n18 voz 2.40 s (hueco None) [whisper] oído: el aire sí se lleva el gas a otro lado.
+listo en 2221 s -> public\audio\dudas\cebolla\voz-cruda\medidas.json

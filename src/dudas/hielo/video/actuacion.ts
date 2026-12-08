@@ -8,7 +8,10 @@ import { DESCONGELA, DUDA, DURACION, MANTEL, REMATE, T } from './tiempos';
 /** donde se para Tilo en la cabecera de la mesa (mirando a +x) */
 export const EN_MESA = { x: -0.98, z: 0 };
 /** junto a la banca, para sacar hielo de la hielera */
-export const EN_HIELERA = { x: -0.98, z: 0.3 };
+export const EN_HIELERA = { x: -1.2, z: 0.24 };
+const YAW_HIELERA = -55;
+/** donde sirve: un paso atrás, de frente, con la jarra a su izquierda (lejos de la cara) */
+const EN_JARRA = { x: -1.1, z: 0.02 };
 
 // ---------------------------------------------------------------- poses de este video
 
@@ -45,10 +48,10 @@ const PALMADA_B: Parcial = { adelR: 1.2, abreR: 0.45, codoR: 0.55, manoR: 0.05 }
 const SALUDA_A: Parcial = { adelL: 2.6, abreL: 0.25, codoL: 0.5, manoL: 0.0 };
 const SALUDA_B: Parcial = { adelL: 2.6, abreL: 0.7, codoL: 0.5, manoL: 0.0 };
 const UN_OJO: Parcial = { ojos: 0.45, cejaAsim: 0.022, cabZ: 0.16, cabX: 0.26, mirarY: -0.5, bocaAncho: 0.05, bocaCurva: -0.004 };
-const AGACHA_HIELERA: Parcial = { cadY: -0.07, incl: 0.32, adelR: 1.0, abreR: 0.05, codoR: 0.15, manoR: 0.3, cabX: 0.2, mirarY: -0.5 };
+const AGACHA_HIELERA: Parcial = { cadY: -0.1, incl: 0.3, adelR: 0.8, abreR: 0.05, codoR: 0.15, manoR: 0.3, cabX: 0.2, mirarY: -0.5 };
 const SACA: Parcial = { adelR: 1.3, abreR: 0.0, codoR: 0.8, manoR: 0.75, incl: 0.05, cabX: 0.1, mirarY: -0.2 };
-const TOMA_JARRA: Parcial = { adelL: 1.2, abreL: 0.3, codoL: 0.15, manoL: 0.8, incl: 0.06, cabX: 0.2, mirarY: -0.5 };
-const SIRVE: Parcial = { adelL: 1.62, abreL: -0.25, codoL: 0.45, manoL: 0.8, tuerceL: 0.5, incl: 0.05, cabX: 0.24, mirarY: -0.6, ojos: 0.55, bocaAbre: 0.12, bocaAncho: 0.05 };
+const TOMA_JARRA: Parcial = { adelL: 0.3, abreL: 1.15, codoL: 0.45, manoL: 0.8, incl: 0.02, cabX: 0.15, cabY: 0.3, mirarX: 0.6, mirarY: -0.4 };
+const SIRVE: Parcial = { adelL: 0.3, abreL: 1.4, codoL: 0.3, manoL: 0.8, tuerceL: 0.2, incl: 0.02, cabX: 0.2, cabY: 0.35, mirarX: 0.7, mirarY: -0.5, ojos: 0.55, bocaAbre: 0.12, bocaAncho: 0.05 };
 const BRAZOS_CRUZADOS: Parcial = { adelL: 1.05, abreL: -0.55, codoL: 1.9, manoL: 0.6, adelR: 1.0, abreR: -0.5, codoR: 1.95, manoR: 0.6, cejaAng: -0.06, bocaCurva: 0.006 };
 const DUERME: Parcial = { cabZ: 0.32, cabX: 0.25, ojos: 0.04, bocaAbre: 0.2, ladeo: 0.06 };
 const TOCA_VASO: Parcial = { adelR: 1.32, abreR: -0.1, codoR: 0.12, manoR: 0.15, incl: 0.08, cabX: 0.2, mirarY: -0.5 };
@@ -57,7 +60,7 @@ const PIES: Parcial = { cabX: 0.5, mirarY: -0.85, incl: 0.1, ojos: 1.05 };
 const ALIVIO: Parcial = { ojos: 0.04, bocaCurva: 0.028, bocaAbre: 0.25, cabX: -0.15, adelL: 0.3, abreL: 0.5, adelR: 0.3, abreR: 0.5 };
 const PIE_L: Parcial = { piernaL: 0.55, rodillaL: 0.9, cadY: 0.01 };
 const PIE_R: Parcial = { piernaR: 0.55, rodillaR: 0.9, cadY: 0.01 };
-const FESTEJO: Parcial = { ...POSES.celebrar, cadY: 0.04 };
+const FESTEJO: Parcial = { ...POSES.celebrar, adelL: 1.3, abreL: 1.3, codoL: 0.35, manoL: 1, adelR: 1.3, abreR: 1.3, codoR: 0.35, manoR: 1, cadY: 0.04 };
 
 /** abanicarse con la servilleta (mano izquierda) de a hasta b */
 const abanico = (a: number, b: number, base: Parcial[]): ClavePose[] => {
@@ -76,9 +79,9 @@ const alterna = (a: number, b: number, paso: number, x: Parcial[], y: Parcial[])
 export const SUELTA_HIELO = 1.0;
 /** los tres empujones al hielo: [baja, suelta] */
 export const EMPUJONES: Array<[number, number]> = [
-  [T.hunde, T.sale],
-  [T.sale + 1.15, T.sale + 2.2],
-  [T.pausa - 0.6, T.pausa - 0.18],
+  [4.75, 5.8], // blub y plop (hitos)
+  [7.0, 7.9],
+  [10.35, T.pausa - 0.15],
 ];
 export const DEJA_SERVILLETA = 2.1;
 export const P_REM = { ...REMATE };
@@ -115,9 +118,9 @@ const poses: ClavePose[] = [
   { t: e3[1] - 0.05, pose: [HUNDE_ABAJO, DECIDIDO] },
   { t: e3[1] + 0.12, pose: [HUNDE_ARRIBA, ASOMBRO], curva: 'rapida' },
   { t: T.pausa + 0.35, pose: [POSES.sorpresa] },
-  { t: T.pausa + 0.9, pose: [POSES.sorpresa, { cabY: 0.4, mirarX: 0.6 }] },
-  { t: T.pausa + 1.5, pose: [POSES.sorpresa, { cabY: -0.3, mirarX: -0.5 }] },
-  { t: MANTEL.voltea - 0.8, pose: [MIRA_VASO, { cabX: 0.3, mirarY: -0.65, cejaAlto: 0.008, bocaCurva: 0.01 }] },
+  { t: T.pausa + 0.6, pose: [POSES.sorpresa, { cabY: 0.4, mirarX: 0.6 }] },
+  { t: T.pausa + 0.95, pose: [POSES.sorpresa, { cabY: -0.3, mirarX: -0.5 }] },
+  { t: MANTEL.voltea - 0.7, pose: [MIRA_VASO, { cabX: 0.3, mirarY: -0.65, cejaAlto: 0.008, bocaCurva: 0.01 }] },
   { t: MANTEL.voltea - 0.3, pose: [TOCA_ARRIBA] },
   { t: MANTEL.voltea, pose: [TOCA], curva: 'rapida' },
   { t: MANTEL.voltea + 0.3, pose: [TOCA_ARRIBA, ASOMBRO] },
@@ -165,11 +168,11 @@ const poses: ClavePose[] = [
   { t: T.crece + 1.0, pose: [ARRIBA_MIRA, ASOMBRO] },
   { t: T.nueve, pose: [MIRA_DER, { bocaCurva: 0.015 }] },
   { t: T.flota, pose: [POSES.entendio] },
-  { t: T.flota + 0.7, pose: [SENALA_IZQ, { bocaAbre: 0.5, bocaCurva: 0.03, ojos: 1.1 }] },
-  { t: T.flota + 1.3, pose: [SENALA_IZQ, { cabX: 0.15, bocaCurva: 0.03 }] },
-  { t: T.flota + 1.7, pose: [SENALA_IZQ, { cabX: -0.08, bocaCurva: 0.03 }] },
-  { t: T.flota + 2.1, pose: [SENALA_IZQ, { cabX: 0.15, bocaCurva: 0.03 }] },
-  { t: T.n10 + 0.3, pose: [POSES.contento] },
+  { t: T.flota + 0.4, pose: [SENALA_IZQ, { bocaAbre: 0.5, bocaCurva: 0.03, ojos: 1.1 }] },
+  { t: T.flota + 0.65, pose: [SENALA_IZQ, { cabX: 0.15, bocaCurva: 0.03 }] },
+  { t: T.flota + 0.85, pose: [SENALA_IZQ, { cabX: -0.08, bocaCurva: 0.03 }] },
+  { t: T.flota + 1.05, pose: [SENALA_IZQ, { cabX: 0.15, bocaCurva: 0.03 }] },
+  { t: T.n10 + 0.5, pose: [POSES.contento] },
   // N10: los demás se hunden
   { t: T.n10 + 1.6, pose: [MIRA_IZQ, { cejaAlto: 0.008 }] },
   { t: T.hunde10, pose: [MIRA_IZQ, { cabX: 0.25, mirarY: -0.5, ojos: 1.15 }] },
@@ -192,15 +195,15 @@ const poses: ClavePose[] = [
   // remate
   { t: REMATE.idea, pose: [POSES.entendio] },
   { t: REMATE.saca + 0.3, pose: [AGACHA_HIELERA] },
-  { t: REMATE.saca + 0.7, pose: [AGACHA_HIELERA, { manoR: 0.8 }] },
-  { t: REMATE.saca + 1.0, pose: [SACA, { bocaCurva: 0.015 }] },
+  { t: REMATE.saca + 0.55, pose: [AGACHA_HIELERA, { manoR: 0.8 }] },
+  { t: REMATE.saca + 0.8, pose: [SACA, { bocaCurva: 0.015 }] },
   { t: REMATE.suelta - 0.15, pose: [SOSTIENE] },
   { t: REMATE.suelta, pose: [SUELTA] },
   { t: REMATE.jarra, pose: [TOMA_JARRA] },
   { t: REMATE.sirve, pose: [SIRVE] },
   { t: REMATE.lleno - 0.1, pose: [SIRVE, { tuerceL: 0.35 }] },
-  { t: REMATE.lleno + 0.2, pose: [TOMA_JARRA] },
-  { t: REMATE.rapida - 0.1, pose: [BRAZOS_CRUZADOS] },
+  { t: REMATE.lleno + 0.05, pose: [TOMA_JARRA] },
+  { t: REMATE.rapida - 0.04, pose: [BRAZOS_CRUZADOS] },
   // cámara rápida
   ...(() => {
     const a = REMATE.rapida;
@@ -221,9 +224,9 @@ const poses: ClavePose[] = [
     return ciclo.map((pose, i) => ({ t: a + ((b - a) * i) / (ciclo.length - 1), pose }));
   })(),
   { t: REMATE.normal, pose: [FESTEJO] },
-  { t: REMATE.normal + 0.35, pose: [FESTEJO, { cadY: 0.0 }] },
-  { t: REMATE.normal + 0.7, pose: [FESTEJO, { cadY: 0.05 }] },
-  { t: REMATE.toca - 0.3, pose: [POSES.contento, MIRA_VASO] },
+  { t: REMATE.normal + 0.2, pose: [FESTEJO, { cadY: 0.0 }] },
+  { t: REMATE.normal + 0.36, pose: [FESTEJO, { cadY: 0.05 }] },
+  { t: REMATE.toca - 0.15, pose: [POSES.contento, MIRA_VASO] },
   { t: REMATE.toca, pose: [TOCA_VASO, UF] },
   { t: REMATE.saca2 + 0.25, pose: [AGACHA_HIELERA] },
   { t: REMATE.saca2 + 0.55, pose: [AGACHA_HIELERA, { manoR: 0.8 }] },
@@ -274,15 +277,21 @@ const camino: ClaveCamino[] = [
   { t: T.n12 + 1.7, x: EN_MESA.x, z: EN_MESA.z, yaw: 90, curva: 'sale' },
   // remate
   { t: REMATE.saca - 0.05, x: EN_MESA.x, z: EN_MESA.z, yaw: 90 },
-  { t: REMATE.saca + 0.3, x: EN_HIELERA.x, z: EN_HIELERA.z, yaw: 40 },
-  { t: REMATE.saca + 1.0, x: EN_HIELERA.x, z: EN_HIELERA.z, yaw: 40 },
-  { t: REMATE.suelta - 0.2, x: EN_MESA.x, z: EN_MESA.z, yaw: 90 },
+  { t: REMATE.saca + 0.3, x: EN_HIELERA.x, z: EN_HIELERA.z, yaw: YAW_HIELERA },
+  { t: REMATE.saca + 0.72, x: EN_HIELERA.x, z: EN_HIELERA.z, yaw: YAW_HIELERA },
+  { t: REMATE.suelta - 0.12, x: EN_MESA.x, z: EN_MESA.z, yaw: 90 },
+  { t: REMATE.suelta + 0.08, x: EN_MESA.x, z: EN_MESA.z, yaw: 90 },
+  { t: REMATE.jarra + 0.15, x: EN_JARRA.x, z: EN_JARRA.z, yaw: 0 },
+  { t: REMATE.lleno + 0.15, x: EN_JARRA.x, z: EN_JARRA.z, yaw: 0 },
+  { t: REMATE.rapida + 0.35, x: EN_MESA.x, z: EN_MESA.z, yaw: 90 },
   { t: REMATE.saca2, x: EN_MESA.x, z: EN_MESA.z, yaw: 90 },
-  { t: REMATE.saca2 + 0.3, x: EN_HIELERA.x, z: EN_HIELERA.z, yaw: 40 },
-  { t: REMATE.saca2 + 0.75, x: EN_HIELERA.x, z: EN_HIELERA.z, yaw: 40 },
+  { t: REMATE.saca2 + 0.3, x: EN_HIELERA.x, z: EN_HIELERA.z, yaw: YAW_HIELERA },
+  { t: REMATE.saca2 + 0.75, x: EN_HIELERA.x, z: EN_HIELERA.z, yaw: YAW_HIELERA },
   { t: REMATE.plop - 0.35, x: EN_MESA.x, z: EN_MESA.z, yaw: 90 },
-  { t: REMATE.mira + 0.3, x: EN_MESA.x, z: EN_MESA.z, yaw: 90 },
-  { t: REMATE.mira + 0.8, x: EN_MESA.x + 0.04, z: EN_MESA.z + 0.02, yaw: 90 },
+  // un paso atrás: que se vea el chorrito entre la mesa y Tilo
+  { t: REMATE.plop + 0.5, x: EN_MESA.x - 0.08, z: EN_MESA.z, yaw: 90 },
+  { t: REMATE.mira - 0.3, x: EN_MESA.x - 0.08, z: EN_MESA.z, yaw: 90 },
+  { t: REMATE.alivio - 0.1, x: EN_MESA.x - 0.04, z: EN_MESA.z + 0.1, yaw: 30 },
 ];
 
 export const TILO: Actuacion = {
@@ -294,7 +303,7 @@ export const TILO: Actuacion = {
     { t: T.flota, estado: 'entendio' },
     { t: REMATE.normal, estado: 'triunfo' },
     { t: REMATE.derrite, estado: 'caido' },
-    { t: REMATE.chapotea + 0.2, estado: 'normal' },
+    { t: REMATE.remolino, estado: 'normal' },
   ],
   parpadeos: [5.2, 16.9, 24.0, 30.4, 40.2, 50.0, 60.4, 66.0, 74.0],
   semilla: 7,
@@ -311,8 +320,8 @@ const ex = (t: number, cx: number, dist = 3.3, alto = 1.05, mm = 34, curva: Clav
   curva,
 });
 const GANCHO: { pos: V3; mira: V3; mm: number } = { pos: [0.32, 0.86, 0.98], mira: [-0.82, 0.55, 0.05], mm: 30 };
-const CERCA: { pos: V3; mira: V3; mm: number } = { pos: [0.12, 0.8, 1.0], mira: [-0.8, 0.8, 0.06], mm: 34 };
-const MEDIO: { pos: V3; mira: V3; mm: number } = { pos: [0.32, 0.8, 1.18], mira: [-0.82, 0.76, 0.06], mm: 32 };
+const CERCA: { pos: V3; mira: V3; mm: number } = { pos: [0.2, 0.82, 1.1], mira: [-0.8, 0.9, 0.06], mm: 34 };
+const MEDIO: { pos: V3; mira: V3; mm: number } = { pos: [0.34, 0.8, 1.2], mira: [-0.82, 0.84, 0.06], mm: 32 };
 
 export const CAMARA: ClaveCam[] = [
   { t: 0, ...GANCHO },
@@ -325,7 +334,7 @@ export const CAMARA: ClaveCam[] = [
   { t: MANTEL.voltea - 0.2, pos: [0.15, 1.15, 1.6], mira: [-0.75, 0.38, 0.1], mm: 30, curva: 'suave' },
   { t: MANTEL.voltea + 0.6, pos: [0.15, 1.15, 1.6], mira: [-0.75, 0.38, 0.1], mm: 30 },
   { t: MANTEL.desenrolla + 0.3, pos: [-0.65, 1.5, 3.7], mira: [-0.6, 0.35, 0.75], mm: 28, curva: 'suave' },
-  { t: MANTEL.listo + 0.4, pos: [-0.65, 1.5, 3.7], mira: [-0.6, 0.35, 0.75], mm: 28 },
+  { t: MANTEL.listo + 0.4, pos: [-0.75, 1.5, 3.7], mira: [-0.85, 0.4, 0.85], mm: 28 },
   // N4
   ex(Math.max(T.n4, MANTEL.listo) + 1.0, -1.48, 3.7),
   ex(T.n5, -1.48, 3.7),
@@ -349,13 +358,14 @@ export const CAMARA: ClaveCam[] = [
   ex(T.n11 + 1.0, -0.18, 4.1),
   ex(T.n12 + 0.3, -0.18, 4.1),
   // N12: el vaso de verdad
-  { t: T.n12 + 1.8, pos: [0.45, 0.9, 1.5], mira: [-0.6, 0.58, 0.1], mm: 32, curva: 'suave' },
-  { t: DESCONGELA, pos: [0.45, 0.9, 1.5], mira: [-0.6, 0.58, 0.1], mm: 32 },
+  { t: T.n12 + 1.8, pos: [0.45, 0.9, 1.5], mira: [-0.57, 0.58, 0.1], mm: 29, curva: 'suave' },
+  { t: DESCONGELA, pos: [0.45, 0.9, 1.5], mira: [-0.57, 0.58, 0.1], mm: 29 },
   // remate
-  { t: REMATE.idea + 0.4, pos: [0.3, 0.9, 1.3], mira: [-0.82, 0.46, 0.2], mm: 30, curva: 'suave' },
-  { t: REMATE.normal, pos: [0.3, 0.9, 1.3], mira: [-0.82, 0.46, 0.2], mm: 30 },
-  { t: REMATE.plop - 0.6, pos: [0.15, 0.78, 1.35], mira: [-0.84, 0.38, 0.12], mm: 30, curva: 'suave' },
-  { t: DURACION, pos: [0.1, 0.74, 1.3], mira: [-0.86, 0.36, 0.1], mm: 30 },
+  { t: REMATE.idea + 0.4, pos: [0.3, 0.9, 1.3], mira: [-1.0, 0.46, 0.22], mm: 30, curva: 'suave' },
+  { t: REMATE.normal, pos: [0.3, 0.9, 1.3], mira: [-1.0, 0.46, 0.22], mm: 30 },
+  // derrame: baja al lado de la mesa, con la hielera fuera del cuadro
+  { t: REMATE.plop - 0.5, pos: [-0.84, 0.72, 1.5], mira: [-0.88, 0.42, 0.08], mm: 27, curva: 'suave' },
+  { t: DURACION, pos: [-0.85, 0.7, 1.46], mira: [-0.9, 0.4, 0.08], mm: 27 },
 ];
 
 /** altura de los subtítulos por tramo (0 arriba, 1 abajo) */

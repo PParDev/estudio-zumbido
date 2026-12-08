@@ -22,6 +22,10 @@ export const DudasCebolla = crearVideo({
       sale: T.clang,
     },
     alturaInicial: 0.8,
-    alturas: [[0, 0.8]],
+    alturas: [
+      [0, 0.8],
+      [3.0, 0.86],
+      [4.6, 0.8],
+    ],
   },
 });

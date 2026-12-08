@@ -1,0 +1,182 @@
+{
+  "generado": "2026-12-08T03:06:34.745Z",
+  "archivo": "mezcla.wav",
+  "segundos": 92,
+  "propio": {
+    "lufs": -13.895,
+    "dbtp": -1.3
+  },
+  "ffmpeg": {
+    "lufs": -14.02,
+    "dbtp": -1.3,
+    "lra": 3.9
+  },
+  "limitador": {
+    "maxDb": 2.638,
+    "porcentajeMasDe3dB": 0,
+    "techoDbtp": -1.3
+  },
+  "gananciaMaster": 2.728,
+  "narrador": [
+    {
+      "id": "N1",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 0.2,
+      "inicioHabla": 0.2,
+      "finHabla": 3.818,
+      "tope": 92,
+      "sobra": 88.182
+    },
+    {
+      "id": "N2",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 4.6,
+      "inicioHabla": 4.6,
+      "finHabla": 7.306,
+      "tope": 92,
+      "sobra": 84.694
+    },
+    {
+      "id": "N3",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 8.2,
+      "inicioHabla": 8.2,
+      "finHabla": 10.49,
+      "tope": 92,
+      "sobra": 81.51
+    },
+    {
+      "id": "N5",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 12,
+      "inicioHabla": 12,
+      "finHabla": 16.525,
+      "tope": 92,
+      "sobra": 75.475
+    },
+    {
+      "id": "N6",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 17.11,
+      "inicioHabla": 17.11,
+      "finHabla": 25.465,
+      "tope": 92,
+      "sobra": 66.535
+    },
+    {
+      "id": "N8",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 25.96,
+      "inicioHabla": 25.96,
+      "finHabla": 32.734,
+      "tope": 92,
+      "sobra": 59.266
+    },
+    {
+      "id": "N9",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 33.235,
+      "inicioHabla": 33.235,
+      "finHabla": 36.252,
+      "tope": 92,
+      "sobra": 55.748
+    },
+    {
+      "id": "N10",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 36.71,
+      "inicioHabla": 36.71,
+      "finHabla": 40.941,
+      "tope": 92,
+      "sobra": 51.059
+    },
+    {
+      "id": "N11",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 41.405,
+      "inicioHabla": 41.405,
+      "finHabla": 45.672,
+      "tope": 92,
+      "sobra": 46.328
+    },
+    {
+      "id": "N12",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 46.26,
+      "inicioHabla": 46.26,
+      "finHabla": 49.208,
+      "tope": 92,
+      "sobra": 42.792
+    },
+    {
+      "id": "N13",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 49.75,
+      "inicioHabla": 49.75,
+      "finHabla": 54.779,
+      "tope": 92,
+      "sobra": 37.221
+    },
+    {
+      "id": "N14",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 55.27,
+      "inicioHabla": 55.27,
+      "finHabla": 60.574,
+      "tope": 92,
+      "sobra": 31.426
+    },
+    {
+      "id": "N15",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 61.075,
+      "inicioHabla": 61.075,
+      "finHabla": 66.454,
+      "tope": 92,
+      "sobra": 25.546
+    },
+    {
+      "id": "N16",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 67.035,
+      "inicioHabla": 67.035,
+      "finHabla": 72.063,
+      "tope": 92,
+      "sobra": 19.937
+    },
+    {
+      "id": "N17",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 73.6,
+      "inicioHabla": 73.6,
+      "finHabla": 80.25,
+      "tope": 92,
+      "sobra": 11.75
+    },
+    {
+      "id": "N18",
+      "rate": 0,
+      "cabe": true,
+      "inicioGuion": 81.6,
+      "inicioHabla": 81.6,
+      "finHabla": 83.99,
+      "tope": 92,
+      "sobra": 8.01
+    }
+  ]
+}

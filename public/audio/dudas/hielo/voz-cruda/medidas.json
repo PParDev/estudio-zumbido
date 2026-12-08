@@ -1,0 +1,4869 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de plancton_ref.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-07T19:22:30",
+ "medidas": [
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "Día de calor, y el hielo de Tilo… no se hunde.",
+   "hueco": 0.2,
+   "total": 2.79,
+   "inicio": 0.03,
+   "voz": 2.745,
+   "sobra": -2.545,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Día",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 0.3,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "calor",
+     "t": 0.44,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 0.76,
+     "pos": 14,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 1.0,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 1.1,
+     "pos": 19,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.36,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "Tilo",
+     "t": 1.48,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 1.76,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 2.26,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "hunde",
+     "t": 2.5,
+     "pos": 40,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Día de calor y el hielo de Tilo no se hunde."
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "Día de calor, y el hielo de Tilo… no se hunde.",
+   "hueco": 0.2,
+   "total": 2.5056,
+   "inicio": 0.015,
+   "voz": 2.475,
+   "sobra": -2.275,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Día",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 0.2679,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "calor",
+     "t": 0.3929,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 0.6786,
+     "pos": 14,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 0.8929,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 0.9821,
+     "pos": 19,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.2143,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "Tilo",
+     "t": 1.3214,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 1.5714,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 2.0179,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "hunde",
+     "t": 2.2321,
+     "pos": 40,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Día de calor y el hielo de Tilo no se hunde."
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "Día de calor, y el hielo de Tilo… no se hunde.",
+   "hueco": 0.2,
+   "total": 2.2382,
+   "inicio": 0.015,
+   "voz": 2.215,
+   "sobra": -2.015,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Día",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 0.24,
+     "pos": 4,
+     "largo": 2
+    },
+    {
+     "texto": "calor",
+     "t": 0.352,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 0.608,
+     "pos": 14,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 0.8,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 0.88,
+     "pos": 19,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.088,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "Tilo",
+     "t": 1.184,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 1.408,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 1.808,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "hunde",
+     "t": 2.0,
+     "pos": 40,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Día de calor y el hielo de Tilo no se hunde."
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "Lo hunde con el dedo… y sale solito. Si el hielo es agua dura, ¿por qué no se va al fondo?",
+   "hueco": 0.2,
+   "total": 5.72,
+   "inicio": 0.03,
+   "voz": 5.63,
+   "sobra": -5.43,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "hunde",
+     "t": 0.22,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "con",
+     "t": 0.52,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.74,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "dedo",
+     "t": 0.88,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.22,
+     "pos": 22,
+     "largo": 1
+    },
+    {
+     "texto": "sale",
+     "t": 1.68,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "solito",
+     "t": 2.0,
+     "pos": 29,
+     "largo": 6
+    },
+    {
+     "texto": "Si",
+     "t": 3.14,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 3.3,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 3.42,
+     "pos": 43,
+     "largo": 5
+    },
+    {
+     "texto": "es",
+     "t": 3.64,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 3.76,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "dura",
+     "t": 3.94,
+     "pos": 57,
+     "largo": 4
+    },
+    {
+     "texto": "por",
+     "t": 4.4,
+     "pos": 63,
+     "largo": 3
+    },
+    {
+     "texto": "qué",
+     "t": 4.78,
+     "pos": 68,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 4.88,
+     "pos": 72,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 5.02,
+     "pos": 75,
+     "largo": 2
+    },
+    {
+     "texto": "va",
+     "t": 5.12,
+     "pos": 78,
+     "largo": 2
+    },
+    {
+     "texto": "al",
+     "t": 5.22,
+     "pos": 81,
+     "largo": 2
+    },
+    {
+     "texto": "fondo",
+     "t": 5.32,
+     "pos": 84,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo hunde con el dedo y sale solito. Si el hielo es agua dura, ¿por qué no se va al fondo?"
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "Lo hunde con el dedo… y sale solito. Si el hielo es agua dura, ¿por qué no se va al fondo?",
+   "hueco": 0.2,
+   "total": 5.0913,
+   "inicio": 0.03,
+   "voz": 5.035,
+   "sobra": -4.835,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "hunde",
+     "t": 0.1964,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "con",
+     "t": 0.4643,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.6607,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "dedo",
+     "t": 0.7857,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.0893,
+     "pos": 22,
+     "largo": 1
+    },
+    {
+     "texto": "sale",
+     "t": 1.5,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "solito",
+     "t": 1.7857,
+     "pos": 29,
+     "largo": 6
+    },
+    {
+     "texto": "Si",
+     "t": 2.8036,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 2.9464,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 3.0536,
+     "pos": 43,
+     "largo": 5
+    },
+    {
+     "texto": "es",
+     "t": 3.25,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 3.3571,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "dura",
+     "t": 3.5179,
+     "pos": 57,
+     "largo": 4
+    },
+    {
+     "texto": "por",
+     "t": 3.9286,
+     "pos": 63,
+     "largo": 3
+    },
+    {
+     "texto": "qué",
+     "t": 4.2679,
+     "pos": 68,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 4.3571,
+     "pos": 72,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 4.4821,
+     "pos": 75,
+     "largo": 2
+    },
+    {
+     "texto": "va",
+     "t": 4.5714,
+     "pos": 78,
+     "largo": 2
+    },
+    {
+     "texto": "al",
+     "t": 4.6607,
+     "pos": 81,
+     "largo": 2
+    },
+    {
+     "texto": "fondo",
+     "t": 4.75,
+     "pos": 84,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo hunde con el dedo y sale solito. Si el hielo es agua dura, ¿por qué no se va al fondo?"
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "Lo hunde con el dedo… y sale solito. Si el hielo es agua dura, ¿por qué no se va al fondo?",
+   "hueco": 0.2,
+   "total": 4.5653,
+   "inicio": 0.03,
+   "voz": 4.51,
+   "sobra": -4.31,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "hunde",
+     "t": 0.176,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "con",
+     "t": 0.416,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.592,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "dedo",
+     "t": 0.704,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 0.976,
+     "pos": 22,
+     "largo": 1
+    },
+    {
+     "texto": "sale",
+     "t": 1.344,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "solito",
+     "t": 1.6,
+     "pos": 29,
+     "largo": 6
+    },
+    {
+     "texto": "Si",
+     "t": 2.512,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 2.64,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 2.736,
+     "pos": 43,
+     "largo": 5
+    },
+    {
+     "texto": "es",
+     "t": 2.912,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 3.008,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "dura",
+     "t": 3.152,
+     "pos": 57,
+     "largo": 4
+    },
+    {
+     "texto": "por",
+     "t": 3.52,
+     "pos": 63,
+     "largo": 3
+    },
+    {
+     "texto": "qué",
+     "t": 3.824,
+     "pos": 68,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 3.904,
+     "pos": 72,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 4.016,
+     "pos": 75,
+     "largo": 2
+    },
+    {
+     "texto": "va",
+     "t": 4.096,
+     "pos": 78,
+     "largo": 2
+    },
+    {
+     "texto": "al",
+     "t": 4.176,
+     "pos": 81,
+     "largo": 2
+    },
+    {
+     "texto": "fondo",
+     "t": 4.256,
+     "pos": 84,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo hunde con el dedo y sale solito. Si el hielo es agua dura, ¿por qué no se va al fondo?"
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "Pausa. Hay que ver ese hielo por dentro.",
+   "hueco": 0.2,
+   "total": 2.46,
+   "inicio": 0.03,
+   "voz": 2.38,
+   "sobra": -2.18,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "Pausa",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "Hay",
+     "t": 0.66,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.08,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "ver",
+     "t": 1.22,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "ese",
+     "t": 1.42,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "hielo",
+     "t": 1.6,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 1.9,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "dentro",
+     "t": 2.12,
+     "pos": 33,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Pausa. Hay que ver ese hielo por dentro."
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "Pausa. Hay que ver ese hielo por dentro.",
+   "hueco": 0.2,
+   "total": 2.1912,
+   "inicio": 0.025,
+   "voz": 2.135,
+   "sobra": -1.935,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "Pausa",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "Hay",
+     "t": 0.5893,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.9643,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "ver",
+     "t": 1.0893,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "ese",
+     "t": 1.2679,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "hielo",
+     "t": 1.4286,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 1.6964,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "dentro",
+     "t": 1.8929,
+     "pos": 33,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Pausa. Hay que ver ese hielo por dentro."
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "Pausa. Hay que ver ese hielo por dentro.",
+   "hueco": 0.2,
+   "total": 1.9533,
+   "inicio": 0.025,
+   "voz": 1.915,
+   "sobra": -1.715,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "Pausa",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "Hay",
+     "t": 0.528,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.864,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "ver",
+     "t": 0.976,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "ese",
+     "t": 1.136,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "hielo",
+     "t": 1.28,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 1.52,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "dentro",
+     "t": 1.696,
+     "pos": 33,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Pausa. Hay que ver ese hielo por dentro."
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "Y no es por las burbujitas: un hielo transparente, sin aire, flota igual.",
+   "hueco": 0.2,
+   "total": 4.78,
+   "inicio": 0.03,
+   "voz": 4.645,
+   "sobra": -4.445,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "no",
+     "t": 0.12,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "es",
+     "t": 0.28,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "por",
+     "t": 0.46,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 0.6,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "burbujitas",
+     "t": 0.78,
+     "pos": 16,
+     "largo": 10
+    },
+    {
+     "texto": "un",
+     "t": 1.68,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 1.94,
+     "pos": 31,
+     "largo": 5
+    },
+    {
+     "texto": "transparente",
+     "t": 2.24,
+     "pos": 37,
+     "largo": 12
+    },
+    {
+     "texto": "sin",
+     "t": 3.08,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "aire",
+     "t": 3.38,
+     "pos": 55,
+     "largo": 4
+    },
+    {
+     "texto": "flota",
+     "t": 3.9,
+     "pos": 61,
+     "largo": 5
+    },
+    {
+     "texto": "igual",
+     "t": 4.26,
+     "pos": 67,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y no es por las burbujitas. Un hielo transparente, sin aire, flota igual."
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "Y no es por las burbujitas: un hielo transparente, sin aire, flota igual.",
+   "hueco": 0.2,
+   "total": 4.2833,
+   "inicio": 0.03,
+   "voz": 4.145,
+   "sobra": -3.945,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "no",
+     "t": 0.1071,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "es",
+     "t": 0.25,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "por",
+     "t": 0.4107,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 0.5357,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "burbujitas",
+     "t": 0.6964,
+     "pos": 16,
+     "largo": 10
+    },
+    {
+     "texto": "un",
+     "t": 1.5,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 1.7321,
+     "pos": 31,
+     "largo": 5
+    },
+    {
+     "texto": "transparente",
+     "t": 2.0,
+     "pos": 37,
+     "largo": 12
+    },
+    {
+     "texto": "sin",
+     "t": 2.75,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "aire",
+     "t": 3.0179,
+     "pos": 55,
+     "largo": 4
+    },
+    {
+     "texto": "flota",
+     "t": 3.4821,
+     "pos": 61,
+     "largo": 5
+    },
+    {
+     "texto": "igual",
+     "t": 3.8036,
+     "pos": 67,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y no es por las burbujitas. Un hielo transparente, sin aire, flota igual."
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "Y no es por las burbujitas: un hielo transparente, sin aire, flota igual.",
+   "hueco": 0.2,
+   "total": 3.8395,
+   "inicio": 0.01,
+   "voz": 3.73,
+   "sobra": -3.53,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "no",
+     "t": 0.096,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "es",
+     "t": 0.224,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "por",
+     "t": 0.368,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 0.48,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "burbujitas",
+     "t": 0.624,
+     "pos": 16,
+     "largo": 10
+    },
+    {
+     "texto": "un",
+     "t": 1.344,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 1.552,
+     "pos": 31,
+     "largo": 5
+    },
+    {
+     "texto": "transparente",
+     "t": 1.792,
+     "pos": 37,
+     "largo": 12
+    },
+    {
+     "texto": "sin",
+     "t": 2.464,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "aire",
+     "t": 2.704,
+     "pos": 55,
+     "largo": 4
+    },
+    {
+     "texto": "flota",
+     "t": 3.12,
+     "pos": 61,
+     "largo": 5
+    },
+    {
+     "texto": "igual",
+     "t": 3.408,
+     "pos": 67,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y no es por las burbujitas. Un hielo transparente, sin aire, flota igual."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "Flotar es pesar menos que el agua en el mismo espacio. Un litro de agua: un kilo. Un litro de hielo: unos novecientos veinte gramos.",
+   "hueco": 0.2,
+   "total": 7.755,
+   "inicio": 0.03,
+   "voz": 7.665,
+   "sobra": -7.465,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "Flotar",
+     "t": 0.03,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "es",
+     "t": 0.4492,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "pesar",
+     "t": 0.6288,
+     "pos": 10,
+     "largo": 5
+    },
+    {
+     "texto": "menos",
+     "t": 0.9881,
+     "pos": 16,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 1.3474,
+     "pos": 22,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 1.587,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.7666,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 2.066,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 2.2457,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "mismo",
+     "t": 2.4253,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "espacio",
+     "t": 2.7846,
+     "pos": 46,
+     "largo": 7
+    },
+    {
+     "texto": "Un",
+     "t": 3.2637,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "litro",
+     "t": 3.4433,
+     "pos": 58,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 3.8026,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 3.9823,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "un",
+     "t": 4.2817,
+     "pos": 73,
+     "largo": 2
+    },
+    {
+     "texto": "kilo",
+     "t": 4.4613,
+     "pos": 76,
+     "largo": 4
+    },
+    {
+     "texto": "Un",
+     "t": 4.7607,
+     "pos": 82,
+     "largo": 2
+    },
+    {
+     "texto": "litro",
+     "t": 4.9404,
+     "pos": 85,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 5.2997,
+     "pos": 91,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 5.4793,
+     "pos": 94,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 5.8386,
+     "pos": 101,
+     "largo": 4
+    },
+    {
+     "texto": "novecientos",
+     "t": 6.138,
+     "pos": 106,
+     "largo": 11
+    },
+    {
+     "texto": "veinte",
+     "t": 6.8566,
+     "pos": 118,
+     "largo": 6
+    },
+    {
+     "texto": "gramos",
+     "t": 7.2758,
+     "pos": 125,
+     "largo": 6
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Flotar es pesar menos que el agua en el mismo espacio. Un litro de agua, un kilo, un litro de hielo, unos 920 gramos."
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "Flotar es pesar menos que el agua en el mismo espacio. Un litro de agua: un kilo. Un litro de hielo: unos novecientos veinte gramos.",
+   "hueco": 0.2,
+   "total": 6.9222,
+   "inicio": 0.03,
+   "voz": 6.85,
+   "sobra": -6.65,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "Flotar",
+     "t": 0.0268,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "es",
+     "t": 0.4011,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "pesar",
+     "t": 0.5614,
+     "pos": 10,
+     "largo": 5
+    },
+    {
+     "texto": "menos",
+     "t": 0.8822,
+     "pos": 16,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 1.203,
+     "pos": 22,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 1.417,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.5773,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 1.8446,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 2.0051,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "mismo",
+     "t": 2.1654,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "espacio",
+     "t": 2.4863,
+     "pos": 46,
+     "largo": 7
+    },
+    {
+     "texto": "Un",
+     "t": 2.914,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "litro",
+     "t": 3.0744,
+     "pos": 58,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 3.3952,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 3.5556,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "un",
+     "t": 3.8229,
+     "pos": 73,
+     "largo": 2
+    },
+    {
+     "texto": "kilo",
+     "t": 3.9833,
+     "pos": 76,
+     "largo": 4
+    },
+    {
+     "texto": "Un",
+     "t": 4.2506,
+     "pos": 82,
+     "largo": 2
+    },
+    {
+     "texto": "litro",
+     "t": 4.4111,
+     "pos": 85,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 4.7319,
+     "pos": 91,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 4.8922,
+     "pos": 94,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 5.213,
+     "pos": 101,
+     "largo": 4
+    },
+    {
+     "texto": "novecientos",
+     "t": 5.4804,
+     "pos": 106,
+     "largo": 11
+    },
+    {
+     "texto": "veinte",
+     "t": 6.122,
+     "pos": 118,
+     "largo": 6
+    },
+    {
+     "texto": "gramos",
+     "t": 6.4962,
+     "pos": 125,
+     "largo": 6
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Flotar es pesar menos que el agua en el mismo espacio. Un litro de agua, un kilo, un litro de hielo, unos 920 gramos."
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "Flotar es pesar menos que el agua en el mismo espacio. Un litro de agua: un kilo. Un litro de hielo: unos novecientos veinte gramos.",
+   "hueco": 0.2,
+   "total": 6.2121,
+   "inicio": 0.03,
+   "voz": 6.13,
+   "sobra": -5.93,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "Flotar",
+     "t": 0.024,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "es",
+     "t": 0.3594,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "pesar",
+     "t": 0.503,
+     "pos": 10,
+     "largo": 5
+    },
+    {
+     "texto": "menos",
+     "t": 0.7905,
+     "pos": 16,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 1.0779,
+     "pos": 22,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 1.2696,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.4133,
+     "pos": 29,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 1.6528,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 1.7966,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "mismo",
+     "t": 1.9402,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "espacio",
+     "t": 2.2277,
+     "pos": 46,
+     "largo": 7
+    },
+    {
+     "texto": "Un",
+     "t": 2.611,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "litro",
+     "t": 2.7546,
+     "pos": 58,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 3.0421,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 3.1858,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "un",
+     "t": 3.4254,
+     "pos": 73,
+     "largo": 2
+    },
+    {
+     "texto": "kilo",
+     "t": 3.569,
+     "pos": 76,
+     "largo": 4
+    },
+    {
+     "texto": "Un",
+     "t": 3.8086,
+     "pos": 82,
+     "largo": 2
+    },
+    {
+     "texto": "litro",
+     "t": 3.9523,
+     "pos": 85,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 4.2398,
+     "pos": 91,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 4.3834,
+     "pos": 94,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 4.6709,
+     "pos": 101,
+     "largo": 4
+    },
+    {
+     "texto": "novecientos",
+     "t": 4.9104,
+     "pos": 106,
+     "largo": 11
+    },
+    {
+     "texto": "veinte",
+     "t": 5.4853,
+     "pos": 118,
+     "largo": 6
+    },
+    {
+     "texto": "gramos",
+     "t": 5.8206,
+     "pos": 125,
+     "largo": 6
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Flotar es pesar menos que el agua en el mismo espacio. Un litro de agua, un kilo, un litro de hielo, unos 920 gramos."
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "Cada pedacito de agua es un oxígeno con dos hidrógenos: como cabecita con dos orejas. Mientras es líquida, andan revueltos, empujándose, bien apretados.",
+   "hueco": 0.2,
+   "total": 10.235,
+   "inicio": 0.03,
+   "voz": 10.135,
+   "sobra": -9.935,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "Cada",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "pedacito",
+     "t": 0.28,
+     "pos": 5,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 0.8,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.92,
+     "pos": 17,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 1.2,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 1.48,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "oxígeno",
+     "t": 1.62,
+     "pos": 28,
+     "largo": 7
+    },
+    {
+     "texto": "con",
+     "t": 2.14,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "dos",
+     "t": 2.36,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "hidrógenos",
+     "t": 2.58,
+     "pos": 44,
+     "largo": 10
+    },
+    {
+     "texto": "como",
+     "t": 3.42,
+     "pos": 56,
+     "largo": 4
+    },
+    {
+     "texto": "cabecita",
+     "t": 3.84,
+     "pos": 61,
+     "largo": 8
+    },
+    {
+     "texto": "con",
+     "t": 4.4,
+     "pos": 70,
+     "largo": 3
+    },
+    {
+     "texto": "dos",
+     "t": 4.64,
+     "pos": 74,
+     "largo": 3
+    },
+    {
+     "texto": "orejas",
+     "t": 4.92,
+     "pos": 78,
+     "largo": 6
+    },
+    {
+     "texto": "Mientras",
+     "t": 5.9,
+     "pos": 86,
+     "largo": 8
+    },
+    {
+     "texto": "es",
+     "t": 6.26,
+     "pos": 95,
+     "largo": 2
+    },
+    {
+     "texto": "líquida",
+     "t": 6.52,
+     "pos": 98,
+     "largo": 7
+    },
+    {
+     "texto": "andan",
+     "t": 7.3,
+     "pos": 107,
+     "largo": 5
+    },
+    {
+     "texto": "revueltos",
+     "t": 7.54,
+     "pos": 113,
+     "largo": 9
+    },
+    {
+     "texto": "empujándose",
+     "t": 8.3,
+     "pos": 124,
+     "largo": 11
+    },
+    {
+     "texto": "bien",
+     "t": 9.1,
+     "pos": 137,
+     "largo": 4
+    },
+    {
+     "texto": "apretados",
+     "t": 9.5,
+     "pos": 142,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Cada pedacito de agua es un oxígeno con dos hidrógenos, como cabecita con dos orejas. Mientras es líquida, andan revueltos, empujándose bien apretados."
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "Cada pedacito de agua es un oxígeno con dos hidrógenos: como cabecita con dos orejas. Mientras es líquida, andan revueltos, empujándose, bien apretados.",
+   "hueco": 0.2,
+   "total": 9.1435,
+   "inicio": 0.02,
+   "voz": 9.065,
+   "sobra": -8.865,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "Cada",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "pedacito",
+     "t": 0.25,
+     "pos": 5,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 0.7143,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.8214,
+     "pos": 17,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 1.0714,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 1.3214,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "oxígeno",
+     "t": 1.4464,
+     "pos": 28,
+     "largo": 7
+    },
+    {
+     "texto": "con",
+     "t": 1.9107,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "dos",
+     "t": 2.1071,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "hidrógenos",
+     "t": 2.3036,
+     "pos": 44,
+     "largo": 10
+    },
+    {
+     "texto": "como",
+     "t": 3.0536,
+     "pos": 56,
+     "largo": 4
+    },
+    {
+     "texto": "cabecita",
+     "t": 3.4286,
+     "pos": 61,
+     "largo": 8
+    },
+    {
+     "texto": "con",
+     "t": 3.9286,
+     "pos": 70,
+     "largo": 3
+    },
+    {
+     "texto": "dos",
+     "t": 4.1429,
+     "pos": 74,
+     "largo": 3
+    },
+    {
+     "texto": "orejas",
+     "t": 4.3929,
+     "pos": 78,
+     "largo": 6
+    },
+    {
+     "texto": "Mientras",
+     "t": 5.2679,
+     "pos": 86,
+     "largo": 8
+    },
+    {
+     "texto": "es",
+     "t": 5.5893,
+     "pos": 95,
+     "largo": 2
+    },
+    {
+     "texto": "líquida",
+     "t": 5.8214,
+     "pos": 98,
+     "largo": 7
+    },
+    {
+     "texto": "andan",
+     "t": 6.5179,
+     "pos": 107,
+     "largo": 5
+    },
+    {
+     "texto": "revueltos",
+     "t": 6.7321,
+     "pos": 113,
+     "largo": 9
+    },
+    {
+     "texto": "empujándose",
+     "t": 7.4107,
+     "pos": 124,
+     "largo": 11
+    },
+    {
+     "texto": "bien",
+     "t": 8.125,
+     "pos": 137,
+     "largo": 4
+    },
+    {
+     "texto": "apretados",
+     "t": 8.4821,
+     "pos": 142,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Cada pedacito de agua es un oxígeno con dos hidrógenos, como cabecita con dos orejas. Mientras es líquida, andan revueltos, empujándose bien apretados."
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "Cada pedacito de agua es un oxígeno con dos hidrógenos: como cabecita con dos orejas. Mientras es líquida, andan revueltos, empujándose, bien apretados.",
+   "hueco": 0.2,
+   "total": 8.1913,
+   "inicio": 0.02,
+   "voz": 8.12,
+   "sobra": -7.92,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "Cada",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "pedacito",
+     "t": 0.224,
+     "pos": 5,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 0.64,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.736,
+     "pos": 17,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 0.96,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 1.184,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "oxígeno",
+     "t": 1.296,
+     "pos": 28,
+     "largo": 7
+    },
+    {
+     "texto": "con",
+     "t": 1.712,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "dos",
+     "t": 1.888,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "hidrógenos",
+     "t": 2.064,
+     "pos": 44,
+     "largo": 10
+    },
+    {
+     "texto": "como",
+     "t": 2.736,
+     "pos": 56,
+     "largo": 4
+    },
+    {
+     "texto": "cabecita",
+     "t": 3.072,
+     "pos": 61,
+     "largo": 8
+    },
+    {
+     "texto": "con",
+     "t": 3.52,
+     "pos": 70,
+     "largo": 3
+    },
+    {
+     "texto": "dos",
+     "t": 3.712,
+     "pos": 74,
+     "largo": 3
+    },
+    {
+     "texto": "orejas",
+     "t": 3.936,
+     "pos": 78,
+     "largo": 6
+    },
+    {
+     "texto": "Mientras",
+     "t": 4.72,
+     "pos": 86,
+     "largo": 8
+    },
+    {
+     "texto": "es",
+     "t": 5.008,
+     "pos": 95,
+     "largo": 2
+    },
+    {
+     "texto": "líquida",
+     "t": 5.216,
+     "pos": 98,
+     "largo": 7
+    },
+    {
+     "texto": "andan",
+     "t": 5.84,
+     "pos": 107,
+     "largo": 5
+    },
+    {
+     "texto": "revueltos",
+     "t": 6.032,
+     "pos": 113,
+     "largo": 9
+    },
+    {
+     "texto": "empujándose",
+     "t": 6.64,
+     "pos": 124,
+     "largo": 11
+    },
+    {
+     "texto": "bien",
+     "t": 7.28,
+     "pos": 137,
+     "largo": 4
+    },
+    {
+     "texto": "apretados",
+     "t": 7.6,
+     "pos": 142,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Cada pedacito de agua es un oxígeno con dos hidrógenos, como cabecita con dos orejas. Mientras es líquida, andan revueltos, empujándose bien apretados."
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "Al congelarse, cada uno se agarra de cuatro vecinos: son los puentes de hidrógeno, como manitas.",
+   "hueco": 0.2,
+   "total": 5.585,
+   "inicio": 0.03,
+   "voz": 5.44,
+   "sobra": -5.24,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "Al",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "congelarse",
+     "t": 0.2,
+     "pos": 3,
+     "largo": 10
+    },
+    {
+     "texto": "cada",
+     "t": 0.88,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "uno",
+     "t": 1.22,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 1.46,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "agarra",
+     "t": 1.62,
+     "pos": 27,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 1.9,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "cuatro",
+     "t": 2.02,
+     "pos": 37,
+     "largo": 6
+    },
+    {
+     "texto": "vecinos",
+     "t": 2.36,
+     "pos": 44,
+     "largo": 7
+    },
+    {
+     "texto": "son",
+     "t": 2.98,
+     "pos": 53,
+     "largo": 3
+    },
+    {
+     "texto": "los",
+     "t": 3.22,
+     "pos": 57,
+     "largo": 3
+    },
+    {
+     "texto": "puentes",
+     "t": 3.42,
+     "pos": 61,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 3.82,
+     "pos": 69,
+     "largo": 2
+    },
+    {
+     "texto": "hidrógeno",
+     "t": 3.96,
+     "pos": 72,
+     "largo": 9
+    },
+    {
+     "texto": "como",
+     "t": 4.64,
+     "pos": 83,
+     "largo": 4
+    },
+    {
+     "texto": "manitas",
+     "t": 4.84,
+     "pos": 88,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Al congelarse cada uno se agarra de cuatro vecinos, son los puentes de hidrógeno, como manitas."
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "Al congelarse, cada uno se agarra de cuatro vecinos: son los puentes de hidrógeno, como manitas.",
+   "hueco": 0.2,
+   "total": 4.987,
+   "inicio": 0.015,
+   "voz": 4.88,
+   "sobra": -4.68,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "Al",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "congelarse",
+     "t": 0.1786,
+     "pos": 3,
+     "largo": 10
+    },
+    {
+     "texto": "cada",
+     "t": 0.7857,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "uno",
+     "t": 1.0893,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 1.3036,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "agarra",
+     "t": 1.4464,
+     "pos": 27,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 1.6964,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "cuatro",
+     "t": 1.8036,
+     "pos": 37,
+     "largo": 6
+    },
+    {
+     "texto": "vecinos",
+     "t": 2.1071,
+     "pos": 44,
+     "largo": 7
+    },
+    {
+     "texto": "son",
+     "t": 2.6607,
+     "pos": 53,
+     "largo": 3
+    },
+    {
+     "texto": "los",
+     "t": 2.875,
+     "pos": 57,
+     "largo": 3
+    },
+    {
+     "texto": "puentes",
+     "t": 3.0536,
+     "pos": 61,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 3.4107,
+     "pos": 69,
+     "largo": 2
+    },
+    {
+     "texto": "hidrógeno",
+     "t": 3.5357,
+     "pos": 72,
+     "largo": 9
+    },
+    {
+     "texto": "como",
+     "t": 4.1429,
+     "pos": 83,
+     "largo": 4
+    },
+    {
+     "texto": "manitas",
+     "t": 4.3214,
+     "pos": 88,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Al congelarse cada uno se agarra de cuatro vecinos, son los puentes de hidrógeno, como manitas."
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "Al congelarse, cada uno se agarra de cuatro vecinos: son los puentes de hidrógeno, como manitas.",
+   "hueco": 0.2,
+   "total": 4.4773,
+   "inicio": 0.015,
+   "voz": 4.37,
+   "sobra": -4.17,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "Al",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "congelarse",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 10
+    },
+    {
+     "texto": "cada",
+     "t": 0.704,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "uno",
+     "t": 0.976,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 1.168,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "agarra",
+     "t": 1.296,
+     "pos": 27,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 1.52,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "cuatro",
+     "t": 1.616,
+     "pos": 37,
+     "largo": 6
+    },
+    {
+     "texto": "vecinos",
+     "t": 1.888,
+     "pos": 44,
+     "largo": 7
+    },
+    {
+     "texto": "son",
+     "t": 2.384,
+     "pos": 53,
+     "largo": 3
+    },
+    {
+     "texto": "los",
+     "t": 2.576,
+     "pos": 57,
+     "largo": 3
+    },
+    {
+     "texto": "puentes",
+     "t": 2.736,
+     "pos": 61,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 3.056,
+     "pos": 69,
+     "largo": 2
+    },
+    {
+     "texto": "hidrógeno",
+     "t": 3.168,
+     "pos": 72,
+     "largo": 9
+    },
+    {
+     "texto": "como",
+     "t": 3.712,
+     "pos": 83,
+     "largo": 4
+    },
+    {
+     "texto": "manitas",
+     "t": 3.872,
+     "pos": 88,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Al congelarse cada uno se agarra de cuatro vecinos, son los puentes de hidrógeno, como manitas."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "Y así agarrados forman anillos de seis, con un hueco en medio. Ya no caben tan apretados.",
+   "hueco": 0.2,
+   "total": 5.36,
+   "inicio": 0.02,
+   "voz": 5.265,
+   "sobra": -5.065,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "así",
+     "t": 0.1,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "agarrados",
+     "t": 0.28,
+     "pos": 6,
+     "largo": 9
+    },
+    {
+     "texto": "forman",
+     "t": 0.78,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "anillos",
+     "t": 1.18,
+     "pos": 23,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 1.52,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "seis",
+     "t": 1.68,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "con",
+     "t": 2.18,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "un",
+     "t": 2.44,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "hueco",
+     "t": 2.58,
+     "pos": 47,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 2.86,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "medio",
+     "t": 2.98,
+     "pos": 56,
+     "largo": 5
+    },
+    {
+     "texto": "Ya",
+     "t": 3.8,
+     "pos": 63,
+     "largo": 2
+    },
+    {
+     "texto": "no",
+     "t": 4.0,
+     "pos": 66,
+     "largo": 2
+    },
+    {
+     "texto": "caben",
+     "t": 4.14,
+     "pos": 69,
+     "largo": 5
+    },
+    {
+     "texto": "tan",
+     "t": 4.42,
+     "pos": 75,
+     "largo": 3
+    },
+    {
+     "texto": "apretados",
+     "t": 4.58,
+     "pos": 79,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y así agarrados forman anillos de seis, con un hueco en medio. Ya no caben tan apretados."
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "Y así agarrados forman anillos de seis, con un hueco en medio. Ya no caben tan apretados.",
+   "hueco": 0.2,
+   "total": 4.7652,
+   "inicio": 0.015,
+   "voz": 4.715,
+   "sobra": -4.515,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "así",
+     "t": 0.0893,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "agarrados",
+     "t": 0.25,
+     "pos": 6,
+     "largo": 9
+    },
+    {
+     "texto": "forman",
+     "t": 0.6964,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "anillos",
+     "t": 1.0536,
+     "pos": 23,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 1.3571,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "seis",
+     "t": 1.5,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "con",
+     "t": 1.9464,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "un",
+     "t": 2.1786,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "hueco",
+     "t": 2.3036,
+     "pos": 47,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 2.5536,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "medio",
+     "t": 2.6607,
+     "pos": 56,
+     "largo": 5
+    },
+    {
+     "texto": "Ya",
+     "t": 3.3929,
+     "pos": 63,
+     "largo": 2
+    },
+    {
+     "texto": "no",
+     "t": 3.5714,
+     "pos": 66,
+     "largo": 2
+    },
+    {
+     "texto": "caben",
+     "t": 3.6964,
+     "pos": 69,
+     "largo": 5
+    },
+    {
+     "texto": "tan",
+     "t": 3.9464,
+     "pos": 75,
+     "largo": 3
+    },
+    {
+     "texto": "apretados",
+     "t": 4.0893,
+     "pos": 79,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y así agarrados forman anillos de seis, con un hueco en medio. Ya no caben tan apretados."
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "Y así agarrados forman anillos de seis, con un hueco en medio. Ya no caben tan apretados.",
+   "hueco": 0.2,
+   "total": 4.2667,
+   "inicio": 0.015,
+   "voz": 4.225,
+   "sobra": -4.025,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "así",
+     "t": 0.08,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "agarrados",
+     "t": 0.224,
+     "pos": 6,
+     "largo": 9
+    },
+    {
+     "texto": "forman",
+     "t": 0.624,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "anillos",
+     "t": 0.944,
+     "pos": 23,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 1.216,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "seis",
+     "t": 1.344,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "con",
+     "t": 1.744,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "un",
+     "t": 1.952,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "hueco",
+     "t": 2.064,
+     "pos": 47,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 2.288,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "medio",
+     "t": 2.384,
+     "pos": 56,
+     "largo": 5
+    },
+    {
+     "texto": "Ya",
+     "t": 3.04,
+     "pos": 63,
+     "largo": 2
+    },
+    {
+     "texto": "no",
+     "t": 3.2,
+     "pos": 66,
+     "largo": 2
+    },
+    {
+     "texto": "caben",
+     "t": 3.312,
+     "pos": 69,
+     "largo": 5
+    },
+    {
+     "texto": "tan",
+     "t": 3.536,
+     "pos": 75,
+     "largo": 3
+    },
+    {
+     "texto": "apretados",
+     "t": 3.664,
+     "pos": 79,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y así agarrados forman anillos de seis, con un hueco en medio. Ya no caben tan apretados."
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "Por eso el agua, al congelarse, crece: más o menos un nueve por ciento. Mismo peso, más espacio… y el hielo flota.",
+   "hueco": 0.2,
+   "total": 8.28,
+   "inicio": 0.03,
+   "voz": 8.115,
+   "sobra": -7.915,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.03,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "eso",
+     "t": 0.3251,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.6202,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.8415,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "al",
+     "t": 1.2104,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "congelarse",
+     "t": 1.4317,
+     "pos": 20,
+     "largo": 10
+    },
+    {
+     "texto": "crece",
+     "t": 2.2432,
+     "pos": 32,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 2.6858,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "o",
+     "t": 2.9809,
+     "pos": 43,
+     "largo": 1
+    },
+    {
+     "texto": "menos",
+     "t": 3.2022,
+     "pos": 45,
+     "largo": 5
+    },
+    {
+     "texto": "un",
+     "t": 3.6449,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "nueve",
+     "t": 3.8662,
+     "pos": 54,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 4.3088,
+     "pos": 60,
+     "largo": 3
+    },
+    {
+     "texto": "ciento",
+     "t": 4.6039,
+     "pos": 64,
+     "largo": 6
+    },
+    {
+     "texto": "Mismo",
+     "t": 5.1203,
+     "pos": 72,
+     "largo": 5
+    },
+    {
+     "texto": "peso",
+     "t": 5.563,
+     "pos": 78,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 5.9318,
+     "pos": 84,
+     "largo": 3
+    },
+    {
+     "texto": "espacio",
+     "t": 6.2269,
+     "pos": 88,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 6.8171,
+     "pos": 97,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 7.0384,
+     "pos": 99,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 7.2597,
+     "pos": 102,
+     "largo": 5
+    },
+    {
+     "texto": "flota",
+     "t": 7.7024,
+     "pos": 108,
+     "largo": 5
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Por eso el agua, al congelarse, crece. Más o menos un 9%. Mismo peso, más espacio y el hielo flota."
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "Por eso el agua, al congelarse, crece: más o menos un nueve por ciento. Mismo peso, más espacio… y el hielo flota.",
+   "hueco": 0.2,
+   "total": 7.4004,
+   "inicio": 0.015,
+   "voz": 7.27,
+   "sobra": -7.07,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0268,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "eso",
+     "t": 0.2903,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.5537,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.7513,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "al",
+     "t": 1.0807,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "congelarse",
+     "t": 1.2783,
+     "pos": 20,
+     "largo": 10
+    },
+    {
+     "texto": "crece",
+     "t": 2.0029,
+     "pos": 32,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 2.398,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "o",
+     "t": 2.6615,
+     "pos": 43,
+     "largo": 1
+    },
+    {
+     "texto": "menos",
+     "t": 2.8591,
+     "pos": 45,
+     "largo": 5
+    },
+    {
+     "texto": "un",
+     "t": 3.2544,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "nueve",
+     "t": 3.452,
+     "pos": 54,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 3.8471,
+     "pos": 60,
+     "largo": 3
+    },
+    {
+     "texto": "ciento",
+     "t": 4.1106,
+     "pos": 64,
+     "largo": 6
+    },
+    {
+     "texto": "Mismo",
+     "t": 4.5717,
+     "pos": 72,
+     "largo": 5
+    },
+    {
+     "texto": "peso",
+     "t": 4.967,
+     "pos": 78,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 5.2962,
+     "pos": 84,
+     "largo": 3
+    },
+    {
+     "texto": "espacio",
+     "t": 5.5597,
+     "pos": 88,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 6.0867,
+     "pos": 97,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 6.2843,
+     "pos": 99,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 6.4819,
+     "pos": 102,
+     "largo": 5
+    },
+    {
+     "texto": "flota",
+     "t": 6.8771,
+     "pos": 108,
+     "largo": 5
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Por eso el agua, al congelarse, crece. Más o menos un 9%. Mismo peso, más espacio y el hielo flota."
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "Por eso el agua, al congelarse, crece: más o menos un nueve por ciento. Mismo peso, más espacio… y el hielo flota.",
+   "hueco": 0.2,
+   "total": 6.624,
+   "inicio": 0.015,
+   "voz": 6.505,
+   "sobra": -6.305,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.024,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "eso",
+     "t": 0.2601,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.4962,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.6732,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "al",
+     "t": 0.9683,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "congelarse",
+     "t": 1.1454,
+     "pos": 20,
+     "largo": 10
+    },
+    {
+     "texto": "crece",
+     "t": 1.7946,
+     "pos": 32,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 2.1486,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "o",
+     "t": 2.3847,
+     "pos": 43,
+     "largo": 1
+    },
+    {
+     "texto": "menos",
+     "t": 2.5618,
+     "pos": 45,
+     "largo": 5
+    },
+    {
+     "texto": "un",
+     "t": 2.9159,
+     "pos": 51,
+     "largo": 2
+    },
+    {
+     "texto": "nueve",
+     "t": 3.093,
+     "pos": 54,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 3.447,
+     "pos": 60,
+     "largo": 3
+    },
+    {
+     "texto": "ciento",
+     "t": 3.6831,
+     "pos": 64,
+     "largo": 6
+    },
+    {
+     "texto": "Mismo",
+     "t": 4.0962,
+     "pos": 72,
+     "largo": 5
+    },
+    {
+     "texto": "peso",
+     "t": 4.4504,
+     "pos": 78,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 4.7454,
+     "pos": 84,
+     "largo": 3
+    },
+    {
+     "texto": "espacio",
+     "t": 4.9815,
+     "pos": 88,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 5.4537,
+     "pos": 97,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 5.6307,
+     "pos": 99,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 5.8078,
+     "pos": 102,
+     "largo": 5
+    },
+    {
+     "texto": "flota",
+     "t": 6.1619,
+     "pos": 108,
+     "largo": 5
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Por eso el agua, al congelarse, crece. Más o menos un 9%. Mismo peso, más espacio y el hielo flota."
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "Y eso es rarísimo: casi todo lo demás se encoge al volverse sólido, y se hunde en su propio líquido.",
+   "hueco": 0.2,
+   "total": 6.695,
+   "inicio": 0.03,
+   "voz": 6.52,
+   "sobra": -6.32,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "eso",
+     "t": 0.14,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "es",
+     "t": 0.38,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "rarísimo",
+     "t": 0.56,
+     "pos": 9,
+     "largo": 8
+    },
+    {
+     "texto": "casi",
+     "t": 1.38,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "todo",
+     "t": 1.8,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "lo",
+     "t": 2.06,
+     "pos": 29,
+     "largo": 2
+    },
+    {
+     "texto": "demás",
+     "t": 2.22,
+     "pos": 32,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 2.56,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "encoge",
+     "t": 2.86,
+     "pos": 41,
+     "largo": 6
+    },
+    {
+     "texto": "al",
+     "t": 3.24,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "volverse",
+     "t": 3.38,
+     "pos": 51,
+     "largo": 8
+    },
+    {
+     "texto": "sólido",
+     "t": 3.84,
+     "pos": 60,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 4.32,
+     "pos": 68,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 4.82,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "hunde",
+     "t": 5.02,
+     "pos": 73,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 5.24,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "su",
+     "t": 5.48,
+     "pos": 82,
+     "largo": 2
+    },
+    {
+     "texto": "propio",
+     "t": 5.64,
+     "pos": 85,
+     "largo": 6
+    },
+    {
+     "texto": "líquido",
+     "t": 6.02,
+     "pos": 92,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y eso es rarísimo. Casi todo lo demás se encoge al volverse sólido y se hunde en su propio líquido."
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "Y eso es rarísimo: casi todo lo demás se encoge al volverse sólido, y se hunde en su propio líquido.",
+   "hueco": 0.2,
+   "total": 5.9822,
+   "inicio": 0.025,
+   "voz": 5.83,
+   "sobra": -5.63,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "eso",
+     "t": 0.125,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "es",
+     "t": 0.3393,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "rarísimo",
+     "t": 0.5,
+     "pos": 9,
+     "largo": 8
+    },
+    {
+     "texto": "casi",
+     "t": 1.2321,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "todo",
+     "t": 1.6071,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "lo",
+     "t": 1.8393,
+     "pos": 29,
+     "largo": 2
+    },
+    {
+     "texto": "demás",
+     "t": 1.9821,
+     "pos": 32,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 2.2857,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "encoge",
+     "t": 2.5536,
+     "pos": 41,
+     "largo": 6
+    },
+    {
+     "texto": "al",
+     "t": 2.8929,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "volverse",
+     "t": 3.0179,
+     "pos": 51,
+     "largo": 8
+    },
+    {
+     "texto": "sólido",
+     "t": 3.4286,
+     "pos": 60,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 3.8571,
+     "pos": 68,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 4.3036,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "hunde",
+     "t": 4.4821,
+     "pos": 73,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 4.6786,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "su",
+     "t": 4.8929,
+     "pos": 82,
+     "largo": 2
+    },
+    {
+     "texto": "propio",
+     "t": 5.0357,
+     "pos": 85,
+     "largo": 6
+    },
+    {
+     "texto": "líquido",
+     "t": 5.375,
+     "pos": 92,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y eso es rarísimo. Casi todo lo demás se encoge al volverse sólido y se hunde en su propio líquido."
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "Y eso es rarísimo: casi todo lo demás se encoge al volverse sólido, y se hunde en su propio líquido.",
+   "hueco": 0.2,
+   "total": 5.3709,
+   "inicio": 0.025,
+   "voz": 5.225,
+   "sobra": -5.025,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "eso",
+     "t": 0.112,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "es",
+     "t": 0.304,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "rarísimo",
+     "t": 0.448,
+     "pos": 9,
+     "largo": 8
+    },
+    {
+     "texto": "casi",
+     "t": 1.104,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "todo",
+     "t": 1.44,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "lo",
+     "t": 1.648,
+     "pos": 29,
+     "largo": 2
+    },
+    {
+     "texto": "demás",
+     "t": 1.776,
+     "pos": 32,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 2.048,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "encoge",
+     "t": 2.288,
+     "pos": 41,
+     "largo": 6
+    },
+    {
+     "texto": "al",
+     "t": 2.592,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "volverse",
+     "t": 2.704,
+     "pos": 51,
+     "largo": 8
+    },
+    {
+     "texto": "sólido",
+     "t": 3.072,
+     "pos": 60,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 3.456,
+     "pos": 68,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 3.856,
+     "pos": 70,
+     "largo": 2
+    },
+    {
+     "texto": "hunde",
+     "t": 4.016,
+     "pos": 73,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 4.192,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "su",
+     "t": 4.384,
+     "pos": 82,
+     "largo": 2
+    },
+    {
+     "texto": "propio",
+     "t": 4.512,
+     "pos": 85,
+     "largo": 6
+    },
+    {
+     "texto": "líquido",
+     "t": 4.816,
+     "pos": 92,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y eso es rarísimo. Casi todo lo demás se encoge al volverse sólido y se hunde en su propio líquido."
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "Gracias a eso, los lagos se congelan por arriba: el hielo hace de tapa, y abajo, a unos cuatro grados, los peces pasan el invierno.",
+   "hueco": 0.2,
+   "total": 8.225,
+   "inicio": 0.03,
+   "voz": 8.045,
+   "sobra": -7.845,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "Gracias",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 0.28,
+     "pos": 8,
+     "largo": 1
+    },
+    {
+     "texto": "eso",
+     "t": 0.48,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "los",
+     "t": 0.96,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "lagos",
+     "t": 1.24,
+     "pos": 19,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 1.54,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "congelan",
+     "t": 1.68,
+     "pos": 28,
+     "largo": 8
+    },
+    {
+     "texto": "por",
+     "t": 2.08,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "arriba",
+     "t": 2.22,
+     "pos": 41,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 2.84,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 3.14,
+     "pos": 52,
+     "largo": 5
+    },
+    {
+     "texto": "hace",
+     "t": 3.44,
+     "pos": 58,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 3.66,
+     "pos": 63,
+     "largo": 2
+    },
+    {
+     "texto": "tapa",
+     "t": 3.86,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 4.12,
+     "pos": 72,
+     "largo": 1
+    },
+    {
+     "texto": "abajo",
+     "t": 4.56,
+     "pos": 74,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 5.06,
+     "pos": 81,
+     "largo": 1
+    },
+    {
+     "texto": "unos",
+     "t": 5.34,
+     "pos": 83,
+     "largo": 4
+    },
+    {
+     "texto": "cuatro",
+     "t": 5.52,
+     "pos": 88,
+     "largo": 6
+    },
+    {
+     "texto": "grados",
+     "t": 5.8,
+     "pos": 95,
+     "largo": 6
+    },
+    {
+     "texto": "los",
+     "t": 6.42,
+     "pos": 103,
+     "largo": 3
+    },
+    {
+     "texto": "peces",
+     "t": 6.68,
+     "pos": 107,
+     "largo": 5
+    },
+    {
+     "texto": "pasan",
+     "t": 7.04,
+     "pos": 113,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 7.48,
+     "pos": 119,
+     "largo": 2
+    },
+    {
+     "texto": "invierno",
+     "t": 7.6,
+     "pos": 122,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Gracias a eso, los lagos se congelan por arriba, el hielo hace de tapa y abajo, a unos 4 grados, los peces pasan el invierno."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "Gracias a eso, los lagos se congelan por arriba: el hielo hace de tapa, y abajo, a unos cuatro grados, los peces pasan el invierno.",
+   "hueco": 0.2,
+   "total": 7.3592,
+   "inicio": 0.015,
+   "voz": 7.21,
+   "sobra": -7.01,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "Gracias",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 0.25,
+     "pos": 8,
+     "largo": 1
+    },
+    {
+     "texto": "eso",
+     "t": 0.4286,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "los",
+     "t": 0.8571,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "lagos",
+     "t": 1.1071,
+     "pos": 19,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 1.375,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "congelan",
+     "t": 1.5,
+     "pos": 28,
+     "largo": 8
+    },
+    {
+     "texto": "por",
+     "t": 1.8571,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "arriba",
+     "t": 1.9821,
+     "pos": 41,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 2.5357,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 2.8036,
+     "pos": 52,
+     "largo": 5
+    },
+    {
+     "texto": "hace",
+     "t": 3.0714,
+     "pos": 58,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 3.2679,
+     "pos": 63,
+     "largo": 2
+    },
+    {
+     "texto": "tapa",
+     "t": 3.4464,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 3.6786,
+     "pos": 72,
+     "largo": 1
+    },
+    {
+     "texto": "abajo",
+     "t": 4.0714,
+     "pos": 74,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 4.5179,
+     "pos": 81,
+     "largo": 1
+    },
+    {
+     "texto": "unos",
+     "t": 4.7679,
+     "pos": 83,
+     "largo": 4
+    },
+    {
+     "texto": "cuatro",
+     "t": 4.9286,
+     "pos": 88,
+     "largo": 6
+    },
+    {
+     "texto": "grados",
+     "t": 5.1786,
+     "pos": 95,
+     "largo": 6
+    },
+    {
+     "texto": "los",
+     "t": 5.7321,
+     "pos": 103,
+     "largo": 3
+    },
+    {
+     "texto": "peces",
+     "t": 5.9643,
+     "pos": 107,
+     "largo": 5
+    },
+    {
+     "texto": "pasan",
+     "t": 6.2857,
+     "pos": 113,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 6.6786,
+     "pos": 119,
+     "largo": 2
+    },
+    {
+     "texto": "invierno",
+     "t": 6.7857,
+     "pos": 122,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Gracias a eso, los lagos se congelan por arriba, el hielo hace de tapa y abajo, a unos 4 grados, los peces pasan el invierno."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "Gracias a eso, los lagos se congelan por arriba: el hielo hace de tapa, y abajo, a unos cuatro grados, los peces pasan el invierno.",
+   "hueco": 0.2,
+   "total": 6.5811,
+   "inicio": 0.01,
+   "voz": 6.455,
+   "sobra": -6.255,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "Gracias",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 0.224,
+     "pos": 8,
+     "largo": 1
+    },
+    {
+     "texto": "eso",
+     "t": 0.384,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "los",
+     "t": 0.768,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "lagos",
+     "t": 0.992,
+     "pos": 19,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 1.232,
+     "pos": 25,
+     "largo": 2
+    },
+    {
+     "texto": "congelan",
+     "t": 1.344,
+     "pos": 28,
+     "largo": 8
+    },
+    {
+     "texto": "por",
+     "t": 1.664,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "arriba",
+     "t": 1.776,
+     "pos": 41,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 2.272,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 2.512,
+     "pos": 52,
+     "largo": 5
+    },
+    {
+     "texto": "hace",
+     "t": 2.752,
+     "pos": 58,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 2.928,
+     "pos": 63,
+     "largo": 2
+    },
+    {
+     "texto": "tapa",
+     "t": 3.088,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 3.296,
+     "pos": 72,
+     "largo": 1
+    },
+    {
+     "texto": "abajo",
+     "t": 3.648,
+     "pos": 74,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 4.048,
+     "pos": 81,
+     "largo": 1
+    },
+    {
+     "texto": "unos",
+     "t": 4.272,
+     "pos": 83,
+     "largo": 4
+    },
+    {
+     "texto": "cuatro",
+     "t": 4.416,
+     "pos": 88,
+     "largo": 6
+    },
+    {
+     "texto": "grados",
+     "t": 4.64,
+     "pos": 95,
+     "largo": 6
+    },
+    {
+     "texto": "los",
+     "t": 5.136,
+     "pos": 103,
+     "largo": 3
+    },
+    {
+     "texto": "peces",
+     "t": 5.344,
+     "pos": 107,
+     "largo": 5
+    },
+    {
+     "texto": "pasan",
+     "t": 5.632,
+     "pos": 113,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 5.984,
+     "pos": 119,
+     "largo": 2
+    },
+    {
+     "texto": "invierno",
+     "t": 6.08,
+     "pos": 122,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Gracias a eso, los lagos se congelan por arriba, el hielo hace de tapa y abajo, a unos 4 grados, los peces pasan el invierno."
+  },
+  {
+   "id": "n12",
+   "rate": 0,
+   "texto": "Y algo más: en un vaso lleno hasta el borde, el hielo que flota se derrite… sin tirar ni una gota. Su lugar ya estaba apartado.",
+   "hueco": 0.2,
+   "total": 8.535,
+   "inicio": 0.03,
+   "voz": 8.355,
+   "sobra": -8.155,
+   "archivo": "rate-0/n12.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "algo",
+     "t": 0.12,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 0.34,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 0.84,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 1.22,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "vaso",
+     "t": 1.32,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "lleno",
+     "t": 1.66,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "hasta",
+     "t": 1.98,
+     "pos": 29,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 2.16,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "borde",
+     "t": 2.32,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 2.78,
+     "pos": 45,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 3.1,
+     "pos": 48,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 3.42,
+     "pos": 54,
+     "largo": 3
+    },
+    {
+     "texto": "flota",
+     "t": 3.54,
+     "pos": 58,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 3.9,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "derrite",
+     "t": 4.04,
+     "pos": 67,
+     "largo": 7
+    },
+    {
+     "texto": "sin",
+     "t": 5.08,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "tirar",
+     "t": 5.34,
+     "pos": 80,
+     "largo": 5
+    },
+    {
+     "texto": "ni",
+     "t": 5.66,
+     "pos": 86,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 5.98,
+     "pos": 89,
+     "largo": 3
+    },
+    {
+     "texto": "gota",
+     "t": 6.22,
+     "pos": 93,
+     "largo": 4
+    },
+    {
+     "texto": "Su",
+     "t": 6.78,
+     "pos": 99,
+     "largo": 2
+    },
+    {
+     "texto": "lugar",
+     "t": 7.1,
+     "pos": 102,
+     "largo": 5
+    },
+    {
+     "texto": "ya",
+     "t": 7.36,
+     "pos": 108,
+     "largo": 2
+    },
+    {
+     "texto": "estaba",
+     "t": 7.52,
+     "pos": 111,
+     "largo": 6
+    },
+    {
+     "texto": "apartado",
+     "t": 7.78,
+     "pos": 118,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y algo más. En un vaso lleno hasta el borde, el hielo que flota se derrite. Sin tirar ni una gota. Su lugar ya estaba apartado."
+  },
+  {
+   "id": "n12",
+   "rate": 1,
+   "texto": "Y algo más: en un vaso lleno hasta el borde, el hielo que flota se derrite… sin tirar ni una gota. Su lugar ya estaba apartado.",
+   "hueco": 0.2,
+   "total": 7.6237,
+   "inicio": 0.015,
+   "voz": 7.475,
+   "sobra": -7.275,
+   "archivo": "rate-1/n12.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "algo",
+     "t": 0.1071,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 0.3036,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 0.75,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 1.0893,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "vaso",
+     "t": 1.1786,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "lleno",
+     "t": 1.4821,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "hasta",
+     "t": 1.7679,
+     "pos": 29,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 1.9286,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "borde",
+     "t": 2.0714,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 2.4821,
+     "pos": 45,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 2.7679,
+     "pos": 48,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 3.0536,
+     "pos": 54,
+     "largo": 3
+    },
+    {
+     "texto": "flota",
+     "t": 3.1607,
+     "pos": 58,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 3.4821,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "derrite",
+     "t": 3.6071,
+     "pos": 67,
+     "largo": 7
+    },
+    {
+     "texto": "sin",
+     "t": 4.5357,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "tirar",
+     "t": 4.7679,
+     "pos": 80,
+     "largo": 5
+    },
+    {
+     "texto": "ni",
+     "t": 5.0536,
+     "pos": 86,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 5.3393,
+     "pos": 89,
+     "largo": 3
+    },
+    {
+     "texto": "gota",
+     "t": 5.5536,
+     "pos": 93,
+     "largo": 4
+    },
+    {
+     "texto": "Su",
+     "t": 6.0536,
+     "pos": 99,
+     "largo": 2
+    },
+    {
+     "texto": "lugar",
+     "t": 6.3393,
+     "pos": 102,
+     "largo": 5
+    },
+    {
+     "texto": "ya",
+     "t": 6.5714,
+     "pos": 108,
+     "largo": 2
+    },
+    {
+     "texto": "estaba",
+     "t": 6.7143,
+     "pos": 111,
+     "largo": 6
+    },
+    {
+     "texto": "apartado",
+     "t": 6.9464,
+     "pos": 118,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y algo más. En un vaso lleno hasta el borde, el hielo que flota se derrite. Sin tirar ni una gota. Su lugar ya estaba apartado."
+  },
+  {
+   "id": "n12",
+   "rate": 2,
+   "texto": "Y algo más: en un vaso lleno hasta el borde, el hielo que flota se derrite… sin tirar ni una gota. Su lugar ya estaba apartado.",
+   "hueco": 0.2,
+   "total": 6.8323,
+   "inicio": 0.015,
+   "voz": 6.7,
+   "sobra": -6.5,
+   "archivo": "rate-2/n12.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "algo",
+     "t": 0.096,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 0.272,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "en",
+     "t": 0.672,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 0.976,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "vaso",
+     "t": 1.056,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "lleno",
+     "t": 1.328,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "hasta",
+     "t": 1.584,
+     "pos": 29,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 1.728,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "borde",
+     "t": 1.856,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 2.224,
+     "pos": 45,
+     "largo": 2
+    },
+    {
+     "texto": "hielo",
+     "t": 2.48,
+     "pos": 48,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 2.736,
+     "pos": 54,
+     "largo": 3
+    },
+    {
+     "texto": "flota",
+     "t": 2.832,
+     "pos": 58,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 3.12,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "derrite",
+     "t": 3.232,
+     "pos": 67,
+     "largo": 7
+    },
+    {
+     "texto": "sin",
+     "t": 4.064,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "tirar",
+     "t": 4.272,
+     "pos": 80,
+     "largo": 5
+    },
+    {
+     "texto": "ni",
+     "t": 4.528,
+     "pos": 86,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 4.784,
+     "pos": 89,
+     "largo": 3
+    },
+    {
+     "texto": "gota",
+     "t": 4.976,
+     "pos": 93,
+     "largo": 4
+    },
+    {
+     "texto": "Su",
+     "t": 5.424,
+     "pos": 99,
+     "largo": 2
+    },
+    {
+     "texto": "lugar",
+     "t": 5.68,
+     "pos": 102,
+     "largo": 5
+    },
+    {
+     "texto": "ya",
+     "t": 5.888,
+     "pos": 108,
+     "largo": 2
+    },
+    {
+     "texto": "estaba",
+     "t": 6.016,
+     "pos": 111,
+     "largo": 6
+    },
+    {
+     "texto": "apartado",
+     "t": 6.224,
+     "pos": 118,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y algo más. En un vaso lleno hasta el borde, el hielo que flota se derrite. Sin tirar ni una gota. Su lugar ya estaba apartado."
+  },
+  {
+   "id": "n13",
+   "rate": 0,
+   "texto": "Ni una gota.",
+   "hueco": 0.2,
+   "total": 0.88,
+   "inicio": 0.03,
+   "voz": 0.82,
+   "sobra": -0.62,
+   "archivo": "rate-0/n13.wav",
+   "palabras": [
+    {
+     "texto": "Ni",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "gota",
+     "t": 0.42,
+     "pos": 7,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ni una gota."
+  },
+  {
+   "id": "n13",
+   "rate": 1,
+   "texto": "Ni una gota.",
+   "hueco": 0.2,
+   "total": 0.7945,
+   "inicio": 0.03,
+   "voz": 0.74,
+   "sobra": -0.54,
+   "archivo": "rate-1/n13.wav",
+   "palabras": [
+    {
+     "texto": "Ni",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "gota",
+     "t": 0.375,
+     "pos": 7,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ni una gota."
+  },
+  {
+   "id": "n13",
+   "rate": 2,
+   "texto": "Ni una gota.",
+   "hueco": 0.2,
+   "total": 0.7067,
+   "inicio": 0.03,
+   "voz": 0.655,
+   "sobra": -0.455,
+   "archivo": "rate-2/n13.wav",
+   "palabras": [
+    {
+     "texto": "Ni",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "gota",
+     "t": 0.336,
+     "pos": 7,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ni una gota."
+  },
+  {
+   "id": "n14",
+   "rate": 0,
+   "texto": "…hasta que le echó otro.",
+   "hueco": 0.2,
+   "total": 1.125,
+   "inicio": 0.03,
+   "voz": 1.065,
+   "sobra": -0.865,
+   "archivo": "rate-0/n14.wav",
+   "palabras": [
+    {
+     "texto": "hasta",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 0.28,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "le",
+     "t": 0.42,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "echó",
+     "t": 0.54,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "otro",
+     "t": 0.76,
+     "pos": 19,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "hasta que le echó otro."
+  },
+  {
+   "id": "n14",
+   "rate": 1,
+   "texto": "…hasta que le echó otro.",
+   "hueco": 0.2,
+   "total": 1.0041,
+   "inicio": 0.015,
+   "voz": 0.97,
+   "sobra": -0.77,
+   "archivo": "rate-1/n14.wav",
+   "palabras": [
+    {
+     "texto": "hasta",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 0.25,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "le",
+     "t": 0.375,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "echó",
+     "t": 0.4821,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "otro",
+     "t": 0.6786,
+     "pos": 19,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "hasta que le echó otro."
+  },
+  {
+   "id": "n14",
+   "rate": 2,
+   "texto": "…hasta que le echó otro.",
+   "hueco": 0.2,
+   "total": 0.8992,
+   "inicio": 0.015,
+   "voz": 0.865,
+   "sobra": -0.665,
+   "archivo": "rate-2/n14.wav",
+   "palabras": [
+    {
+     "texto": "hasta",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 0.224,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "le",
+     "t": 0.336,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "echó",
+     "t": 0.432,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "otro",
+     "t": 0.608,
+     "pos": 19,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "hasta que le echó otro."
+  }
+ ]
+}

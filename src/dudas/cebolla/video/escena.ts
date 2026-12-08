@@ -261,18 +261,18 @@ export const montarCebolla = ({ scene, cam, ancho, alto }: Contexto): Montaje =>
   pz(engrane(0.08, 8), [T.ajo + 0.8, T.ajo + 1.2], bAjo, { padre: gAjoM1 });
   const gAjoM2 = grupo([0.17, -0.17, 0], gAjo);
   pz(maquina2(0.42), [T.ajo + 1.0, T.ajo + 1.5], bAjo, { padre: gAjoM2, op: 0.55 });
-  pz(tache(0.34), [T.segunda2, T.segunda2 + 0.35], bAjo, { padre: grupo([0.17, 0.02, 0.005], gAjo), color: ROJO, ancho: 0.024 });
+  pz(tache(0.34), [T.segunda2 - 0.2, T.segunda2 + 0.15], bAjo, { padre: grupo([0.17, 0.02, 0.005], gAjo), color: ROJO, ancho: 0.024 });
   pz(ajoGis(0.32), [T.ajo + 0.2, T.ajo + 0.7], bAjo, { padre: grupo([-0.55, 0.0, 0], gAjo) });
 
   // E. el conejito que muerde la cebolla
-  const gConejo = grupo([-0.85, 1.08, ZB]);
+  const gConejo = grupo([-1.05, 1.08, ZB]);
   const bConejo: [number, number] = [T.n12 - 0.35, T.n12];
   pz(conejo(0.62), [T.n11 + 0.4, T.n11 + 1.2], bConejo, { padre: gConejo, ancho: 0.016 });
   const gLagConejo = grupo([0, 0, 0], gConejo);
   pz([gotaGis(0.04, 0.24, 0.18), gotaGis(0.035, 0.3, 0.04)], [T.morder + 0.3, T.morder + 0.5], bConejo, { padre: gLagConejo, color: AZUL_AGUA, ancho: 0.012 });
-  const gCebC = grupo([0.1, 1.24, ZB]);
+  const gCebC = grupo([-0.25, 1.24, ZB]);
   pz(cebollaGis(0.58), [T.n11 + 0.8, T.n11 + 1.5], [T.n12 - 0.3, T.n12 + 0.1], { padre: gCebC });
-  pz(puf(0.07), [T.morder, T.morder + 0.2], [T.morder + 0.8, T.morder + 1.1], { padre: grupo([-0.15, 1.38, ZB + 0.01]), color: BLANCO });
+  pz(puf(0.07), [T.morder, T.morder + 0.2], [T.morder + 0.8, T.morder + 1.1], { padre: grupo([-0.48, 1.38, ZB + 0.01]), color: BLANCO });
   const gNubeC = grupo([-0.2, 1.35, ZB + 0.01]);
   pz(nubeGota(0.07), [T.morder + 0.1, T.morder + 0.35], [T.n12 - 0.3, T.n12], { padre: gNubeC, color: VERDE_GAS });
 
@@ -285,7 +285,7 @@ export const montarCebolla = ({ scene, cam, ancho, alto }: Contexto): Montaje =>
   const gManecilla = grupo([0, 0, 0.005], gReloj);
   pz(manecilla(0.2), [T.n12 + 1.0, T.n12 + 1.3], bReloj, { padre: gManecilla, color: AMARILLO, ancho: 0.018 });
   sello('30 s', [0.08, 1.8, ZB + 0.01], 0.19, [T.treinta, T.treinta + 0.5], bReloj);
-  piz.sello('desde el corte', [-0.3, 1.31, ZB + 0.01], 0.085, [T.treinta + 0.4, T.treinta + 1.3], bReloj, { color: BLANCO });
+  piz.sello('desde el corte', [-0.38, 2.06, ZB + 0.01], 0.085, [T.treinta + 0.4, T.treinta + 1.3], bReloj, { color: BLANCO });
 
   // G. la regla y las gotitas
   const REGLA: V3 = [-0.2, 0, -0.7];
@@ -294,7 +294,7 @@ export const montarCebolla = ({ scene, cam, ancho, alto }: Contexto): Montaje =>
   pz(regla(0.72, 0.09), [T.n13 + 0.6, T.n13 + 1.4], bRegla, { padre: gRegla, ancho: 0.013 });
   [0, 20, 40, 60].forEach((n, i) => piz.sello(String(n), [-0.07, n / 100 + 0.005, 0], 0.06, [T.n13 + 1.0 + i * 0.15, T.n13 + 1.3 + i * 0.15], bRegla, { padre: gRegla, color: BLANCO }));
   pz([linea([[0.09, 0.6], [0.45, 0.6]])], [T.sesenta - 0.4, T.sesenta - 0.1], bRegla, { padre: gRegla, color: AMARILLO, ancho: 0.012 });
-  sello('60 cm', [0.3, 0.73, 0], 0.11, [T.sesenta, T.sesenta + 0.4], bRegla, { padre: gRegla });
+  sello('60 cm', [0.3, 0.78, 0], 0.1, [T.sesenta, T.sesenta + 0.4], bRegla, { padre: gRegla });
   const GLOBO: V3 = [0.12, 0, -0.74];
   const gGlobo = grupo(GLOBO);
   pz(globo(0.12), [T.n13 + 0.8, T.n13 + 1.3], [T.escupe, T.escupe + 0.08], { padre: gGlobo, ancho: 0.014 });
@@ -336,13 +336,13 @@ export const montarCebolla = ({ scene, cam, ancho, alto }: Contexto): Montaje =>
   const gManija = grupo([0, 0.12, 0.01], gLlave);
   pz(manija(0.07), [T.llave - 0.4, T.llave - 0.1], bOjo, { padre: gManija, color: AMARILLO, ancho: 0.016 });
   const gChorro = grupo([LLAVE[0] + IR + 0.04, LLAVE[1] + SUBIR - 0.13, LLAVE[2]]);
-  pz(chorro(0.62), [T.llave + 0.7, T.llave + 1.2], [T.n16 + 1.5, T.n16 + 2.0], { padre: gChorro, color: AZUL_AGUA, ancho: 0.016 });
+  pz(chorro(0.62), [T.lavar - 0.15, T.lavar + 0.3], [T.n16 + 1.5, T.n16 + 2.0], { padre: gChorro, color: AZUL_AGUA, ancho: 0.016 });
 
   // I. la respuesta
   const bResp: [number, number] = [T.n17 - 0.1, T.n17 + 0.3];
-  pz(mayusculas('GAS QUE', [-0.1, 2.14, -1.0], 0.2), [T.pica - 0.05, T.pica + 0.5], bResp, { color: AMARILLO, ancho: 0.028 });
-  pz(mayusculas('PICA', [-0.1, 1.82, -1.0], 0.25), [T.pica + 0.1, T.pica + 0.6], bResp, { color: AMARILLO, ancho: 0.034 });
-  piz.sello('el ojo se lava', [-0.1, 1.55, -1.0], 0.09, [T.lava, T.lava + 0.9], bResp, { color: BLANCO });
+  pz(mayusculas('GAS QUE', [-0.1, 2.02, -1.0], 0.2), [T.pica - 0.05, T.pica + 0.5], bResp, { color: AMARILLO, ancho: 0.028 });
+  pz(mayusculas('PICA', [-0.1, 1.72, -1.0], 0.25), [T.pica + 0.1, T.pica + 0.6], bResp, { color: AMARILLO, ancho: 0.034 });
+  piz.sello('el ojo se lava', [-0.1, 1.48, -1.0], 0.09, [T.lava, T.lava + 0.9], bResp, { color: BLANCO });
 
   // J. trucos: viento que se lleva la nubecita; el copo junto a la cebolla
   const gCara = grupo([-0.72, 1.52, ZB]);
@@ -355,7 +355,7 @@ export const montarCebolla = ({ scene, cam, ancho, alto }: Contexto): Montaje =>
 
   // K. el gas que se queda visible en el remate
   const gNubeRemate = grupo([0, 0, 0]);
-  const tNubeRemate = T.descongela + 0.5;
+  const tNubeRemate = T.descongela - 0.05;
   pz([...nubeGota(0.09), ...nubeGota(0.06)], [tNubeRemate, tNubeRemate + 0.3], [R.quita + 0.4, R.quita + 1.0], { padre: gNubeRemate, color: VERDE_GAS, ancho: 0.015 });
 
   // todo el gis del congelado se vuelve polvo al descongelar
@@ -369,12 +369,13 @@ export const montarCebolla = ({ scene, cam, ancho, alto }: Contexto): Montaje =>
   chorrito(2.0, 3.2, [0, 1], 13);
   chorrito(6.62, 6.8, [1], 12, 0.8);
   // la que se queda suspendida en el aire (sale justo antes del congelado)
-  lagrimas.push({ ts: 10.08, lado: 1, v: 0.3, tam: 1.4 });
+  const TS_SUSP = T.clang - 0.26;
+  lagrimas.push({ ts: TS_SUSP, lado: 1, v: 0.3, tam: 1.4 });
   lagrimas.push({ ts: T.ay - 0.35, lado: 1, v: 0.6, tam: 0.7 });
   PING.forEach((tr) => {
     if (!tr.haciaElla) chorrito(tr.t1 - 0.05, tr.t1 + 0.3, [0, 1], 14);
   });
-  const SUSPENDIDA = lagrimas.findIndex((l) => l.ts === 10.08);
+  const SUSPENDIDA = lagrimas.findIndex((l) => l.ts === TS_SUSP);
   const edad = (ts: number, t: number) => {
     const c = CONGELADO[0];
     if (ts >= c.desde && ts < c.hasta) return t - ts;
@@ -411,7 +412,7 @@ export const montarCebolla = ({ scene, cam, ancho, alto }: Contexto): Montaje =>
     const matC = toon(estudio, '#F6EEDC', { brillo: 0.5 });
     for (let i = 0; i < 14; i++) {
       const c = esfera(matC, 0.055, [(azar(i, 91) - 0.5) * 0.34, 0.12 + azar(i, 92) * 0.14 + (i > 8 ? 0.08 : 0), (azar(i, 93) - 0.5) * 0.24], huacalFinal);
-      c.scale.y = 0.9;
+      c.scale.y *= 0.9;
     }
     ponerContorno(huacalFinal, materialContorno(estudio, 3, true));
   }
@@ -426,6 +427,8 @@ export const montarCebolla = ({ scene, cam, ancho, alto }: Contexto): Montaje =>
     lagrimas.forEach((l, i) => {
       if (l.ts > t || k >= N_LAG) return;
       const a = edad(l.ts, t);
+      // aparece ya fuera de la cara (no cruza la mejilla)
+      if (a < 0.09 && i !== SUSPENDIDA) return;
       const o = ojosEn(l.ts)[l.lado];
       const vx = (o.lado.x * 1.05 - o.frente.x * 0.2) * l.v;
       const vz = (o.lado.z * 1.05 - o.frente.z * 0.2) * l.v;
@@ -438,7 +441,7 @@ export const montarCebolla = ({ scene, cam, ancho, alto }: Contexto): Montaje =>
       const s = 0.017 * l.tam * Math.min(1, 0.4 + a * 6);
       m.scale.set(s, s * 1.35, s);
       // la suspendida: Tilo le da un toquecito (tiembla)
-      if (i === SUSPENDIDA && t > 11.5 && t < 11.9) m.position.x += 0.006 * Math.sin((t - 11.5) * 70) * (1 - rampa(t, 11.5, 11.9));
+      if (i === SUSPENDIDA && t > 11.89 && t < 12.3) m.position.x += 0.006 * Math.sin((t - 11.89) * 70) * (1 - rampa(t, 11.89, 12.3));
     });
     for (; k < N_LAG; k++) lagMallas[k].visible = false;
 
@@ -478,7 +481,8 @@ export const montarCebolla = ({ scene, cam, ancho, alto }: Contexto): Montaje =>
       const ida = facil(rampa(t, R.quita - 0.1, leQuita));
       const alClavo = facil(rampa(t, leQuita + 0.05, cuelga));
       const vuelta = facil(rampa(t, cuelga + 0.1, R.quita + 1.6));
-      const q: V3 = [manoTilo.x + 0.03, manoTilo.y + 0.02, manoTilo.z];
+      // toma el aventador por la derecha de Tilo (su brazo nunca le cruza la cara)
+      const q: V3 = [Math.max(0.62, manoTilo.x + 0.03), manoTilo.y + 0.02, Math.min(0.8, manoTilo.z)];
       const clavo: V3 = [CLAVO[0] + 0.02, CLAVO[1] - 0.03, CLAVO[2] + 0.06];
       manoDer = mezclaV3(mezclaV3(mezclaV3(perilla, q, ida), clavo, alClavo), perilla, vuelta);
     }
@@ -530,7 +534,7 @@ export const montarCebolla = ({ scene, cam, ancho, alto }: Contexto): Montaje =>
     for (; kp < N_PIC; kp++) picadas[kp].visible = false;
 
     // pedacito en la mano (lo despega del aire y lo ve contra el foco)
-    pedacito.visible = t > 12.75 && t < 15.6;
+    pedacito.visible = t > 13.05 && t < 15.6;
     pedacito.position.copy(m1).add(v1.set(0, 0.035, 0));
     pedacito.rotation.set(0.3, t * 0.4, 0.2);
 
@@ -611,9 +615,9 @@ export const montarCebolla = ({ scene, cam, ancho, alto }: Contexto): Montaje =>
     const hacia = rampa(t, T.defensa, T.morder - 0.1);
     const huye = rampa(t, T.morder + 0.7, T.n12 - 0.1);
     const brinco = (u: number, n: number) => Math.abs(Math.sin(u * Math.PI * n)) * 0.08;
-    gConejo.position.set(-0.85 + 0.42 * hacia - 1.0 * huye, 1.08 + (hacia > 0 && hacia < 1 ? brinco(hacia, 3) : 0) + (huye > 0 && huye < 1 ? brinco(huye, 4) : 0), ZB);
+    gConejo.position.set(-1.05 + 0.37 * hacia - 0.8 * huye, 1.08 + (hacia > 0 && hacia < 1 ? brinco(hacia, 3) : 0) + (huye > 0 && huye < 1 ? brinco(huye, 4) : 0), ZB);
     gConejo.scale.x = t > T.morder + 0.6 ? -1 : 1;
-    gNubeC.position.set(-0.12 + 0.05 * Math.sin(t * 2), 1.45 + 0.1 * rampa(t, T.morder, T.n12), ZB + 0.01);
+    gNubeC.position.set(-0.42 + 0.05 * Math.sin(t * 2), 1.45 + 0.1 * rampa(t, T.morder, T.n12), ZB + 0.01);
     // el reloj: la manecilla da media vuelta y la nube crece
     const uR = facil(rampa(t, T.n12 + 1.3, T.treinta + 0.4), 'lineal');
     gManecilla.rotation.z = -Math.PI * uR;
@@ -648,11 +652,14 @@ export const montarCebolla = ({ scene, cam, ancho, alto }: Contexto): Montaje =>
     // (se hace después de piz.actualizar)
 
     // nube de gas del remate: sube del tazón, va y viene entre los dos
-    const BOWL: V3 = [TAZON_PISO[0], 0.12, TAZON_PISO[2]];
-    const cercaTilo = (): V3 => [caraTilo.x + 0.24, caraTilo.y + 0.02, caraTilo.z + 0.05];
+    const cercaTilo = (): V3 => [caraTilo.x + 0.36, caraTilo.y + 0.06, caraTilo.z + 0.05];
     const conElla: V3 = [0.78, 1.3, 0.22];
-    let pn: V3 = BOWL;
-    if (t < R.avienta) pn = mezclaV3(BOWL, cercaTilo(), facil(rampa(t, tNubeRemate, R.avienta - 0.1)));
+    let pn: V3;
+    if (t < R.avienta) {
+      // el gas aparece junto a Tilo al descongelarse (sube un poquito del tazón)
+      pn = cercaTilo();
+      pn[1] -= 0.18 * (1 - facil(rampa(t, tNubeRemate, R.avienta)));
+    }
     else {
       pn = cercaTilo();
       for (const tr of PING) {

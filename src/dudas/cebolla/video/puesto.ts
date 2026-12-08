@@ -401,13 +401,13 @@ export const crearPuesto = (estudio: Estudio, scene: THREE.Scene) => {
   cajaRedonda(toon(estudio, '#E06C86'), [0.02, 0.1, 0.18], 0.01, [-0.035, -0.08, 0], del);
   const manga = toon(estudio, COLORES.blusa);
   const piel = toon(estudio, COLORES.piel, { brillo: 0.3 });
-  const brazos = [0, 1].map(() => ({ sup: crearPalo(manga, 0.06, mundo), inf: crearPalo(piel, 0.045, mundo) }));
+  const brazos = [0, 1].map(() => ({ sup: crearPalo(manga, 0.04, mundo), puno: crearPalo(manga, 0.036, mundo), inf: crearPalo(piel, 0.028, mundo) }));
   const manos = [0, 1].map(() => {
     const g = new THREE.Group();
     mundo.add(g);
-    elipsoide(piel, [0.07, 0.06, 0.075], [0, 0, 0], g);
+    elipsoide(piel, [0.048, 0.04, 0.052], [0, 0, 0], g);
     // pulgar
-    elipsoide(piel, [0.025, 0.035, 0.025], [0.0, 0.03, 0.06], g);
+    elipsoide(piel, [0.018, 0.025, 0.018], [0.0, 0.022, 0.042], g);
     return g;
   });
   /** Pone las manos de la marchanta (0 izquierda, más cerca de la cortina; 1 derecha, la de la manivela). */
@@ -415,9 +415,11 @@ export const crearPuesto = (estudio: Estudio, scene: THREE.Scene) => {
     [p0, p1].forEach((p, i) => {
       const s = i === 0 ? -1 : 1;
       const hombro: V3 = [MARCHANTA.x - 0.05, MARCHANTA.hombroY, MARCHANTA.z + s * 0.22];
-      const codo: V3 = [(hombro[0] + p[0]) / 2 + 0.06, Math.min(hombro[1], p[1]) - 0.12, (hombro[2] + p[2]) / 2 + s * 0.05];
+      const codo: V3 = [(hombro[0] + p[0]) / 2 + 0.08, (hombro[1] + p[1]) / 2 - 0.03, (hombro[2] + p[2]) / 2 + s * 0.06];
       brazos[i].sup.entre(hombro, codo);
       brazos[i].inf.entre(codo, p);
+      // manga 3/4: cubre el primer tramo del antebrazo
+      brazos[i].puno.entre(codo, [codo[0] + (p[0] - codo[0]) * 0.4, codo[1] + (p[1] - codo[1]) * 0.4, codo[2] + (p[2] - codo[2]) * 0.4]);
       manos[i].position.set(...p);
     });
   };

@@ -102,7 +102,9 @@ export const montarHielo = ({ scene, cam, ancho, alto }: Contexto): Montaje => {
   scene.add(gota);
 
   const hielera = crearHielera(estudio);
-  hielera.grupo.position.set(-0.7, 0.17, 0.58);
+  // en el pasto, a la izquierda de Tilo y con la bisagra lejos de él (la tapa no le tapa la cara)
+  hielera.grupo.position.set(-1.5, 0.005, 0.45);
+  hielera.grupo.rotation.y = Math.PI;
   scene.add(hielera.grupo);
   const JARRA: V3 = [-0.6, BY, -0.25];
   const jarra = crearJarra(estudio);
@@ -300,7 +302,7 @@ export const montarHielo = ({ scene, cam, ancho, alto }: Contexto): Montaje => {
           [0.035, -0.015],
         ].map(([bx, by]) => circ(bx, by, 0.012));
         piz.pieza(burb, [T.burbujitas - 0.2, T.burbujitas + 0.3], fin, { padre: g, ancho: 0.008 });
-        piz.pieza([linea([-0.1, -0.1], [0.1, 0.1], 0.02), linea([-0.1, 0.1], [0.1, -0.1], 0.02)], [T.burbujitas + 0.5, T.burbujitas + 0.9], fin, { padre: g, ancho: 0.02, color: AMARILLO });
+        piz.pieza([linea([-0.1, -0.1], [0.1, 0.1], 0.02), linea([-0.1, 0.1], [0.1, -0.1], 0.02)], [17.5, 17.9], fin, { padre: g, ancho: 0.02, color: AMARILLO });
       } else {
         piz.pieza([linea([-0.04, 0.05], [0.02, 0.05]), linea([-0.05, 0.03], [-0.05, -0.02])], [T.transparente, T.transparente + 0.4], fin, { padre: g, ancho: 0.01 });
       }
@@ -515,9 +517,9 @@ export const montarHielo = ({ scene, cam, ancho, alto }: Contexto): Montaje => {
     const aparece = resorte(clamp((t - (T.caben - 0.35)) / 0.5));
     const vaH = t > T.caben - 0.35 && t < T.n10 + 0.25;
     cajaH.grupo.visible = vaH;
-    const crece = 1 + 0.09 * facil(rampa(t, T.crece, T.crece + 0.8));
+    const crece = 1 + 0.09 * facil(rampa(t, T.crece - 0.2, T.crece + 0.5));
     cajaH.cuerpo.scale.y = crece;
-    const pop = rampa(t, T.crece + 0.8, T.crece + 1.7);
+    const pop = rampa(t, T.crece + 0.5, T.crece + 1.4);
     const tapaY = LADO * crece + Math.sin(pop * Math.PI) * 0.55;
     cajaH.tapa.position.y = tapaY;
     cajaH.tapa.rotation.z = pop > 0 && pop < 1 ? pop * Math.PI * 2 : 0;
@@ -648,7 +650,7 @@ export const montarHielo = ({ scene, cam, ancho, alto }: Contexto): Montaje => {
       agua.poner(k);
       fCubo.poner(vida(t, a + 0.6, a + 1.0, T.n11 - 0.35, T.n11 - 0.05));
       fHie.poner(vida(t, a + 0.8, a + 1.1, T.n11 - 0.35, T.n11 - 0.05));
-      const baja = facil(rampa(t, T.encoge, T.hunde10 + 0.2), 'entra');
+      const baja = facil(rampa(t, T.encoge, T.hunde10), 'entra');
       cubo.position.set(-0.25, mezcla(0.58, 0.17, baja), 0);
       hie.position.set(0.25, 0.56 + 0.007 * Math.sin(t * 2.3), 0);
     });
@@ -681,7 +683,7 @@ export const montarHielo = ({ scene, cam, ancho, alto }: Contexto): Montaje => {
     // piedras de la orilla
     piz.pieza([circ(-0.79, 0.95, 0.03), circ(-0.74, 0.97, 0.025), circ(0.79, 0.95, 0.03), circ(0.74, 0.97, 0.025)], dib(a + 0.4), fin, { padre: c, ancho: 0.01 });
     piz.sello('4 grados', [0, 0.38, Z0], 0.14, [T.cuatroGrados, T.cuatroGrados + 0.7], fin, { padre: c });
-    piz.sello('abajo del hielo', [0, 0.22, Z0], 0.075, [T.cuatroGrados + 0.3, T.cuatroGrados + 0.9], fin, { padre: c });
+    piz.sello('abajo del hielo', [0, 0.2, Z0], 0.1, [T.cuatroGrados + 0.3, T.cuatroGrados + 0.9], fin, { padre: c });
     const peces = [
       [0.66, 0.0, 0.17],
       [0.55, 2.1, 0.15],
@@ -716,7 +718,7 @@ export const montarHielo = ({ scene, cam, ancho, alto }: Contexto): Montaje => {
 
   // N12: el vaso de verdad, con su dibujo al lado
   const camN12: V3 = [0.45, 0.9, 1.5];
-  const centroD: V3 = [VX + 0.45, 0.63, VZ + 0.02];
+  const centroD: V3 = [VX + 0.56, 0.63, VZ - 0.02];
   const CD = crearCartel(raizGis, centroD, 0.44, 0.54, T.n12 + 2.0, DESCONGELA + 0.1, Math.atan2(camN12[0] - centroD[0], camN12[2] - centroD[2]));
   {
     const c = CD.cara;
@@ -730,15 +732,15 @@ export const montarHielo = ({ scene, cam, ancho, alto }: Contexto): Montaje => {
     const arriba = NV + L * 0.11;
     const abajo = arriba - L;
     const hie = relleno(c, -L / 2, abajo, L / 2, arriba, HIELO_GIS, 0.008, 0.95);
-    piz.pieza([rect(-L / 2, abajo, L / 2, arriba, 0.014)], [a + 0.5, a + 0.8], [T.derrite, T.derrite + 0.6], { padre: c, ancho: 0.01 });
-    piz.pieza(rectPunteado(-L / 2, abajo, L / 2, NV, 0.016), [T.borde - 0.2, T.borde + 0.4], fin, { padre: c, ancho: 0.008, color: AMARILLO });
+    piz.pieza([rect(-L / 2, abajo, L / 2, arriba, 0.014)], [a + 0.5, a + 0.8], [T.derrite + 0.6, T.derrite + 1.2], { padre: c, ancho: 0.01 });
+    piz.pieza(rectPunteado(-L / 2, abajo, L / 2, NV, 0.016), [T.derrite, T.derrite + 0.5], fin, { padre: c, ancho: 0.008, color: AMARILLO });
     const llena = relleno(c, -L / 2, abajo, L / 2, NV, AGUA_GIS, 0.01, 0.95);
     piz.sello('0 gotas', [0, 0.17, Z0], 0.085, [T.gota, T.gota + 0.6], fin, { padre: c });
     upd.push((t) => {
       CD.actualizar(t);
       agua.poner(vida(t, a + 0.2, a + 0.6, DESCONGELA - 0.2, DESCONGELA + 0.1));
-      hie.poner(vida(t, a + 0.5, a + 0.8, T.derrite, T.derrite + 0.6));
-      llena.poner(vida(t, T.derrite + 0.1, T.derrite + 0.7, DESCONGELA - 0.2, DESCONGELA + 0.1));
+      hie.poner(vida(t, a + 0.5, a + 0.8, T.derrite + 0.6, T.derrite + 1.2));
+      llena.poner(vida(t, T.derrite + 0.7, T.derrite + 1.4, DESCONGELA - 0.2, DESCONGELA + 0.1));
     });
   }
 
@@ -752,24 +754,24 @@ export const montarHielo = ({ scene, cam, ancho, alto }: Contexto): Montaje => {
     n += 0.003 * rampa(t, REMATE.plop + 0.05, REMATE.plop + 0.2);
     return n;
   };
-  const matDerrame = toon(estudio, '#8fd3f5', { brillo: 0.6 });
+  const matDerrame = toon(estudio, '#5db6ee', { brillo: 0.6 });
   const chorroJarra = new THREE.Mesh(new THREE.CylinderGeometry(0.005, 0.004, 1, 8), matDerrame);
   scene.add(chorroJarra);
-  const resbala = new THREE.Mesh(new THREE.BoxGeometry(0.012, 1, 0.026), matDerrame);
+  const resbala = new THREE.Mesh(new THREE.BoxGeometry(0.02, 1, 0.034), matDerrame);
   scene.add(resbala);
   const xBorde = MESA.x0 - 0.008;
-  const rio = new THREE.Mesh(new THREE.BoxGeometry(1, 0.003, 0.03), matDerrame);
+  const rio = new THREE.Mesh(new THREE.BoxGeometry(1, 0.006, 0.05), matDerrame);
   scene.add(rio);
   const gotas = [0, 1, 2].map(() => {
-    const g = elipsoide(matDerrame, [0.008, 0.012, 0.008], [0, 0, 0]);
+    const g = elipsoide(matDerrame, [0.013, 0.019, 0.013], [0, 0, 0]);
     scene.add(g);
     return g;
   });
-  const charco = malla(new THREE.CircleGeometry(1, 32), toon(estudio, '#86cdf0', { brillo: 0.5, plano: true }), [xBorde - 0.04, 0.005, VZ]);
+  const charco = malla(new THREE.CircleGeometry(1, 32), toon(estudio, '#6cc0f0', { brillo: 0.5, plano: true }), [xBorde - 0.06, 0.006, VZ]);
   charco.rotation.x = -Math.PI / 2;
   scene.add(charco);
   const salpicas = Array.from({ length: 8 }, () => {
-    const g = elipsoide(matDerrame, [0.01, 0.012, 0.01], [0, 0, 0]);
+    const g = elipsoide(matDerrame, [0.016, 0.02, 0.016], [0, 0, 0]);
     scene.add(g);
     return g;
   });
@@ -799,7 +801,7 @@ export const montarHielo = ({ scene, cam, ancho, alto }: Contexto): Montaje => {
     hielera.bisagra.rotation.z = -1.25 * abre;
     // hielo grande: de la hielera a la mano, al vaso; se derrite en la cámara rápida
     const mano = an.manoEn(1);
-    const tSaca = REMATE.saca + 0.55;
+    const tSaca = REMATE.saca + 0.5;
     grande.visible = t > tSaca && rapida < 0.995;
     if (t > tSaca && t < REMATE.suelta) grande.position.set(mano.x, mano.y - 0.06, mano.z);
     else if (t >= REMATE.suelta) {
@@ -823,9 +825,9 @@ export const montarHielo = ({ scene, cam, ancho, alto }: Contexto): Montaje => {
       hielo2.position.set(mezcla(h2.x, VX + 0.01, k), y, mezcla(h2.z, VZ - 0.005, k));
     }
     // jarra: en la mesa, en la mano al servir
-    const enMano = t > REMATE.jarra + 0.25 && t < REMATE.lleno + 0.3;
+    const enMano = t > REMATE.jarra + 0.2 && t < REMATE.lleno + 0.1;
     if (enMano) {
-      const inclina = facil(rampa(t, REMATE.sirve - 0.15, REMATE.sirve + 0.2)) * (1 - facil(rampa(t, REMATE.lleno - 0.05, REMATE.lleno + 0.2)));
+      const inclina = facil(rampa(t, REMATE.sirve - 0.15, REMATE.sirve + 0.2)) * (1 - facil(rampa(t, REMATE.lleno - 0.1, REMATE.lleno + 0.05)));
       const mj = manoJarra();
       jarra.grupo.position.set(mj.x, mj.y - 0.11, mj.z);
       const yaw = Math.atan2(-(VZ - mj.z), VX - mj.x);
@@ -861,12 +863,12 @@ export const montarHielo = ({ scene, cam, ancho, alto }: Contexto): Montaje => {
     rio.position.set((x0 + x1) / 2, BY + 0.003, VZ);
     rio.scale.x = Math.max(0.001, x0 - x1);
     gotas.forEach((g, i) => {
-      const u = (t - (P + 0.85) - i * 0.11) % 0.33;
-      const vivo = t > P + 0.85 + i * 0.11 && t < P + 3.6;
+      const u = (t - (P + 1.0) - i * 0.07) % 0.21;
+      const vivo = t > P + 1.0 + i * 0.07 && t < P + 3.4;
       g.visible = vivo && u >= 0;
       g.position.set(xBorde, MESA.y - 0.01 - 4.9 * u * u * 1.2, VZ);
     });
-    const cr = 0.16 * facil(rampa(t, P + 1.0, P + 2.6));
+    const cr = 0.2 * facil(rampa(t, P + 1.0, P + 2.4));
     charco.visible = cr > 0.002;
     charco.scale.set(cr * 1.25, cr, 1);
     // chapoteo
@@ -877,7 +879,7 @@ export const montarHielo = ({ scene, cam, ancho, alto }: Contexto): Montaje => {
       const vivo = t > t0 && u < 1;
       g.visible = vivo;
       const ang = (i % 4) * 1.6 + Math.floor(i / 4) * 0.8;
-      g.position.set(xBorde - 0.08 + Math.cos(ang) * 0.1 * u, 0.02 + 0.12 * Math.sin(Math.PI * u), VZ + Math.sin(ang) * 0.1 * u);
+      g.position.set(xBorde - 0.1 + Math.cos(ang) * 0.14 * u, 0.02 + 0.16 * Math.sin(Math.PI * u), VZ + 0.08 + Math.sin(ang) * 0.14 * u);
     });
     // sombra del árbol (avanza en la cámara rápida y alcanza la mesa)
     parque.sombraArbol.position.set(mezcla(2.2, 0.4, rapida), 0.008, mezcla(-1.9, -0.7, rapida));

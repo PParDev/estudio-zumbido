@@ -1,0 +1,4725 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de plancton_ref.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-07T20:02:09",
+ "medidas": [
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "Tilo ayuda en el puesto de verduras… y la cebolla lo hace llorar.",
+   "hueco": null,
+   "total": 3.68,
+   "inicio": 0.03,
+   "voz": 3.62,
+   "sobra": -3.62,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "ayuda",
+     "t": 0.24,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 0.5,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 0.66,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "puesto",
+     "t": 0.76,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 1.04,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "verduras",
+     "t": 1.16,
+     "pos": 27,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 1.64,
+     "pos": 37,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 2.1,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "cebolla",
+     "t": 2.24,
+     "pos": 42,
+     "largo": 7
+    },
+    {
+     "texto": "lo",
+     "t": 2.72,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 3.02,
+     "pos": 53,
+     "largo": 4
+    },
+    {
+     "texto": "llorar",
+     "t": 3.26,
+     "pos": 58,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo ayuda en el puesto de verduras y la cebolla lo hace llorar."
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "Tilo ayuda en el puesto de verduras… y la cebolla lo hace llorar.",
+   "hueco": null,
+   "total": 3.2868,
+   "inicio": 0.02,
+   "voz": 3.25,
+   "sobra": -3.25,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "ayuda",
+     "t": 0.2143,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 0.4464,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 0.5893,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "puesto",
+     "t": 0.6786,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.9286,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "verduras",
+     "t": 1.0357,
+     "pos": 27,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 1.4643,
+     "pos": 37,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.875,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "cebolla",
+     "t": 2.0,
+     "pos": 42,
+     "largo": 7
+    },
+    {
+     "texto": "lo",
+     "t": 2.4286,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 2.6964,
+     "pos": 53,
+     "largo": 4
+    },
+    {
+     "texto": "llorar",
+     "t": 2.9107,
+     "pos": 58,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo ayuda en el puesto de verduras y la cebolla lo hace llorar."
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "Tilo ayuda en el puesto de verduras… y la cebolla lo hace llorar.",
+   "hueco": null,
+   "total": 2.9523,
+   "inicio": 0.02,
+   "voz": 2.915,
+   "sobra": -2.915,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "ayuda",
+     "t": 0.192,
+     "pos": 5,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 0.4,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 0.528,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "puesto",
+     "t": 0.608,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 0.832,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "verduras",
+     "t": 0.928,
+     "pos": 27,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 1.312,
+     "pos": 37,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.68,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "cebolla",
+     "t": 1.792,
+     "pos": 42,
+     "largo": 7
+    },
+    {
+     "texto": "lo",
+     "t": 2.176,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 2.416,
+     "pos": 53,
+     "largo": 4
+    },
+    {
+     "texto": "llorar",
+     "t": 2.608,
+     "pos": 58,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo ayuda en el puesto de verduras y la cebolla lo hace llorar."
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "Nadie lo regañó. ¿Qué le hizo esa cebolla?",
+   "hueco": null,
+   "total": 2.76,
+   "inicio": 0.03,
+   "voz": 2.715,
+   "sobra": -2.715,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "Nadie",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 0.46,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "regañó",
+     "t": 0.6,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "Qué",
+     "t": 1.44,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "le",
+     "t": 1.64,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "hizo",
+     "t": 1.78,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "esa",
+     "t": 2.02,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "cebolla",
+     "t": 2.24,
+     "pos": 34,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Nadie lo regañó. ¿Qué le hizo esa cebolla?"
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "Nadie lo regañó. ¿Qué le hizo esa cebolla?",
+   "hueco": null,
+   "total": 2.464,
+   "inicio": 0.015,
+   "voz": 2.435,
+   "sobra": -2.435,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "Nadie",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 0.4107,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "regañó",
+     "t": 0.5357,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "Qué",
+     "t": 1.2857,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "le",
+     "t": 1.4643,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "hizo",
+     "t": 1.5893,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "esa",
+     "t": 1.8036,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "cebolla",
+     "t": 2.0,
+     "pos": 34,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Nadie lo regañó. ¿Qué le hizo esa cebolla?"
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "Nadie lo regañó. ¿Qué le hizo esa cebolla?",
+   "hueco": null,
+   "total": 2.2087,
+   "inicio": 0.015,
+   "voz": 2.18,
+   "sobra": -2.18,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "Nadie",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 0.368,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "regañó",
+     "t": 0.48,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "Qué",
+     "t": 1.152,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "le",
+     "t": 1.312,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "hizo",
+     "t": 1.424,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "esa",
+     "t": 1.616,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "cebolla",
+     "t": 1.792,
+     "pos": 34,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Nadie lo regañó. ¿Qué le hizo esa cebolla?"
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "Se cierra el puesto: hora de investigar.",
+   "hueco": null,
+   "total": 2.32,
+   "inicio": 0.01,
+   "voz": 2.295,
+   "sobra": -2.295,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cierra",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 0.48,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "puesto",
+     "t": 0.6,
+     "pos": 13,
+     "largo": 6
+    },
+    {
+     "texto": "hora",
+     "t": 1.4,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 1.66,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "investigar",
+     "t": 1.8,
+     "pos": 29,
+     "largo": 10
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se cierra el puesto. Hora de investigar."
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "Se cierra el puesto: hora de investigar.",
+   "hueco": null,
+   "total": 2.0763,
+   "inicio": 0.01,
+   "voz": 2.055,
+   "sobra": -2.055,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cierra",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 0.4286,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "puesto",
+     "t": 0.5357,
+     "pos": 13,
+     "largo": 6
+    },
+    {
+     "texto": "hora",
+     "t": 1.25,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 1.4821,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "investigar",
+     "t": 1.6071,
+     "pos": 29,
+     "largo": 10
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se cierra el puesto. Hora de investigar."
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "Se cierra el puesto: hora de investigar.",
+   "hueco": null,
+   "total": 1.8679,
+   "inicio": 0.01,
+   "voz": 1.845,
+   "sobra": -1.845,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cierra",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 0.384,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "puesto",
+     "t": 0.48,
+     "pos": 13,
+     "largo": 6
+    },
+    {
+     "texto": "hora",
+     "t": 1.12,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 1.328,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "investigar",
+     "t": 1.44,
+     "pos": 29,
+     "largo": 10
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se cierra el puesto. Hora de investigar."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "La cebolla está hecha de capas, y cada capa, de cajitas: sus células.",
+   "hueco": null,
+   "total": 4.71,
+   "inicio": 0.03,
+   "voz": 4.53,
+   "sobra": -4.53,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cebolla",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "está",
+     "t": 0.6,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "hecha",
+     "t": 0.8,
+     "pos": 16,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.02,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "capas",
+     "t": 1.16,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.66,
+     "pos": 32,
+     "largo": 1
+    },
+    {
+     "texto": "cada",
+     "t": 1.9,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "capa",
+     "t": 2.14,
+     "pos": 39,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 2.58,
+     "pos": 45,
+     "largo": 2
+    },
+    {
+     "texto": "cajitas",
+     "t": 2.84,
+     "pos": 48,
+     "largo": 7
+    },
+    {
+     "texto": "sus",
+     "t": 3.54,
+     "pos": 57,
+     "largo": 3
+    },
+    {
+     "texto": "células",
+     "t": 3.96,
+     "pos": 61,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "La cebolla está hecha de capas y cada capa de cajitas, sus células."
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "La cebolla está hecha de capas, y cada capa, de cajitas: sus células.",
+   "hueco": null,
+   "total": 4.2107,
+   "inicio": 0.02,
+   "voz": 4.065,
+   "sobra": -4.065,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cebolla",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "está",
+     "t": 0.5357,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "hecha",
+     "t": 0.7143,
+     "pos": 16,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.9107,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "capas",
+     "t": 1.0357,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.4821,
+     "pos": 32,
+     "largo": 1
+    },
+    {
+     "texto": "cada",
+     "t": 1.6964,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "capa",
+     "t": 1.9107,
+     "pos": 39,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 2.3036,
+     "pos": 45,
+     "largo": 2
+    },
+    {
+     "texto": "cajitas",
+     "t": 2.5357,
+     "pos": 48,
+     "largo": 7
+    },
+    {
+     "texto": "sus",
+     "t": 3.1607,
+     "pos": 57,
+     "largo": 3
+    },
+    {
+     "texto": "células",
+     "t": 3.5357,
+     "pos": 61,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "La cebolla está hecha de capas y cada capa de cajitas, sus células."
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "La cebolla está hecha de capas, y cada capa, de cajitas: sus células.",
+   "hueco": null,
+   "total": 3.7753,
+   "inicio": 0.02,
+   "voz": 3.635,
+   "sobra": -3.635,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cebolla",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "está",
+     "t": 0.48,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "hecha",
+     "t": 0.64,
+     "pos": 16,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.816,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "capas",
+     "t": 0.928,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 1.328,
+     "pos": 32,
+     "largo": 1
+    },
+    {
+     "texto": "cada",
+     "t": 1.52,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "capa",
+     "t": 1.712,
+     "pos": 39,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 2.064,
+     "pos": 45,
+     "largo": 2
+    },
+    {
+     "texto": "cajitas",
+     "t": 2.272,
+     "pos": 48,
+     "largo": 7
+    },
+    {
+     "texto": "sus",
+     "t": 2.832,
+     "pos": 57,
+     "largo": 3
+    },
+    {
+     "texto": "células",
+     "t": 3.168,
+     "pos": 61,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "La cebolla está hecha de capas y cada capa de cajitas, sus células."
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "En cada una guarda moléculas con azufre y, en otro cajón, una enzima: una maquinita. Entera, las tiene separadas.",
+   "hueco": null,
+   "total": 8.45,
+   "inicio": 0.03,
+   "voz": 8.36,
+   "sobra": -8.36,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 0.14,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "una",
+     "t": 0.36,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "guarda",
+     "t": 0.6,
+     "pos": 12,
+     "largo": 6
+    },
+    {
+     "texto": "moléculas",
+     "t": 0.96,
+     "pos": 19,
+     "largo": 9
+    },
+    {
+     "texto": "con",
+     "t": 1.52,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "azufre",
+     "t": 1.7,
+     "pos": 33,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 2.18,
+     "pos": 40,
+     "largo": 1
+    },
+    {
+     "texto": "en",
+     "t": 2.44,
+     "pos": 43,
+     "largo": 2
+    },
+    {
+     "texto": "otro",
+     "t": 2.6,
+     "pos": 46,
+     "largo": 4
+    },
+    {
+     "texto": "cajón",
+     "t": 2.78,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 3.36,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "enzima",
+     "t": 3.78,
+     "pos": 62,
+     "largo": 6
+    },
+    {
+     "texto": "una",
+     "t": 4.54,
+     "pos": 70,
+     "largo": 3
+    },
+    {
+     "texto": "maquinita",
+     "t": 5.04,
+     "pos": 74,
+     "largo": 9
+    },
+    {
+     "texto": "Entera",
+     "t": 6.58,
+     "pos": 85,
+     "largo": 6
+    },
+    {
+     "texto": "las",
+     "t": 7.1,
+     "pos": 93,
+     "largo": 3
+    },
+    {
+     "texto": "tiene",
+     "t": 7.42,
+     "pos": 97,
+     "largo": 5
+    },
+    {
+     "texto": "separadas",
+     "t": 7.68,
+     "pos": 103,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "En cada una guarda moléculas con azufre y en otro cajón, una enzima, una maquinita. Entera las tiene separadas."
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "En cada una guarda moléculas con azufre y, en otro cajón, una enzima: una maquinita. Entera, las tiene separadas.",
+   "hueco": null,
+   "total": 7.56,
+   "inicio": 0.015,
+   "voz": 7.485,
+   "sobra": -7.485,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 0.125,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "una",
+     "t": 0.3214,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "guarda",
+     "t": 0.5357,
+     "pos": 12,
+     "largo": 6
+    },
+    {
+     "texto": "moléculas",
+     "t": 0.8571,
+     "pos": 19,
+     "largo": 9
+    },
+    {
+     "texto": "con",
+     "t": 1.3571,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "azufre",
+     "t": 1.5179,
+     "pos": 33,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.9464,
+     "pos": 40,
+     "largo": 1
+    },
+    {
+     "texto": "en",
+     "t": 2.1786,
+     "pos": 43,
+     "largo": 2
+    },
+    {
+     "texto": "otro",
+     "t": 2.3214,
+     "pos": 46,
+     "largo": 4
+    },
+    {
+     "texto": "cajón",
+     "t": 2.4821,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 3.0,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "enzima",
+     "t": 3.375,
+     "pos": 62,
+     "largo": 6
+    },
+    {
+     "texto": "una",
+     "t": 4.0536,
+     "pos": 70,
+     "largo": 3
+    },
+    {
+     "texto": "maquinita",
+     "t": 4.5,
+     "pos": 74,
+     "largo": 9
+    },
+    {
+     "texto": "Entera",
+     "t": 5.875,
+     "pos": 85,
+     "largo": 6
+    },
+    {
+     "texto": "las",
+     "t": 6.3393,
+     "pos": 93,
+     "largo": 3
+    },
+    {
+     "texto": "tiene",
+     "t": 6.625,
+     "pos": 97,
+     "largo": 5
+    },
+    {
+     "texto": "separadas",
+     "t": 6.8571,
+     "pos": 103,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "En cada una guarda moléculas con azufre y en otro cajón, una enzima, una maquinita. Entera las tiene separadas."
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "En cada una guarda moléculas con azufre y, en otro cajón, una enzima: una maquinita. Entera, las tiene separadas.",
+   "hueco": null,
+   "total": 6.752,
+   "inicio": 0.015,
+   "voz": 6.7,
+   "sobra": -6.7,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 0.112,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "una",
+     "t": 0.288,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "guarda",
+     "t": 0.48,
+     "pos": 12,
+     "largo": 6
+    },
+    {
+     "texto": "moléculas",
+     "t": 0.768,
+     "pos": 19,
+     "largo": 9
+    },
+    {
+     "texto": "con",
+     "t": 1.216,
+     "pos": 29,
+     "largo": 3
+    },
+    {
+     "texto": "azufre",
+     "t": 1.36,
+     "pos": 33,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.744,
+     "pos": 40,
+     "largo": 1
+    },
+    {
+     "texto": "en",
+     "t": 1.952,
+     "pos": 43,
+     "largo": 2
+    },
+    {
+     "texto": "otro",
+     "t": 2.08,
+     "pos": 46,
+     "largo": 4
+    },
+    {
+     "texto": "cajón",
+     "t": 2.224,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 2.688,
+     "pos": 58,
+     "largo": 3
+    },
+    {
+     "texto": "enzima",
+     "t": 3.024,
+     "pos": 62,
+     "largo": 6
+    },
+    {
+     "texto": "una",
+     "t": 3.632,
+     "pos": 70,
+     "largo": 3
+    },
+    {
+     "texto": "maquinita",
+     "t": 4.032,
+     "pos": 74,
+     "largo": 9
+    },
+    {
+     "texto": "Entera",
+     "t": 5.264,
+     "pos": 85,
+     "largo": 6
+    },
+    {
+     "texto": "las",
+     "t": 5.68,
+     "pos": 93,
+     "largo": 3
+    },
+    {
+     "texto": "tiene",
+     "t": 5.936,
+     "pos": 97,
+     "largo": 5
+    },
+    {
+     "texto": "separadas",
+     "t": 6.144,
+     "pos": 103,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "En cada una guarda moléculas con azufre y en otro cajón, una enzima, una maquinita. Entera las tiene separadas."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "Al picarla, las cajitas se rompen: la enzima cambia esas moléculas… y una segunda enzima las vuelve gas.",
+   "hueco": null,
+   "total": 6.875,
+   "inicio": 0.03,
+   "voz": 6.78,
+   "sobra": -6.78,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "Al",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "picarla",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "las",
+     "t": 0.84,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "cajitas",
+     "t": 1.12,
+     "pos": 16,
+     "largo": 7
+    },
+    {
+     "texto": "se",
+     "t": 1.56,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "rompen",
+     "t": 1.74,
+     "pos": 27,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 2.74,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "enzima",
+     "t": 2.92,
+     "pos": 38,
+     "largo": 6
+    },
+    {
+     "texto": "cambia",
+     "t": 3.26,
+     "pos": 45,
+     "largo": 6
+    },
+    {
+     "texto": "esas",
+     "t": 3.62,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "moléculas",
+     "t": 3.84,
+     "pos": 57,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 4.42,
+     "pos": 68,
+     "largo": 1
+    },
+    {
+     "texto": "una",
+     "t": 4.82,
+     "pos": 70,
+     "largo": 3
+    },
+    {
+     "texto": "segunda",
+     "t": 5.04,
+     "pos": 74,
+     "largo": 7
+    },
+    {
+     "texto": "enzima",
+     "t": 5.4,
+     "pos": 82,
+     "largo": 6
+    },
+    {
+     "texto": "las",
+     "t": 5.86,
+     "pos": 89,
+     "largo": 3
+    },
+    {
+     "texto": "vuelve",
+     "t": 6.16,
+     "pos": 93,
+     "largo": 6
+    },
+    {
+     "texto": "gas",
+     "t": 6.48,
+     "pos": 100,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Al picarla, las cajitas se rompen. La enzima cambia esas moléculas y una segunda enzima las vuelve gas."
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "Al picarla, las cajitas se rompen: la enzima cambia esas moléculas… y una segunda enzima las vuelve gas.",
+   "hueco": null,
+   "total": 6.1211,
+   "inicio": 0.01,
+   "voz": 6.075,
+   "sobra": -6.075,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "Al",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "picarla",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "las",
+     "t": 0.75,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "cajitas",
+     "t": 1.0,
+     "pos": 16,
+     "largo": 7
+    },
+    {
+     "texto": "se",
+     "t": 1.3929,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "rompen",
+     "t": 1.5536,
+     "pos": 27,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 2.4464,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "enzima",
+     "t": 2.6071,
+     "pos": 38,
+     "largo": 6
+    },
+    {
+     "texto": "cambia",
+     "t": 2.9107,
+     "pos": 45,
+     "largo": 6
+    },
+    {
+     "texto": "esas",
+     "t": 3.2321,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "moléculas",
+     "t": 3.4286,
+     "pos": 57,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 3.9464,
+     "pos": 68,
+     "largo": 1
+    },
+    {
+     "texto": "una",
+     "t": 4.3036,
+     "pos": 70,
+     "largo": 3
+    },
+    {
+     "texto": "segunda",
+     "t": 4.5,
+     "pos": 74,
+     "largo": 7
+    },
+    {
+     "texto": "enzima",
+     "t": 4.8214,
+     "pos": 82,
+     "largo": 6
+    },
+    {
+     "texto": "las",
+     "t": 5.2321,
+     "pos": 89,
+     "largo": 3
+    },
+    {
+     "texto": "vuelve",
+     "t": 5.5,
+     "pos": 93,
+     "largo": 6
+    },
+    {
+     "texto": "gas",
+     "t": 5.7857,
+     "pos": 100,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Al picarla, las cajitas se rompen. La enzima cambia esas moléculas y una segunda enzima las vuelve gas."
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "Al picarla, las cajitas se rompen: la enzima cambia esas moléculas… y una segunda enzima las vuelve gas.",
+   "hueco": null,
+   "total": 5.4827,
+   "inicio": 0.01,
+   "voz": 5.45,
+   "sobra": -5.45,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "Al",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "picarla",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "las",
+     "t": 0.672,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "cajitas",
+     "t": 0.896,
+     "pos": 16,
+     "largo": 7
+    },
+    {
+     "texto": "se",
+     "t": 1.248,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "rompen",
+     "t": 1.392,
+     "pos": 27,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 2.192,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "enzima",
+     "t": 2.336,
+     "pos": 38,
+     "largo": 6
+    },
+    {
+     "texto": "cambia",
+     "t": 2.608,
+     "pos": 45,
+     "largo": 6
+    },
+    {
+     "texto": "esas",
+     "t": 2.896,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "moléculas",
+     "t": 3.072,
+     "pos": 57,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 3.536,
+     "pos": 68,
+     "largo": 1
+    },
+    {
+     "texto": "una",
+     "t": 3.856,
+     "pos": 70,
+     "largo": 3
+    },
+    {
+     "texto": "segunda",
+     "t": 4.032,
+     "pos": 74,
+     "largo": 7
+    },
+    {
+     "texto": "enzima",
+     "t": 4.32,
+     "pos": 82,
+     "largo": 6
+    },
+    {
+     "texto": "las",
+     "t": 4.688,
+     "pos": 89,
+     "largo": 3
+    },
+    {
+     "texto": "vuelve",
+     "t": 4.928,
+     "pos": 93,
+     "largo": 6
+    },
+    {
+     "texto": "gas",
+     "t": 5.184,
+     "pos": 100,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Al picarla, las cajitas se rompen. La enzima cambia esas moléculas y una segunda enzima las vuelve gas."
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "Se llama factor lacrimógeno: lo que hace llorar.",
+   "hueco": null,
+   "total": 3.075,
+   "inicio": 0.03,
+   "voz": 3.02,
+   "sobra": -3.02,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "llama",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "factor",
+     "t": 0.4,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "lacrimógeno",
+     "t": 0.84,
+     "pos": 16,
+     "largo": 11
+    },
+    {
+     "texto": "lo",
+     "t": 2.04,
+     "pos": 29,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 2.38,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "hace",
+     "t": 2.48,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "llorar",
+     "t": 2.7,
+     "pos": 41,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se llama factor lacrimógeno, lo que hace llorar."
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "Se llama factor lacrimógeno: lo que hace llorar.",
+   "hueco": null,
+   "total": 2.7629,
+   "inicio": 0.02,
+   "voz": 2.72,
+   "sobra": -2.72,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "llama",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "factor",
+     "t": 0.3571,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "lacrimógeno",
+     "t": 0.75,
+     "pos": 16,
+     "largo": 11
+    },
+    {
+     "texto": "lo",
+     "t": 1.8214,
+     "pos": 29,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 2.125,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "hace",
+     "t": 2.2143,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "llorar",
+     "t": 2.4107,
+     "pos": 41,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se llama factor lacrimógeno, lo que hace llorar."
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "Se llama factor lacrimógeno: lo que hace llorar.",
+   "hueco": null,
+   "total": 2.4603,
+   "inicio": 0.015,
+   "voz": 2.44,
+   "sobra": -2.44,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "llama",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "factor",
+     "t": 0.32,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "lacrimógeno",
+     "t": 0.672,
+     "pos": 16,
+     "largo": 11
+    },
+    {
+     "texto": "lo",
+     "t": 1.632,
+     "pos": 29,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 1.904,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "hace",
+     "t": 1.984,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "llorar",
+     "t": 2.16,
+     "pos": 41,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se llama factor lacrimógeno, lo que hace llorar."
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "Su primo, el ajo, casi no tiene esa segunda enzima: por eso no hace llorar.",
+   "hueco": null,
+   "total": 4.295,
+   "inicio": 0.03,
+   "voz": 4.235,
+   "sobra": -4.235,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "Su",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "primo",
+     "t": 0.26,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.74,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "ajo",
+     "t": 0.82,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "casi",
+     "t": 1.18,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 1.44,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "tiene",
+     "t": 1.6,
+     "pos": 26,
+     "largo": 5
+    },
+    {
+     "texto": "esa",
+     "t": 1.84,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "segunda",
+     "t": 2.08,
+     "pos": 36,
+     "largo": 7
+    },
+    {
+     "texto": "enzima",
+     "t": 2.38,
+     "pos": 44,
+     "largo": 6
+    },
+    {
+     "texto": "por",
+     "t": 2.96,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "eso",
+     "t": 3.24,
+     "pos": 56,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 3.46,
+     "pos": 60,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 3.68,
+     "pos": 63,
+     "largo": 4
+    },
+    {
+     "texto": "llorar",
+     "t": 3.88,
+     "pos": 68,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Su primo, el ajo, casi no tiene esa segunda enzima, por eso no hace llorar."
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "Su primo, el ajo, casi no tiene esa segunda enzima: por eso no hace llorar.",
+   "hueco": null,
+   "total": 3.8422,
+   "inicio": 0.02,
+   "voz": 3.8,
+   "sobra": -3.8,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "Su",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "primo",
+     "t": 0.2321,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.6607,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "ajo",
+     "t": 0.7321,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "casi",
+     "t": 1.0536,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 1.2857,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "tiene",
+     "t": 1.4286,
+     "pos": 26,
+     "largo": 5
+    },
+    {
+     "texto": "esa",
+     "t": 1.6429,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "segunda",
+     "t": 1.8571,
+     "pos": 36,
+     "largo": 7
+    },
+    {
+     "texto": "enzima",
+     "t": 2.125,
+     "pos": 44,
+     "largo": 6
+    },
+    {
+     "texto": "por",
+     "t": 2.6429,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "eso",
+     "t": 2.8929,
+     "pos": 56,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 3.0893,
+     "pos": 60,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 3.2857,
+     "pos": 63,
+     "largo": 4
+    },
+    {
+     "texto": "llorar",
+     "t": 3.4643,
+     "pos": 68,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Su primo, el ajo, casi no tiene esa segunda enzima, por eso no hace llorar."
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "Su primo, el ajo, casi no tiene esa segunda enzima: por eso no hace llorar.",
+   "hueco": null,
+   "total": 3.4459,
+   "inicio": 0.02,
+   "voz": 3.405,
+   "sobra": -3.405,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "Su",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "primo",
+     "t": 0.208,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.592,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "ajo",
+     "t": 0.656,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "casi",
+     "t": 0.944,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 1.152,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "tiene",
+     "t": 1.28,
+     "pos": 26,
+     "largo": 5
+    },
+    {
+     "texto": "esa",
+     "t": 1.472,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "segunda",
+     "t": 1.664,
+     "pos": 36,
+     "largo": 7
+    },
+    {
+     "texto": "enzima",
+     "t": 1.904,
+     "pos": 44,
+     "largo": 6
+    },
+    {
+     "texto": "por",
+     "t": 2.368,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "eso",
+     "t": 2.592,
+     "pos": 56,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 2.768,
+     "pos": 60,
+     "largo": 2
+    },
+    {
+     "texto": "hace",
+     "t": 2.944,
+     "pos": 63,
+     "largo": 4
+    },
+    {
+     "texto": "llorar",
+     "t": 3.104,
+     "pos": 68,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Su primo, el ajo, casi no tiene esa segunda enzima, por eso no hace llorar."
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "¿Y para qué? Es su defensa: espanta a los animales que la quieren morder.",
+   "hueco": null,
+   "total": 4.455,
+   "inicio": 0.03,
+   "voz": 4.275,
+   "sobra": -4.275,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "para",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "qué",
+     "t": 0.4,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "Es",
+     "t": 0.82,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "su",
+     "t": 1.28,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "defensa",
+     "t": 1.4,
+     "pos": 19,
+     "largo": 7
+    },
+    {
+     "texto": "espanta",
+     "t": 2.16,
+     "pos": 28,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 2.66,
+     "pos": 36,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 2.78,
+     "pos": 38,
+     "largo": 3
+    },
+    {
+     "texto": "animales",
+     "t": 2.86,
+     "pos": 42,
+     "largo": 8
+    },
+    {
+     "texto": "que",
+     "t": 3.22,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 3.44,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "quieren",
+     "t": 3.54,
+     "pos": 58,
+     "largo": 7
+    },
+    {
+     "texto": "morder",
+     "t": 3.82,
+     "pos": 66,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Y para qué? Es su defensa. Espanta a los animales que la quieren morder."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "¿Y para qué? Es su defensa: espanta a los animales que la quieren morder.",
+   "hueco": null,
+   "total": 3.9798,
+   "inicio": 0.02,
+   "voz": 3.835,
+   "sobra": -3.835,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "para",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "qué",
+     "t": 0.3571,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "Es",
+     "t": 0.7321,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "su",
+     "t": 1.1429,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "defensa",
+     "t": 1.25,
+     "pos": 19,
+     "largo": 7
+    },
+    {
+     "texto": "espanta",
+     "t": 1.9286,
+     "pos": 28,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 2.375,
+     "pos": 36,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 2.4821,
+     "pos": 38,
+     "largo": 3
+    },
+    {
+     "texto": "animales",
+     "t": 2.5536,
+     "pos": 42,
+     "largo": 8
+    },
+    {
+     "texto": "que",
+     "t": 2.875,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 3.0714,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "quieren",
+     "t": 3.1607,
+     "pos": 58,
+     "largo": 7
+    },
+    {
+     "texto": "morder",
+     "t": 3.4107,
+     "pos": 66,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Y para qué? Es su defensa. Espanta a los animales que la quieren morder."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "¿Y para qué? Es su defensa: espanta a los animales que la quieren morder.",
+   "hueco": null,
+   "total": 3.5689,
+   "inicio": 0.02,
+   "voz": 3.42,
+   "sobra": -3.42,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "para",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "qué",
+     "t": 0.32,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "Es",
+     "t": 0.656,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "su",
+     "t": 1.024,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "defensa",
+     "t": 1.12,
+     "pos": 19,
+     "largo": 7
+    },
+    {
+     "texto": "espanta",
+     "t": 1.728,
+     "pos": 28,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 2.128,
+     "pos": 36,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 2.224,
+     "pos": 38,
+     "largo": 3
+    },
+    {
+     "texto": "animales",
+     "t": 2.288,
+     "pos": 42,
+     "largo": 8
+    },
+    {
+     "texto": "que",
+     "t": 2.576,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 2.752,
+     "pos": 55,
+     "largo": 2
+    },
+    {
+     "texto": "quieren",
+     "t": 2.832,
+     "pos": 58,
+     "largo": 7
+    },
+    {
+     "texto": "morder",
+     "t": 3.056,
+     "pos": 66,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Y para qué? Es su defensa. Espanta a los animales que la quieren morder."
+  },
+  {
+   "id": "n12",
+   "rate": 0,
+   "texto": "El gas llega a su máximo como a los treinta segundos de cortar.",
+   "hueco": null,
+   "total": 3.09,
+   "inicio": 0.03,
+   "voz": 2.955,
+   "sobra": -2.955,
+   "archivo": "rate-0/n12.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 0.14,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "llega",
+     "t": 0.36,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 0.64,
+     "pos": 13,
+     "largo": 1
+    },
+    {
+     "texto": "su",
+     "t": 0.74,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "máximo",
+     "t": 0.82,
+     "pos": 18,
+     "largo": 6
+    },
+    {
+     "texto": "como",
+     "t": 1.16,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 1.42,
+     "pos": 30,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 1.5,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "treinta",
+     "t": 1.64,
+     "pos": 36,
+     "largo": 7
+    },
+    {
+     "texto": "segundos",
+     "t": 1.96,
+     "pos": 44,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 2.36,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "cortar",
+     "t": 2.54,
+     "pos": 56,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El gas llega a su máximo como a los 30 segundos de cortar."
+  },
+  {
+   "id": "n12",
+   "rate": 1,
+   "texto": "El gas llega a su máximo como a los treinta segundos de cortar.",
+   "hueco": null,
+   "total": 2.7433,
+   "inicio": 0.03,
+   "voz": 2.65,
+   "sobra": -2.65,
+   "archivo": "rate-1/n12.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 0.125,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "llega",
+     "t": 0.3214,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 0.5714,
+     "pos": 13,
+     "largo": 1
+    },
+    {
+     "texto": "su",
+     "t": 0.6607,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "máximo",
+     "t": 0.7321,
+     "pos": 18,
+     "largo": 6
+    },
+    {
+     "texto": "como",
+     "t": 1.0357,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 1.2679,
+     "pos": 30,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 1.3393,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "treinta",
+     "t": 1.4643,
+     "pos": 36,
+     "largo": 7
+    },
+    {
+     "texto": "segundos",
+     "t": 1.75,
+     "pos": 44,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 2.1071,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "cortar",
+     "t": 2.2679,
+     "pos": 56,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El gas llega a su máximo como a los 30 segundos de cortar."
+  },
+  {
+   "id": "n12",
+   "rate": 2,
+   "texto": "El gas llega a su máximo como a los treinta segundos de cortar.",
+   "hueco": null,
+   "total": 2.4807,
+   "inicio": 0.025,
+   "voz": 2.37,
+   "sobra": -2.37,
+   "archivo": "rate-2/n12.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 0.112,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "llega",
+     "t": 0.288,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 0.512,
+     "pos": 13,
+     "largo": 1
+    },
+    {
+     "texto": "su",
+     "t": 0.592,
+     "pos": 15,
+     "largo": 2
+    },
+    {
+     "texto": "máximo",
+     "t": 0.656,
+     "pos": 18,
+     "largo": 6
+    },
+    {
+     "texto": "como",
+     "t": 0.928,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 1.136,
+     "pos": 30,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 1.2,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "treinta",
+     "t": 1.312,
+     "pos": 36,
+     "largo": 7
+    },
+    {
+     "texto": "segundos",
+     "t": 1.568,
+     "pos": 44,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 1.888,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "cortar",
+     "t": 2.032,
+     "pos": 56,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El gas llega a su máximo como a los 30 segundos de cortar."
+  },
+  {
+   "id": "n13",
+   "rate": 0,
+   "texto": "Y al romperse, cada capa escupe gotitas de jugo que suben hasta unos sesenta centímetros.",
+   "hueco": null,
+   "total": 5.12,
+   "inicio": 0.015,
+   "voz": 5.03,
+   "sobra": -5.03,
+   "archivo": "rate-0/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "al",
+     "t": 0.12,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "romperse",
+     "t": 0.26,
+     "pos": 5,
+     "largo": 8
+    },
+    {
+     "texto": "cada",
+     "t": 0.98,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "capa",
+     "t": 1.16,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "escupe",
+     "t": 1.54,
+     "pos": 25,
+     "largo": 6
+    },
+    {
+     "texto": "gotitas",
+     "t": 1.9,
+     "pos": 32,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 2.38,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "jugo",
+     "t": 2.48,
+     "pos": 43,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 2.8,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "suben",
+     "t": 2.96,
+     "pos": 52,
+     "largo": 5
+    },
+    {
+     "texto": "hasta",
+     "t": 3.32,
+     "pos": 58,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 3.52,
+     "pos": 64,
+     "largo": 4
+    },
+    {
+     "texto": "sesenta",
+     "t": 3.8,
+     "pos": 69,
+     "largo": 7
+    },
+    {
+     "texto": "centímetros",
+     "t": 4.26,
+     "pos": 77,
+     "largo": 11
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y al romperse, cada capa escupe gotitas de jugo que suben hasta unos 60 centímetros."
+  },
+  {
+   "id": "n13",
+   "rate": 1,
+   "texto": "Y al romperse, cada capa escupe gotitas de jugo que suben hasta unos sesenta centímetros.",
+   "hueco": null,
+   "total": 4.5496,
+   "inicio": 0.01,
+   "voz": 4.51,
+   "sobra": -4.51,
+   "archivo": "rate-1/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "al",
+     "t": 0.1071,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "romperse",
+     "t": 0.2321,
+     "pos": 5,
+     "largo": 8
+    },
+    {
+     "texto": "cada",
+     "t": 0.875,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "capa",
+     "t": 1.0357,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "escupe",
+     "t": 1.375,
+     "pos": 25,
+     "largo": 6
+    },
+    {
+     "texto": "gotitas",
+     "t": 1.6964,
+     "pos": 32,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 2.125,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "jugo",
+     "t": 2.2143,
+     "pos": 43,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 2.5,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "suben",
+     "t": 2.6429,
+     "pos": 52,
+     "largo": 5
+    },
+    {
+     "texto": "hasta",
+     "t": 2.9643,
+     "pos": 58,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 3.1429,
+     "pos": 64,
+     "largo": 4
+    },
+    {
+     "texto": "sesenta",
+     "t": 3.3929,
+     "pos": 69,
+     "largo": 7
+    },
+    {
+     "texto": "centímetros",
+     "t": 3.8036,
+     "pos": 77,
+     "largo": 11
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y al romperse, cada capa escupe gotitas de jugo que suben hasta unos 60 centímetros."
+  },
+  {
+   "id": "n13",
+   "rate": 2,
+   "texto": "Y al romperse, cada capa escupe gotitas de jugo que suben hasta unos sesenta centímetros.",
+   "hueco": null,
+   "total": 4.0747,
+   "inicio": 0.01,
+   "voz": 4.035,
+   "sobra": -4.035,
+   "archivo": "rate-2/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "al",
+     "t": 0.096,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "romperse",
+     "t": 0.208,
+     "pos": 5,
+     "largo": 8
+    },
+    {
+     "texto": "cada",
+     "t": 0.784,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "capa",
+     "t": 0.928,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "escupe",
+     "t": 1.232,
+     "pos": 25,
+     "largo": 6
+    },
+    {
+     "texto": "gotitas",
+     "t": 1.52,
+     "pos": 32,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 1.904,
+     "pos": 40,
+     "largo": 2
+    },
+    {
+     "texto": "jugo",
+     "t": 1.984,
+     "pos": 43,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 2.24,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "suben",
+     "t": 2.368,
+     "pos": 52,
+     "largo": 5
+    },
+    {
+     "texto": "hasta",
+     "t": 2.656,
+     "pos": 58,
+     "largo": 5
+    },
+    {
+     "texto": "unos",
+     "t": 2.816,
+     "pos": 64,
+     "largo": 4
+    },
+    {
+     "texto": "sesenta",
+     "t": 3.04,
+     "pos": 69,
+     "largo": 7
+    },
+    {
+     "texto": "centímetros",
+     "t": 3.408,
+     "pos": 77,
+     "largo": 11
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y al romperse, cada capa escupe gotitas de jugo que suben hasta unos 60 centímetros."
+  },
+  {
+   "id": "n14",
+   "rate": 0,
+   "texto": "Llega al ojo. Su capa del frente, la córnea, está llena de nervios que sienten ardor.",
+   "hueco": null,
+   "total": 5.405,
+   "inicio": 0.03,
+   "voz": 5.31,
+   "sobra": -5.31,
+   "archivo": "rate-0/n14.wav",
+   "palabras": [
+    {
+     "texto": "Llega",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 0.36,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "ojo",
+     "t": 0.54,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "Su",
+     "t": 1.02,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "capa",
+     "t": 1.44,
+     "pos": 17,
+     "largo": 4
+    },
+    {
+     "texto": "del",
+     "t": 1.74,
+     "pos": 22,
+     "largo": 3
+    },
+    {
+     "texto": "frente",
+     "t": 1.88,
+     "pos": 26,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 2.46,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "córnea",
+     "t": 2.72,
+     "pos": 37,
+     "largo": 6
+    },
+    {
+     "texto": "está",
+     "t": 3.34,
+     "pos": 45,
+     "largo": 4
+    },
+    {
+     "texto": "llena",
+     "t": 3.48,
+     "pos": 50,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 3.88,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "nervios",
+     "t": 4.02,
+     "pos": 59,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 4.36,
+     "pos": 67,
+     "largo": 3
+    },
+    {
+     "texto": "sienten",
+     "t": 4.48,
+     "pos": 71,
+     "largo": 7
+    },
+    {
+     "texto": "ardor",
+     "t": 4.92,
+     "pos": 79,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Llega al ojo. Su capa del frente, la córnea, está llena de nervios que sienten ardor."
+  },
+  {
+   "id": "n14",
+   "rate": 1,
+   "texto": "Llega al ojo. Su capa del frente, la córnea, está llena de nervios que sienten ardor.",
+   "hueco": null,
+   "total": 4.8364,
+   "inicio": 0.015,
+   "voz": 4.755,
+   "sobra": -4.755,
+   "archivo": "rate-1/n14.wav",
+   "palabras": [
+    {
+     "texto": "Llega",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 0.3214,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "ojo",
+     "t": 0.4821,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "Su",
+     "t": 0.9107,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "capa",
+     "t": 1.2857,
+     "pos": 17,
+     "largo": 4
+    },
+    {
+     "texto": "del",
+     "t": 1.5536,
+     "pos": 22,
+     "largo": 3
+    },
+    {
+     "texto": "frente",
+     "t": 1.6786,
+     "pos": 26,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 2.1964,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "córnea",
+     "t": 2.4286,
+     "pos": 37,
+     "largo": 6
+    },
+    {
+     "texto": "está",
+     "t": 2.9821,
+     "pos": 45,
+     "largo": 4
+    },
+    {
+     "texto": "llena",
+     "t": 3.1071,
+     "pos": 50,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 3.4643,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "nervios",
+     "t": 3.5893,
+     "pos": 59,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 3.8929,
+     "pos": 67,
+     "largo": 3
+    },
+    {
+     "texto": "sienten",
+     "t": 4.0,
+     "pos": 71,
+     "largo": 7
+    },
+    {
+     "texto": "ardor",
+     "t": 4.3929,
+     "pos": 79,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Llega al ojo. Su capa del frente, la córnea, está llena de nervios que sienten ardor."
+  },
+  {
+   "id": "n14",
+   "rate": 2,
+   "texto": "Llega al ojo. Su capa del frente, la córnea, está llena de nervios que sienten ardor.",
+   "hueco": null,
+   "total": 4.3186,
+   "inicio": 0.015,
+   "voz": 4.265,
+   "sobra": -4.265,
+   "archivo": "rate-2/n14.wav",
+   "palabras": [
+    {
+     "texto": "Llega",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 0.288,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "ojo",
+     "t": 0.432,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "Su",
+     "t": 0.816,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "capa",
+     "t": 1.152,
+     "pos": 17,
+     "largo": 4
+    },
+    {
+     "texto": "del",
+     "t": 1.392,
+     "pos": 22,
+     "largo": 3
+    },
+    {
+     "texto": "frente",
+     "t": 1.504,
+     "pos": 26,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 1.968,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "córnea",
+     "t": 2.176,
+     "pos": 37,
+     "largo": 6
+    },
+    {
+     "texto": "está",
+     "t": 2.672,
+     "pos": 45,
+     "largo": 4
+    },
+    {
+     "texto": "llena",
+     "t": 2.784,
+     "pos": 50,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 3.104,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "nervios",
+     "t": 3.216,
+     "pos": 59,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 3.488,
+     "pos": 67,
+     "largo": 3
+    },
+    {
+     "texto": "sienten",
+     "t": 3.584,
+     "pos": 71,
+     "largo": 7
+    },
+    {
+     "texto": "ardor",
+     "t": 3.936,
+     "pos": 79,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Llega al ojo. Su capa del frente, la córnea, está llena de nervios que sienten ardor."
+  },
+  {
+   "id": "n15",
+   "rate": 0,
+   "texto": "Los nervios dan la alarma… y el ojo abre la llave: lágrimas para lavar el gas.",
+   "hueco": null,
+   "total": 5.56,
+   "inicio": 0.03,
+   "voz": 5.38,
+   "sobra": -5.38,
+   "archivo": "rate-0/n15.wav",
+   "palabras": [
+    {
+     "texto": "Los",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "nervios",
+     "t": 0.28,
+     "pos": 4,
+     "largo": 7
+    },
+    {
+     "texto": "dan",
+     "t": 0.72,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.92,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "alarma",
+     "t": 1.08,
+     "pos": 19,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.56,
+     "pos": 27,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 2.16,
+     "pos": 29,
+     "largo": 2
+    },
+    {
+     "texto": "ojo",
+     "t": 2.34,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "abre",
+     "t": 2.66,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 3.06,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "llave",
+     "t": 3.22,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "lágrimas",
+     "t": 3.9,
+     "pos": 51,
+     "largo": 8
+    },
+    {
+     "texto": "para",
+     "t": 4.44,
+     "pos": 60,
+     "largo": 4
+    },
+    {
+     "texto": "lavar",
+     "t": 4.64,
+     "pos": 65,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 4.94,
+     "pos": 71,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 5.08,
+     "pos": 74,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Los nervios dan la alarma y el ojo abre la llave, lágrimas para lavar el gas,"
+  },
+  {
+   "id": "n15",
+   "rate": 1,
+   "texto": "Los nervios dan la alarma… y el ojo abre la llave: lágrimas para lavar el gas.",
+   "hueco": null,
+   "total": 4.97,
+   "inicio": 0.025,
+   "voz": 4.82,
+   "sobra": -4.82,
+   "archivo": "rate-1/n15.wav",
+   "palabras": [
+    {
+     "texto": "Los",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "nervios",
+     "t": 0.25,
+     "pos": 4,
+     "largo": 7
+    },
+    {
+     "texto": "dan",
+     "t": 0.6429,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.8214,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "alarma",
+     "t": 0.9643,
+     "pos": 19,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.3929,
+     "pos": 27,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 1.9286,
+     "pos": 29,
+     "largo": 2
+    },
+    {
+     "texto": "ojo",
+     "t": 2.0893,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "abre",
+     "t": 2.375,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 2.7321,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "llave",
+     "t": 2.875,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "lágrimas",
+     "t": 3.4821,
+     "pos": 51,
+     "largo": 8
+    },
+    {
+     "texto": "para",
+     "t": 3.9643,
+     "pos": 60,
+     "largo": 4
+    },
+    {
+     "texto": "lavar",
+     "t": 4.1429,
+     "pos": 65,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 4.4107,
+     "pos": 71,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 4.5357,
+     "pos": 74,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Los nervios dan la alarma y el ojo abre la llave, lágrimas para lavar el gas,"
+  },
+  {
+   "id": "n15",
+   "rate": 2,
+   "texto": "Los nervios dan la alarma… y el ojo abre la llave: lágrimas para lavar el gas.",
+   "hueco": null,
+   "total": 4.4511,
+   "inicio": 0.015,
+   "voz": 4.325,
+   "sobra": -4.325,
+   "archivo": "rate-2/n15.wav",
+   "palabras": [
+    {
+     "texto": "Los",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "nervios",
+     "t": 0.224,
+     "pos": 4,
+     "largo": 7
+    },
+    {
+     "texto": "dan",
+     "t": 0.576,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.736,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "alarma",
+     "t": 0.864,
+     "pos": 19,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.248,
+     "pos": 27,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 1.728,
+     "pos": 29,
+     "largo": 2
+    },
+    {
+     "texto": "ojo",
+     "t": 1.872,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "abre",
+     "t": 2.128,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 2.448,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "llave",
+     "t": 2.576,
+     "pos": 44,
+     "largo": 5
+    },
+    {
+     "texto": "lágrimas",
+     "t": 3.12,
+     "pos": 51,
+     "largo": 8
+    },
+    {
+     "texto": "para",
+     "t": 3.552,
+     "pos": 60,
+     "largo": 4
+    },
+    {
+     "texto": "lavar",
+     "t": 3.712,
+     "pos": 65,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 3.952,
+     "pos": 71,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 4.064,
+     "pos": 74,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Los nervios dan la alarma y el ojo abre la llave, lágrimas para lavar el gas,"
+  },
+  {
+   "id": "n16",
+   "rate": 0,
+   "texto": "O sea: la cebolla se defiende con un gas que pica… y tu ojo, por si acaso, se lava.",
+   "hueco": null,
+   "total": 5.215,
+   "inicio": 0.03,
+   "voz": 5.035,
+   "sobra": -5.035,
+   "archivo": "rate-0/n16.wav",
+   "palabras": [
+    {
+     "texto": "O",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "sea",
+     "t": 0.16,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.58,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "cebolla",
+     "t": 0.76,
+     "pos": 10,
+     "largo": 7
+    },
+    {
+     "texto": "se",
+     "t": 1.12,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "defiende",
+     "t": 1.28,
+     "pos": 21,
+     "largo": 8
+    },
+    {
+     "texto": "con",
+     "t": 1.6,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "un",
+     "t": 1.76,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 1.92,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 2.1,
+     "pos": 41,
+     "largo": 3
+    },
+    {
+     "texto": "pica",
+     "t": 2.24,
+     "pos": 45,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 2.56,
+     "pos": 51,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 3.14,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "ojo",
+     "t": 3.32,
+     "pos": 56,
+     "largo": 3
+    },
+    {
+     "texto": "por",
+     "t": 3.76,
+     "pos": 61,
+     "largo": 3
+    },
+    {
+     "texto": "si",
+     "t": 3.86,
+     "pos": 65,
+     "largo": 2
+    },
+    {
+     "texto": "acaso",
+     "t": 4.0,
+     "pos": 68,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 4.56,
+     "pos": 75,
+     "largo": 2
+    },
+    {
+     "texto": "lava",
+     "t": 4.72,
+     "pos": 78,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "O sea, la cebolla se defiende con un gas que pica y tu ojo, por si acaso, se lava."
+  },
+  {
+   "id": "n16",
+   "rate": 1,
+   "texto": "O sea: la cebolla se defiende con un gas que pica… y tu ojo, por si acaso, se lava.",
+   "hueco": null,
+   "total": 4.6561,
+   "inicio": 0.015,
+   "voz": 4.515,
+   "sobra": -4.515,
+   "archivo": "rate-1/n16.wav",
+   "palabras": [
+    {
+     "texto": "O",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "sea",
+     "t": 0.1429,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.5179,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "cebolla",
+     "t": 0.6786,
+     "pos": 10,
+     "largo": 7
+    },
+    {
+     "texto": "se",
+     "t": 1.0,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "defiende",
+     "t": 1.1429,
+     "pos": 21,
+     "largo": 8
+    },
+    {
+     "texto": "con",
+     "t": 1.4286,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "un",
+     "t": 1.5714,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 1.7143,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.875,
+     "pos": 41,
+     "largo": 3
+    },
+    {
+     "texto": "pica",
+     "t": 2.0,
+     "pos": 45,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 2.2857,
+     "pos": 51,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 2.8036,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "ojo",
+     "t": 2.9643,
+     "pos": 56,
+     "largo": 3
+    },
+    {
+     "texto": "por",
+     "t": 3.3571,
+     "pos": 61,
+     "largo": 3
+    },
+    {
+     "texto": "si",
+     "t": 3.4464,
+     "pos": 65,
+     "largo": 2
+    },
+    {
+     "texto": "acaso",
+     "t": 3.5714,
+     "pos": 68,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 4.0714,
+     "pos": 75,
+     "largo": 2
+    },
+    {
+     "texto": "lava",
+     "t": 4.2143,
+     "pos": 78,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "O sea, la cebolla se defiende con un gas que pica y tu ojo, por si acaso, se lava."
+  },
+  {
+   "id": "n16",
+   "rate": 2,
+   "texto": "O sea: la cebolla se defiende con un gas que pica… y tu ojo, por si acaso, se lava.",
+   "hueco": null,
+   "total": 4.1726,
+   "inicio": 0.015,
+   "voz": 4.05,
+   "sobra": -4.05,
+   "archivo": "rate-2/n16.wav",
+   "palabras": [
+    {
+     "texto": "O",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "sea",
+     "t": 0.128,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.464,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "cebolla",
+     "t": 0.608,
+     "pos": 10,
+     "largo": 7
+    },
+    {
+     "texto": "se",
+     "t": 0.896,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "defiende",
+     "t": 1.024,
+     "pos": 21,
+     "largo": 8
+    },
+    {
+     "texto": "con",
+     "t": 1.28,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "un",
+     "t": 1.408,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 1.536,
+     "pos": 37,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.68,
+     "pos": 41,
+     "largo": 3
+    },
+    {
+     "texto": "pica",
+     "t": 1.792,
+     "pos": 45,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 2.048,
+     "pos": 51,
+     "largo": 1
+    },
+    {
+     "texto": "tu",
+     "t": 2.512,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "ojo",
+     "t": 2.656,
+     "pos": 56,
+     "largo": 3
+    },
+    {
+     "texto": "por",
+     "t": 3.008,
+     "pos": 61,
+     "largo": 3
+    },
+    {
+     "texto": "si",
+     "t": 3.088,
+     "pos": 65,
+     "largo": 2
+    },
+    {
+     "texto": "acaso",
+     "t": 3.2,
+     "pos": 68,
+     "largo": 5
+    },
+    {
+     "texto": "se",
+     "t": 3.648,
+     "pos": 75,
+     "largo": 2
+    },
+    {
+     "texto": "lava",
+     "t": 3.776,
+     "pos": 78,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "O sea, la cebolla se defiende con un gas que pica y tu ojo, por si acaso, se lava."
+  },
+  {
+   "id": "n17",
+   "rate": 0,
+   "texto": "¿Trucos? Que el aire se lleve el gas, lejos de tu cara. ¿Enfriarla antes? Eso todavía se discute.",
+   "hueco": null,
+   "total": 6.8,
+   "inicio": 0.0,
+   "voz": 6.655,
+   "sobra": -6.655,
+   "archivo": "rate-0/n17.wav",
+   "palabras": [
+    {
+     "texto": "Trucos",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "Que",
+     "t": 0.8,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 1.24,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "aire",
+     "t": 1.38,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 1.56,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "lleve",
+     "t": 1.72,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 1.94,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 2.04,
+     "pos": 33,
+     "largo": 3
+    },
+    {
+     "texto": "lejos",
+     "t": 2.5,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 3.0,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "tu",
+     "t": 3.1,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "cara",
+     "t": 3.22,
+     "pos": 50,
+     "largo": 4
+    },
+    {
+     "texto": "Enfriarla",
+     "t": 3.96,
+     "pos": 56,
+     "largo": 9
+    },
+    {
+     "texto": "antes",
+     "t": 4.44,
+     "pos": 67,
+     "largo": 5
+    },
+    {
+     "texto": "Eso",
+     "t": 5.02,
+     "pos": 74,
+     "largo": 3
+    },
+    {
+     "texto": "todavía",
+     "t": 5.5,
+     "pos": 78,
+     "largo": 7
+    },
+    {
+     "texto": "se",
+     "t": 5.8,
+     "pos": 86,
+     "largo": 2
+    },
+    {
+     "texto": "discute",
+     "t": 6.0,
+     "pos": 89,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Trucos? Que el aire se lleve el gas, lejos de tu cara. ¿Enfriarla antes? Eso todavía se discute."
+  },
+  {
+   "id": "n17",
+   "rate": 1,
+   "texto": "¿Trucos? Que el aire se lleve el gas, lejos de tu cara. ¿Enfriarla antes? Eso todavía se discute.",
+   "hueco": null,
+   "total": 6.0332,
+   "inicio": 0.0,
+   "voz": 5.945,
+   "sobra": -5.945,
+   "archivo": "rate-1/n17.wav",
+   "palabras": [
+    {
+     "texto": "Trucos",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "Que",
+     "t": 0.7143,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 1.1071,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "aire",
+     "t": 1.2321,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 1.3929,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "lleve",
+     "t": 1.5357,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 1.7321,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 1.8214,
+     "pos": 33,
+     "largo": 3
+    },
+    {
+     "texto": "lejos",
+     "t": 2.2321,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.6786,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "tu",
+     "t": 2.7679,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "cara",
+     "t": 2.875,
+     "pos": 50,
+     "largo": 4
+    },
+    {
+     "texto": "Enfriarla",
+     "t": 3.5357,
+     "pos": 56,
+     "largo": 9
+    },
+    {
+     "texto": "antes",
+     "t": 3.9643,
+     "pos": 67,
+     "largo": 5
+    },
+    {
+     "texto": "Eso",
+     "t": 4.4821,
+     "pos": 74,
+     "largo": 3
+    },
+    {
+     "texto": "todavía",
+     "t": 4.9107,
+     "pos": 78,
+     "largo": 7
+    },
+    {
+     "texto": "se",
+     "t": 5.1786,
+     "pos": 86,
+     "largo": 2
+    },
+    {
+     "texto": "discute",
+     "t": 5.3571,
+     "pos": 89,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Trucos? Que el aire se lleve el gas, lejos de tu cara. ¿Enfriarla antes? Eso todavía se discute."
+  },
+  {
+   "id": "n17",
+   "rate": 2,
+   "texto": "¿Trucos? Que el aire se lleve el gas, lejos de tu cara. ¿Enfriarla antes? Eso todavía se discute.",
+   "hueco": null,
+   "total": 5.4037,
+   "inicio": 0.0,
+   "voz": 5.325,
+   "sobra": -5.325,
+   "archivo": "rate-2/n17.wav",
+   "palabras": [
+    {
+     "texto": "Trucos",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "Que",
+     "t": 0.64,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 0.992,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "aire",
+     "t": 1.104,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 1.248,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "lleve",
+     "t": 1.376,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 1.552,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 1.632,
+     "pos": 33,
+     "largo": 3
+    },
+    {
+     "texto": "lejos",
+     "t": 2.0,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.4,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "tu",
+     "t": 2.48,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "cara",
+     "t": 2.576,
+     "pos": 50,
+     "largo": 4
+    },
+    {
+     "texto": "Enfriarla",
+     "t": 3.168,
+     "pos": 56,
+     "largo": 9
+    },
+    {
+     "texto": "antes",
+     "t": 3.552,
+     "pos": 67,
+     "largo": 5
+    },
+    {
+     "texto": "Eso",
+     "t": 4.016,
+     "pos": 74,
+     "largo": 3
+    },
+    {
+     "texto": "todavía",
+     "t": 4.4,
+     "pos": 78,
+     "largo": 7
+    },
+    {
+     "texto": "se",
+     "t": 4.64,
+     "pos": 86,
+     "largo": 2
+    },
+    {
+     "texto": "discute",
+     "t": 4.8,
+     "pos": 89,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Trucos? Que el aire se lleve el gas, lejos de tu cara. ¿Enfriarla antes? Eso todavía se discute."
+  },
+  {
+   "id": "n18",
+   "rate": 0,
+   "texto": "El aire sí se lleva el gas… a otro lado.",
+   "hueco": null,
+   "total": 2.46,
+   "inicio": 0.03,
+   "voz": 2.395,
+   "sobra": -2.395,
+   "archivo": "rate-0/n18.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "aire",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "sí",
+     "t": 0.44,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.68,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "lleva",
+     "t": 0.86,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 1.08,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 1.22,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "a",
+     "t": 1.48,
+     "pos": 28,
+     "largo": 1
+    },
+    {
+     "texto": "otro",
+     "t": 1.86,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "lado",
+     "t": 2.12,
+     "pos": 35,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "el aire sí se lleva el gas a otro lado."
+  },
+  {
+   "id": "n18",
+   "rate": 1,
+   "texto": "El aire sí se lleva el gas… a otro lado.",
+   "hueco": null,
+   "total": 2.2127,
+   "inicio": 0.02,
+   "voz": 2.16,
+   "sobra": -2.16,
+   "archivo": "rate-1/n18.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "aire",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "sí",
+     "t": 0.3929,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.6071,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "lleva",
+     "t": 0.7679,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.9643,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 1.0893,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "a",
+     "t": 1.3214,
+     "pos": 28,
+     "largo": 1
+    },
+    {
+     "texto": "otro",
+     "t": 1.6607,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "lado",
+     "t": 1.8929,
+     "pos": 35,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "el aire sí se lleva el gas a otro lado."
+  },
+  {
+   "id": "n18",
+   "rate": 2,
+   "texto": "El aire sí se lleva el gas… a otro lado.",
+   "hueco": null,
+   "total": 1.9829,
+   "inicio": 0.015,
+   "voz": 1.935,
+   "sobra": -1.935,
+   "archivo": "rate-2/n18.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "aire",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "sí",
+     "t": 0.352,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.544,
+     "pos": 11,
+     "largo": 2
+    },
+    {
+     "texto": "lleva",
+     "t": 0.688,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "el",
+     "t": 0.864,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 0.976,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "a",
+     "t": 1.184,
+     "pos": 28,
+     "largo": 1
+    },
+    {
+     "texto": "otro",
+     "t": 1.488,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "lado",
+     "t": 1.696,
+     "pos": 35,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "el aire sí se lleva el gas a otro lado."
+  }
+ ]
+}
