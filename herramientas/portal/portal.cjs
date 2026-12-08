@@ -35,6 +35,10 @@ function fuentes() {
   const lista = dirs(CANALES).filter((c) => !c.startsWith('_')).map((c) => {
     const base = path.join(CANALES, c);
     const docs = ['videos', 'cintas'].find((d) => fs.existsSync(path.join(base, d)));
+    // Canal con su propio proyecto de Remotion dentro (canales/resumenes): src/videos y out/videos.
+    if (!docs && fs.existsSync(path.join(base, 'package.json')) && fs.existsSync(path.join(base, 'src', 'videos'))) {
+      return { canal: c, raiz: base, docs: path.join(base, 'src', 'videos'), out: path.join(base, 'out', 'videos') };
+    }
     return { canal: c, raiz: RAIZ, docs: docs && path.join(base, docs), out: path.join(base, 'out') };
   }).filter((f) => f.docs);
   const extra = leerJson(path.join(__dirname, 'proyectos.local.json'));

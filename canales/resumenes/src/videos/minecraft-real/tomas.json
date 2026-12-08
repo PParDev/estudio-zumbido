@@ -1,0 +1,28 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/CONSTRUI MINECRAFT EN LA VIDA REAL !! [0D7c-EQfJm0].mp4",
+  "carpeta": "minecraft-real",
+  "nota": "Por frase del narrador: [segundo] = captura fija; [segundo, duración] = clip sin audio (máx. 4 s). Segundos del video original. foco: hacia dónde se recorta el cuadro (0–1). Ojo: recuadro de cámara en 6:16; letras del canal en la maqueta (2:20, 10:52, 11:00).",
+  "tomas": {
+    "f01": [[0], [8, 3], [858]],
+    "f02": [[12], [16], [24], [44]],
+    "f03": [[32], [48], [56], [76, 3]],
+    "f04": [[104], [124], [128]],
+    "f05": [[164], [168]],
+    "f06": [[196], [208], [224], [256]],
+    "f07": [[288], [292], [300]],
+    "f08": [[356], [360], [384], [396]],
+    "f09": [[408], [412]],
+    "f10": [[448], [452]],
+    "f11": [[480], [484], [492], [508]],
+    "f12": [[576], [580], [604], [616], [628]],
+    "f13": [[668], [676]],
+    "f14": [[692], [696, 3]],
+    "f15": [[724], [736], [760], [772], [788]],
+    "f16": [[792], [796]],
+    "f17": [[816], [828]],
+    "f18": [[836], [840], [844]],
+    "f19": [[855, 3], [861], [864]],
+    "f20": [[867, 3], [870], [876]]
+  },
+  "foco": {}
+}

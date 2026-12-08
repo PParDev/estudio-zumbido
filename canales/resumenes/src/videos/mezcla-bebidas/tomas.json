@@ -1,0 +1,21 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/MEZCLAMOS TODAS LAS BEBIDAS DEL MUNDO !! [2BIqw7Q-Z5c].mp4",
+  "carpeta": "mezcla-bebidas",
+  "nota": "Por frase del narrador: [segundo] = captura fija; [segundo, duración] = clip sin audio (máx. 4 s). Segundos del video original. foco: hacia dónde se recorta el cuadro (0–1). Ojo: like encima en 1:44 y 7:40.",
+  "tomas": {
+    "f01": [[0, 3], [4], [8], [12]],
+    "f02": [[16], [20], [28], [48], [52]],
+    "f03": [[84], [88], [92], [108], [112], [128]],
+    "f04": [[152], [176], [180], [188], [196], [204]],
+    "f05": [[248], [252], [256]],
+    "f06": [[288], [292], [312], [336], [352]],
+    "f07": [[412], [416]],
+    "f08": [[536], [540]],
+    "f09": [[584], [588], [596]],
+    "f10": [[620], [624]],
+    "f11": [[656], [660], [664]],
+    "f12": [[704], [708], [716], [724]],
+    "f13": [[248], [720]]
+  },
+  "foco": {}
+}

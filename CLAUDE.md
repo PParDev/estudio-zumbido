@@ -13,6 +13,7 @@ videos) vive en `canales/<canal>/CLAUDE.md` y su biblia; nadie da por hecho las 
 | `liminal` | Historias de terror narradas, grabadas como cintas de videocámara de los 90 en lugares vacíos | [`canales/liminal/CLAUDE.md`](canales/liminal/CLAUDE.md) |
 | `pocos` | Situaciones reales en las que poca gente ha estado, en primera persona con cámara de casco y narrador con datos verificados | [`canales/pocos/CLAUDE.md`](canales/pocos/CLAUDE.md) |
 | `dudas` | Preguntas tontas con respuesta verificada, caricatura 3D en tercera persona con el mismo protagonista (Tilo) | [`canales/dudas/CLAUDE.md`](canales/dudas/CLAUDE.md) |
+| `resumenes` | **No es del estudio**: proyecto aparte (resúmenes de videos ajenos) con su propio Remotion y sus propias reglas; solo comparte repo y portal (decidido por el usuario el 2026-12-07). Las reglas del estudio no aplican ahí ni sus assets se usan aquí | [`canales/resumenes/CLAUDE.md`](canales/resumenes/CLAUDE.md) |
 
 Esqueleto para uno nuevo: [`canales/_plantilla/`](canales/_plantilla/) (ver "Abrir un canal nuevo").
 

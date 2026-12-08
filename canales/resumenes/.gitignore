@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+# Renders y pruebas
+out
+# Material del canal original (no es nuestro): clips, capturas, audio y trabajo intermedio
+public/clips/*
+public/imagenes/*
+public/voiceover/*
+trabajo/
+originales/

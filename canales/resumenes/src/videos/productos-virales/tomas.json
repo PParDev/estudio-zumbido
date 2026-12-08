@@ -1,0 +1,25 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/100 PRODUCTOS VIRALES DE INTERNET !! [mufuDzWC1MI].mp4",
+  "carpeta": "productos-virales",
+  "nota": "Por frase del narrador: [segundo] = captura fija; [segundo, duración] = clip sin audio (máx. 4 s). Segundos del video original. foco: hacia dónde se recorta el cuadro (0–1). Ojo: like encima en 0:08, 4:48, 5:04 y 9:48.",
+  "tomas": {
+    "f01": [[0, 3], [12], [56]],
+    "f02": [[16], [20], [28], [32]],
+    "f03": [[40], [44]],
+    "f04": [[52], [60], [64], [68]],
+    "f05": [[120], [124], [128], [132], [136], [144]],
+    "f06": [[208], [212]],
+    "f07": [[224], [228], [236], [240]],
+    "f08": [[172], [180], [248], [256], [336]],
+    "f09": [[344], [368], [380], [460], [464]],
+    "f10": [[468], [472]],
+    "f11": [[480], [484], [512], [516], [564], [568]],
+    "f12": [[612], [628], [636], [668], [672]],
+    "f13": [[692], [700], [708], [712]],
+    "f14": [[748], [752], [760]],
+    "f15": [[772], [776]],
+    "f16": [[780]],
+    "f17": [[724], [728], [744]]
+  },
+  "foco": {}
+}

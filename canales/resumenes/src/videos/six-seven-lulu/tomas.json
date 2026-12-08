@@ -1,0 +1,28 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/EL PAYASO SIX SEVEN Y LULÚ [GCT1O6Am0Wk].mp4",
+  "carpeta": "six-seven-lulu",
+  "nota": "Por frase del narrador: [segundo] = captura fija; [segundo, duración] = clip sin audio (máx. 4 s). Segundos del video original. foco: hacia dónde se recorta el cuadro (0–1). Ojo: texto quemado en 0:00–2:48, 3:00–4:40, 5:16–5:40, 10:20, 16:20 y 16:32.",
+  "tomas": {
+    "f01": [[48], [908], [44]],
+    "f02": [[24, 3], [36]],
+    "f03": [[52], [172, 3]],
+    "f04": [[196], [200, 3]],
+    "f05": [[204], [228]],
+    "f06": [[248], [256], [272]],
+    "f07": [[264], [328]],
+    "f08": [[364], [384], [400]],
+    "f09": [[456], [504]],
+    "f10": [[524], [528, 3]],
+    "f11": [[548], [556]],
+    "f12": [[564]],
+    "f13": [[608, 3], [692], [696]],
+    "f14": [[780], [768]],
+    "f15": [[828]],
+    "f16": [[868], [892], [904, 3]],
+    "f17": [[916], [920]],
+    "f18": [[924]],
+    "f19": [[952], [960, 3], [988, 3], [1028]],
+    "f20": [[1040], [1048]]
+  },
+  "foco": {}
+}

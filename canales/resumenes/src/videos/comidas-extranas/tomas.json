@@ -1,0 +1,28 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/24 HORAS COMIENDO COMIDAS EXTRAÑAS !! [m17botdjqpI].mp4",
+  "carpeta": "comidas-extranas",
+  "nota": "Por frase del narrador: [segundo] = captura fija; [segundo, duración] = clip sin audio (máx. 4 s). Segundos del video original. Ojo: anuncio 0:00–0:20; texto quemado en 2:56; marco negro en 10:56.",
+  "tomas": {
+    "f01": [[456], [264], [836]],
+    "f02": [[36], [44], [56, 3]],
+    "f03": [[76, 3]],
+    "f04": [[104], [112]],
+    "f05": [[128], [140, 3]],
+    "f06": [[156], [164], [184, 3], [196]],
+    "f07": [[244], [248, 3]],
+    "f08": [[264], [268, 3]],
+    "f09": [[288], [300, 3]],
+    "f10": [[308], [316]],
+    "f11": [[328], [332, 3]],
+    "f12": [[368], [372, 3]],
+    "f13": [[392], [432], [448], [464]],
+    "f14": [[524], [528, 3]],
+    "f15": [[580], [588], [608, 3]],
+    "f16": [[640], [664], [688, 3]],
+    "f17": [[704], [712]],
+    "f18": [[724], [728, 3]],
+    "f19": [[748], [792], [800, 3]],
+    "f20": [[848], [864]]
+  },
+  "foco": {}
+}
