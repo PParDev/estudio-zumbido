@@ -140,7 +140,7 @@ biblia.
 
 ## Pendiente (lo decide el usuario)
 
-- **Nombre público** del canal (la carpeta es `pocos`).
+- **Nombre público** del canal (la carpeta es `pocos`). Favorito del usuario: **Staff Only POV** (lo dijo el 2026-12-08; falta decidirlo). Después siguen foto de perfil y banner.
 - **Formato**: vertical de ~90 s (la duración de la primera prueba gustó; falta confirmarla como regla del canal).
 - **Voz publicada**: la del usuario (recomendado) u otra voz humana.
 - **Origen de la voz plancton**: el `CLAUDE.md` del estudio anota que es diseño del usuario. La referencia nombra
