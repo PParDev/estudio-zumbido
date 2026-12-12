@@ -14,6 +14,8 @@ videos) vive en `canales/<canal>/CLAUDE.md` y su biblia; nadie da por hecho las 
 | `pocos` | Situaciones reales en las que poca gente ha estado, en primera persona con cámara de casco y narrador con datos verificados | [`canales/pocos/CLAUDE.md`](canales/pocos/CLAUDE.md) |
 | `dudas` | Preguntas tontas con respuesta verificada, caricatura 3D en tercera persona con el mismo protagonista (Tilo) | [`canales/dudas/CLAUDE.md`](canales/dudas/CLAUDE.md) |
 | `resumenes` | **No es del estudio**: proyecto aparte (resúmenes de videos ajenos) con su propio Remotion y sus propias reglas; solo comparte repo y portal (decidido por el usuario el 2026-12-07). Las reglas del estudio no aplican ahí ni sus assets se usan aquí | [`canales/resumenes/CLAUDE.md`](canales/resumenes/CLAUDE.md) |
+| `bob-esponja` | **No es del estudio**: proyecto aparte (capítulos de Bob Esponja contados y comentados) con su propio Remotion y sus propias reglas; solo comparte repo y portal (decidido por el usuario el 2026-12-09). Material de la serie fuera de git; las reglas del estudio no aplican ahí | [`canales/bob-esponja/CLAUDE.md`](canales/bob-esponja/CLAUDE.md) |
+| `noticiero` | **No es del estudio**: proyecto aparte (noticiero vertical animado con mascota, nombre de trabajo AL GRANO) hecho con Codex, con su propio Remotion, Node y FFmpeg en `.tools/`; solo comparte repo y portal (decidido por el usuario el 2026-12-10). Sus personajes salen de un generador de imágenes; las reglas del estudio no aplican ahí | [`canales/noticiero/CLAUDE.md`](canales/noticiero/CLAUDE.md) |
 
 Esqueleto para uno nuevo: [`canales/_plantilla/`](canales/_plantilla/) (ver "Abrir un canal nuevo").
 
@@ -25,6 +27,9 @@ puede estar usándolo.
 **Un chat por video** (decidido por el usuario el 2026-12-02): el chat es desechable y la memoria vive en los archivos.
 - Nombre del chat `<canal> · <video>`, en la sección de su canal de la barra lateral; lo que no es de un canal (base,
   herramientas, canal nuevo) va en la sección `Estudio` como `estudio · <tema>`.
+- **Secciones de la barra lateral**, en este orden: `Pocos`, `Dudas`, `Liminal`, `Estudio`, `Resumenes`,
+  `bob-esponja`. Si faltan (cuenta nueva u otra máquina), el primer chat las crea así, con esos nombres y ese orden; un
+  canal nuevo agrega la suya al final.
 - **Empezar o retomar**: leer el `CLAUDE.md` del canal, su tabla "Videos" y, al retomar, solo el guion de ese video.
 - **Correcciones**: el mismo día, en el mismo chat; días después, en un chat nuevo ("Canal pocos, corregir saturacion: …").
 - **Terminar**: antes de cerrar, anotar las decisiones con fecha y poner al día **Estado** y **Qué falta** en la tabla
@@ -153,6 +158,18 @@ manuales. Por eso:
   - **Mem**: `voz_ejemplo_12s.wav`. La usa `liminal`.
   - **plancton**: `plancton_ref.wav`. Para otros canales del usuario. Trae fondo musical: conviene limpiarla o
     cambiarla por una muestra sin música.
+- **Laptop con tarjeta NVIDIA** (2026-12-09): equipo aparte con Ubuntu 24.04 sin pantalla, `pardo@192.168.1.186` por SSH con la
+  llave `~/.ssh/pardo_server` (sin contraseña; si la dirección cambia, verla en el laptop con `hostname -I`). Ryzen 9 5900HS,
+  16 GB, **RTX 3060 de 6 GB: un solo trabajo pesado a la vez**. **El kernel se queda en `6.8.0-138-generic`: el `155` dejaba sin
+  teclado ni wifi y se quitó; no actualizar el kernel.** Instalado en el usuario: Node 22 (`~/node/bin`), Python con PyTorch
+  (`~/venv`), modelos en `~/hf`, scripts de voz en `~/qwen3tts`. Hoy solo tiene el proyecto de `resumenes` (`~/resumenes`).
+  - Qwen3-TTS y Whisper con la tarjeta: `QWEN_DEVICE=cuda` (~6 s por frase contra ~57 s en CPU). Chatterbox no está instalado allá.
+  - El render allá tarda lo mismo que aquí: sirve para **renderizar a la vez en las dos máquinas** (el "un solo render a la vez"
+    es por la memoria de esta PC, no del laptop).
+  - **Regla (2026-12-09): el trabajo pesado (voz Qwen, Whisper y renders) va a esta laptop, no a la PC principal**: con 16 GB
+    dos procesos de Python no caben juntos y se pisan los chats. Un solo trabajo pesado a la vez en la tarjeta.
+  - Cualquier canal puede usarlo, pero antes hay que copiar allá su `src/<canal>/`, `public/` y lo que importe, e instalar lo que
+    le falte. **Cada chat avisa en su respuesta que lo va a usar** para no chocar con otro. Detalle en `canales/resumenes/CLAUDE.md`.
 - Skills útiles: `revisar-video` (revisión de cuadros), `empaquetar` (títulos, descripción, miniatura), `cinta-vhs`
   (motor VHS del canal `liminal`).
 - `C:\dev\mi-primer-video` es otro proyecto (otro canal, voz Mem de ElevenLabs): no se toca desde aquí.

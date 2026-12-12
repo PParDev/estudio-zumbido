@@ -25,9 +25,16 @@ import torch
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 FFMPEG = RAIZ / "node_modules" / "@remotion" / "compositor-win32-x64-msvc" / "ffmpeg.exe"
+if not FFMPEG.exists():  # Linux: el ffmpeg del sistema
+    import shutil
+    FFMPEG = Path(shutil.which("ffmpeg") or "ffmpeg")
 MODELO = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
 TEMPOS = {0: 1.0, 1: 1.12, 2: 1.25}
 UMBRAL_DB = -40.0
+# En la PC con tarjeta NVIDIA: QWEN_DEVICE=cuda (bfloat16 la voz, float16 Whisper). Por omisión, CPU como siempre.
+DISPOSITIVO = os.environ.get("QWEN_DEVICE", "cpu")
+TIPO_TTS = torch.bfloat16 if DISPOSITIVO == "cuda" else torch.float32
+TIPO_ASR = torch.float16 if DISPOSITIVO == "cuda" else torch.float32
 PAUSA_MIN = 0.12
 LETRAS = r"[^\wáéíóúüñÁÉÍÓÚÜÑ]"
 
@@ -115,7 +122,7 @@ def main():
     # 1) voz (el modelo se libera antes de cargar Whisper: no caben los dos en 16 GB)
     if "--recortar" not in sys.argv:
         from qwen_tts import Qwen3TTSModel
-        tts = Qwen3TTSModel.from_pretrained(MODELO, device_map="cpu", dtype=torch.float32)
+        tts = Qwen3TTSModel.from_pretrained(MODELO, device_map=DISPOSITIVO, dtype=TIPO_TTS)
         ref_text = ref.with_suffix(".txt").read_text(encoding="utf-8").strip()
         for k, l in enumerate(lineas):
             if l not in elegidas:
@@ -130,7 +137,7 @@ def main():
 
     # 2) recorte, rates y tiempos por palabra
     from transformers import pipeline
-    asr = pipeline("automatic-speech-recognition", model="openai/whisper-large-v3-turbo", device="cpu", dtype=torch.float32)
+    asr = pipeline("automatic-speech-recognition", model="openai/whisper-large-v3-turbo", device=DISPOSITIVO, dtype=TIPO_ASR)
     f_med = salida / "medidas.json"
     previas = json.loads(f_med.read_text(encoding="utf-8")) if f_med.exists() else {"medidas": []}
     ids = {l["id"] for l in elegidas}

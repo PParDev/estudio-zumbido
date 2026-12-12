@@ -37,10 +37,15 @@ function fuentes() {
     const docs = ['videos', 'cintas'].find((d) => fs.existsSync(path.join(base, d)));
     // Canal con su propio proyecto de Remotion dentro (canales/resumenes): src/videos y out/videos.
     if (!docs && fs.existsSync(path.join(base, 'package.json')) && fs.existsSync(path.join(base, 'src', 'videos'))) {
-      return { canal: c, raiz: base, docs: path.join(base, 'src', 'videos'), out: path.join(base, 'out', 'videos') };
+      return { canal: c, raiz: base, docs: path.join(base, 'src', 'videos'), out: path.join(base, 'out', fs.existsSync(path.join(base, 'out', 'capitulos')) ? 'capitulos' : 'videos') };
     }
     return { canal: c, raiz: RAIZ, docs: docs && path.join(base, docs), out: path.join(base, 'out') };
   }).filter((f) => f.docs);
+  // Cortos aparte dentro de un canal con proyecto propio (resumenes: src/cortos y out/cortos, 2026-12-11)
+  for (const c of dirs(CANALES)) {
+    const base = path.join(CANALES, c);
+    if (fs.existsSync(path.join(base, 'src', 'cortos'))) lista.push({ canal: `${c}-cortos`, raiz: base, docs: path.join(base, 'src', 'cortos'), out: path.join(base, 'out', 'cortos') });
+  }
   const extra = leerJson(path.join(__dirname, 'proyectos.local.json'));
   for (const p of Array.isArray(extra) ? extra : []) {
     if (!p.nombre || !p.carpeta || !fs.existsSync(p.carpeta)) continue;
@@ -75,7 +80,8 @@ function videosDe(f) {
   const lista = [];
   for (const n of nombres) {
     const docs = path.join(f.docs, n);
-    const pub = leer(path.join(docs, 'publicar.md'));
+    // bob-esponja guarda publicar.md junto al render
+    const pub = leer(path.join(docs, 'publicar.md')) || leer(path.join(f.out, n, 'publicar.md'));
     if (/^s[ií]/i.test(campo(pub, 'Ocultar'))) continue;
     const fijo = campo(pub, 'Render') && path.join(f.out, campo(pub, 'Render'));
     let render = fijo && fs.existsSync(fijo) ? { abs: fijo, fecha: fs.statSync(fijo).mtimeMs } : null;
@@ -90,8 +96,8 @@ function videosDe(f) {
       render: barra(render.abs),
       renderCorto: barra(path.relative(f.raiz, render.abs)),
       fechaRender: render.fecha,
-      titulo: campo(pub, 'Título') || campo(pub, 'Titulo'),
-      hashtags: campo(pub, 'Hashtags'),
+      titulo: campo(pub, 'Título') || campo(pub, 'Titulo') || ((pub || '').match(/^1\.\s+(.+)$/m) || [])[1] || '',
+      hashtags: campo(pub, 'Hashtags') || ((pub || '').match(/^## Hashtags\s*\n+(.+)$/m) || [])[1] || '',
       miniatura: fs.existsSync(mini) ? barra(mini) + '?v=' + Math.round(fs.statSync(mini).mtimeMs) : null,
       estado: leerJson(path.join(carpeta, 'portal.json')),
     });
