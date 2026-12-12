@@ -1,0 +1,552 @@
+{
+ "total": 35.899,
+ "lineas": [
+  {
+   "id": "abre",
+   "texto": "La letra chiquita del aguinaldo.",
+   "ini": 0.9,
+   "fin": 2.395,
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.888,
+     "fin": 0.993
+    },
+    {
+     "texto": "letra",
+     "t": 1.013,
+     "fin": 1.275
+    },
+    {
+     "texto": "chiquita",
+     "t": 1.295,
+     "fin": 1.689
+    },
+    {
+     "texto": "del",
+     "t": 1.709,
+     "fin": 1.83
+    },
+    {
+     "texto": "aguinaldo.",
+     "t": 1.85,
+     "fin": 2.395
+    }
+   ]
+  },
+  {
+   "id": "ley",
+   "texto": "La Ley Federal del Trabajo dice que te lo deben pagar antes del veinte de diciembre.",
+   "ini": 2.995,
+   "fin": 6.764,
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 2.978,
+     "fin": 3.083
+    },
+    {
+     "texto": "Ley",
+     "t": 3.103,
+     "fin": 3.271
+    },
+    {
+     "texto": "Federal",
+     "t": 3.291,
+     "fin": 3.66
+    },
+    {
+     "texto": "del",
+     "t": 3.68,
+     "fin": 3.789
+    },
+    {
+     "texto": "Trabajo",
+     "t": 3.809,
+     "fin": 4.19
+    },
+    {
+     "texto": "dice",
+     "t": 4.21,
+     "fin": 4.449
+    },
+    {
+     "texto": "que",
+     "t": 4.469,
+     "fin": 4.582
+    },
+    {
+     "texto": "te",
+     "t": 4.602,
+     "fin": 4.701
+    },
+    {
+     "texto": "lo",
+     "t": 4.721,
+     "fin": 4.829
+    },
+    {
+     "texto": "deben",
+     "t": 4.849,
+     "fin": 5.09
+    },
+    {
+     "texto": "pagar",
+     "t": 5.11,
+     "fin": 5.375
+    },
+    {
+     "texto": "antes",
+     "t": 5.395,
+     "fin": 5.649
+    },
+    {
+     "texto": "del",
+     "t": 5.669,
+     "fin": 5.778
+    },
+    {
+     "texto": "veinte",
+     "t": 5.798,
+     "fin": 6.113
+    },
+    {
+     "texto": "de",
+     "t": 6.133,
+     "fin": 6.207
+    },
+    {
+     "texto": "diciembre.",
+     "t": 6.227,
+     "fin": 6.764
+    }
+   ]
+  },
+  {
+   "id": "monto",
+   "texto": "Y que son, por lo menos, quince días de salario.",
+   "ini": 7.214,
+   "fin": 10.018,
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 7.202,
+     "fin": 7.253
+    },
+    {
+     "texto": "que",
+     "t": 7.273,
+     "fin": 7.377
+    },
+    {
+     "texto": "son,",
+     "t": 7.397,
+     "fin": 7.956
+    },
+    {
+     "texto": "por",
+     "t": 7.976,
+     "fin": 8.101
+    },
+    {
+     "texto": "lo",
+     "t": 8.121,
+     "fin": 8.205
+    },
+    {
+     "texto": "menos,",
+     "t": 8.225,
+     "fin": 8.866
+    },
+    {
+     "texto": "quince",
+     "t": 8.886,
+     "fin": 9.176
+    },
+    {
+     "texto": "días",
+     "t": 9.196,
+     "fin": 9.423
+    },
+    {
+     "texto": "de",
+     "t": 9.443,
+     "fin": 9.499
+    },
+    {
+     "texto": "salario.",
+     "t": 9.519,
+     "fin": 10.018
+    }
+   ]
+  },
+  {
+   "id": "detalle",
+   "texto": "Pero hay un detalle que casi nadie lee.",
+   "ini": 10.718,
+   "fin": 12.51,
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 10.681,
+     "fin": 10.871
+    },
+    {
+     "texto": "hay",
+     "t": 10.891,
+     "fin": 10.991
+    },
+    {
+     "texto": "un",
+     "t": 11.011,
+     "fin": 11.104
+    },
+    {
+     "texto": "detalle",
+     "t": 11.124,
+     "fin": 11.471
+    },
+    {
+     "texto": "que",
+     "t": 11.491,
+     "fin": 11.608
+    },
+    {
+     "texto": "casi",
+     "t": 11.628,
+     "fin": 11.911
+    },
+    {
+     "texto": "nadie",
+     "t": 11.931,
+     "fin": 12.197
+    },
+    {
+     "texto": "lee.",
+     "t": 12.217,
+     "fin": 12.51
+    }
+   ]
+  },
+  {
+   "id": "proporcional",
+   "texto": "Si no trabajaste el año completo, te toca la parte proporcional.",
+   "ini": 13.11,
+   "fin": 16.634,
+   "palabras": [
+    {
+     "texto": "Si",
+     "t": 13.086,
+     "fin": 13.213
+    },
+    {
+     "texto": "no",
+     "t": 13.233,
+     "fin": 13.354
+    },
+    {
+     "texto": "trabajaste",
+     "t": 13.374,
+     "fin": 13.906
+    },
+    {
+     "texto": "el",
+     "t": 13.926,
+     "fin": 14.015
+    },
+    {
+     "texto": "año",
+     "t": 14.035,
+     "fin": 14.214
+    },
+    {
+     "texto": "completo,",
+     "t": 14.234,
+     "fin": 15.043
+    },
+    {
+     "texto": "te",
+     "t": 15.063,
+     "fin": 15.164
+    },
+    {
+     "texto": "toca",
+     "t": 15.184,
+     "fin": 15.454
+    },
+    {
+     "texto": "la",
+     "t": 15.474,
+     "fin": 15.568
+    },
+    {
+     "texto": "parte",
+     "t": 15.588,
+     "fin": 15.893
+    },
+    {
+     "texto": "proporcional.",
+     "t": 15.913,
+     "fin": 16.634
+    }
+   ]
+  },
+  {
+   "id": "renuncia",
+   "texto": "Aunque ya no trabajes ahí: si renunciaste o te despidieron, también te toca.",
+   "ini": 17.234,
+   "fin": 21.567,
+   "palabras": [
+    {
+     "texto": "Aunque",
+     "t": 17.228,
+     "fin": 17.489
+    },
+    {
+     "texto": "ya",
+     "t": 17.509,
+     "fin": 17.651
+    },
+    {
+     "texto": "no",
+     "t": 17.671,
+     "fin": 17.79
+    },
+    {
+     "texto": "trabajes",
+     "t": 17.81,
+     "fin": 18.269
+    },
+    {
+     "texto": "ahí:",
+     "t": 18.289,
+     "fin": 18.796
+    },
+    {
+     "texto": "si",
+     "t": 18.816,
+     "fin": 18.952
+    },
+    {
+     "texto": "renunciaste",
+     "t": 18.972,
+     "fin": 19.593
+    },
+    {
+     "texto": "o",
+     "t": 19.613,
+     "fin": 19.688
+    },
+    {
+     "texto": "te",
+     "t": 19.708,
+     "fin": 19.808
+    },
+    {
+     "texto": "despidieron,",
+     "t": 19.828,
+     "fin": 20.705
+    },
+    {
+     "texto": "también",
+     "t": 20.725,
+     "fin": 21.061
+    },
+    {
+     "texto": "te",
+     "t": 21.081,
+     "fin": 21.168
+    },
+    {
+     "texto": "toca.",
+     "t": 21.188,
+     "fin": 21.567
+    }
+   ]
+  },
+  {
+   "id": "reclamo",
+   "texto": "Y si no te lo pagan, tienes un año para reclamarlo.",
+   "ini": 22.217,
+   "fin": 24.952,
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 22.207,
+     "fin": 22.247
+    },
+    {
+     "texto": "si",
+     "t": 22.267,
+     "fin": 22.401
+    },
+    {
+     "texto": "no",
+     "t": 22.421,
+     "fin": 22.537
+    },
+    {
+     "texto": "te",
+     "t": 22.557,
+     "fin": 22.667
+    },
+    {
+     "texto": "lo",
+     "t": 22.687,
+     "fin": 22.789
+    },
+    {
+     "texto": "pagan,",
+     "t": 22.809,
+     "fin": 23.437
+    },
+    {
+     "texto": "tienes",
+     "t": 23.457,
+     "fin": 23.769
+    },
+    {
+     "texto": "un",
+     "t": 23.789,
+     "fin": 23.89
+    },
+    {
+     "texto": "año",
+     "t": 23.91,
+     "fin": 24.087
+    },
+    {
+     "texto": "para",
+     "t": 24.107,
+     "fin": 24.297
+    },
+    {
+     "texto": "reclamarlo.",
+     "t": 24.317,
+     "fin": 24.952
+    }
+   ]
+  },
+  {
+   "id": "comentario",
+   "texto": "Comentario nuestro: el aguinaldo no es un regalo. Es un derecho.",
+   "ini": 25.902,
+   "fin": 29.948,
+   "palabras": [
+    {
+     "texto": "Comentario",
+     "t": 25.873,
+     "fin": 26.36
+    },
+    {
+     "texto": "nuestro:",
+     "t": 26.38,
+     "fin": 27.062
+    },
+    {
+     "texto": "el",
+     "t": 27.082,
+     "fin": 27.167
+    },
+    {
+     "texto": "aguinaldo",
+     "t": 27.187,
+     "fin": 27.614
+    },
+    {
+     "texto": "no",
+     "t": 27.634,
+     "fin": 27.781
+    },
+    {
+     "texto": "es",
+     "t": 27.801,
+     "fin": 27.938
+    },
+    {
+     "texto": "un",
+     "t": 27.958,
+     "fin": 28.052
+    },
+    {
+     "texto": "regalo.",
+     "t": 28.072,
+     "fin": 29.236
+    },
+    {
+     "texto": "Es",
+     "t": 29.256,
+     "fin": 29.389
+    },
+    {
+     "texto": "un",
+     "t": 29.409,
+     "fin": 29.502
+    },
+    {
+     "texto": "derecho.",
+     "t": 29.522,
+     "fin": 29.948
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "texto": "Esto fue Al Grano. Las fuentes están en la descripción.",
+   "ini": 30.898,
+   "fin": 34.299,
+   "palabras": [
+    {
+     "texto": "Esto",
+     "t": 30.895,
+     "fin": 31.111
+    },
+    {
+     "texto": "fue",
+     "t": 31.131,
+     "fin": 31.295
+    },
+    {
+     "texto": "Al",
+     "t": 31.315,
+     "fin": 31.416
+    },
+    {
+     "texto": "Grano.",
+     "t": 31.436,
+     "fin": 32.527
+    },
+    {
+     "texto": "Las",
+     "t": 32.547,
+     "fin": 32.72
+    },
+    {
+     "texto": "fuentes",
+     "t": 32.74,
+     "fin": 33.101
+    },
+    {
+     "texto": "están",
+     "t": 33.121,
+     "fin": 33.409
+    },
+    {
+     "texto": "en",
+     "t": 33.429,
+     "fin": 33.495
+    },
+    {
+     "texto": "la",
+     "t": 33.515,
+     "fin": 33.593
+    },
+    {
+     "texto": "descripción.",
+     "t": 33.613,
+     "fin": 34.299
+    }
+   ]
+  }
+ ]
+}

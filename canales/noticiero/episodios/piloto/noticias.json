@@ -1,0 +1,194 @@
+{
+  "brand": "AL GRANO",
+  "edition": "Piloto 001",
+  "date": "2026-11-30",
+  "cutUTC": "2026-11-30T22:23:29.523Z",
+  "cutLabel": "Corte 15:23 · UTC−7",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 80,
+  "sources": [
+    {
+      "id": "usgs",
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4/executive",
+      "raw": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uei4.geojson",
+      "method": "GeoJSON original descargado, HTTP 200; snapshot adjunto.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "rob",
+      "name": "Observatorio Real de Bélgica",
+      "url": "https://seismologie.be/en/seismology/worldwide-seismicity/earthquake/20261130_0000198",
+      "method": "Contenido indexado de la página científica: contraste de magnitud, fecha y hora; no se descargó su HTML.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "unfccc",
+      "name": "ONU Cambio Climático / UNFCCC",
+      "url": "https://unfccc.int/news/cop31-delivers-important-progress-across-negotiations-and-action-agenda-advancing-implementation-but",
+      "method": "Artículo primario leído completo. Distingue acuerdos parciales y ausencia de Cover Decision.",
+      "published": "2026-11-23"
+    },
+    {
+      "id": "profeco",
+      "name": "Profeco",
+      "url": "https://www.gob.mx/profeco/prensa/black-friday-y-cyber-monday-profeco-orienta-para-hacer-compras-seguras-y-proteger-el-bolsillo",
+      "method": "Contenido indexado del comunicado oficial. Acceso directo al portal devuelve 403; limitación registrada.",
+      "published": "2026-11-26"
+    }
+  ],
+  "news": [
+    {
+      "id": "mexico",
+      "from": 0,
+      "to": 36,
+      "headline": "Sismo en Chiapas",
+      "facts": [
+        "Magnitud 6.8, 30/11/2026 13:36:01 UTC (07:36 hora del centro).",
+        "Geometría del origen preferido del snapshot USGS: longitud -93.598, latitud 16.475."
+      ],
+      "sources": [
+        "usgs",
+        "rob"
+      ],
+      "sensitivity": "Alta: sin chistes, víctimas, daños o alertas inventadas.",
+      "commentary": null
+    },
+    {
+      "id": "mundo",
+      "from": 36,
+      "to": 56,
+      "headline": "COP31: avances y pendientes",
+      "facts": [
+        "Balance publicado por UNFCCC el 23/11/2026.",
+        "Acuerdos en transición justa y otros temas; sin acuerdo en Presidency-Led Cover Decision."
+      ],
+      "sources": [
+        "unfccc"
+      ],
+      "sensitivity": "Humor dirigido al proceso negociador.",
+      "commentary": "La palomita de todo resuelto sigue en pendientes."
+    },
+    {
+      "id": "bolsillo",
+      "from": 56,
+      "to": 76,
+      "headline": "La oferta llega al carrito",
+      "facts": [
+        "Cyber Monday: 30/11/2026.",
+        "Profeco recomienda comparar precios, total con envío y políticas de devolución."
+      ],
+      "sources": [
+        "profeco"
+      ],
+      "sensitivity": "Humor sobre marketing; sin culpar a víctimas de fraude.",
+      "commentary": "Marketing te dice corre; tu billetera puede pedir una segunda opinión."
+    }
+  ],
+  "cues": [
+    {
+      "from": 0,
+      "to": 3.6,
+      "spoken": "Chiapas: un sismo de seis punto ocho.",
+      "text": "Chiapas: un sismo\nde magnitud 6.8."
+    },
+    {
+      "from": 3.6,
+      "to": 8.8,
+      "spoken": "Ocurrió este treinta de noviembre, a las siete treinta y seis, hora del centro.",
+      "text": "30 de noviembre · 07:36\nHora del centro de México."
+    },
+    {
+      "from": 8.8,
+      "to": 15.1,
+      "spoken": "El Servicio Geológico de Estados Unidos y el Observatorio Real de Bélgica coinciden en esos datos.",
+      "text": "USGS y Observatorio Real de Bélgica:\ncoinciden en magnitud y hora."
+    },
+    {
+      "from": 15.1,
+      "to": 20.3,
+      "spoken": "Los parámetros pueden actualizarse; la magnitud no equivale a un balance de daños.",
+      "text": "Los parámetros pueden actualizarse.\nMagnitud ≠ balance de daños."
+    },
+    {
+      "from": 20.3,
+      "to": 26.8,
+      "spoken": "En este corte no añadimos cifras de víctimas o daños que no hemos corroborado.",
+      "text": "Este corte no incluye cifras\nde víctimas o daños sin corroborar."
+    },
+    {
+      "from": 26.8,
+      "to": 33.9,
+      "spoken": "Para indicaciones de seguridad, consulta a las autoridades locales y revisa la fecha de cada reporte.",
+      "text": "Consulta a las autoridades locales.\nRevisa la fecha de cada reporte."
+    },
+    {
+      "from": 33.9,
+      "to": 36,
+      "spoken": "Seguimos con el panorama mundial.",
+      "text": "Ahora, el panorama mundial."
+    },
+    {
+      "from": 36,
+      "to": 41.5,
+      "spoken": "La COP treinta y uno logró acuerdos en transición justa y otros temas.",
+      "text": "COP31: acuerdos en transición justa\ny otros temas."
+    },
+    {
+      "from": 41.5,
+      "to": 46.6,
+      "spoken": "Pero no en la decisión general de su presidencia.",
+      "text": "Sin acuerdo en la decisión general\nde la presidencia."
+    },
+    {
+      "from": 46.6,
+      "to": 50.5,
+      "spoken": "Así lo informó la ONU el veintitrés de noviembre.",
+      "text": "Balance de la ONU:\n23 de noviembre de 2026."
+    },
+    {
+      "from": 50.5,
+      "to": 56,
+      "spoken": "Hubo avances; la palomita de «todo resuelto» sigue en pendientes.",
+      "text": "Hubo avances. «Todo resuelto»\nsigue en pendientes."
+    },
+    {
+      "from": 56,
+      "to": 59.8,
+      "spoken": "Y este treinta de noviembre es Cyber Monday.",
+      "text": "30 de noviembre:\nCyber Monday."
+    },
+    {
+      "from": 59.8,
+      "to": 65.6,
+      "spoken": "Profeco recomienda comparar precios y revisar el total con envío.",
+      "text": "Profeco: compara precios\ny revisa el total con envío."
+    },
+    {
+      "from": 65.6,
+      "to": 69,
+      "spoken": "También las políticas de devolución.",
+      "text": "Revisa también las políticas\nde devolución."
+    },
+    {
+      "from": 69,
+      "to": 72,
+      "spoken": "El precio que importa es el del carrito completo.",
+      "text": "El precio que importa:\nel del carrito completo."
+    },
+    {
+      "from": 72,
+      "to": 76,
+      "spoken": "Marketing te dice «corre»; tu billetera puede pedir una segunda opinión.",
+      "text": "Marketing: «¡corre!».\nTu billetera: «segunda opinión»."
+    },
+    {
+      "from": 76,
+      "to": 80,
+      "spoken": "Esto fue Al Grano. Fecha y fuentes en la descripción.",
+      "text": "AL GRANO\nFecha y fuentes en la descripción."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "voz": "Microsoft Sabina Desktop",
+  "rates": [1],
+  "lineas": [
+    {"id": "abre", "texto": "La letra chiquita del aguinaldo."},
+    {"id": "ley", "texto": "La Ley Federal del Trabajo dice que te lo deben pagar antes del veinte de diciembre."},
+    {"id": "monto", "texto": "Y que son, por lo menos, quince días de salario."},
+    {"id": "detalle", "texto": "Pero hay un detalle que casi nadie lee."},
+    {"id": "proporcional", "texto": "Si no trabajaste el año completo, te toca la parte proporcional."},
+    {"id": "renuncia", "texto": "Aunque ya no trabajes ahí: si renunciaste o te despidieron, también te toca."},
+    {"id": "reclamo", "texto": "Y si no te lo pagan, tienes un año para reclamarlo."},
+    {"id": "comentario", "texto": "Comentario nuestro: el aguinaldo no es un regalo. Es un derecho."},
+    {"id": "cierre", "texto": "Esto fue Al Grano. Las fuentes están en la descripción."}
+  ]
+}

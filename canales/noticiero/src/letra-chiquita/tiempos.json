@@ -1,0 +1,401 @@
+{
+ "total": 29.845,
+ "lineas": [
+  {
+   "id": "abre",
+   "texto": "Esta es la letra chiquita del Cyber Monday.",
+   "ini": 0.9,
+   "fin": 2.935,
+   "palabras": [
+    {
+     "texto": "Esta",
+     "t": 0.894,
+     "fin": 1.142
+    },
+    {
+     "texto": "es",
+     "t": 1.162,
+     "fin": 1.252
+    },
+    {
+     "texto": "la",
+     "t": 1.272,
+     "fin": 1.345
+    },
+    {
+     "texto": "letra",
+     "t": 1.365,
+     "fin": 1.631
+    },
+    {
+     "texto": "chiquita",
+     "t": 1.651,
+     "fin": 2.054
+    },
+    {
+     "texto": "del",
+     "t": 2.075,
+     "fin": 2.195
+    },
+    {
+     "texto": "Cyber",
+     "t": 2.215,
+     "fin": 2.551
+    },
+    {
+     "texto": "Monday.",
+     "t": 2.571,
+     "fin": 2.935
+    }
+   ]
+  },
+  {
+   "id": "fuente",
+   "texto": "Antes de la venta, Profeco publicó recomendaciones para comprar en línea.",
+   "ini": 3.485,
+   "fin": 7.344,
+   "palabras": [
+    {
+     "texto": "Antes",
+     "t": 3.48,
+     "fin": 3.739
+    },
+    {
+     "texto": "de",
+     "t": 3.759,
+     "fin": 3.816
+    },
+    {
+     "texto": "la",
+     "t": 3.836,
+     "fin": 3.92
+    },
+    {
+     "texto": "venta,",
+     "t": 3.94,
+     "fin": 4.565
+    },
+    {
+     "texto": "Profeco",
+     "t": 4.585,
+     "fin": 5.054
+    },
+    {
+     "texto": "publicó",
+     "t": 5.074,
+     "fin": 5.469
+    },
+    {
+     "texto": "recomendaciones",
+     "t": 5.489,
+     "fin": 6.301
+    },
+    {
+     "texto": "para",
+     "t": 6.321,
+     "fin": 6.499
+    },
+    {
+     "texto": "comprar",
+     "t": 6.519,
+     "fin": 6.896
+    },
+    {
+     "texto": "en",
+     "t": 6.916,
+     "fin": 6.981
+    },
+    {
+     "texto": "línea.",
+     "t": 7.001,
+     "fin": 7.344
+    }
+   ]
+  },
+  {
+   "id": "uno",
+   "texto": "Primero: compara precios antes de pagar.",
+   "ini": 8.044,
+   "fin": 10.27,
+   "palabras": [
+    {
+     "texto": "Primero:",
+     "t": 8.004,
+     "fin": 8.696
+    },
+    {
+     "texto": "compara",
+     "t": 8.716,
+     "fin": 9.09
+    },
+    {
+     "texto": "precios",
+     "t": 9.11,
+     "fin": 9.525
+    },
+    {
+     "texto": "antes",
+     "t": 9.545,
+     "fin": 9.797
+    },
+    {
+     "texto": "de",
+     "t": 9.817,
+     "fin": 9.879
+    },
+    {
+     "texto": "pagar.",
+     "t": 9.899,
+     "fin": 10.27
+    }
+   ]
+  },
+  {
+   "id": "dos",
+   "texto": "Segundo: revisa el total con envío. El precio que importa es el del carrito completo.",
+   "ini": 10.87,
+   "fin": 16.115,
+   "palabras": [
+    {
+     "texto": "Segundo:",
+     "t": 10.846,
+     "fin": 11.608
+    },
+    {
+     "texto": "revisa",
+     "t": 11.628,
+     "fin": 12.014
+    },
+    {
+     "texto": "el",
+     "t": 12.034,
+     "fin": 12.1
+    },
+    {
+     "texto": "total",
+     "t": 12.12,
+     "fin": 12.464
+    },
+    {
+     "texto": "con",
+     "t": 12.484,
+     "fin": 12.649
+    },
+    {
+     "texto": "envío.",
+     "t": 12.669,
+     "fin": 13.762
+    },
+    {
+     "texto": "El",
+     "t": 13.782,
+     "fin": 13.865
+    },
+    {
+     "texto": "precio",
+     "t": 13.885,
+     "fin": 14.215
+    },
+    {
+     "texto": "que",
+     "t": 14.235,
+     "fin": 14.33
+    },
+    {
+     "texto": "importa",
+     "t": 14.35,
+     "fin": 14.755
+    },
+    {
+     "texto": "es",
+     "t": 14.775,
+     "fin": 14.905
+    },
+    {
+     "texto": "el",
+     "t": 14.925,
+     "fin": 15.008
+    },
+    {
+     "texto": "del",
+     "t": 15.028,
+     "fin": 15.153
+    },
+    {
+     "texto": "carrito",
+     "t": 15.173,
+     "fin": 15.536
+    },
+    {
+     "texto": "completo.",
+     "t": 15.556,
+     "fin": 16.115
+    }
+   ]
+  },
+  {
+   "id": "tres",
+   "texto": "Y tercero: lee la política de devolución.",
+   "ini": 16.715,
+   "fin": 19.08,
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 16.704,
+     "fin": 16.755
+    },
+    {
+     "texto": "tercero:",
+     "t": 16.775,
+     "fin": 17.52
+    },
+    {
+     "texto": "lee",
+     "t": 17.54,
+     "fin": 17.7
+    },
+    {
+     "texto": "la",
+     "t": 17.72,
+     "fin": 17.813
+    },
+    {
+     "texto": "política",
+     "t": 17.833,
+     "fin": 18.308
+    },
+    {
+     "texto": "de",
+     "t": 18.328,
+     "fin": 18.401
+    },
+    {
+     "texto": "devolución.",
+     "t": 18.421,
+     "fin": 19.08
+    }
+   ]
+  },
+  {
+   "id": "comentario",
+   "texto": "Comentario nuestro: el letrero grita corre; la letra chiquita dice calma.",
+   "ini": 20.03,
+   "fin": 24.061,
+   "palabras": [
+    {
+     "texto": "Comentario",
+     "t": 20.002,
+     "fin": 20.485
+    },
+    {
+     "texto": "nuestro:",
+     "t": 20.505,
+     "fin": 21.202
+    },
+    {
+     "texto": "el",
+     "t": 21.222,
+     "fin": 21.292
+    },
+    {
+     "texto": "letrero",
+     "t": 21.312,
+     "fin": 21.655
+    },
+    {
+     "texto": "grita",
+     "t": 21.675,
+     "fin": 21.944
+    },
+    {
+     "texto": "corre;",
+     "t": 21.964,
+     "fin": 22.571
+    },
+    {
+     "texto": "la",
+     "t": 22.591,
+     "fin": 22.707
+    },
+    {
+     "texto": "letra",
+     "t": 22.727,
+     "fin": 22.989
+    },
+    {
+     "texto": "chiquita",
+     "t": 23.009,
+     "fin": 23.405
+    },
+    {
+     "texto": "dice",
+     "t": 23.425,
+     "fin": 23.654
+    },
+    {
+     "texto": "calma.",
+     "t": 23.674,
+     "fin": 24.061
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "texto": "Esto fue Al Grano. La fuente está en la descripción.",
+   "ini": 25.011,
+   "fin": 28.245,
+   "palabras": [
+    {
+     "texto": "Esto",
+     "t": 25.009,
+     "fin": 25.225
+    },
+    {
+     "texto": "fue",
+     "t": 25.245,
+     "fin": 25.408
+    },
+    {
+     "texto": "Al",
+     "t": 25.428,
+     "fin": 25.529
+    },
+    {
+     "texto": "Grano.",
+     "t": 25.549,
+     "fin": 26.641
+    },
+    {
+     "texto": "La",
+     "t": 26.661,
+     "fin": 26.765
+    },
+    {
+     "texto": "fuente",
+     "t": 26.785,
+     "fin": 27.093
+    },
+    {
+     "texto": "está",
+     "t": 27.113,
+     "fin": 27.363
+    },
+    {
+     "texto": "en",
+     "t": 27.383,
+     "fin": 27.453
+    },
+    {
+     "texto": "la",
+     "t": 27.473,
+     "fin": 27.545
+    },
+    {
+     "texto": "descripción.",
+     "t": 27.565,
+     "fin": 28.245
+    }
+   ]
+  }
+ ]
+}

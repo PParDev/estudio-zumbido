@@ -1,0 +1,2 @@
+@echo off
+powershell -NoProfile -ExecutionPolicy Bypass -Command ". '%~dp0local-env.ps1'; & '%~dp0.tools\node\node.exe' '.\node_modules\@remotion\cli\remotion-cli.js' studio src/index.ts --browser-executable '%~dp0.tools\browser\chrome-headless-shell.exe'"

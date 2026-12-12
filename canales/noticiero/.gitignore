@@ -1,0 +1,18 @@
+node_modules
+.env
+
+# Node, npm, Chromium y FFmpeg portátiles (~800 MB) y cachés: se quedan solo en esta máquina
+.tools/
+cache/
+config/npm-global
+
+# Renders, revisiones y audio generado (se regeneran)
+renders/
+qa/
+audio/
+public/*.wav
+public/**/*.wav
+
+# Imágenes de personajes hechas con generador de imágenes y sus prompts (traen rutas de otra máquina)
+propuestas/
+public/**/*.png

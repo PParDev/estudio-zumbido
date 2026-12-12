@@ -1,0 +1,13 @@
+{
+  "voz": "Microsoft Sabina Desktop",
+  "rates": [1],
+  "lineas": [
+    {"id": "abre", "texto": "Esta es la letra chiquita del Cyber Monday."},
+    {"id": "fuente", "texto": "Antes de la venta, Profeco publicó recomendaciones para comprar en línea."},
+    {"id": "uno", "texto": "Primero: compara precios antes de pagar."},
+    {"id": "dos", "texto": "Segundo: revisa el total con envío. El precio que importa es el del carrito completo."},
+    {"id": "tres", "texto": "Y tercero: lee la política de devolución."},
+    {"id": "comentario", "texto": "Comentario nuestro: el letrero grita corre; la letra chiquita dice calma."},
+    {"id": "cierre", "texto": "Esto fue Al Grano. La fuente está en la descripción."}
+  ]
+}
