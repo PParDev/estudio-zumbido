@@ -1,0 +1,46 @@
+// Guion: resumen de "24 HORAS COMIENDO DE ESTACIÓN DE SERVICIO" (CWu6nhWfOdE), escrito el 2026-12-08.
+// Ruta por gasolineras; la voz no nombra marcas. Cada objeto en una sola línea sin llaves internas.
+import type { Linea } from '../../shared/guion';
+
+export const TITULO = 'COMIDA DE GASOLINERA';
+
+export const LINES: Linea[] = [
+  { file: 'f01', text: 'Alejo y sus amigos pasan veinticuatro horas comiendo solo lo que vendan en las gasolineras. Desde el desayuno hasta la cena.', pause: 0.2 },
+  { file: 'f02', text: 'En la primera eligen waffles con pollo, donas, galletas con jamón y queso, y fruta.', pause: 0.1 },
+  { file: 'f03', text: 'Luego encuentran una máquina de bebidas heladas y, obviamente, mezclan todos los colores.', pause: 0.1 },
+  { file: 'oA', text: '«Estamos haciendo la bebida número uno del mundo.»', pause: 0.2, original: [211.06, 2.66] },
+  { file: 'f04', text: 'La fruta les llega con chile en polvo, y no todos quedan convencidos.', pause: 0.1 },
+  { file: 'oB', text: '«Siento que estoy dañando mi sandía.»', pause: 0.2, original: [139.66, 1.91] },
+  { file: 'g01', text: 'Mientras tanto, otra máquina les deja mezclar todos los refrescos en un solo vaso, hasta que casi se desborda.', pause: 0.1 },
+  { file: 'h01', text: 'En esa parada también hay peluches de personajes de videojuegos, y se pelean por adivinar quién es cada uno.', pause: 0.1 },
+  { file: 'f05', text: 'También compran juguetes: un huevo de pascua que debía traer un pato o un conejo. Apuestan.', pause: 0.1 },
+  { file: 'oC', text: '«Salieron los dos.»', pause: 0.2, original: [298.34, 1.04] },
+  { file: 'g02', text: 'Después prueban huevos cocidos de la tienda, una torre de donas y sándwiches hechos con galletas.', pause: 0.1 },
+  { file: 'f06', text: 'En la segunda parada hay carne seca, pizza y cereales de personajes, que se disputan a piedra, papel o tijera.', pause: 0.1 },
+  { file: 'oD', text: '«¿Por qué a todos le ponen canela?»', pause: 0.2, original: [397.28, 2.26] },
+  { file: 'f07', text: 'Abren sobres de cartas buscando al famoso ratón amarillo, y les salen puros desconocidos.', pause: 0.1 },
+  { file: 'oE', text: '«Nos estafaron.»', pause: 0.2, original: [437.62, 3.58] },
+  { file: 'g03', text: 'También hay pizza, y alguien se la roba al que la eligió porque se ve demasiado buena.', pause: 0.1 },
+  { file: 'f08', text: 'Luego arman carreras con carritos de juguete. Uno hasta quiere cargarle gasolina de verdad.', pause: 0.1 },
+  { file: 'oF', text: '«Vengo a cargar combustible.»', pause: 0.2, original: [522.14, 1.82] },
+  { file: 'g04', text: 'Para el postre prueban un rojo tan intenso que uno dice sentir que está flotando, y un perro caliente bien picante.', pause: 0.1 },
+  { file: 'h02', text: 'Un chicle largo que mide más que Alejo se convierte en competencia para ver quién se lo come primero.', pause: 0.1 },
+  { file: 'f09', text: 'En la tercera se sirven pizza, se preparan sus propios helados con chispas y prueban refrescos congelados.', pause: 0.1 },
+  { file: 'oG', text: '«Es demasiado divertido hacer tu propio helado.»', pause: 0.2, original: [626.72, 2.46] },
+  { file: 'g05', text: 'Eligen entre un montón de sabores, ponen chocolate y confites, y llenan los vasos de bebida congelada.', pause: 0.1 },
+  { file: 'f10', text: 'Después, golosinas rarísimas: espuma comestible, dulces que truenan y un aerosol muy ácido.', pause: 0.1 },
+  { file: 'oH', text: '«Me pusiste en todos los lugares menos la boca.»', pause: 0.2, original: [757.58, 2.36] },
+  { file: 'f11', text: 'La revancha de los carritos no sale bien: uno ni siquiera arranca.', pause: 0.1 },
+  { file: 'oI', text: '«Vos fundiste el motor porque le pusiste diésel.»', pause: 0.2, original: [789.14, 2.71] },
+  { file: 'f12', text: 'La siguiente parada parece de otra época, de madera y en medio de la nada. Ahí venden pepinillos gigantes.', pause: 0.1 },
+  { file: 'g06', text: 'Se llevan bebidas de mango, tamarindo, toronja y otras que ni conocen, además de galletas rellenas.', pause: 0.1 },
+  { file: 'f13', text: 'Cada quien tiene que comerse uno sin elegir sabor. Hay de ajo, ácido y picante.', pause: 0.1 },
+  { file: 'oJ', text: '«Chicos, esto es horrible.»', pause: 0.2, original: [993.26, 2.94] },
+  { file: 'g07', text: 'Y las botanas tampoco se salvan: unas pican, otras saben dulce y salado al mismo tiempo.', pause: 0.1 },
+  { file: 'f14', text: 'Cae la noche y entran a la última, listos para cenar. Hay muñecos, carritos y dulces… pero comida, no.', pause: 0.1 },
+  { file: 'oK', text: '«Encontramos de todo menos comida.»', pause: 0.2, original: [1013, 1.59] },
+  { file: 'f15', text: 'Así que terminan abriendo figuras sorpresa y adivinando cuál saldrá.', pause: 0.1 },
+  { file: 'g08', text: 'Salen personajes de películas, un cerdito alcancía y princesas, y alguien presume de adivinarlas todas.', pause: 0.1 },
+  { file: 'oL', text: '«¡Me tocó la sirenita!»', pause: 0.2, original: [1100.92, 2.42] },
+  { file: 'f16', text: '¿Tú qué habrías comprado primero?', pause: 0.5, comentario: true },
+];

@@ -1,0 +1,55 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/CONSTRUI MINECRAFT EN LA VIDA REAL !! [0D7c-EQfJm0].mp4",
+  "carpeta": "corto-hospital",
+  "nota": "Corto de minecraft-real. f03 es la pausa (una captura).",
+  "tomas": {
+    "f01": [
+      [
+        724
+      ],
+      [
+        736
+      ],
+      [
+        760
+      ],
+      [
+        772
+      ],
+      [
+        788
+      ]
+    ],
+    "f02": [
+      [
+        846
+      ],
+      [
+        850.8
+      ]
+    ],
+    "f03": [
+      [
+        855.6
+      ]
+    ],
+    "f04": [
+      [
+        858,
+        2.5
+      ],
+      [
+        860.4
+      ]
+    ],
+    "f05": [
+      [
+        865.2
+      ],
+      [
+        867.6
+      ]
+    ]
+  },
+  "foco": {}
+}

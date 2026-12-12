@@ -1,0 +1,46 @@
+// Guion: resumen de "EL MEJOR BUNKER DE LEGO GANA" (c5hSBXccsDc), escrito el 2026-12-08.
+// La voz no nombra la marca. Se omite el sorteo (0:55–1:04). Cada objeto en una sola línea sin llaves internas.
+import type { Linea } from '../../shared/guion';
+
+export const TITULO = 'GUERRA DE BÚNKERES';
+
+export const LINES: Linea[] = [
+  { file: 'f01', text: 'Dos equipos compiten por armar el mejor búnker de bloques. Y desde el primer minuto planean atacar al de enfrente.', pause: 0.2 },
+  { file: 'oA', text: '«¿A quién van a atacar ustedes, eh?»', pause: 0.2, original: [40.8, 3.69] },
+  { file: 'g01', text: 'Eligen colores uno por uno, y cuando no hay rosa se tienen que conformar con rojo.', pause: 0.1 },
+  { file: 'f02', text: 'Unos quieren puerta, ventanas y un patio lleno de animales. Los otros, un castillo gigante con torres.', pause: 0.1 },
+  { file: 'oB', text: '«¡Nuestro búnker!»', pause: 0.2, original: [90.3, 1.86] },
+  { file: 'g02', text: 'Reconstruyen y siguen con las ventanas, buscando el lugar perfecto para espiar a sus rivales sin que se note.', pause: 0.1 },
+  { file: 'h01', text: 'Mientras unos construyen en serio, otros se dedican a molestar y a robar piezas del lado contrario.', pause: 0.1 },
+  { file: 'f03', text: 'Hasta discuten dónde poner el baño, para poder vigilar desde el inodoro.', pause: 0.1, comentario: true },
+  { file: 'f04', text: 'Luego intercambian regalos: un duende que se desarma y un dragón que en realidad es un caballo de Troya.', pause: 0.1 },
+  { file: 'g03', text: 'Del otro lado van haciendo escritorio y jardinera, convencidos de que ya son ingenieros de búnkeres.', pause: 0.1 },
+  { file: 'oC', text: '«Es de poca calidad como su búnker.»', pause: 0.2, original: [170.66, 2.53] },
+  { file: 'f05', text: 'El otro equipo arma un dragón de verdad, y deciden robárselo.', pause: 0.1 },
+  { file: 'oD', text: '«Nos están robando el dragón.»', pause: 0.2, original: [258.04, 2.08] },
+  { file: 'g04', text: 'En el forcejeo el dragón se rompe y solo logran quedarse con la cabeza.', pause: 0.1 },
+  { file: 'f06', text: 'Después compiten armando animales. Salen un tucán, un gato, un pollo gigante y un unicornio que se cae a pedazos.', pause: 0.1 },
+  { file: 'oE', text: '«Chicos, esto es demasiado difícil.»', pause: 0.2, original: [342.02, 2.16] },
+  { file: 'g05', text: 'Cuando lo logran, descubren que el otro equipo tiene uno casi igual, y deciden que sean mamá e hijo.', pause: 0.1 },
+  { file: 'h02', text: 'Nadie quiere ceder, y las discusiones se vuelven cada vez más largas hasta que alguien propone una votación.', pause: 0.1 },
+  { file: 'f07', text: 'Cada búnker presume lo suyo: computadora, chimenea, flores y repisas. Y todos dicen que el otro les copia.', pause: 0.1 },
+  { file: 'oF', text: '«Eso ni siquiera es de verdad, eso no calienta.»', pause: 0.2, original: [418.3, 2.39] },
+  { file: 'f08', text: 'Con un juego de bolos como distracción, desaparecen el gato y el pollo.', pause: 0.1 },
+  { file: 'g06', text: 'Para recuperarse del golpe, arman una cerca alrededor, aunque el gato ya perdió un ojo en la mudanza.', pause: 0.1 },
+  { file: 'f09', text: 'Luego viene la pelea por el patio. Un equipo marca su cerca y dice que todo es suyo.', pause: 0.1 },
+  { file: 'oG', text: '«La propiedad privada es sagrada.»', pause: 0.2, original: [498.58, 2] },
+  { file: 'f10', text: 'Lo resuelven con una batalla de espadas de bloques. Quien gane se queda el terreno.', pause: 0.1 },
+  { file: 'oH', text: '«Nadie se quedará con mi terreno.»', pause: 0.2, original: [534.1, 2.22] },
+  { file: 'g07', text: 'Después de la batalla, el territorio queda repartido y a unos casi no les dejan patio.', pause: 0.1 },
+  { file: 'h03', text: 'Cuando al fin se calman, se visitan, se felicitan y se regalan cosas que luego intentan robarse.', pause: 0.1 },
+  { file: 'f11', text: 'Para el techo, teja por teja, hasta le piden ayuda al pollo.', pause: 0.1 },
+  { file: 'oI', text: '«Por el poder del pollo.»', pause: 0.2, original: [588.78, 1.88] },
+  { file: 'f12', text: 'Terminan con muebles, mesa de noche y una cama que no aguanta mucho.', pause: 0.1 },
+  { file: 'oJ', text: '«Es una cama un poco inestable, pero cómoda.»', pause: 0.2, original: [619.54, 2.61] },
+  { file: 'f13', text: 'Al visitarse, descubren que el castillo tiene trono, baño y hasta un cuadro famoso hecho de piezas.', pause: 0.1 },
+  { file: 'g08', text: 'El primer equipo presume su patio enorme, la puerta principal y su zona de computadora.', pause: 0.1 },
+  { file: 'oK', text: '«Está lindo su búnker.»', pause: 0.2, original: [709.08, 5.38] },
+  { file: 'f14', text: 'De noche dejan al pollo vigilando, pero alguien se mete a recuperar al gato.', pause: 0.1 },
+  { file: 'oL', text: '«El pollo estaba peleando con el gato.»', pause: 0.2, original: [763, 2.33] },
+  { file: 'f15', text: '¿En cuál de los dos búnkeres te habrías quedado?', pause: 0.5, comentario: true },
+];

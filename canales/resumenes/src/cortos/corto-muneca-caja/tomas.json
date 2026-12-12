@@ -1,0 +1,57 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/LA HIJA DE LA MUÑECA [a2D8Hd9y0LU].mp4",
+  "carpeta": "corto-muneca-caja",
+  "nota": "Corto de hija-muneca. f03 es la pausa (una captura).",
+  "tomas": {
+    "f01": [
+      [
+        396
+      ],
+      [
+        404
+      ],
+      [
+        412
+      ],
+      [
+        428,
+        3
+      ]
+    ],
+    "f02": [
+      [
+        668
+      ],
+      [
+        680
+      ],
+      [
+        704,
+        2
+      ]
+    ],
+    "f03": [
+      [
+        706.8
+      ]
+    ],
+    "f04": [
+      [
+        708.4,
+        3
+      ],
+      [
+        711
+      ]
+    ],
+    "f05": [
+      [
+        713.8
+      ],
+      [
+        715.2
+      ]
+    ]
+  },
+  "foco": {}
+}

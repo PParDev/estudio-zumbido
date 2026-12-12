@@ -1,0 +1,10 @@
+{
+  "imagen": "imagenes/cajas-navidad/f01-2.jpg",
+  "foco": 0.5,
+  "lineas": [
+    "Santa abre",
+    "sus regalos"
+  ],
+  "resalta": 1,
+  "etiqueta": "¡Cajas de Navidad!"
+}

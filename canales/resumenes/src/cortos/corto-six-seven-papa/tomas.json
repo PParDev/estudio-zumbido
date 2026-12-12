@@ -1,0 +1,41 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/EL PAYASO SIX SEVEN [HsXybAF3cgQ].mp4",
+  "carpeta": "corto-six-seven-papa",
+  "nota": "Corto de payaso-six-seven. f03 es la pausa (una captura).",
+  "tomas": {
+    "f01": [
+      [
+        152
+      ],
+      [
+        157,
+        3
+      ],
+      [
+        16
+      ]
+    ],
+    "f02": [
+      [
+        574
+      ],
+      [
+        576.6
+      ]
+    ],
+    "f03": [
+      [
+        579.2
+      ]
+    ],
+    "f04": [
+      [
+        585.7
+      ],
+      [
+        588
+      ]
+    ]
+  },
+  "foco": {}
+}

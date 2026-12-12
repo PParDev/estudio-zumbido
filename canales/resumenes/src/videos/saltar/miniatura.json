@@ -1,0 +1,10 @@
+{
+  "imagen": "imagenes/saltar/g04-0.jpg",
+  "foco": 0.5,
+  "lineas": [
+    "No dejes",
+    "de saltar"
+  ],
+  "resalta": 1,
+  "etiqueta": "El último gana $1000"
+}

@@ -1,0 +1,41 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/CONSTRUI MINECRAFT EN LA VIDA REAL !! [0D7c-EQfJm0].mp4",
+  "carpeta": "corto-montana-rusa",
+  "nota": "Corto de minecraft-real. f03 es la pausa (una captura).",
+  "tomas": {
+    "f01": [
+      [
+        668
+      ],
+      [
+        690
+      ],
+      [
+        693
+      ]
+    ],
+    "f02": [
+      [
+        696,
+        2
+      ],
+      [
+        699
+      ]
+    ],
+    "f03": [
+      [
+        700.5
+      ]
+    ],
+    "f04": [
+      [
+        702
+      ],
+      [
+        694.5
+      ]
+    ]
+  },
+  "foco": {}
+}

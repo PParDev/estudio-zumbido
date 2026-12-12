@@ -1,0 +1,11 @@
+{
+  "imagen": "imagenes/piscina-pelotas/f01-2.jpg",
+  "foco": 0.5,
+  "lineas": [
+    "El último",
+    "en salir gana",
+    "$1000"
+  ],
+  "resalta": 2,
+  "etiqueta": "¿Quién aguanta más?"
+}

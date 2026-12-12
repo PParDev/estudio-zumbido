@@ -1,0 +1,17 @@
+{
+  "imagen": "imagenes/piscina-caliente/f05-1.jpg",
+  "foco": 0.5,
+  "imagen2": "imagenes/piscina-caliente/f10-1.jpg",
+  "foco2": 0.5,
+  "lineas": [
+    "Piscina",
+    "fría",
+    "caliente"
+  ],
+  "colores": [
+    "#FFD23F",
+    "#7FD8FF",
+    "#FF5A3C"
+  ],
+  "etiqueta": "24 horas"
+}

@@ -1,0 +1,47 @@
+// Guion: resumen de "24 HORAS EN MANSIÓN DE GOLOSINAS" (WFluigyNCqk), escrito el 2026-12-08.
+// Recorrido por habitaciones de dulces; la voz no nombra marcas. Cada objeto en una sola línea sin llaves internas.
+import type { Linea } from '../../shared/guion';
+
+export const TITULO = '24 HORAS ENTRE DULCES';
+
+export const LINES: Linea[] = [
+  { file: 'f01', text: 'Alejo y sus amigos pasan veinticuatro horas en una mansión de golosinas. Y desde la sala ya hay una máquina de garra llena de dulces.', pause: 0.2 },
+  { file: 'oA', text: '«¡Ay, agarré un montón!»', pause: 0.2, original: [12.86, 2.66] },
+  { file: 'g01', text: 'La sala también tiene una mesa de hockey con una forma rarísima, y ahí empieza la primera revancha.', pause: 0.1 },
+  { file: 'f02', text: 'Con tantos chicles, alguien lanza el reto: ver quién infla el globo más grande. Mezclan sabores y se llenan la boca.', pause: 0.1 },
+  { file: 'oB', text: '«Esa sí va a ser una burbuja grande de chicles.»', pause: 0.2, original: [62.68, 2.47] },
+  { file: 'f03', text: 'Luego juegan a las escondidas con un muñeco, y sospechan que alguien estuvo espiando.', pause: 0.1 },
+  { file: 'oC', text: '«Es un tramposo.»', pause: 0.2, original: [158.9, 1.25] },
+  { file: 'g02', text: 'Después toca adivinar dónde quedó escondido, abriendo y revisando por todos lados hasta dar con él.', pause: 0.1 },
+  { file: 'f04', text: 'La siguiente habitación es de galletas con crema: hasta la mesita de noche es una torre de galletas.', pause: 0.1 },
+  { file: 'f05', text: 'Ahí arman un jardín comestible, con galleta como tierra y gomitas como gusanos.', pause: 0.1 },
+  { file: 'g03', text: 'Prueban de todo: galletas con sabor a pastel, otras con forma de huevos de pascua y rellenos de colores que no esperaban.', pause: 0.1 },
+  { file: 'oD', text: '«Realmente se ve como tierra.»', pause: 0.2, original: [227.52, 1.46] },
+  { file: 'f06', text: 'Y prueban galletas con superhéroes, aunque nadie sabe muy bien quién es quién.', pause: 0.1, comentario: true },
+  { file: 'oE', text: '«Chicos, no sabemos de superhéroes.»', pause: 0.2, original: [256.94, 1.79] },
+  { file: 'f07', text: 'Después miden un chicle larguísimo y compiten por comérselo primero.', pause: 0.1 },
+  { file: 'oF', text: '«Ya no me entra más en la boca.»', pause: 0.2, original: [295.02, 3.42] },
+  { file: 'f08', text: 'En el cuarto de los chocolates de colores encuentran unos gigantes, rellenos de mantequilla de maní y de pretzel.', pause: 0.1 },
+  { file: 'g04', text: 'Cada quien tiene su favorito: unos prefieren los gigantes y otros los pequeñitos, porque te puedes meter un montón de una vez.', pause: 0.1 },
+  { file: 'f09', text: 'Entonces aparece la joya de la casa: una habitación enorme de algodón de azúcar, con baño y jacuzzi. Todos la quieren.', pause: 0.1 },
+  { file: 'oG', text: '«Esta habitación es mía.»', pause: 0.2, original: [385.06, 3.09] },
+  { file: 'f10', text: 'La decisión se juega en retos de feria. Hay empate, reclamos y desempate.', pause: 0.1 },
+  { file: 'g05', text: 'Quien se queda con la habitación celebra comiendo algodón de azúcar, que además puede estirarse como si fuera una serpiente.', pause: 0.1 },
+  { file: 'f11', text: 'Luego llega la habitación de los refrescos, con un teléfono que suena y un señor muy enojón al otro lado.', pause: 0.1 },
+  { file: 'oH', text: '«¿Quieres pelea? ¡Agárrate una almohada!»', pause: 0.2, original: [530.98, 2.72] },
+  { file: 'f12', text: 'Termina en guerra de almohadas. Y después, a adivinar qué refresco es cada uno sin ver.', pause: 0.1 },
+  { file: 'g06', text: 'Aciertan varios a la primera, hasta que les sirven una mezcla que nadie puede reconocer.', pause: 0.1 },
+  { file: 'oI', text: '«A esto le pusieron menta.»', pause: 0.2, original: [578.2, 1.27] },
+  { file: 'f13', text: 'Siguiente reto: cada quien decora el pastel de cumpleaños del otro, y los demás votan.', pause: 0.1 },
+  { file: 'g07', text: 'Uno lo llena de rosa, torrecitas y brillos. El otro le pone velas, chispas y hasta el nombre escrito con letras.', pause: 0.1 },
+  { file: 'oJ', text: '«Esta tuvo dos votos, así que gané.»', pause: 0.2, original: [669.42, 2.78] },
+  { file: 'f14', text: 'La mansión hasta tiene cine, con asientos que se hacen cama y palomitas de sabores raros.', pause: 0.1 },
+  { file: 'f15', text: 'En el spa de chocolate prometen muy buenos masajes. No exactamente.', pause: 0.1, comentario: true },
+  { file: 'oK', text: '«Ahora quedé con más dolor de espalda.»', pause: 0.2, original: [733.36, 2.38] },
+  { file: 'f16', text: 'La habitación extraterrestre tiene dulces rarísimos, paletas de planetas y burbujas que deciden quién se vuelve alienígena.', pause: 0.1 },
+  { file: 'g08', text: 'Y al final aparece un huevo gelatinoso que, según ellos, trae un alienígena de verdad adentro.', pause: 0.1 },
+  { file: 'oL', text: '«Por suerte soy un terrícola.»', pause: 0.2, original: [790.54, 2] },
+  { file: 'f17', text: 'Al llegar la noche, se pelean otra vez por dónde dormir.', pause: 0.1 },
+  { file: 'oM', text: '«Me robó mi habitación.»', pause: 0.2, original: [830.08, 3.46] },
+  { file: 'f18', text: '¿Y tú en qué habitación te habrías quedado a dormir?', pause: 0.5, comentario: true },
+];

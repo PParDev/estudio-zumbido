@@ -22,7 +22,7 @@ const QWEN = 'C:\\dev\\estudio-zumbido\\herramientas\\qwen3tts';
 const REF = 'C:\\dev\\estudio-zumbido\\herramientas\\chatterbox\\referencia\\plancton_ref.wav';
 
 // Frases del narrador desde script.ts (una por línea, sin llaves internas). Los momentos originales no llevan voz.
-const fuente = fs.readFileSync(path.join('src', 'videos', video, 'script.ts'), 'utf8');
+const fuente = fs.readFileSync(path.join('src', video.startsWith('corto-') ? 'cortos' : 'videos', video, 'script.ts'), 'utf8');
 const lineas = [];
 for (const linea of fuente.split('\n')) {
   const m = linea.match(/^\s*\{\s*file:\s*'([^']+)',\s*text:\s*'((?:[^'\\]|\\.)*)'(.*)\},?\s*$/);

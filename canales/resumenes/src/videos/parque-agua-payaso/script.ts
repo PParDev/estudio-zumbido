@@ -1,0 +1,45 @@
+// Guion: resumen de "VISITAMOS EL PARQUE DE AGUA DEL PAYASO" (vBPaNWrsJp8), escrito el 2026-12-10. Saga de la creadora.
+// El original trae subtítulos quemados: se usa recorteAbajo. Se omite el pedido de like (1:41–1:58). Cada objeto en una sola línea.
+import type { Linea } from '../../shared/guion';
+
+export const TITULO = 'EL PARQUE DE AGUA DEL PAYASO';
+
+export const LINES: Linea[] = [
+  { file: 'f01', text: 'Persiguiendo al payaso y a la payasa, los chicos llegan de noche a un lugar muy extraño.', pause: 0.2 },
+  { file: 'oA', text: '«Chicos, acabamos de ver al payaso y a la payasa.»', pause: 0.2, original: [41.84, 3.38] },
+  { file: 'h05', text: 'Creen que ahí será el ritual. Pero primero tienen que encontrarlos.', pause: 0.1 },
+  { file: 'f02', text: 'Es un parque acuático lleno de albercas y toboganes, y el payaso se sube a lo más alto.', pause: 0.1 },
+  { file: 'f03', text: 'Para no perderlo, se tiran detrás de él. Y todo el lugar está lleno de payasos y muñecas.', pause: 0.1 },
+  { file: 'oB', text: '«Definitivamente este es el parque de agua del payaso.»', pause: 0.2, original: [137.88, 2.51] },
+  { file: 'f04', text: 'Lo encuentran hablando solo, y escuchan algo que no les gusta nada.', pause: 0.1 },
+  { file: 'oN', text: '«En cuatro horas todo habrá terminado.»', pause: 0.2, original: [156.72, 3.52] },
+  { file: 'h01', text: 'Y en ese momento, el payaso los descubre.', pause: 0.1 },
+  { file: 'oC', text: '«¿Qué clase de personas son ustedes?»', pause: 0.2, original: [182.26, 3.02] },
+  { file: 'f05', text: 'Le explican que la única forma de acabar con todo es impedir el ritual. Pero el payaso escapa por los toboganes.', pause: 0.1 },
+  { file: 'oE', text: '«Me quedé trabado, amigo.»', pause: 0.2, original: [238.22, 1.46] },
+  { file: 'g01', text: 'Perseguir a alguien por un tobogán es más difícil de lo que parece.', pause: 0.2, comentario: true },
+  { file: 'f06', text: 'Lo pierden de vista, hasta que lo encuentran empapado y quejándose de su vida.', pause: 0.1 },
+  { file: 'oF', text: '«¡Quiero ser normal!»', pause: 0.2, original: [325.48, 2.2] },
+  { file: 'oO', text: '«Nadie pregunta cómo estoy.»', pause: 0.2, original: [337.08, 2.44] },
+  { file: 'g02', text: 'Resulta que el payaso se siente solo, y los chicos ven su oportunidad.', pause: 0.1 },
+  { file: 'oG', text: '«Te ayudamos y nos decís dónde van a hacer el ritual.»', pause: 0.2, original: [348.2, 4.06] },
+  { file: 'f07', text: 'Pero escapa otra vez, y ahora intentan sacarle información a la payasa.', pause: 0.1 },
+  { file: 'oH', text: '«No le puedo sacar información, no dice nada.»', pause: 0.2, original: [403.52, 2.4] },
+  { file: 'oP', text: '«No te voy a decir.»', pause: 0.2, original: [391.98, 2.08] },
+  { file: 'f08', text: 'Hasta que el payaso vuelve, y les hace una propuesta inesperada.', pause: 0.1 },
+  { file: 'oI', text: '«Me siento solo. ¿Quieren jugar conmigo?»', pause: 0.2, original: [443.5, 3.26] },
+  { file: 'oJ', text: '«Vamos a fingir que somos sus amigos.»', pause: 0.2, original: [457.92, 2.4] },
+  { file: 'f09', text: 'Así que lo acompañan a todos sus toboganes favoritos.', pause: 0.1 },
+  { file: 'oQ', text: '«¡Este es mi favorito!»', pause: 0.2, original: [487.38, 2.28] },
+  { file: 'oK', text: '«¡Yo tengo el récord de este tobogán!»', pause: 0.2, original: [512.9, 3.09] },
+  { file: 'oL', text: '«Yo no me quiero tirar.»', pause: 0.2, original: [529.8, 1.84] },
+  { file: 'g03', text: 'Al final, el payaso solo quería alguien con quien jugar.', pause: 0.2, comentario: true },
+  { file: 'f10', text: 'Está feliz de tener amigos por primera vez en siglos. Y, sin darse cuenta, se le escapa algo.', pause: 0.1 },
+  { file: 'oM', text: '«En el laboratorio perdido de la montaña.»', pause: 0.2, original: [596.06, 2.68] },
+  { file: 'f11', text: 'Justo llega su hermana, la payasa, y sospecha que habló de más.', pause: 0.1 },
+  { file: 'oR', text: '«Yo jamás los ayudaría.»', pause: 0.2, original: [605.5, 2.24] },
+  { file: 'h04', text: 'Pero la payasa no le cree, y lo mira fijamente.', pause: 0.1 },
+  { file: 'oS', text: '«¿No se te habrá salido algo?»', pause: 0.2, original: [618.36, 2.53] },
+  { file: 'f12', text: 'Los chicos salen corriendo: ya saben dónde será el ritual.', pause: 0.1 },
+  { file: 'f13', text: '¿Tú también te harías su amigo para sacarle el secreto?', pause: 0.5, comentario: true },
+];

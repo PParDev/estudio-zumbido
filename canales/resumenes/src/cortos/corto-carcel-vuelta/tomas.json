@@ -1,0 +1,42 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/24 HORAS EN CARCEL DE CARTON !! [rXHlHUfMGUA].mp4",
+  "carpeta": "corto-carcel-vuelta",
+  "nota": "Corto de carcel-carton. f03 es la pausa (una captura).",
+  "tomas": {
+    "f01": [
+      [
+        640
+      ],
+      [
+        664
+      ],
+      [
+        740
+      ]
+    ],
+    "f02": [
+      [
+        820,
+        3
+      ],
+      [
+        852,
+        3
+      ]
+    ],
+    "f03": [
+      [
+        876.5
+      ]
+    ],
+    "f04": [
+      [
+        884
+      ],
+      [
+        885.5
+      ]
+    ]
+  },
+  "foco": {}
+}

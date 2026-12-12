@@ -1,0 +1,10 @@
+{
+  "imagen": "imagenes/juego-mesa-piscinas/f02-2.jpg",
+  "foco": 0.5,
+  "lineas": [
+    "Juego de mesa",
+    "gigante"
+  ],
+  "resalta": 1,
+  "etiqueta": "Cada casilla, una piscina"
+}

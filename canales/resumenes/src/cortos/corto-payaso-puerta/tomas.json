@@ -1,0 +1,14 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/COMPRE UN PAYASO EN LA DEEP WEB [cpCa261YH7M].mp4",
+  "carpeta": "corto-payaso-puerta",
+  "nota": "Corto '¿Qué pasó?'. Por frase del narrador: [segundo] = captura fija; [segundo, duración] = clip sin audio (máx. 4 s). f04 es la pausa: una sola captura (imagen congelada).",
+  "tomas": {
+    "f01": [[100, 3], [134], [318, 3]],
+    "f02": [[344, 3], [172, 3]],
+    "f03": [[976, 3], [1040]],
+    "f04": [[1045.8]],
+    "f05": [[1045.9, 3.2]],
+    "f06": [[1056, 2.5], [1057.5]]
+  },
+  "foco": {}
+}

@@ -1,0 +1,52 @@
+// Guion: resumen de "24 HORAS EN UNA ISLA" (IVzsEkb92Io), escrito el 2026-12-09.
+// Se omite el regalo del like (3:12–3:36). Subtítulos quemados en 14:12–14:16, 15:08 y 17:52: no usar esas tomas.
+// Cada objeto en una sola línea sin llaves internas.
+import type { Linea } from '../../shared/guion';
+
+export const TITULO = '24 HORAS EN UNA ISLA';
+
+export const LINES: Linea[] = [
+  { file: 'f01', text: 'Siete amigos van a pasar 24 horas en una isla diminuta, en medio de un mar transparente.', pause: 0.2 },
+  { file: 'oA', text: '«Chicos, miren lo transparente que es el agua de esta isla.»', pause: 0.2, original: [2.6, 4.84] },
+  { file: 'f02', text: 'Lo primero es buscar comida. Se meten al agua a buscar peces, y al primero que ven le ponen nombre.', pause: 0.1 },
+  { file: 'oB', text: '«Pedrito no lo podemos comer ahora porque ya es un amigo.»', pause: 0.2, original: [34.46, 3.68] },
+  { file: 'g01', text: 'Así que buscan comida en tierra. Primero un coco seco, y luego uno se trepa a una palmera para bajar cocos de verdad.', pause: 0.1 },
+  { file: 'f03', text: 'El problema es abrirlos. Prueban a cabezazos, con una caña seca y chocando un coco contra otro.', pause: 0.1 },
+  { file: 'oC', text: '«Se te va a romper la caña.»', pause: 0.2, original: [113.96, 1.54] },
+  { file: 'g02', text: 'Al final sacan un machete y logran abrir uno. Son siete, y el agua apenas alcanza para unas gotas.', pause: 0.1 },
+  { file: 'oD', text: '«Este coco estaba vacío.»', pause: 0.2, original: [180.58, 1.66] },
+  { file: 'f04', text: 'Mientras, las chicas presumen una carpa de verdad, con techo, cama y comida. Los chicos solo tienen unas telas amarradas entre palmeras.', pause: 0.1 },
+  { file: 'oE', text: '«Tienen como ventiladores incluidos.»', pause: 0.2, original: [253.32, 2.61] },
+  { file: 'g03', text: 'Sus ventiladores son agujeros por todos lados. Si llueve, se mojan.', pause: 0.1, comentario: true },
+  { file: 'f05', text: 'Para ver quién manda, juegan a las escondidas por toda la isla. Y el primero en aparecer es alguien inesperado.', pause: 0.1 },
+  { file: 'oF', text: '«Lo encontré a Pedrito.»', pause: 0.2, original: [321.8, 1.62] },
+  { file: 'g04', text: 'Devuelven a Pedrito al agua, bajan monos de peluche de las palmeras a cocazos y echan al mar una planta que muerde.', pause: 0.1 },
+  { file: 'oG', text: '«Es una planta carnívora.»', pause: 0.2, original: [370.64, 1.68] },
+  { file: 'f06', text: 'Revisan las carpas, levantan cobijas y hasta encuentran un pirata. Pero la ganadora está tan bien escondida que nadie la halla.', pause: 0.1 },
+  { file: 'g05', text: 'Su premio: que todos la tiren al agua.', pause: 0.1, comentario: true },
+  { file: 'f07', text: 'Luego, chicos contra chicas con castillos de arena. Ellos hacen una montaña con túnel, y ellas un huevo gigante con un río alrededor.', pause: 0.1 },
+  { file: 'g06', text: 'Las chicas dicen que su huevo también es un volcán que hace erupción, y la erupción acaba con todo.', pause: 0.1 },
+  { file: 'f08', text: 'Al atardecer, los chicos se meten a la carpa de las chicas, que quedó sin vigilancia. Adentro hay comida y techo.', pause: 0.1 },
+  { file: 'oH', text: '«Somos los reyes del búnker.»', pause: 0.2, original: [574.6, 1.91] },
+  { file: 'g07', text: 'Pero las chicas tienen un as bajo la manga.', pause: 0.1, comentario: true },
+  { file: 'oI', text: '«Esta carpa se desinfla.»', pause: 0.2, original: [581.94, 2.22] },
+  { file: 'g08', text: 'Los dejan atrapados en la carpa desinflada hasta que aceptan devolverla.', pause: 0.1 },
+  { file: 'oJ', text: '«Eso les pasa por intentar meterse con nosotras las chicas.»', pause: 0.2, original: [612.72, 3.34] },
+  { file: 'f09', text: 'Ya de noche, decoran todo con luces de colores, sables brillantes y un camino de luz entre las dos carpas.', pause: 0.1 },
+  { file: 'g09', text: 'Hacen limbo bajo un palo y arman una fogata con polvos que cambian el color del fuego.', pause: 0.1 },
+  { file: 'f10', text: 'Pero el fuego crece demasiado y casi alcanza las luces. Tratan de apagarlo a patadas de arena.', pause: 0.1 },
+  { file: 'oK', text: '«¡No se apaga!»', pause: 0.2, original: [730.36, 1.26] },
+  { file: 'g10', text: 'Después de jugar con un disco que brilla en la oscuridad, toca dormir. Y no hay bolsas de dormir para todos.', pause: 0.1 },
+  { file: 'f11', text: 'A uno le toca una bolsa diminuta en la que solo le cabe un pie.', pause: 0.1, comentario: true },
+  { file: 'oL', text: '«Dulce sueño en mi pie.»', pause: 0.2, original: [803.94, 1.49] },
+  { file: 'f12', text: 'En la mañana, los chicos se despiertan temprano y arrastran la carpa de las chicas al mar, con ellas adentro.', pause: 0.1 },
+  { file: 'oM', text: '«¡Te odio con toda mi alma!»', pause: 0.2, original: [893.46, 2.22] },
+  { file: 'g11', text: 'Ellas juran venganza: buscan cangrejos, y con una bola inflable gigante tiran a los chicos al agua.', pause: 0.1 },
+  { file: 'f13', text: 'Para cerrar la guerra de bromas, hacen un concurso de muñecos con lo que hay en la isla: troncos, cocos, hojas y ropa.', pause: 0.1 },
+  { file: 'g12', text: 'Los dos muñecos quedan con las manos juntas, así que deciden casarlos.', pause: 0.1 },
+  { file: 'oN', text: '«¡Se van a casar!»', pause: 0.2, original: [1060.48, 1.46] },
+  { file: 'g13', text: 'La boda dura poco: las chicas derriban al muñeco de los chicos.', pause: 0.1 },
+  { file: 'oO', text: '«¡Eso les pasa por atacarnos primero!»', pause: 0.2, original: [1077.82, 2.44] },
+  { file: 'f14', text: 'Al final prueban unas turbinas para nadar bajo el agua sin cansarse, y salen a buscar la casa de Pedrito.', pause: 0.1 },
+  { file: 'f15', text: '¿Tú habrías aguantado 24 horas en esa isla?', pause: 0.5, comentario: true },
+];

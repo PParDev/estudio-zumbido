@@ -1,0 +1,46 @@
+// Guion: resumen de "10 PRODUCTOS ESCOLARES PROHIBIDOS EN EL COLEGIO" (komO5mjowOA), escrito el 2026-12-08.
+// Sketch en el salón. Se omite el sorteo (2:33–2:40). Cada objeto en una sola línea sin llaves internas.
+import type { Linea } from '../../shared/guion';
+
+export const TITULO = 'PROHIBIDO EN CLASE';
+
+export const LINES: Linea[] = [
+  { file: 'f01', text: 'Alejo y sus amigos llegan tarde a clase, y para colmo hay examen de matemáticas. Pero traen objetos prohibidos para salvarse.', pause: 0.2 },
+  { file: 'f02', text: 'El primero: un billete de lotería falso. La profesora raspa, raspa… y cree que se hizo millonaria.', pause: 0.1 },
+  { file: 'oA', text: '«¡Un millón! ¡Gané un millón!»', pause: 0.2, original: [60.98, 1.74] },
+  { file: 'g01', text: 'Le entregan un cheque enorme y un maletín lleno de billetes, y ella se olvida por completo de la clase.', pause: 0.1 },
+  { file: 'f03', text: 'Luego, un peluche que contesta cualquier pregunta. Alejo repite las respuestas y presume de lo mucho que estudió.', pause: 0.1 },
+  { file: 'oB', text: '«Un 10 para usted, señor Igoa.»', pause: 0.2, original: [149.28, 2.16] },
+  { file: 'f04', text: 'Hasta que el profesor escucha hablar al muñeco y le hace su propia pregunta.', pause: 0.1 },
+  { file: 'oC', text: '«Ese peluche es más inteligente que usted.»', pause: 0.2, original: [184.92, 2.12] },
+  { file: 'g02', text: 'Antes del examen, además, los ponen a saltar y a moverse como si fuera entrenamiento militar.', pause: 0.1 },
+  { file: 'f05', text: 'Después prueban un dron con cámara para copiar desde el aire. Muy discreto no es.', pause: 0.1, comentario: true },
+  { file: 'g03', text: 'Cambian a un dron más pequeño para que no se note, pero el castigo es el mismo: a trotar.', pause: 0.1 },
+  { file: 'f06', text: 'En otra clase, un cañón que lanza aire despeina a la profesora, y alguien aprovecha para opinar de su peinado.', pause: 0.1 },
+  { file: 'oD', text: '«Me hice los rulos.»', pause: 0.2, original: [333.2, 6.95] },
+  { file: 'g04', text: 'Mientras ella sigue explicando, un papelito termina donde no debía, y vuelven a mandar a todos a la dirección.', pause: 0.1 },
+  { file: 'f07', text: 'Llega el último examen, y sacan todo: marcador invisible, un estuche con celular escondido y una cámara dentro de un florero.', pause: 0.1 },
+  { file: 'oE', text: '«Solamente le quiero regalar un ramo de flores.»', pause: 0.2, original: [448.78, 3.77] },
+  { file: 'f08', text: 'Se pasan respuestas por la espalda y hasta en la suela del zapato. Y justo cuando entregan, los descubren.', pause: 0.1 },
+  { file: 'oF', text: '«¡Estos alumnos se están copiando!»', pause: 0.2, original: [542.7, 3.27] },
+  { file: 'g05', text: 'Les quitan el celular, los marcadores y todo lo que traían encima.', pause: 0.1 },
+  { file: 'f09', text: 'Alejo se inventa un dolor de panza para irse al baño a jugar. El problema es contra quién está jugando.', pause: 0.1 },
+  { file: 'oG', text: '«Usted juega muy mal, profesora.»', pause: 0.2, original: [668.16, 7.22] },
+  { file: 'f10', text: 'Vienen las bromas: papas falsas, un bolígrafo que da toques y un cojín muy ruidoso.', pause: 0.1 },
+  { file: 'g06', text: 'El de los toques se lo dan al compañero como si fuera un lápiz cualquiera, y la venganza no tarda en llegar.', pause: 0.1 },
+  { file: 'oH', text: '«Profesor, está haciendo bromas.»', pause: 0.2, original: [745.2, 4.16] },
+  { file: 'f11', text: 'Como los dulces están prohibidos, los esconden en latas falsas, un bote de pintura y una maceta.', pause: 0.1 },
+  { file: 'g07', text: 'La idea parece perfecta, porque por fuera se ven como cosas normales y por abajo se abren para guardar chocolates.', pause: 0.1 },
+  { file: 'oI', text: '«¿Es una clase de botánica o qué?»', pause: 0.2, original: [831.38, 1.88] },
+  { file: 'f12', text: 'La profesora revisa uno por uno, hasta los sándwiches. Y no perdona a nadie.', pause: 0.1 },
+  { file: 'oJ', text: '«¡Están todos castigados!»', pause: 0.2, original: [877.54, 4.78] },
+  { file: 'f13', text: 'Entonces alguien se disfraza igualito a ella y reparte unos sin ninguna razón.', pause: 0.1 },
+  { file: 'g08', text: 'Pone un uno por la cartuchera, otro por los broches y otro por tener fea letra.', pause: 0.1 },
+  { file: 'oK', text: '«No se puede traer verduras en clase.»', pause: 0.2, original: [929.26, 2.16] },
+  { file: 'f14', text: 'Cuando la verdadera regresa, cree que ve doble. La impostora le dice que es su gemela perdida.', pause: 0.1 },
+  { file: 'g09', text: 'Para colmo, la nueva le cuenta que los alumnos se portaron fatal, y entre las dos reparten más unos.', pause: 0.1 },
+  { file: 'oL', text: '«¡Un espejo! No es un espejo.»', pause: 0.2, original: [959.74, 1.96] },
+  { file: 'f15', text: 'Y se lo cree. Las dos se van juntas a tomar un té y los alumnos quedan libres.', pause: 0.1 },
+  { file: 'oM', text: '«¡Funcionó!»', pause: 0.2, original: [1025.26, 1.66] },
+  { file: 'f16', text: '¿Cuál de estos objetos habrías llevado a tu salón?', pause: 0.5, comentario: true },
+];

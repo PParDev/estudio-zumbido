@@ -1,0 +1,10 @@
+{
+  "imagen": "imagenes/parque-muneca/f01-2.jpg",
+  "foco": 0.5,
+  "lineas": [
+    "El parque",
+    "de la muñeca"
+  ],
+  "resalta": 1,
+  "etiqueta": "Una montaña rusa sin fin"
+}

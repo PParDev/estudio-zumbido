@@ -1,0 +1,47 @@
+// Guion: resumen de "24 FIESTAS EN 24 HORAS" (SUu3BZ_aLj0), escrito el 2026-12-10.
+// Recorrido por fiestas; se omiten el pedido de suscripción (3:05) y la fiesta de cumpleaños de juguetes repetida. Cada objeto en una sola línea.
+import type { Linea } from '../../shared/guion';
+
+export const TITULO = '24 FIESTAS EN 24 HORAS';
+
+export const LINES: Linea[] = [
+  { file: 'f01', text: 'Veinticuatro fiestas en veinticuatro horas. Y la primera es el cumpleaños de un creeper de Minecraft.', pause: 0.2 },
+  { file: 'oA', text: '«¡Es un creeper de verdad!»', pause: 0.2, original: [20.66, 1.55] },
+  { file: 'f02', text: 'Juegan a derribar torres de vasos, aunque no todos le apuntan a los vasos.', pause: 0.1 },
+  { file: 'oB', text: '«Era los vasos, no el creeper.»', pause: 0.2, original: [47.9, 1.98] },
+  { file: 'f03', text: 'Y la piñata, claro, también es un creeper.', pause: 0.1 },
+  { file: 'f04', text: 'Luego, fiesta de fin de año en el salón. Pero la maestra tiene otros planes.', pause: 0.1 },
+  { file: 'oC', text: '«Ahora vamos hacer un examen, así que saquen una hoja.»', pause: 0.2, original: [105.84, 3.08] },
+  { file: 'f05', text: 'Era broma: el juego es adivinar películas con dibujos. Y el que falla, reprueba.', pause: 0.1 },
+  { file: 'oD', text: '«Reprobó. Vaya a sentarse.»', pause: 0.2, original: [166.32, 1.72] },
+  { file: 'g01', text: 'Con esa maestra, hasta los juegos dan miedo.', pause: 0.2, comentario: true },
+  { file: 'f06', text: 'Sigue una fiesta para perros, con juguetes, pelotas, comida y hasta zanahorias.', pause: 0.1 },
+  { file: 'oE', text: '«Los perros no comen zanahorias o sí.»', pause: 0.2, original: [229.76, 1.67] },
+  { file: 'f07', text: 'Les ponen una rampa para saltar, pero los perros tienen sus propios planes.', pause: 0.1 },
+  { file: 'oF', text: '«Creo que quieren jugar entre ellos nomás.»', pause: 0.2, original: [260.18, 3.74] },
+  { file: 'g02', text: 'En el cumpleaños de la abuela Berta, tres jóvenes llegan con pastel diciendo que son sus nietos.', pause: 0.1 },
+  { file: 'oG', text: '«¿Quién es esta gente?»', pause: 0.2, original: [314.94, 1.45] },
+  { file: 'oH', text: '«Yo no tengo nietos.»', pause: 0.2, original: [328.92, 1.6] },
+  { file: 'g03', text: 'Y para colmo aparece su rival de toda la vida, y el pastel termina en la cabeza de alguien.', pause: 0.1 },
+  { file: 'f08', text: 'En el Año Nuevo chino, un viejo maestro pone a prueba a su alumno con una katana.', pause: 0.1 },
+  { file: 'oI', text: '«Quedó la katana dentro del coco.»', pause: 0.2, original: [472.8, 3.12] },
+  { file: 'f09', text: 'Después compiten armando torres de cubos con palitos, y prueban dulces y bebidas de todos colores.', pause: 0.1 },
+  { file: 'f10', text: 'En Pascua buscan huevos por todo el parque, y uno se queda atorado en un árbol.', pause: 0.1 },
+  { file: 'f11', text: 'Adentro hay dulces, un Funko de Minion… y gusanos. Y nadie se los quiere comer.', pause: 0.1 },
+  { file: 'oJ', text: '«No, te lo tenés que comer vos que sos un conejo.»', pause: 0.2, original: [620.56, 2.47] },
+  { file: 'oK', text: '«¡Una trampa de ratón!»', pause: 0.2, original: [666.6, 1.68] },
+  { file: 'f12', text: 'Sí: en esta Pascua, el que la pasó peor fue el conejo.', pause: 0.2, comentario: true },
+  { file: 'f13', text: 'Para Halloween hacen chicos contra chicas: Drácula y un payaso contra dos Chuckys.', pause: 0.1 },
+  { file: 'oL', text: '«Creo que esto me queda un poco chico.»', pause: 0.2, original: [756.1, 3.22] },
+  { file: 'f14', text: 'Se maquillan unos a otros, aunque no todos con buenas intenciones.', pause: 0.1 },
+  { file: 'f15', text: 'Y luego, concurso de calabazas, a ver quién hace la cara más terrorífica.', pause: 0.1 },
+  { file: 'oM', text: '«¿Qué es esa boca?»', pause: 0.2, original: [898.28, 1.68] },
+  { file: 'g04', text: 'En el carnaval juegan limbo, hasta llegar al nivel imposible.', pause: 0.1 },
+  { file: 'g05', text: 'En el Día de la Madre, las hijas preparan una sorpresa: globos, un pastel, y hasta le pintan su florero favorito.', pause: 0.1 },
+  { file: 'g06', text: 'La mamá llega, ve el pastel, ve el florero… y no le hace ninguna gracia.', pause: 0.1 },
+  { file: 'oN', text: '«No, ¿quién me mandó a tener hijos?»', pause: 0.2, original: [1074.4, 2.73] },
+  { file: 'g07', text: 'En la fiesta de la alberca se meten en burbujas inflables, y uno sale como si naciera de un huevo.', pause: 0.1 },
+  { file: 'oO', text: '«Acaba de nacer un Alejo.»', pause: 0.2, original: [1173.74, 2.42] },
+  { file: 'g08', text: 'Y en Navidad, el Grinch intenta robarse los regalos de Santa, hasta que todos lo detienen.', pause: 0.1 },
+  { file: 'f16', text: '¿Tú a cuál de todas estas fiestas te apuntarías?', pause: 0.5, comentario: true },
+];

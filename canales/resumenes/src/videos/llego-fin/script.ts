@@ -1,0 +1,47 @@
+// Guion: resumen de "LLEGÓ EL FIN" (GYidX3Tvzzg), escrito el 2026-12-10. Final de la saga de la creadora.
+// El original trae subtítulos quemados: se usa recorteAbajo. Se omite el pedido de like (2:56–3:17). Cada objeto en una sola línea.
+import type { Linea } from '../../shared/guion';
+
+export const TITULO = 'LLEGÓ EL FIN';
+
+export const LINES: Linea[] = [
+  { file: 'f01', text: 'Llegó el final. Los chicos encuentran el lugar donde las criaturas harán su último ritual.', pause: 0.2 },
+  { file: 'oA', text: '«Vamos a poder acabar con todo esto, con toda la maldición.»', pause: 0.2, original: [22.08, 3.44] },
+  { file: 'f02', text: 'Las siguen hasta un búnker abandonado bajo tierra, donde el ambiente se siente pesado.', pause: 0.1 },
+  { file: 'oN', text: '«Aparte huele muy mal.»', pause: 0.2, original: [84.52, 2.23] },
+  { file: 'f03', text: 'Encuentran un muñeco que ya habían visto antes, y caras colgadas en las paredes.', pause: 0.1 },
+  { file: 'oC', text: '«Esto parece como si fuera una cara de verdad de una persona.»', pause: 0.2, original: [92.54, 3.26] },
+  { file: 'oB', text: '«Este es de los lugares más turbios que hemos estado.»', pause: 0.2, original: [99.18, 3.7] },
+  { file: 'f04', text: 'Ahí escuchan una pelea: una de las criaturas ya no quiere el ritual, porque dice que la creadora solo se hace poderosa para eliminarlos.', pause: 0.1 },
+  { file: 'g01', text: 'O sea, hasta los monstruos ya están cansados de la creadora.', pause: 0.2, comentario: true },
+  { file: 'oO', text: '«Si nos encuentran nos van a eliminar.»', pause: 0.2, original: [163.38, 2.26] },
+  { file: 'f05', text: 'Aun así, deciden seguirlas hasta el final.', pause: 0.1 },
+  { file: 'f06', text: 'En otro cuarto espían a las gemelas.', pause: 0.1 },
+  { file: 'oP', text: '«Y están prendiendo fuego.»', pause: 0.2, original: [226.94, 2.26] },
+  { file: 'h01', text: 'Y hay una muñeca muy rara.', pause: 0.1 },
+  { file: 'oD', text: '«Está solo la cabeza, le falta el cuerpo.»', pause: 0.2, original: [234.92, 2.78] },
+  { file: 'oQ', text: '«¡Corran, corran!»', pause: 0.2, original: [271.84, 2.48] },
+  { file: 'f07', text: 'Corren por los pasillos y llegan a un cuarto lleno de fotos de la muñeca y el muñeco. Y ahí hay algo suyo.', pause: 0.1 },
+  { file: 'oE', text: '«Pero ese baúl estaba en nuestra casa.»', pause: 0.2, original: [290.44, 2.9] },
+  { file: 'oF', text: '«¡Se robaron todo!»', pause: 0.2, original: [296.92, 1.52] },
+  { file: 'f08', text: 'Ahí guardaban todas las pistas para resolver la maldición. Siguen avanzando, y entran a otro cuarto.', pause: 0.1 },
+  { file: 'oG', text: '«Es como la habitación de un payaso.»', pause: 0.2, original: [353.94, 2.65] },
+  { file: 'oS', text: '«Estoy teniendo mucho miedo.»', pause: 0.2, original: [393.66, 1.62] },
+  { file: 'f09', text: 'Hay cosas del payaso y de la payasa, con sus cartas de adivinación. Y deciden romperlo todo, como la otra vez.', pause: 0.1 },
+  { file: 'f10', text: 'Después encuentran el cuarto de la creadora, con un dibujo de todas las criaturas alrededor del fuego.', pause: 0.1 },
+  { file: 'oH', text: '«Y dice no dejar apagar el fuego.»', pause: 0.2, original: [424.68, 2.42] },
+  { file: 'oI', text: '«Entonces el ritual va a ser con fuego.»', pause: 0.2, original: [440.88, 1.81] },
+  { file: 'f11', text: 'El payaso y la payasa encuentran su cuarto destrozado, y se echan la culpa entre ellos.', pause: 0.1 },
+  { file: 'g02', text: 'Mientras, los verdaderos culpables, escondidos a unos metros.', pause: 0.2, comentario: true },
+  { file: 'f12', text: 'Las criaturas se van al ritual, y ellos detrás. Lo encuentran: todas alrededor del fuego, adorando a la creadora.', pause: 0.1 },
+  { file: 'oT', text: '«El ritual está avanzando. No podemos dejar que termine el ritual.»', pause: 0.2, original: [581.46, 2.96] },
+  { file: 'f13', text: 'Y entonces se acuerdan del dibujo.', pause: 0.1 },
+  { file: 'oJ', text: '«Deberíamos apagar el fuego y así se va a acabar el ritual.»', pause: 0.2, original: [543.78, 3.5] },
+  { file: 'f14', text: 'Llenan baldes de agua y esperan el momento justo.', pause: 0.1 },
+  { file: 'f15', text: 'Se lanzan contra el fuego, lo apagan… y todo se llena de humo.', pause: 0.1 },
+  { file: 'oK', text: '«¡Desaparecieron! ¡Lo hicimos, chicos!»', pause: 0.2, original: [613.14, 2.57] },
+  { file: 'f16', text: 'De las criaturas solo queda la ropa tirada en el pasto.', pause: 0.1 },
+  { file: 'oU', text: '«Ahí está la ropa del payaso.»', pause: 0.2, original: [619.22, 1.55] },
+  { file: 'oL', text: '«Ya no queda ninguno.»', pause: 0.2, original: [635.66, 1.25] },
+  { file: 'f17', text: 'Después de tantos capítulos, ¿tú crees que de verdad se acabó?', pause: 0.5, comentario: true },
+];

@@ -6,7 +6,8 @@ const path = require('path');
 
 const [id, carpeta] = process.argv.slice(2);
 if (!id || !carpeta) throw new Error('Uso: node scripts/registrar.cjs <IdComposicion> <carpeta>');
-const comp = path.join('src', 'videos', carpeta, `${id}.tsx`);
+const tipo = carpeta.startsWith('corto-') ? 'cortos' : 'videos'; // cortos "¿Qué pasó?" van aparte (2026-12-11)
+const comp = path.join('src', tipo, carpeta, `${id}.tsx`);
 if (!fs.existsSync(comp)) throw new Error(`No existe ${comp}`);
 const root = path.join('src', 'Root.tsx');
 let txt = fs.readFileSync(root, 'utf8');
@@ -14,7 +15,7 @@ if (txt.includes(`id="${id}"`)) {
   console.log(`${id} ya estaba en Root.tsx`);
   process.exit(0);
 }
-const imp = `import { ${id}, duracion${id} } from "./videos/${carpeta}/${id}";\n`;
+const imp = `import { ${id}, duracion${id} } from "./${tipo}/${carpeta}/${id}";\n`;
 const ultimoImport = txt.lastIndexOf('\nimport ');
 const finLinea = txt.indexOf('\n', ultimoImport + 1);
 txt = txt.slice(0, finLinea + 1) + imp + txt.slice(finLinea + 1);

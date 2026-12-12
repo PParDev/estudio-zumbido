@@ -1,0 +1,47 @@
+// Guion: resumen de "JUEGO DE MESA GIGANTE CON PISCINAS EN LA VIDA REAL" (aHFixsH2DR8), escrito el 2026-12-09.
+// Se omite el regalo del like (6:10–6:40). Cada objeto en una sola línea sin llaves internas.
+import type { Linea } from '../../shared/guion';
+
+export const TITULO = 'JUEGO DE MESA GIGANTE';
+
+export const LINES: Linea[] = [
+  { file: 'f01', text: 'Un tablero gigante en la vida real: cuatro amigos avanzan tirando un dado, y en el camino hay piscinas misteriosas.', pause: 0.2 },
+  { file: 'g01', text: 'Si caes en una, te tienes que meter sin saber qué hay adentro. La primera no está tan mal.', pause: 0.1 },
+  { file: 'oA', text: '«Es como relajante.»', pause: 0.2, original: [27.68, 1.7] },
+  { file: 'f02', text: 'Pero las siguientes son peores: slime, cosas raras y polvos de colores.', pause: 0.1 },
+  { file: 'oB', text: '«Tengo slime por todos lados.»', pause: 0.2, original: [82.96, 3.7] },
+  { file: 'g02', text: 'En una, si adivinas lo que hay en la piscina, te salvas. Y los demás hacen trampa.', pause: 0.1 },
+  { file: 'oC', text: '«Me hicieron trampa.»', pause: 0.2, original: [130.54, 1.62] },
+  { file: 'g09', text: 'Otras casillas tienen dibujos de castigo, como un creeper que te deja cubierto de polvo.', pause: 0.1 },
+  { file: 'f03', text: 'Una de las chicas se propone llegar al final sin ensuciarse.', pause: 0.1 },
+  { file: 'oD', text: '«Espero seguir así de limpia.»', pause: 0.2, original: [187.8, 2.14] },
+  { file: 'g03', text: 'Hasta le propone a Alejo una apuesta de mil dólares, pero él prefiere seguir con las reglas normales.', pause: 0.1 },
+  { file: 'f04', text: 'Después le toca a otro una piscina de slime verde oscuro, y tiene que bucear adentro.', pause: 0.1 },
+  { file: 'oE', text: '«Eso se ve horrible.»', pause: 0.2, original: [295.88, 2.13] },
+  { file: 'g04', text: 'Y otro recibe polvo de cerdo, sea lo que sea eso.', pause: 0.1, comentario: true },
+  { file: 'f05', text: 'La chica que quería llegar limpia cae en una piscina de barro.', pause: 0.1 },
+  { file: 'oF', text: '«Este juego me odia, literal.»', pause: 0.2, original: [518.46, 2.12] },
+  { file: 'g05', text: 'Al final hasta se divierte, y termina igual de embarrada que su compañero.', pause: 0.1 },
+  { file: 'oG', text: '«Somos gemelos.»', pause: 0.2, original: [545.44, 1.58] },
+  { file: 'f06', text: 'Otro se queda con piezas de Lego pegadas por toda la espalda.', pause: 0.1 },
+  { file: 'oH', text: '«Soy el hombre Lego.»', pause: 0.2, original: [593.76, 1.88] },
+  { file: 'f07', text: 'Las cartas misteriosas pueden mandarte a la cárcel, hacerte retroceder con un dado rojo o cambiarte de lugar con otro jugador.', pause: 0.1 },
+  { file: 'oI', text: '«Soy inocente, lo juro.»', pause: 0.2, original: [615.96, 2.16] },
+  { file: 'g10', text: 'Al rato otra amiga también cae presa, y por lo menos ya no está sola.', pause: 0.1 },
+  { file: 'g06', text: 'Cuando el dado se pone en contra, más de uno acusa a los demás de tramposos.', pause: 0.1 },
+  { file: 'oJ', text: '«Me voy a meter solo por mi dignidad.»', pause: 0.2, original: [886.16, 3.28] },
+  { file: 'f08', text: 'A media partida, todos tiran dos dados a la vez y avanzan mucho más rápido. Directo a más piscinas.', pause: 0.1 },
+  { file: 'oK', text: '«Ese slime estaba congelado.»', pause: 0.2, original: [1036.9, 2.56] },
+  { file: 'g11', text: 'Otra, antes de recibir su castigo, solo pide una cosa.', pause: 0.1, comentario: true },
+  { file: 'oP', text: '«Al menos déjenme linda.»', pause: 0.2, original: [1155.3, 1.39] },
+  { file: 'g12', text: 'Uno avanza más casillas de las que le tocaban, y cuando lo descubren, tiene una excusa.', pause: 0.1 },
+  { file: 'oQ', text: '«Es que me cuesta contar.»', pause: 0.2, original: [1290.62, 1.88] },
+  { file: 'g07', text: 'Hay piscinas de esponjas, de bombas de agua, de hojas secas y hasta una de basura.', pause: 0.1 },
+  { file: 'oL', text: '«Soy el hombre otoño.»', pause: 0.2, original: [1521.34, 3.14] },
+  { file: 'oM', text: '«Son basuras con pañales de bebes.»', pause: 0.2, original: [1603.52, 3.68] },
+  { file: 'f09', text: 'Ya cerca de la meta, una carta misteriosa manda a una jugadora de regreso al inicio.', pause: 0.1 },
+  { file: 'oN', text: '«Ganaste, pero a la inversa.»', pause: 0.2, original: [1775.1, 2.06] },
+  { file: 'g08', text: 'Y la partida se decide con un último tiro de dado.', pause: 0.1 },
+  { file: 'oO', text: '«¡Soy la campeona!»', pause: 0.2, original: [1806.5, 2.42] },
+  { file: 'f10', text: '¿Tú habrías llegado limpio hasta la meta?', pause: 0.5, comentario: true },
+];

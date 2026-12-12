@@ -1,0 +1,53 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/LLEGÓ EL FIN [GYidX3Tvzzg].mp4",
+  "carpeta": "corto-fin-fuego",
+  "nota": "Corto de llego-fin. f03 es la pausa (una captura).",
+  "tomas": {
+    "f01": [
+      [
+        486
+      ],
+      [
+        492
+      ],
+      [
+        516
+      ],
+      [
+        520
+      ],
+      [
+        524
+      ]
+    ],
+    "f02": [
+      [
+        552
+      ],
+      [
+        564
+      ],
+      [
+        596,
+        2
+      ]
+    ],
+    "f03": [
+      [
+        603.2
+      ]
+    ],
+    "f04": [
+      [
+        620
+      ],
+      [
+        624
+      ],
+      [
+        628
+      ]
+    ]
+  },
+  "foco": {}
+}

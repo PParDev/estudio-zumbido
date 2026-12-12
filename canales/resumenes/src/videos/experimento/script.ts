@@ -1,0 +1,48 @@
+// Guion: resumen de "EL MEJOR EXPERIMENTO GANA" (3TyD1cHfU3M), escrito el 2026-12-09.
+// Se omite el regalo del like (2:56–3:08). Subtítulo quemado en 12:36: no usar esa toma. Cada objeto en una sola línea sin llaves internas.
+import type { Linea } from '../../shared/guion';
+
+export const TITULO = 'EL MEJOR EXPERIMENTO';
+
+export const LINES: Linea[] = [
+  { file: 'f01', text: 'En este laboratorio, dos equipos compiten por hacer el experimento más raro y asombroso. Y la profesora, con peluca y lentes, es muy exigente.', pause: 0.2 },
+  { file: 'oA', text: '«Espero que me sorprendan.»', pause: 0.2, original: [16.5, 1.51] },
+  { file: 'f02', text: 'Primera ronda: cañones. Un equipo arma uno de fuego con bidones, un tanque de gas y una manguera.', pause: 0.1 },
+  { file: 'g01', text: 'El otro convierte un bote transparente y un globo en un cañón que dispara aros de humo.', pause: 0.1 },
+  { file: 'oC', text: '«¡Funcionó! A ver otro. ¡Wow! Ese fue doble.»', pause: 0.2, original: [101.7, 3.71] },
+  { file: 'f03', text: 'La profesora prueba los dos. El de humo hasta le pega en la cara, y sus creadores ya se sienten ganadores.', pause: 0.1 },
+  { file: 'oD', text: '«Mejor que el cañón ese feo.»', pause: 0.2, original: [155.36, 1.82] },
+  { file: 'g02', text: 'Pero la profesora cambia de opinión y le da la ronda al cañón de fuego.', pause: 0.1 },
+  { file: 'f04', text: 'Segunda ronda: volcanes. Unos mezclan agua oxigenada, jabón, colorante azul y levadura, y sale espuma por todos lados.', pause: 0.1 },
+  { file: 'oE', text: '«Parece un volcán de slime.»', pause: 0.2, original: [219.78, 1.64] },
+  { file: 'g03', text: 'Los otros usan hielo seco con colorante rojo, y les sale una burbuja que al tocarla se vuelve humo.', pause: 0.1 },
+  { file: 'f05', text: 'Luego lo prueban en volcanes gigantes, se pelean por el color de la lava, y la profesora elige un ganador.', pause: 0.1 },
+  { file: 'f06', text: 'En la ronda de explosiones, uno mete hielo seco en una botella y el otro mentas en un refresco.', pause: 0.1 },
+  { file: 'oG', text: '«Tengo miedo, chicos, no quiero explotar.»', pause: 0.2, original: [361.32, 2.7] },
+  { file: 'g04', text: 'Ninguna explota como debería, y la profesora no se los perdona.', pause: 0.1, comentario: true },
+  { file: 'oH', text: '«Están desaprobados los dos.»', pause: 0.2, original: [409.56, 2.74] },
+  { file: 'f07', text: 'Siguen los globos. Un equipo los pega en forma de flor y los pone a flotar con un ventilador.', pause: 0.1 },
+  { file: 'g05', text: 'El otro quiere convertirlos en helicópteros, pero no vuelan nada. Y le echan la culpa a los lentes de la profesora.', pause: 0.1 },
+  { file: 'oI', text: '«Usted no ve nada con esos lentes.»', pause: 0.2, original: [476.26, 1.86] },
+  { file: 'oJ', text: '«Así van a ir sus calificaciones.»', pause: 0.2, original: [488.42, 1.98] },
+  { file: 'g06', text: 'Los de la flor, en cambio, mantienen sus globos en el aire más de diez segundos y sacan un 10.', pause: 0.1 },
+  { file: 'f08', text: 'En lanzadores, un equipo pega pistolas de pintura a un taladro, y el otro dispara papas con spray para el pelo.', pause: 0.1 },
+  { file: 'g07', text: 'Al taladro se le rompe el botón y hay que apretarlo a mano. La papa sale disparada y desaparece.', pause: 0.1 },
+  { file: 'oK', text: '«Puede hacer puré de papa.»', pause: 0.2, original: [624.54, 1.35] },
+  { file: 'g08', text: 'Y el lanzapapas se lleva la ronda.', pause: 0.1, comentario: true },
+  { file: 'f09', text: 'Ronda de slime. Unos hacen uno rosa gigante con espuma de afeitar que se estira por todo el salón.', pause: 0.1 },
+  { file: 'oL', text: '«Es el slime más estirable del universo, universal.»', pause: 0.2, original: [739.24, 3.54] },
+  { file: 'f10', text: 'Los otros responden con un slime que brilla en la oscuridad, y apagan las luces para lucirlo.', pause: 0.1 },
+  { file: 'oM', text: '«Un slime galaxia.»', pause: 0.2, original: [828.7, 1.96] },
+  { file: 'g09', text: 'Los primeros guardaban un secreto: le prenden fuego a su slime y lo vuelven explosivo y crujiente.', pause: 0.1 },
+  { file: 'g10', text: 'Se pelean por quién tiene el mejor, y la profesora no puede decidir.', pause: 0.1 },
+  { file: 'oN', text: '«Esto es un empate.»', pause: 0.2, original: [869, 3.07] },
+  { file: 'f11', text: 'Ronda de cohetes. Uno llena una botella de vinagre y bicarbonato, la tapa con un corcho, y no despega.', pause: 0.1 },
+  { file: 'oO', text: '«Es como un cohete tímido.»', pause: 0.2, original: [928.8, 2.33] },
+  { file: 'g11', text: 'El otro equipo reta al primero a una carrera de cohetes de refresco, y el suyo sale volando hasta el techo.', pause: 0.1 },
+  { file: 'oP', text: '«¡Eso es un cohete!»', pause: 0.2, original: [999.46, 1.88] },
+  { file: 'f12', text: 'Última ronda: hielo seco. Unos hacen una burbuja gigante que crece y crece sin reventar.', pause: 0.1 },
+  { file: 'g12', text: 'Los otros arman un tornado de humo dentro de una caja con un ventilador. Tarda, pero al final gira.', pause: 0.1 },
+  { file: 'oQ', text: '«Lamento decirles que este grupo nuevamente ganó.»', pause: 0.2, original: [1156.66, 4.68] },
+  { file: 'f13', text: '¿Cuál de todos estos experimentos te habría gustado hacer?', pause: 0.5, comentario: true },
+];

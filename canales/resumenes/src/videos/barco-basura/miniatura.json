@@ -1,0 +1,10 @@
+{
+  "imagen": "imagenes/barco-basura/f12-0.jpg",
+  "foco": 0.5,
+  "lineas": [
+    "Barcos de",
+    "pura basura"
+  ],
+  "resalta": 1,
+  "etiqueta": "¿Cuál se hunde?"
+}

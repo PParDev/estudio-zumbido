@@ -1,0 +1,42 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/NOS ESCONDEMOS DE LA MAESTRA [m6c8eeLqE5M].mp4",
+  "carpeta": "corto-candado",
+  "nota": "Corto de escondemos-maestra. f03 es la pausa (una captura).",
+  "tomas": {
+    "f01": [
+      [
+        572
+      ],
+      [
+        592
+      ],
+      [
+        628
+      ]
+    ],
+    "f02": [
+      [
+        672.6
+      ],
+      [
+        677.2,
+        3
+      ]
+    ],
+    "f03": [
+      [
+        681.8
+      ]
+    ],
+    "f04": [
+      [
+        724
+      ],
+      [
+        728,
+        3
+      ]
+    ]
+  },
+  "foco": {}
+}

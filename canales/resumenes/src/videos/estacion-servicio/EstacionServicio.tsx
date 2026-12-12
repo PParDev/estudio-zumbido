@@ -1,0 +1,13 @@
+// Resumen narrado de "estacion-servicio". Voz de prueba: plancton (Qwen3-TTS local).
+import React from 'react';
+import { duracionTotal } from '../../shared/guion';
+import { ResumenDifuminado } from '../../shared/ResumenDifuminado';
+import { narration } from '../../voiceover/EstacionServicio';
+import { LINES, TITULO } from './script';
+import tomas from './tomas.json';
+
+export const duracionEstacionServicio = duracionTotal(LINES, narration);
+
+export const EstacionServicio: React.FC = () => (
+  <ResumenDifuminado idVoz="EstacionServicio" narracion={narration} guion={LINES} titulo={TITULO} tomas={tomas} />
+);

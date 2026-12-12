@@ -1,0 +1,41 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/COMPRÉ MUCHAS CAJAS MISTERIOSAS EN INTERNET !! [CtrDH8dirU8].mp4",
+  "carpeta": "corto-trenzador",
+  "nota": "Corto de cajas-misteriosas. f03 es la pausa (una captura).",
+  "tomas": {
+    "f01": [
+      [
+        186
+      ],
+      [
+        190
+      ],
+      [
+        194
+      ]
+    ],
+    "f02": [
+      [
+        198.6,
+        1.5
+      ],
+      [
+        201.8
+      ]
+    ],
+    "f03": [
+      [
+        205
+      ]
+    ],
+    "f04": [
+      [
+        209.8
+      ],
+      [
+        211.4
+      ]
+    ]
+  },
+  "foco": {}
+}

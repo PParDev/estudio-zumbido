@@ -1,0 +1,11 @@
+{
+  "imagen": "imagenes/dormirse/g02-0.jpg",
+  "foco": 0.5,
+  "lineas": [
+    "El que",
+    "se duerma",
+    "pierde"
+  ],
+  "resalta": 2,
+  "etiqueta": "Un día sin dormir"
+}

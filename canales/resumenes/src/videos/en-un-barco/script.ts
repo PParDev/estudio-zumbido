@@ -1,0 +1,46 @@
+// Guion: resumen de "24 HORAS EN UN BARCO" (zDlX_QrRNpg), escrito el 2026-12-08.
+// Cada objeto en una sola línea sin llaves internas.
+import type { Linea } from '../../shared/guion';
+
+export const TITULO = '24 HORAS EN UN BARCO';
+
+export const LINES: Linea[] = [
+  { file: 'f01', text: 'Alejo y sus amigos pasan veinticuatro horas en un barco de tres pisos, con tobogán directo al mar y motos de agua.', pause: 0.2 },
+  { file: 'g01', text: 'Antes de zarpar intentan cruzar un puente flotante, y la primera vuelta termina en el agua.', pause: 0.1 },
+  { file: 'f02', text: 'Alguien se nombra capitana, aunque nadie confía mucho en su licencia.', pause: 0.1, comentario: true },
+  { file: 'oA', text: '«No confío mucho en esta capitana.»', pause: 0.2, original: [42, 1.67] },
+  { file: 'f03', text: 'Estrenan el tobogán uno por uno, entre gritos de tiburón y una gorra que se queda flotando.', pause: 0.1 },
+  { file: 'oB', text: '«¡Hay un tiburón!»', pause: 0.2, original: [68.64, 1.74] },
+  { file: 'f04', text: 'Luego prueban una tabla que lanza agua a presión y te levanta por los aires.', pause: 0.1 },
+  { file: 'oC', text: '«Está volando.»', pause: 0.2, original: [135.6, 1.1] },
+  { file: 'g02', text: 'Adelante hay camas para tomar el sol, y ahí intentan armar una pirámide humana que no dura nada.', pause: 0.1 },
+  { file: 'h01', text: 'Más tarde se reparten las camas, mientras alguien descubre una pantalla con las cámaras de todo el barco.', pause: 0.1 },
+  { file: 'f05', text: 'Por dentro es una mansión: varias salas, pantallas y controles por todos lados.', pause: 0.1 },
+  { file: 'f06', text: 'En el puente flotante compiten por cruzar sin caerse. Y empiezan las acusaciones de trampa.', pause: 0.1 },
+  { file: 'oD', text: '«Era caminando, no arrastrándose como un gusano.»', pause: 0.2, original: [283.54, 3.12] },
+  { file: 'g03', text: 'También hay una pelea sobre inflables, un muñeco amarillo contra un pulpo, hasta que uno termina cayendo.', pause: 0.1 },
+  { file: 'f07', text: 'Después, la guerra por las habitaciones. Alejo se disfraza de mago para sacar a las chicas de la mejor.', pause: 0.1 },
+  { file: 'oE', text: '«Miren como desaparece.»', pause: 0.2, original: [396.88, 1.66] },
+  { file: 'f08', text: 'Ellas arman un spa en su cuarto y ofrecen un masaje relajante.', pause: 0.1 },
+  { file: 'g04', text: 'Aun así el mago insiste en volver, ahora con una venganza preparada.', pause: 0.1 },
+  { file: 'oF', text: '«No, ahora me duele todo.»', pause: 0.2, original: [482.02, 1.88] },
+  { file: 'f09', text: 'Salen en moto de agua a mirar las casas más lujosas de la orilla.', pause: 0.1 },
+  { file: 'g05', text: 'Desde el agua el barco se ve todavía más grande, con sus tres pisos y el tobogán en lo más alto.', pause: 0.1 },
+  { file: 'h02', text: 'Cada vez que alguien llega al agua, el siguiente se tira de cabeza, y hasta se aventuran a sacarle una ola a la moto.', pause: 0.1 },
+  { file: 'oG', text: '«Esa está increíble, tiene como su propia playa.»', pause: 0.2, original: [571.3, 6.77] },
+  { file: 'f10', text: 'Ya de noche juegan a las escondidas por todo el barco. Hay quien se mete detrás de una cortina y quien se queda dormida.', pause: 0.1 },
+  { file: 'g06', text: 'Revisan la barra, los baños, debajo de las camas y hasta donde solo hay chalecos salvavidas.', pause: 0.1 },
+  { file: 'h03', text: 'Cuando por fin la encuentran, la escondida más difícil es la de alguien que se metió en una cama detrás de otra tela.', pause: 0.1 },
+  { file: 'oH', text: '«Tardaste tanto en encontrarme que me quedé dormida.»', pause: 0.2, original: [784.68, 2.82] },
+  { file: 'g07', text: 'Para encontrar al último hay que pensar dos veces, porque dejaron bultos falsos para confundir.', pause: 0.1 },
+  { file: 'f11', text: 'El último escondido gana. ¿El premio?', pause: 0.1 },
+  { file: 'oI', text: '«¿Y qué me gané? Nada.»', pause: 0.2, original: [826.82, 3.88] },
+  { file: 'f12', text: 'Luego juegan a decir animales y países contrarreloj, y quien pierde termina cubierto de espuma.', pause: 0.1 },
+  { file: 'oJ', text: '«Es el mejor día de mi vida.»', pause: 0.2, original: [917.5, 1.65] },
+  { file: 'f13', text: 'Cuando alguien se queda dormida, la despiertan a almohadazos.', pause: 0.1 },
+  { file: 'oK', text: '«Acá no se duerme.»', pause: 0.2, original: [957.2, 1.7] },
+  { file: 'f14', text: 'Y regresa el mago, con trucos cada vez más raros, hasta que lo corren del barco.', pause: 0.1 },
+  { file: 'oL', text: '«¡Sáquenlo! ¡Sáquenlo!»', pause: 0.2, original: [1044.34, 1.05] },
+  { file: 'g08', text: 'Pero el mago tiene varias personalidades, y vuelve a salir con otro disfraz todavía más extraño.', pause: 0.1 },
+  { file: 'f15', text: '¿Tú aguantarías un día entero en el mar?', pause: 0.5, comentario: true },
+];

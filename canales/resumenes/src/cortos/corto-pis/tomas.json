@@ -1,0 +1,44 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/24 HORAS EN PISCINA CALIENTE VS FRIA !! [ga9G1XkL1Tc].mp4",
+  "carpeta": "corto-pis",
+  "nota": "Corto de piscina-caliente. f03 es la pausa (una captura).",
+  "tomas": {
+    "f01": [
+      [
+        0,
+        3
+      ],
+      [
+        6
+      ],
+      [
+        12
+      ],
+      [
+        20
+      ]
+    ],
+    "f02": [
+      [
+        764
+      ],
+      [
+        768.4
+      ]
+    ],
+    "f03": [
+      [
+        770.6
+      ]
+    ],
+    "f04": [
+      [
+        772.8
+      ],
+      [
+        773.9
+      ]
+    ]
+  },
+  "foco": {}
+}

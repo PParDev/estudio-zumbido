@@ -1,0 +1,43 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/MEZCLAMOS TODAS LAS BEBIDAS DEL MUNDO !! [2BIqw7Q-Z5c].mp4",
+  "carpeta": "corto-moana",
+  "nota": "Corto de mezcla-bebidas. f03 es la pausa (una captura).",
+  "tomas": {
+    "f01": [
+      [
+        584
+      ],
+      [
+        588
+      ],
+      [
+        596
+      ]
+    ],
+    "f02": [
+      [
+        620
+      ],
+      [
+        624
+      ],
+      [
+        626.6
+      ]
+    ],
+    "f03": [
+      [
+        630.4
+      ]
+    ],
+    "f04": [
+      [
+        634.2
+      ],
+      [
+        622.8
+      ]
+    ]
+  },
+  "foco": {}
+}

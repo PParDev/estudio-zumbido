@@ -1,0 +1,11 @@
+{
+  "imagen": "imagenes/payasa-futuro/f20-5.jpg",
+  "foco": 0.5,
+  "lineas": [
+    "La payasa",
+    "lee el",
+    "futuro"
+  ],
+  "resalta": 2,
+  "etiqueta": "¿Qué dice la última carta?"
+}

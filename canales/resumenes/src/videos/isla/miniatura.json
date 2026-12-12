@@ -1,0 +1,10 @@
+{
+  "imagen": "imagenes/isla/f01-1.jpg",
+  "foco": 0.5,
+  "lineas": [
+    "24 horas",
+    "en esta isla"
+  ],
+  "resalta": 1,
+  "etiqueta": "¿Tú aguantarías?"
+}

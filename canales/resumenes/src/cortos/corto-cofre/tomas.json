@@ -1,0 +1,47 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/SI LO ENCUENTRAS, ES TUYO !! [7qeQmo4x3kU].mp4",
+  "carpeta": "corto-cofre",
+  "nota": "Corto de si-lo-encuentras. f03 es la pausa (una captura).",
+  "tomas": {
+    "f01": [
+      [
+        40
+      ],
+      [
+        56,
+        3
+      ],
+      [
+        724
+      ]
+    ],
+    "f02": [
+      [
+        170.8
+      ],
+      [
+        172.2
+      ],
+      [
+        173.6
+      ]
+    ],
+    "f03": [
+      [
+        176.4
+      ]
+    ],
+    "f04": [
+      [
+        177.8,
+        3
+      ]
+    ],
+    "f05": [
+      [
+        180.6
+      ]
+    ]
+  },
+  "foco": {}
+}

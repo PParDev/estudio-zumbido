@@ -1,0 +1,40 @@
+{
+  "episodio": "C:/dev/referencias/alejo-igoa/videos-1080p/EL MEJOR ARTE DE PASTEL GANA !! [_pbL6RSlLSE].mp4",
+  "carpeta": "corto-pastel-cerdo",
+  "nota": "Corto de arte-pastel. f03 es la pausa (una captura).",
+  "tomas": {
+    "f01": [
+      [
+        244
+      ],
+      [
+        248
+      ]
+    ],
+    "f02": [
+      [
+        364
+      ],
+      [
+        366.6
+      ],
+      [
+        369.2
+      ]
+    ],
+    "f03": [
+      [
+        371.8
+      ]
+    ],
+    "f04": [
+      [
+        374.4
+      ],
+      [
+        375.7
+      ]
+    ]
+  },
+  "foco": {}
+}
