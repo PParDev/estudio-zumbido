@@ -1,0 +1,23 @@
+{
+  "hashtags": [
+    "#bobesponja",
+    "#spongebob",
+    "#caricaturas",
+    "#resumen",
+    "#shorts"
+  ],
+  "portadaSegundo": 1,
+  "musica": "cierre",
+  "titulos": [
+    "Una burbuja de baba gigante casi destruye Fondo de Bikini",
+    "El especial de la Laguna Viscosa en menos de dos minutos",
+    "Plancton encontró la baba más peligrosa del mar"
+  ],
+  "descripcion": "Unas burbujas de baba salen de la Laguna Viscosa y a todos les encantan… hasta que Plancton las convierte en un arma.\nEl especial de Bob Esponja contado y comentado.",
+  "comentario": "¿Tú te habrías metido a jugar con la baba? 👇",
+  "portada": {
+    "segundo": 960,
+    "arriba": "¡UNA BURBUJA GIGANTE!",
+    "abajo": "…y viene directo a la ciudad"
+  }
+}

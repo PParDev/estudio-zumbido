@@ -1,0 +1,30 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Videos renderizados
+out
+
+# Clips e imágenes de la serie: no son nuestros, no se versionan (se quedan solo en esta máquina)
+public/clips/*
+!public/clips/.gitkeep
+public/imagenes/*
+!public/imagenes/.gitkeep
+
+# .claude/skills es un enlace a .agents/skills (las skills se versionan ahí, no dos veces)
+.claude/skills
+
+# Audio de la serie que deja el usuario en la raíz (p. ej. la música de cierre): no es nuestro, no se versiona
+/*.mp3
+/*.wav
+/*.m4a
+# El bucle sacado de la música de cierre de la serie tampoco se versiona
+public/musica/creditos-*
+
+# Episodios completos de donde se cortan los clips (fuera de public/ para que Remotion no los copie al renderizar)
+originales/*
+!originales/.gitkeep
+
+# Voz generada (no se versiona)
+public/voiceover/*

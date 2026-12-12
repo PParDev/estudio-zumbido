@@ -1,0 +1,23 @@
+{
+  "hashtags": [
+    "#bobesponja",
+    "#spongebob",
+    "#caricaturas",
+    "#resumen",
+    "#shorts"
+  ],
+  "portadaSegundo": 1,
+  "musica": "cierre",
+  "titulos": [
+    "Patricio inventó el peor juego de mesa del mar",
+    "Las reglas más absurdas de un juego de mesa",
+    "Calamardo no aguantó el juego de Patricio"
+  ],
+  "descripcion": "Patricio decide inventar su propio juego de mesa, y las reglas cambian cada vez que se le ocurre algo. Calamardo no lo soporta.\nEl capítulo de Bob Esponja contado y comentado.",
+  "comentario": "¿Cuánto aguantarías jugando el juego de Patricio? 👇",
+  "portada": {
+    "segundo": 364,
+    "arriba": "¡EL JUEGO DE PATRICIO!",
+    "abajo": "…nadie entiende las reglas"
+  }
+}

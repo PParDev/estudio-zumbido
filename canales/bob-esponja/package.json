@@ -1,0 +1,46 @@
+{
+  "name": "canal-bob-esponja",
+  "version": "1.0.0",
+  "description": "Canal aparte de datos curiosos y noticias de Bob Esponja (Remotion)",
+  "repository": {},
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.542",
+    "@remotion/google-fonts": "4.0.542",
+    "@remotion/media": "4.0.542",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.542"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.542",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.12.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "voz": "node scripts/voz-plancton.cjs",
+    "voz:elevenlabs": "node --env-file=.env scripts/generar-toma.mjs",
+    "voz:cortar": "node scripts/cortar-toma.cjs",
+    "master": "node scripts/masterizar-audio.cjs",
+    "tomas": "node scripts/cortar-tomas.cjs",
+    "fondo": "node scripts/generar-fondo.cjs",
+    "hojas": "node scripts/hojas-episodio.cjs",
+    "revisar:frases": "node scripts/revisar-frases.cjs",
+    "bucle": "node scripts/bucle-musica.cjs",
+    "empaquetar": "node scripts/empaquetar.cjs"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

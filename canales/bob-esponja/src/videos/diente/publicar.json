@@ -1,0 +1,23 @@
+{
+  "hashtags": [
+    "#bobesponja",
+    "#spongebob",
+    "#caricaturas",
+    "#resumen",
+    "#shorts"
+  ],
+  "portadaSegundo": 1,
+  "musica": "cierre",
+  "titulos": [
+    "Patricio no se quería sacar su diente de leche",
+    "Bob Esponja inventó un lugar para convencer a Patricio",
+    "El diente de leche más terco del mar"
+  ],
+  "descripcion": "A Patricio le duele un diente de leche, pero no se lo quiere sacar. Bob tiene que convencerlo… y Calamardo no ayuda.\nEl capítulo de Bob Esponja contado y comentado.",
+  "comentario": "¿Qué hacías con tus dientes de leche? 👇",
+  "portada": {
+    "segundo": 215,
+    "arriba": "¡EL DIENTE DE PATRICIO!",
+    "abajo": "…no se lo quiere sacar"
+  }
+}
