@@ -1,0 +1,4545 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de plancton_ref.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-08T03:47:52",
+ "medidas": [
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "Ese pelo está muerto.",
+   "hueco": null,
+   "total": 1.175,
+   "inicio": 0.03,
+   "voz": 1.11,
+   "sobra": -1.11,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Ese",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "pelo",
+     "t": 0.36,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "está",
+     "t": 0.54,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "muerto",
+     "t": 0.72,
+     "pos": 14,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ese pelo está muerto."
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "Ese pelo está muerto.",
+   "hueco": null,
+   "total": 1.0615,
+   "inicio": 0.025,
+   "voz": 1.005,
+   "sobra": -1.005,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Ese",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "pelo",
+     "t": 0.3214,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "está",
+     "t": 0.4821,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "muerto",
+     "t": 0.6429,
+     "pos": 14,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ese pelo está muerto."
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "Ese pelo está muerto.",
+   "hueco": null,
+   "total": 0.9502,
+   "inicio": 0.025,
+   "voz": 0.9,
+   "sobra": -0.9,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Ese",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "pelo",
+     "t": 0.288,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "está",
+     "t": 0.432,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "muerto",
+     "t": 0.576,
+     "pos": 14,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ese pelo está muerto."
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "El que Tilo trae en la cabeza, también.",
+   "hueco": null,
+   "total": 2.2,
+   "inicio": 0.03,
+   "voz": 2.105,
+   "sobra": -2.105,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.14,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.3,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "trae",
+     "t": 0.54,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.86,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.96,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "cabeza",
+     "t": 1.04,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "también",
+     "t": 1.6,
+     "pos": 31,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El que Tilo trae en la cabeza, también."
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "El que Tilo trae en la cabeza, también.",
+   "hueco": null,
+   "total": 1.941,
+   "inicio": 0.005,
+   "voz": 1.91,
+   "sobra": -1.91,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.125,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.2679,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "trae",
+     "t": 0.4821,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.7679,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.8571,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "cabeza",
+     "t": 0.9286,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "también",
+     "t": 1.4286,
+     "pos": 31,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El que Tilo trae en la cabeza, también."
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "El que Tilo trae en la cabeza, también.",
+   "hueco": null,
+   "total": 1.7413,
+   "inicio": 0.005,
+   "voz": 1.7,
+   "sobra": -1.7,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.112,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.24,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "trae",
+     "t": 0.432,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "en",
+     "t": 0.688,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.768,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "cabeza",
+     "t": 0.832,
+     "pos": 23,
+     "largo": 6
+    },
+    {
+     "texto": "también",
+     "t": 1.28,
+     "pos": 31,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El que Tilo trae en la cabeza, también."
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "Todo el pelo que se ve son células muertas. Y lo que se ve de las uñas, igual.",
+   "hueco": null,
+   "total": 4.555,
+   "inicio": 0.03,
+   "voz": 4.465,
+   "sobra": -4.465,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "Todo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 0.2,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "pelo",
+     "t": 0.36,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.56,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.7,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "ve",
+     "t": 0.82,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "son",
+     "t": 1.0,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "células",
+     "t": 1.44,
+     "pos": 27,
+     "largo": 7
+    },
+    {
+     "texto": "muertas",
+     "t": 1.86,
+     "pos": 35,
+     "largo": 7
+    },
+    {
+     "texto": "Y",
+     "t": 2.34,
+     "pos": 44,
+     "largo": 1
+    },
+    {
+     "texto": "lo",
+     "t": 2.82,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 2.98,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 3.08,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "ve",
+     "t": 3.24,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 3.36,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 3.48,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "uñas",
+     "t": 3.64,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "igual",
+     "t": 3.94,
+     "pos": 72,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Todo el pelo que se ve son células muertas y lo que se ve de las uñas igual."
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "Todo el pelo que se ve son células muertas. Y lo que se ve de las uñas, igual.",
+   "hueco": null,
+   "total": 4.062,
+   "inicio": 0.03,
+   "voz": 3.99,
+   "sobra": -3.99,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "Todo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 0.1786,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "pelo",
+     "t": 0.3214,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.5,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.625,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "ve",
+     "t": 0.7321,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "son",
+     "t": 0.8929,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "células",
+     "t": 1.2857,
+     "pos": 27,
+     "largo": 7
+    },
+    {
+     "texto": "muertas",
+     "t": 1.6607,
+     "pos": 35,
+     "largo": 7
+    },
+    {
+     "texto": "Y",
+     "t": 2.0893,
+     "pos": 44,
+     "largo": 1
+    },
+    {
+     "texto": "lo",
+     "t": 2.5179,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 2.6607,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 2.75,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "ve",
+     "t": 2.8929,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 3.0,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 3.1071,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "uñas",
+     "t": 3.25,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "igual",
+     "t": 3.5179,
+     "pos": 72,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Todo el pelo que se ve son células muertas y lo que se ve de las uñas igual."
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "Todo el pelo que se ve son células muertas. Y lo que se ve de las uñas, igual.",
+   "hueco": null,
+   "total": 3.6422,
+   "inicio": 0.025,
+   "voz": 3.575,
+   "sobra": -3.575,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "Todo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 0.16,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "pelo",
+     "t": 0.288,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.448,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.56,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "ve",
+     "t": 0.656,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "son",
+     "t": 0.8,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "células",
+     "t": 1.152,
+     "pos": 27,
+     "largo": 7
+    },
+    {
+     "texto": "muertas",
+     "t": 1.488,
+     "pos": 35,
+     "largo": 7
+    },
+    {
+     "texto": "Y",
+     "t": 1.872,
+     "pos": 44,
+     "largo": 1
+    },
+    {
+     "texto": "lo",
+     "t": 2.256,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 2.384,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 2.464,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "ve",
+     "t": 2.592,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 2.688,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 2.784,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "uñas",
+     "t": 2.912,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "igual",
+     "t": 3.152,
+     "pos": 72,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Todo el pelo que se ve son células muertas y lo que se ve de las uñas igual."
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "Y hay quien jura que, después de morir, siguen creciendo.",
+   "hueco": null,
+   "total": 2.86,
+   "inicio": 0.03,
+   "voz": 2.81,
+   "sobra": -2.81,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "hay",
+     "t": 0.12,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "quien",
+     "t": 0.28,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "jura",
+     "t": 0.5,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.8,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "después",
+     "t": 0.96,
+     "pos": 22,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 1.24,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "morir",
+     "t": 1.42,
+     "pos": 33,
+     "largo": 5
+    },
+    {
+     "texto": "siguen",
+     "t": 1.74,
+     "pos": 40,
+     "largo": 6
+    },
+    {
+     "texto": "creciendo",
+     "t": 2.28,
+     "pos": 47,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y hay quien jura que después de morir siguen creciendo."
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "Y hay quien jura que, después de morir, siguen creciendo.",
+   "hueco": null,
+   "total": 2.5508,
+   "inicio": 0.015,
+   "voz": 2.525,
+   "sobra": -2.525,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "hay",
+     "t": 0.1071,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "quien",
+     "t": 0.25,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "jura",
+     "t": 0.4464,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.7143,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "después",
+     "t": 0.8571,
+     "pos": 22,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 1.1071,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "morir",
+     "t": 1.2679,
+     "pos": 33,
+     "largo": 5
+    },
+    {
+     "texto": "siguen",
+     "t": 1.5536,
+     "pos": 40,
+     "largo": 6
+    },
+    {
+     "texto": "creciendo",
+     "t": 2.0357,
+     "pos": 47,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y hay quien jura que después de morir siguen creciendo."
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "Y hay quien jura que, después de morir, siguen creciendo.",
+   "hueco": null,
+   "total": 2.303,
+   "inicio": 0.01,
+   "voz": 2.275,
+   "sobra": -2.275,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "hay",
+     "t": 0.096,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "quien",
+     "t": 0.224,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "jura",
+     "t": 0.4,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.64,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "después",
+     "t": 0.768,
+     "pos": 22,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 0.992,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "morir",
+     "t": 1.136,
+     "pos": 33,
+     "largo": 5
+    },
+    {
+     "texto": "siguen",
+     "t": 1.392,
+     "pos": 40,
+     "largo": 6
+    },
+    {
+     "texto": "creciendo",
+     "t": 1.824,
+     "pos": 47,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y hay quien jura que después de morir siguen creciendo."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "Abajo de la piel, cada pelo tiene una raíz. Ahí sí hay células vivas.",
+   "hueco": null,
+   "total": 4.855,
+   "inicio": 0.03,
+   "voz": 4.75,
+   "sobra": -4.75,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "Abajo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.32,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.44,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 0.52,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "cada",
+     "t": 1.02,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "pelo",
+     "t": 1.38,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "tiene",
+     "t": 1.66,
+     "pos": 28,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 1.92,
+     "pos": 34,
+     "largo": 3
+    },
+    {
+     "texto": "raíz",
+     "t": 2.14,
+     "pos": 38,
+     "largo": 4
+    },
+    {
+     "texto": "Ahí",
+     "t": 3.02,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "sí",
+     "t": 3.28,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 3.5,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "células",
+     "t": 3.76,
+     "pos": 55,
+     "largo": 7
+    },
+    {
+     "texto": "vivas",
+     "t": 4.22,
+     "pos": 63,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Abajo de la piel, cada pelo tiene una raíz. Ahí sí hay células vivas."
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "Abajo de la piel, cada pelo tiene una raíz. Ahí sí hay células vivas.",
+   "hueco": null,
+   "total": 4.3407,
+   "inicio": 0.015,
+   "voz": 4.27,
+   "sobra": -4.27,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "Abajo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.2857,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.3929,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 0.4643,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "cada",
+     "t": 0.9107,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "pelo",
+     "t": 1.2321,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "tiene",
+     "t": 1.4821,
+     "pos": 28,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 1.7143,
+     "pos": 34,
+     "largo": 3
+    },
+    {
+     "texto": "raíz",
+     "t": 1.9107,
+     "pos": 38,
+     "largo": 4
+    },
+    {
+     "texto": "Ahí",
+     "t": 2.6964,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "sí",
+     "t": 2.9286,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 3.125,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "células",
+     "t": 3.3571,
+     "pos": 55,
+     "largo": 7
+    },
+    {
+     "texto": "vivas",
+     "t": 3.7679,
+     "pos": 63,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Abajo de la piel, cada pelo tiene una raíz. Ahí sí hay células vivas."
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "Abajo de la piel, cada pelo tiene una raíz. Ahí sí hay células vivas.",
+   "hueco": null,
+   "total": 3.8948,
+   "inicio": 0.015,
+   "voz": 3.82,
+   "sobra": -3.82,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "Abajo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.256,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.352,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 0.416,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "cada",
+     "t": 0.816,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "pelo",
+     "t": 1.104,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "tiene",
+     "t": 1.328,
+     "pos": 28,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 1.536,
+     "pos": 34,
+     "largo": 3
+    },
+    {
+     "texto": "raíz",
+     "t": 1.712,
+     "pos": 38,
+     "largo": 4
+    },
+    {
+     "texto": "Ahí",
+     "t": 2.416,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "sí",
+     "t": 2.624,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 2.8,
+     "pos": 51,
+     "largo": 3
+    },
+    {
+     "texto": "células",
+     "t": 3.008,
+     "pos": 55,
+     "largo": 7
+    },
+    {
+     "texto": "vivas",
+     "t": 3.376,
+     "pos": 63,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Abajo de la piel, cada pelo tiene una raíz. Ahí sí hay células vivas."
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "La raíz fabrica células nuevas y empuja las viejas hacia arriba. Las de arriba se endurecen y se mueren: eso es el pelo.",
+   "hueco": null,
+   "total": 7.19,
+   "inicio": 0.03,
+   "voz": 7.13,
+   "sobra": -7.13,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.03,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "raíz",
+     "t": 0.2083,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "fabrica",
+     "t": 0.5053,
+     "pos": 8,
+     "largo": 7
+    },
+    {
+     "texto": "células",
+     "t": 0.9807,
+     "pos": 16,
+     "largo": 7
+    },
+    {
+     "texto": "nuevas",
+     "t": 1.456,
+     "pos": 24,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.8719,
+     "pos": 31,
+     "largo": 1
+    },
+    {
+     "texto": "empuja",
+     "t": 2.0502,
+     "pos": 33,
+     "largo": 6
+    },
+    {
+     "texto": "las",
+     "t": 2.4661,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "viejas",
+     "t": 2.7037,
+     "pos": 44,
+     "largo": 6
+    },
+    {
+     "texto": "hacia",
+     "t": 3.1197,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "arriba",
+     "t": 3.4762,
+     "pos": 57,
+     "largo": 6
+    },
+    {
+     "texto": "Las",
+     "t": 3.8921,
+     "pos": 65,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 4.1297,
+     "pos": 69,
+     "largo": 2
+    },
+    {
+     "texto": "arriba",
+     "t": 4.308,
+     "pos": 72,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 4.7239,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "endurecen",
+     "t": 4.9022,
+     "pos": 82,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 5.4963,
+     "pos": 92,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 5.6746,
+     "pos": 94,
+     "largo": 2
+    },
+    {
+     "texto": "mueren",
+     "t": 5.8528,
+     "pos": 97,
+     "largo": 6
+    },
+    {
+     "texto": "eso",
+     "t": 6.2687,
+     "pos": 105,
+     "largo": 3
+    },
+    {
+     "texto": "es",
+     "t": 6.5064,
+     "pos": 109,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 6.6847,
+     "pos": 112,
+     "largo": 2
+    },
+    {
+     "texto": "pelo",
+     "t": 6.8629,
+     "pos": 115,
+     "largo": 4
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "La raíz fabrica células nuevas y empuja a las viejas hacia arriba. Las de arriba se endurecen y se mueren. Eso es el pelo."
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "La raíz fabrica células nuevas y empuja las viejas hacia arriba. Las de arriba se endurecen y se mueren: eso es el pelo.",
+   "hueco": null,
+   "total": 6.435,
+   "inicio": 0.015,
+   "voz": 6.39,
+   "sobra": -6.39,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.0268,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "raíz",
+     "t": 0.186,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "fabrica",
+     "t": 0.4512,
+     "pos": 8,
+     "largo": 7
+    },
+    {
+     "texto": "células",
+     "t": 0.8756,
+     "pos": 16,
+     "largo": 7
+    },
+    {
+     "texto": "nuevas",
+     "t": 1.3,
+     "pos": 24,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.6713,
+     "pos": 31,
+     "largo": 1
+    },
+    {
+     "texto": "empuja",
+     "t": 1.8305,
+     "pos": 33,
+     "largo": 6
+    },
+    {
+     "texto": "las",
+     "t": 2.2019,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "viejas",
+     "t": 2.414,
+     "pos": 44,
+     "largo": 6
+    },
+    {
+     "texto": "hacia",
+     "t": 2.7854,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "arriba",
+     "t": 3.1037,
+     "pos": 57,
+     "largo": 6
+    },
+    {
+     "texto": "Las",
+     "t": 3.4751,
+     "pos": 65,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 3.6872,
+     "pos": 69,
+     "largo": 2
+    },
+    {
+     "texto": "arriba",
+     "t": 3.8464,
+     "pos": 72,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 4.2178,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "endurecen",
+     "t": 4.377,
+     "pos": 82,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 4.9074,
+     "pos": 92,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 5.0666,
+     "pos": 94,
+     "largo": 2
+    },
+    {
+     "texto": "mueren",
+     "t": 5.2257,
+     "pos": 97,
+     "largo": 6
+    },
+    {
+     "texto": "eso",
+     "t": 5.5971,
+     "pos": 105,
+     "largo": 3
+    },
+    {
+     "texto": "es",
+     "t": 5.8093,
+     "pos": 109,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 5.9685,
+     "pos": 112,
+     "largo": 2
+    },
+    {
+     "texto": "pelo",
+     "t": 6.1276,
+     "pos": 115,
+     "largo": 4
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "La raíz fabrica células nuevas y empuja a las viejas hacia arriba. Las de arriba se endurecen y se mueren. Eso es el pelo."
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "La raíz fabrica células nuevas y empuja las viejas hacia arriba. Las de arriba se endurecen y se mueren: eso es el pelo.",
+   "hueco": null,
+   "total": 5.7603,
+   "inicio": 0.015,
+   "voz": 5.725,
+   "sobra": -5.725,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "La",
+     "t": 0.024,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "raíz",
+     "t": 0.1666,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "fabrica",
+     "t": 0.4042,
+     "pos": 8,
+     "largo": 7
+    },
+    {
+     "texto": "células",
+     "t": 0.7846,
+     "pos": 16,
+     "largo": 7
+    },
+    {
+     "texto": "nuevas",
+     "t": 1.1648,
+     "pos": 24,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.4975,
+     "pos": 31,
+     "largo": 1
+    },
+    {
+     "texto": "empuja",
+     "t": 1.6402,
+     "pos": 33,
+     "largo": 6
+    },
+    {
+     "texto": "las",
+     "t": 1.9729,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "viejas",
+     "t": 2.163,
+     "pos": 44,
+     "largo": 6
+    },
+    {
+     "texto": "hacia",
+     "t": 2.4958,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "arriba",
+     "t": 2.781,
+     "pos": 57,
+     "largo": 6
+    },
+    {
+     "texto": "Las",
+     "t": 3.1137,
+     "pos": 65,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 3.3038,
+     "pos": 69,
+     "largo": 2
+    },
+    {
+     "texto": "arriba",
+     "t": 3.4464,
+     "pos": 72,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 3.7791,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "endurecen",
+     "t": 3.9218,
+     "pos": 82,
+     "largo": 9
+    },
+    {
+     "texto": "y",
+     "t": 4.397,
+     "pos": 92,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 4.5397,
+     "pos": 94,
+     "largo": 2
+    },
+    {
+     "texto": "mueren",
+     "t": 4.6822,
+     "pos": 97,
+     "largo": 6
+    },
+    {
+     "texto": "eso",
+     "t": 5.015,
+     "pos": 105,
+     "largo": 3
+    },
+    {
+     "texto": "es",
+     "t": 5.2051,
+     "pos": 109,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 5.3478,
+     "pos": 112,
+     "largo": 2
+    },
+    {
+     "texto": "pelo",
+     "t": 5.4903,
+     "pos": 115,
+     "largo": 4
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "La raíz fabrica células nuevas y empuja a las viejas hacia arriba. Las de arriba se endurecen y se mueren. Eso es el pelo."
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "Crecer es eso: empujar desde abajo. Más o menos un centímetro al mes.",
+   "hueco": null,
+   "total": 4.76,
+   "inicio": 0.03,
+   "voz": 4.705,
+   "sobra": -4.705,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "Crecer",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "es",
+     "t": 0.38,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "eso",
+     "t": 0.5,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "empujar",
+     "t": 0.98,
+     "pos": 15,
+     "largo": 7
+    },
+    {
+     "texto": "desde",
+     "t": 1.62,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "abajo",
+     "t": 1.78,
+     "pos": 29,
+     "largo": 5
+    },
+    {
+     "texto": "Más",
+     "t": 2.5,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "o",
+     "t": 3.0,
+     "pos": 40,
+     "largo": 1
+    },
+    {
+     "texto": "menos",
+     "t": 3.16,
+     "pos": 42,
+     "largo": 5
+    },
+    {
+     "texto": "un",
+     "t": 3.4,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "centímetro",
+     "t": 3.7,
+     "pos": 51,
+     "largo": 10
+    },
+    {
+     "texto": "al",
+     "t": 4.36,
+     "pos": 62,
+     "largo": 2
+    },
+    {
+     "texto": "mes",
+     "t": 4.48,
+     "pos": 65,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Crecer es eso, empujar desde abajo, más o menos un centímetro al mes."
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "Crecer es eso: empujar desde abajo. Más o menos un centímetro al mes.",
+   "hueco": null,
+   "total": 4.2533,
+   "inicio": 0.015,
+   "voz": 4.225,
+   "sobra": -4.225,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "Crecer",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "es",
+     "t": 0.3393,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "eso",
+     "t": 0.4464,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "empujar",
+     "t": 0.875,
+     "pos": 15,
+     "largo": 7
+    },
+    {
+     "texto": "desde",
+     "t": 1.4464,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "abajo",
+     "t": 1.5893,
+     "pos": 29,
+     "largo": 5
+    },
+    {
+     "texto": "Más",
+     "t": 2.2321,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "o",
+     "t": 2.6786,
+     "pos": 40,
+     "largo": 1
+    },
+    {
+     "texto": "menos",
+     "t": 2.8214,
+     "pos": 42,
+     "largo": 5
+    },
+    {
+     "texto": "un",
+     "t": 3.0357,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "centímetro",
+     "t": 3.3036,
+     "pos": 51,
+     "largo": 10
+    },
+    {
+     "texto": "al",
+     "t": 3.8929,
+     "pos": 62,
+     "largo": 2
+    },
+    {
+     "texto": "mes",
+     "t": 4.0,
+     "pos": 65,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Crecer es eso, empujar desde abajo, más o menos un centímetro al mes."
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "Crecer es eso: empujar desde abajo. Más o menos un centímetro al mes.",
+   "hueco": null,
+   "total": 3.7976,
+   "inicio": 0.015,
+   "voz": 3.78,
+   "sobra": -3.78,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "Crecer",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "es",
+     "t": 0.304,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "eso",
+     "t": 0.4,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "empujar",
+     "t": 0.784,
+     "pos": 15,
+     "largo": 7
+    },
+    {
+     "texto": "desde",
+     "t": 1.296,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "abajo",
+     "t": 1.424,
+     "pos": 29,
+     "largo": 5
+    },
+    {
+     "texto": "Más",
+     "t": 2.0,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "o",
+     "t": 2.4,
+     "pos": 40,
+     "largo": 1
+    },
+    {
+     "texto": "menos",
+     "t": 2.528,
+     "pos": 42,
+     "largo": 5
+    },
+    {
+     "texto": "un",
+     "t": 2.72,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "centímetro",
+     "t": 2.96,
+     "pos": 51,
+     "largo": 10
+    },
+    {
+     "texto": "al",
+     "t": 3.488,
+     "pos": 62,
+     "largo": 2
+    },
+    {
+     "texto": "mes",
+     "t": 3.584,
+     "pos": 65,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Crecer es eso, empujar desde abajo, más o menos un centímetro al mes."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "Con las uñas, igual: una fábrica escondida bajo la piel las empuja unos tres milímetros al mes.",
+   "hueco": null,
+   "total": 5.385,
+   "inicio": 0.03,
+   "voz": 5.325,
+   "sobra": -5.325,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "Con",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 0.12,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "uñas",
+     "t": 0.28,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "igual",
+     "t": 0.76,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 1.34,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "fábrica",
+     "t": 1.64,
+     "pos": 25,
+     "largo": 7
+    },
+    {
+     "texto": "escondida",
+     "t": 2.06,
+     "pos": 33,
+     "largo": 9
+    },
+    {
+     "texto": "bajo",
+     "t": 2.56,
+     "pos": 43,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 2.78,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 2.94,
+     "pos": 51,
+     "largo": 4
+    },
+    {
+     "texto": "las",
+     "t": 3.18,
+     "pos": 56,
+     "largo": 3
+    },
+    {
+     "texto": "empuja",
+     "t": 3.46,
+     "pos": 60,
+     "largo": 6
+    },
+    {
+     "texto": "unos",
+     "t": 3.86,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "tres",
+     "t": 4.1,
+     "pos": 72,
+     "largo": 4
+    },
+    {
+     "texto": "milímetros",
+     "t": 4.36,
+     "pos": 77,
+     "largo": 10
+    },
+    {
+     "texto": "al",
+     "t": 4.84,
+     "pos": 88,
+     "largo": 2
+    },
+    {
+     "texto": "mes",
+     "t": 5.06,
+     "pos": 91,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Con las uñas, igual, una fábrica escondida bajo la piel las empuja unos 3 milímetros al mes."
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "Con las uñas, igual: una fábrica escondida bajo la piel las empuja unos tres milímetros al mes.",
+   "hueco": null,
+   "total": 4.8113,
+   "inicio": 0.015,
+   "voz": 4.785,
+   "sobra": -4.785,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "Con",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 0.1071,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "uñas",
+     "t": 0.25,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "igual",
+     "t": 0.6786,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 1.1964,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "fábrica",
+     "t": 1.4643,
+     "pos": 25,
+     "largo": 7
+    },
+    {
+     "texto": "escondida",
+     "t": 1.8393,
+     "pos": 33,
+     "largo": 9
+    },
+    {
+     "texto": "bajo",
+     "t": 2.2857,
+     "pos": 43,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 2.4821,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 2.625,
+     "pos": 51,
+     "largo": 4
+    },
+    {
+     "texto": "las",
+     "t": 2.8393,
+     "pos": 56,
+     "largo": 3
+    },
+    {
+     "texto": "empuja",
+     "t": 3.0893,
+     "pos": 60,
+     "largo": 6
+    },
+    {
+     "texto": "unos",
+     "t": 3.4464,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "tres",
+     "t": 3.6607,
+     "pos": 72,
+     "largo": 4
+    },
+    {
+     "texto": "milímetros",
+     "t": 3.8929,
+     "pos": 77,
+     "largo": 10
+    },
+    {
+     "texto": "al",
+     "t": 4.3214,
+     "pos": 88,
+     "largo": 2
+    },
+    {
+     "texto": "mes",
+     "t": 4.5179,
+     "pos": 91,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Con las uñas, igual, una fábrica escondida bajo la piel las empuja unos 3 milímetros al mes."
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "Con las uñas, igual: una fábrica escondida bajo la piel las empuja unos tres milímetros al mes.",
+   "hueco": null,
+   "total": 4.3079,
+   "inicio": 0.015,
+   "voz": 4.28,
+   "sobra": -4.28,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "Con",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 0.096,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "uñas",
+     "t": 0.224,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "igual",
+     "t": 0.608,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 1.072,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "fábrica",
+     "t": 1.312,
+     "pos": 25,
+     "largo": 7
+    },
+    {
+     "texto": "escondida",
+     "t": 1.648,
+     "pos": 33,
+     "largo": 9
+    },
+    {
+     "texto": "bajo",
+     "t": 2.048,
+     "pos": 43,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 2.224,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 2.352,
+     "pos": 51,
+     "largo": 4
+    },
+    {
+     "texto": "las",
+     "t": 2.544,
+     "pos": 56,
+     "largo": 3
+    },
+    {
+     "texto": "empuja",
+     "t": 2.768,
+     "pos": 60,
+     "largo": 6
+    },
+    {
+     "texto": "unos",
+     "t": 3.088,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "tres",
+     "t": 3.28,
+     "pos": 72,
+     "largo": 4
+    },
+    {
+     "texto": "milímetros",
+     "t": 3.488,
+     "pos": 77,
+     "largo": 10
+    },
+    {
+     "texto": "al",
+     "t": 3.872,
+     "pos": 88,
+     "largo": 2
+    },
+    {
+     "texto": "mes",
+     "t": 4.048,
+     "pos": 91,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Con las uñas, igual, una fábrica escondida bajo la piel las empuja unos 3 milímetros al mes."
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "Por eso una uña de la mano tarda por lo menos seis meses en cambiarse entera.",
+   "hueco": null,
+   "total": 4.68,
+   "inicio": 0.03,
+   "voz": 4.605,
+   "sobra": -4.605,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "eso",
+     "t": 0.68,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "una",
+     "t": 1.18,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "uña",
+     "t": 1.28,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 1.52,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.64,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "mano",
+     "t": 1.78,
+     "pos": 22,
+     "largo": 4
+    },
+    {
+     "texto": "tarda",
+     "t": 1.96,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 2.3,
+     "pos": 33,
+     "largo": 3
+    },
+    {
+     "texto": "lo",
+     "t": 2.48,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "menos",
+     "t": 2.66,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "seis",
+     "t": 2.88,
+     "pos": 46,
+     "largo": 4
+    },
+    {
+     "texto": "meses",
+     "t": 3.12,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 3.48,
+     "pos": 57,
+     "largo": 2
+    },
+    {
+     "texto": "cambiarse",
+     "t": 3.74,
+     "pos": 60,
+     "largo": 9
+    },
+    {
+     "texto": "entera",
+     "t": 4.22,
+     "pos": 70,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Por eso, una uña de la mano tarda por lo menos seis meses en cambiarse entera."
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "Por eso una uña de la mano tarda por lo menos seis meses en cambiarse entera.",
+   "hueco": null,
+   "total": 4.1952,
+   "inicio": 0.015,
+   "voz": 4.135,
+   "sobra": -4.135,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "eso",
+     "t": 0.6071,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "una",
+     "t": 1.0536,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "uña",
+     "t": 1.1429,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 1.3571,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.4643,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "mano",
+     "t": 1.5893,
+     "pos": 22,
+     "largo": 4
+    },
+    {
+     "texto": "tarda",
+     "t": 1.75,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 2.0536,
+     "pos": 33,
+     "largo": 3
+    },
+    {
+     "texto": "lo",
+     "t": 2.2143,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "menos",
+     "t": 2.375,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "seis",
+     "t": 2.5714,
+     "pos": 46,
+     "largo": 4
+    },
+    {
+     "texto": "meses",
+     "t": 2.7857,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 3.1071,
+     "pos": 57,
+     "largo": 2
+    },
+    {
+     "texto": "cambiarse",
+     "t": 3.3393,
+     "pos": 60,
+     "largo": 9
+    },
+    {
+     "texto": "entera",
+     "t": 3.7679,
+     "pos": 70,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Por eso, una uña de la mano tarda por lo menos seis meses en cambiarse entera."
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "Por eso una uña de la mano tarda por lo menos seis meses en cambiarse entera.",
+   "hueco": null,
+   "total": 3.743,
+   "inicio": 0.015,
+   "voz": 3.705,
+   "sobra": -3.705,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "eso",
+     "t": 0.544,
+     "pos": 4,
+     "largo": 3
+    },
+    {
+     "texto": "una",
+     "t": 0.944,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "uña",
+     "t": 1.024,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 1.216,
+     "pos": 16,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 1.312,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "mano",
+     "t": 1.424,
+     "pos": 22,
+     "largo": 4
+    },
+    {
+     "texto": "tarda",
+     "t": 1.568,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "por",
+     "t": 1.84,
+     "pos": 33,
+     "largo": 3
+    },
+    {
+     "texto": "lo",
+     "t": 1.984,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "menos",
+     "t": 2.128,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "seis",
+     "t": 2.304,
+     "pos": 46,
+     "largo": 4
+    },
+    {
+     "texto": "meses",
+     "t": 2.496,
+     "pos": 51,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 2.784,
+     "pos": 57,
+     "largo": 2
+    },
+    {
+     "texto": "cambiarse",
+     "t": 2.992,
+     "pos": 60,
+     "largo": 9
+    },
+    {
+     "texto": "entera",
+     "t": 3.376,
+     "pos": 70,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Por eso, una uña de la mano tarda por lo menos seis meses en cambiarse entera."
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "Pero las fábricas solo trabajan si el cuerpo les lleva oxígeno y azúcar.",
+   "hueco": null,
+   "total": 3.905,
+   "inicio": 0.03,
+   "voz": 3.85,
+   "sobra": -3.85,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "las",
+     "t": 0.18,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "fábricas",
+     "t": 0.38,
+     "pos": 9,
+     "largo": 8
+    },
+    {
+     "texto": "solo",
+     "t": 0.86,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "trabajan",
+     "t": 1.06,
+     "pos": 23,
+     "largo": 8
+    },
+    {
+     "texto": "si",
+     "t": 1.54,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 1.66,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "cuerpo",
+     "t": 1.78,
+     "pos": 38,
+     "largo": 6
+    },
+    {
+     "texto": "les",
+     "t": 2.1,
+     "pos": 45,
+     "largo": 3
+    },
+    {
+     "texto": "lleva",
+     "t": 2.3,
+     "pos": 49,
+     "largo": 5
+    },
+    {
+     "texto": "oxígeno",
+     "t": 2.54,
+     "pos": 55,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 3.18,
+     "pos": 63,
+     "largo": 1
+    },
+    {
+     "texto": "azúcar",
+     "t": 3.4,
+     "pos": 65,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Pero las fábricas solo trabajan si el cuerpo les lleva oxígeno y azúcar."
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "Pero las fábricas solo trabajan si el cuerpo les lleva oxígeno y azúcar.",
+   "hueco": null,
+   "total": 3.4926,
+   "inicio": 0.035,
+   "voz": 3.44,
+   "sobra": -3.44,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "las",
+     "t": 0.1607,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "fábricas",
+     "t": 0.3393,
+     "pos": 9,
+     "largo": 8
+    },
+    {
+     "texto": "solo",
+     "t": 0.7679,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "trabajan",
+     "t": 0.9464,
+     "pos": 23,
+     "largo": 8
+    },
+    {
+     "texto": "si",
+     "t": 1.375,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 1.4821,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "cuerpo",
+     "t": 1.5893,
+     "pos": 38,
+     "largo": 6
+    },
+    {
+     "texto": "les",
+     "t": 1.875,
+     "pos": 45,
+     "largo": 3
+    },
+    {
+     "texto": "lleva",
+     "t": 2.0536,
+     "pos": 49,
+     "largo": 5
+    },
+    {
+     "texto": "oxígeno",
+     "t": 2.2679,
+     "pos": 55,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 2.8393,
+     "pos": 63,
+     "largo": 1
+    },
+    {
+     "texto": "azúcar",
+     "t": 3.0357,
+     "pos": 65,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Pero las fábricas solo trabajan si el cuerpo les lleva oxígeno y azúcar."
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "Pero las fábricas solo trabajan si el cuerpo les lleva oxígeno y azúcar.",
+   "hueco": null,
+   "total": 3.1269,
+   "inicio": 0.025,
+   "voz": 3.09,
+   "sobra": -3.09,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "las",
+     "t": 0.144,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "fábricas",
+     "t": 0.304,
+     "pos": 9,
+     "largo": 8
+    },
+    {
+     "texto": "solo",
+     "t": 0.688,
+     "pos": 18,
+     "largo": 4
+    },
+    {
+     "texto": "trabajan",
+     "t": 0.848,
+     "pos": 23,
+     "largo": 8
+    },
+    {
+     "texto": "si",
+     "t": 1.232,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 1.328,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "cuerpo",
+     "t": 1.424,
+     "pos": 38,
+     "largo": 6
+    },
+    {
+     "texto": "les",
+     "t": 1.68,
+     "pos": 45,
+     "largo": 3
+    },
+    {
+     "texto": "lleva",
+     "t": 1.84,
+     "pos": 49,
+     "largo": 5
+    },
+    {
+     "texto": "oxígeno",
+     "t": 2.032,
+     "pos": 55,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 2.544,
+     "pos": 63,
+     "largo": 1
+    },
+    {
+     "texto": "azúcar",
+     "t": 2.72,
+     "pos": 65,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Pero las fábricas solo trabajan si el cuerpo les lleva oxígeno y azúcar."
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "Cuando el cuerpo se apaga, eso deja de llegar… y las fábricas se paran.",
+   "hueco": null,
+   "total": 4.63,
+   "inicio": 0.03,
+   "voz": 4.57,
+   "sobra": -4.57,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "Cuando",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 0.52,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "cuerpo",
+     "t": 0.64,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 0.88,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "apaga",
+     "t": 1.04,
+     "pos": 20,
+     "largo": 5
+    },
+    {
+     "texto": "eso",
+     "t": 1.56,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "deja",
+     "t": 1.78,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 2.02,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "llegar",
+     "t": 2.16,
+     "pos": 39,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 2.46,
+     "pos": 47,
+     "largo": 1
+    },
+    {
+     "texto": "las",
+     "t": 2.96,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "fábricas",
+     "t": 3.16,
+     "pos": 53,
+     "largo": 8
+    },
+    {
+     "texto": "se",
+     "t": 3.72,
+     "pos": 62,
+     "largo": 2
+    },
+    {
+     "texto": "paran",
+     "t": 4.18,
+     "pos": 65,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Cuando el cuerpo se apaga, eso deja de llegar y las fábricas se paran."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "Cuando el cuerpo se apaga, eso deja de llegar… y las fábricas se paran.",
+   "hueco": null,
+   "total": 4.1478,
+   "inicio": 0.02,
+   "voz": 4.1,
+   "sobra": -4.1,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "Cuando",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 0.4643,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "cuerpo",
+     "t": 0.5714,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 0.7857,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "apaga",
+     "t": 0.9286,
+     "pos": 20,
+     "largo": 5
+    },
+    {
+     "texto": "eso",
+     "t": 1.3929,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "deja",
+     "t": 1.5893,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 1.8036,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "llegar",
+     "t": 1.9286,
+     "pos": 39,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 2.1964,
+     "pos": 47,
+     "largo": 1
+    },
+    {
+     "texto": "las",
+     "t": 2.6429,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "fábricas",
+     "t": 2.8214,
+     "pos": 53,
+     "largo": 8
+    },
+    {
+     "texto": "se",
+     "t": 3.3214,
+     "pos": 62,
+     "largo": 2
+    },
+    {
+     "texto": "paran",
+     "t": 3.7321,
+     "pos": 65,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Cuando el cuerpo se apaga, eso deja de llegar y las fábricas se paran."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "Cuando el cuerpo se apaga, eso deja de llegar… y las fábricas se paran.",
+   "hueco": null,
+   "total": 3.7124,
+   "inicio": 0.02,
+   "voz": 3.665,
+   "sobra": -3.665,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "Cuando",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "el",
+     "t": 0.416,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "cuerpo",
+     "t": 0.512,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 0.704,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "apaga",
+     "t": 0.832,
+     "pos": 20,
+     "largo": 5
+    },
+    {
+     "texto": "eso",
+     "t": 1.248,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "deja",
+     "t": 1.424,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 1.616,
+     "pos": 36,
+     "largo": 2
+    },
+    {
+     "texto": "llegar",
+     "t": 1.728,
+     "pos": 39,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.968,
+     "pos": 47,
+     "largo": 1
+    },
+    {
+     "texto": "las",
+     "t": 2.368,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "fábricas",
+     "t": 2.528,
+     "pos": 53,
+     "largo": 8
+    },
+    {
+     "texto": "se",
+     "t": 2.976,
+     "pos": 62,
+     "largo": 2
+    },
+    {
+     "texto": "paran",
+     "t": 3.344,
+     "pos": 65,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Cuando el cuerpo se apaga, eso deja de llegar y las fábricas se paran."
+  },
+  {
+   "id": "n12",
+   "rate": 0,
+   "texto": "Nadie empuja desde abajo. Así que no: ni el pelo ni las uñas siguen creciendo.",
+   "hueco": null,
+   "total": 5.0,
+   "inicio": 0.03,
+   "voz": 4.82,
+   "sobra": -4.82,
+   "archivo": "rate-0/n12.wav",
+   "palabras": [
+    {
+     "texto": "Nadie",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "empuja",
+     "t": 0.44,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "desde",
+     "t": 0.88,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "abajo",
+     "t": 1.06,
+     "pos": 19,
+     "largo": 5
+    },
+    {
+     "texto": "Así",
+     "t": 1.64,
+     "pos": 26,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.98,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 2.12,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "ni",
+     "t": 2.62,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 2.84,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "pelo",
+     "t": 3.04,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "ni",
+     "t": 3.26,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 3.4,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "uñas",
+     "t": 3.6,
+     "pos": 56,
+     "largo": 4
+    },
+    {
+     "texto": "siguen",
+     "t": 3.88,
+     "pos": 61,
+     "largo": 6
+    },
+    {
+     "texto": "creciendo",
+     "t": 4.26,
+     "pos": 68,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Nadie empuja desde abajo. Así que no, ni el pelo ni las uñas siguen creciendo."
+  },
+  {
+   "id": "n12",
+   "rate": 1,
+   "texto": "Nadie empuja desde abajo. Así que no: ni el pelo ni las uñas siguen creciendo.",
+   "hueco": null,
+   "total": 4.4718,
+   "inicio": 0.015,
+   "voz": 4.325,
+   "sobra": -4.325,
+   "archivo": "rate-1/n12.wav",
+   "palabras": [
+    {
+     "texto": "Nadie",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "empuja",
+     "t": 0.3929,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "desde",
+     "t": 0.7857,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "abajo",
+     "t": 0.9464,
+     "pos": 19,
+     "largo": 5
+    },
+    {
+     "texto": "Así",
+     "t": 1.4643,
+     "pos": 26,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.7679,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 1.8929,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "ni",
+     "t": 2.3393,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 2.5357,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "pelo",
+     "t": 2.7143,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "ni",
+     "t": 2.9107,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 3.0357,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "uñas",
+     "t": 3.2143,
+     "pos": 56,
+     "largo": 4
+    },
+    {
+     "texto": "siguen",
+     "t": 3.4643,
+     "pos": 61,
+     "largo": 6
+    },
+    {
+     "texto": "creciendo",
+     "t": 3.8036,
+     "pos": 68,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Nadie empuja desde abajo. Así que no, ni el pelo ni las uñas siguen creciendo."
+  },
+  {
+   "id": "n12",
+   "rate": 2,
+   "texto": "Nadie empuja desde abajo. Así que no: ni el pelo ni las uñas siguen creciendo.",
+   "hueco": null,
+   "total": 4.0002,
+   "inicio": 0.01,
+   "voz": 3.88,
+   "sobra": -3.88,
+   "archivo": "rate-2/n12.wav",
+   "palabras": [
+    {
+     "texto": "Nadie",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "empuja",
+     "t": 0.352,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "desde",
+     "t": 0.704,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "abajo",
+     "t": 0.848,
+     "pos": 19,
+     "largo": 5
+    },
+    {
+     "texto": "Así",
+     "t": 1.312,
+     "pos": 26,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.584,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 1.696,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "ni",
+     "t": 2.096,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 2.272,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "pelo",
+     "t": 2.432,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "ni",
+     "t": 2.608,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 2.72,
+     "pos": 52,
+     "largo": 3
+    },
+    {
+     "texto": "uñas",
+     "t": 2.88,
+     "pos": 56,
+     "largo": 4
+    },
+    {
+     "texto": "siguen",
+     "t": 3.104,
+     "pos": 61,
+     "largo": 6
+    },
+    {
+     "texto": "creciendo",
+     "t": 3.408,
+     "pos": 68,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Nadie empuja desde abajo. Así que no, ni el pelo ni las uñas siguen creciendo."
+  },
+  {
+   "id": "n13",
+   "rate": 0,
+   "texto": "Lo que pasa es que la piel se seca y se encoge… y deja ver lo que antes tapaba.",
+   "hueco": null,
+   "total": 4.475,
+   "inicio": 0.03,
+   "voz": 4.395,
+   "sobra": -4.395,
+   "archivo": "rate-0/n13.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.12,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "pasa",
+     "t": 0.24,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 0.48,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.62,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.7,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 0.82,
+     "pos": 22,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 1.14,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "seca",
+     "t": 1.36,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.76,
+     "pos": 35,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 1.86,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "encoge",
+     "t": 1.98,
+     "pos": 40,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 2.38,
+     "pos": 48,
+     "largo": 1
+    },
+    {
+     "texto": "deja",
+     "t": 2.86,
+     "pos": 50,
+     "largo": 4
+    },
+    {
+     "texto": "ver",
+     "t": 3.12,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "lo",
+     "t": 3.34,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 3.52,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "antes",
+     "t": 3.62,
+     "pos": 66,
+     "largo": 5
+    },
+    {
+     "texto": "tapaba",
+     "t": 3.9,
+     "pos": 72,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo que pasa es que la piel se seca y se encoge y deja ver lo que antes tapaba."
+  },
+  {
+   "id": "n13",
+   "rate": 1,
+   "texto": "Lo que pasa es que la piel se seca y se encoge… y deja ver lo que antes tapaba.",
+   "hueco": null,
+   "total": 4.007,
+   "inicio": 0.015,
+   "voz": 3.945,
+   "sobra": -3.945,
+   "archivo": "rate-1/n13.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.1071,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "pasa",
+     "t": 0.2143,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 0.4286,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.5536,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.625,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 0.7321,
+     "pos": 22,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 1.0179,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "seca",
+     "t": 1.2143,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.5714,
+     "pos": 35,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 1.6607,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "encoge",
+     "t": 1.7679,
+     "pos": 40,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 2.125,
+     "pos": 48,
+     "largo": 1
+    },
+    {
+     "texto": "deja",
+     "t": 2.5536,
+     "pos": 50,
+     "largo": 4
+    },
+    {
+     "texto": "ver",
+     "t": 2.7857,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "lo",
+     "t": 2.9821,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 3.1429,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "antes",
+     "t": 3.2321,
+     "pos": 66,
+     "largo": 5
+    },
+    {
+     "texto": "tapaba",
+     "t": 3.4821,
+     "pos": 72,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo que pasa es que la piel se seca y se encoge y deja ver lo que antes tapaba."
+  },
+  {
+   "id": "n13",
+   "rate": 2,
+   "texto": "Lo que pasa es que la piel se seca y se encoge… y deja ver lo que antes tapaba.",
+   "hueco": null,
+   "total": 3.5867,
+   "inicio": 0.01,
+   "voz": 3.54,
+   "sobra": -3.54,
+   "archivo": "rate-2/n13.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.096,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "pasa",
+     "t": 0.192,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 0.384,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.496,
+     "pos": 15,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.56,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 0.656,
+     "pos": 22,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 0.912,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "seca",
+     "t": 1.088,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 1.408,
+     "pos": 35,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 1.488,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "encoge",
+     "t": 1.584,
+     "pos": 40,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.904,
+     "pos": 48,
+     "largo": 1
+    },
+    {
+     "texto": "deja",
+     "t": 2.288,
+     "pos": 50,
+     "largo": 4
+    },
+    {
+     "texto": "ver",
+     "t": 2.496,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "lo",
+     "t": 2.672,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 2.816,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "antes",
+     "t": 2.896,
+     "pos": 66,
+     "largo": 5
+    },
+    {
+     "texto": "tapaba",
+     "t": 3.12,
+     "pos": 72,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo que pasa es que la piel se seca y se encoge y deja ver lo que antes tapaba."
+  },
+  {
+   "id": "n14",
+   "rate": 0,
+   "texto": "Los palillos no crecieron. La uva se hizo pasa.",
+   "hueco": null,
+   "total": 3.11,
+   "inicio": 0.03,
+   "voz": 3.07,
+   "sobra": -3.07,
+   "archivo": "rate-0/n14.wav",
+   "palabras": [
+    {
+     "texto": "Los",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "palillos",
+     "t": 0.18,
+     "pos": 4,
+     "largo": 8
+    },
+    {
+     "texto": "no",
+     "t": 0.6,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "crecieron",
+     "t": 0.82,
+     "pos": 16,
+     "largo": 9
+    },
+    {
+     "texto": "La",
+     "t": 1.58,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "uva",
+     "t": 1.92,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 2.24,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "hizo",
+     "t": 2.52,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "pasa",
+     "t": 2.74,
+     "pos": 42,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Los palillos no crecieron, la uva se hizo pasa."
+  },
+  {
+   "id": "n14",
+   "rate": 1,
+   "texto": "Los palillos no crecieron. La uva se hizo pasa.",
+   "hueco": null,
+   "total": 2.785,
+   "inicio": 0.015,
+   "voz": 2.77,
+   "sobra": -2.77,
+   "archivo": "rate-1/n14.wav",
+   "palabras": [
+    {
+     "texto": "Los",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "palillos",
+     "t": 0.1607,
+     "pos": 4,
+     "largo": 8
+    },
+    {
+     "texto": "no",
+     "t": 0.5357,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "crecieron",
+     "t": 0.7321,
+     "pos": 16,
+     "largo": 9
+    },
+    {
+     "texto": "La",
+     "t": 1.4107,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "uva",
+     "t": 1.7143,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 2.0,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "hizo",
+     "t": 2.25,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "pasa",
+     "t": 2.4464,
+     "pos": 42,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Los palillos no crecieron, la uva se hizo pasa."
+  },
+  {
+   "id": "n14",
+   "rate": 2,
+   "texto": "Los palillos no crecieron. La uva se hizo pasa.",
+   "hueco": null,
+   "total": 2.4907,
+   "inicio": 0.015,
+   "voz": 2.475,
+   "sobra": -2.475,
+   "archivo": "rate-2/n14.wav",
+   "palabras": [
+    {
+     "texto": "Los",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "palillos",
+     "t": 0.144,
+     "pos": 4,
+     "largo": 8
+    },
+    {
+     "texto": "no",
+     "t": 0.48,
+     "pos": 13,
+     "largo": 2
+    },
+    {
+     "texto": "crecieron",
+     "t": 0.656,
+     "pos": 16,
+     "largo": 9
+    },
+    {
+     "texto": "La",
+     "t": 1.264,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "uva",
+     "t": 1.536,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 1.792,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "hizo",
+     "t": 2.016,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "pasa",
+     "t": 2.192,
+     "pos": 42,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Los palillos no crecieron, la uva se hizo pasa."
+  },
+  {
+   "id": "n15",
+   "rate": 0,
+   "texto": "Si acaso, alguna célula aguanta un rato más. Nada que se note.",
+   "hueco": null,
+   "total": 4.08,
+   "inicio": 0.025,
+   "voz": 3.995,
+   "sobra": -3.995,
+   "archivo": "rate-0/n15.wav",
+   "palabras": [
+    {
+     "texto": "Si",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "acaso",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "alguna",
+     "t": 0.76,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "célula",
+     "t": 1.12,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "aguanta",
+     "t": 1.52,
+     "pos": 24,
+     "largo": 7
+    },
+    {
+     "texto": "un",
+     "t": 1.9,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "rato",
+     "t": 2.04,
+     "pos": 35,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 2.32,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "Nada",
+     "t": 3.06,
+     "pos": 45,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 3.38,
+     "pos": 50,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 3.54,
+     "pos": 54,
+     "largo": 2
+    },
+    {
+     "texto": "note",
+     "t": 3.72,
+     "pos": 57,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Si acaso, alguna célula aguanta un rato más. Nada que se note."
+  },
+  {
+   "id": "n15",
+   "rate": 1,
+   "texto": "Si acaso, alguna célula aguanta un rato más. Nada que se note.",
+   "hueco": null,
+   "total": 3.6287,
+   "inicio": 0.025,
+   "voz": 3.58,
+   "sobra": -3.58,
+   "archivo": "rate-1/n15.wav",
+   "palabras": [
+    {
+     "texto": "Si",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "acaso",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "alguna",
+     "t": 0.6786,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "célula",
+     "t": 1.0,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "aguanta",
+     "t": 1.3571,
+     "pos": 24,
+     "largo": 7
+    },
+    {
+     "texto": "un",
+     "t": 1.6964,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "rato",
+     "t": 1.8214,
+     "pos": 35,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 2.0714,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "Nada",
+     "t": 2.7321,
+     "pos": 45,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 3.0179,
+     "pos": 50,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 3.1607,
+     "pos": 54,
+     "largo": 2
+    },
+    {
+     "texto": "note",
+     "t": 3.3214,
+     "pos": 57,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Si acaso, alguna célula aguanta un rato más. Nada que se note."
+  },
+  {
+   "id": "n15",
+   "rate": 2,
+   "texto": "Si acaso, alguna célula aguanta un rato más. Nada que se note.",
+   "hueco": null,
+   "total": 3.2427,
+   "inicio": 0.025,
+   "voz": 3.195,
+   "sobra": -3.195,
+   "archivo": "rate-2/n15.wav",
+   "palabras": [
+    {
+     "texto": "Si",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "acaso",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "alguna",
+     "t": 0.608,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "célula",
+     "t": 0.896,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "aguanta",
+     "t": 1.216,
+     "pos": 24,
+     "largo": 7
+    },
+    {
+     "texto": "un",
+     "t": 1.52,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "rato",
+     "t": 1.632,
+     "pos": 35,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 1.856,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "Nada",
+     "t": 2.448,
+     "pos": 45,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 2.704,
+     "pos": 50,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 2.832,
+     "pos": 54,
+     "largo": 2
+    },
+    {
+     "texto": "note",
+     "t": 2.976,
+     "pos": 57,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Si acaso, alguna célula aguanta un rato más. Nada que se note."
+  },
+  {
+   "id": "n16",
+   "rate": 0,
+   "texto": "Y arriba, todavía no vuelve la luz.",
+   "hueco": null,
+   "total": 2.7,
+   "inicio": 0.03,
+   "voz": 2.545,
+   "sobra": -2.545,
+   "archivo": "rate-0/n16.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "arriba",
+     "t": 0.16,
+     "pos": 2,
+     "largo": 6
+    },
+    {
+     "texto": "todavía",
+     "t": 0.54,
+     "pos": 10,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 1.14,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "vuelve",
+     "t": 1.64,
+     "pos": 21,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 2.06,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "luz",
+     "t": 2.18,
+     "pos": 31,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y arriba todavía no vuelve la luz."
+  },
+  {
+   "id": "n16",
+   "rate": 1,
+   "texto": "Y arriba, todavía no vuelve la luz.",
+   "hueco": null,
+   "total": 2.39,
+   "inicio": 0.03,
+   "voz": 2.28,
+   "sobra": -2.28,
+   "archivo": "rate-1/n16.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "arriba",
+     "t": 0.1429,
+     "pos": 2,
+     "largo": 6
+    },
+    {
+     "texto": "todavía",
+     "t": 0.4821,
+     "pos": 10,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 1.0179,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "vuelve",
+     "t": 1.4643,
+     "pos": 21,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 1.8393,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "luz",
+     "t": 1.9464,
+     "pos": 31,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y arriba todavía no vuelve la luz."
+  },
+  {
+   "id": "n16",
+   "rate": 2,
+   "texto": "Y arriba, todavía no vuelve la luz.",
+   "hueco": null,
+   "total": 2.1512,
+   "inicio": 0.03,
+   "voz": 2.03,
+   "sobra": -2.03,
+   "archivo": "rate-2/n16.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "arriba",
+     "t": 0.128,
+     "pos": 2,
+     "largo": 6
+    },
+    {
+     "texto": "todavía",
+     "t": 0.432,
+     "pos": 10,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 0.912,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "vuelve",
+     "t": 1.312,
+     "pos": 21,
+     "largo": 6
+    },
+    {
+     "texto": "la",
+     "t": 1.648,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "luz",
+     "t": 1.744,
+     "pos": 31,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y arriba todavía no vuelve la luz."
+  }
+ ]
+}

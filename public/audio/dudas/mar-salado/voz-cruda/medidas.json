@@ -1,0 +1,4968 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de plancton_ref.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-07T23:32:32",
+ "medidas": [
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "Tilo tendió dos trapos al sol.",
+   "hueco": null,
+   "total": 1.6,
+   "inicio": 0.03,
+   "voz": 1.55,
+   "sobra": -1.55,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "tendió",
+     "t": 0.22,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "dos",
+     "t": 0.56,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "trapos",
+     "t": 0.88,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "al",
+     "t": 1.24,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "sol",
+     "t": 1.38,
+     "pos": 26,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo tendió dos trapos al sol."
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "Tilo tendió dos trapos al sol.",
+   "hueco": null,
+   "total": 1.441,
+   "inicio": 0.015,
+   "voz": 1.41,
+   "sobra": -1.41,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "tendió",
+     "t": 0.1964,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "dos",
+     "t": 0.5,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "trapos",
+     "t": 0.7857,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "al",
+     "t": 1.1071,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "sol",
+     "t": 1.2321,
+     "pos": 26,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo tendió dos trapos al sol."
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "Tilo tendió dos trapos al sol.",
+   "hueco": null,
+   "total": 1.2858,
+   "inicio": 0.015,
+   "voz": 1.25,
+   "sobra": -1.25,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "tendió",
+     "t": 0.176,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "dos",
+     "t": 0.448,
+     "pos": 12,
+     "largo": 3
+    },
+    {
+     "texto": "trapos",
+     "t": 0.704,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "al",
+     "t": 0.992,
+     "pos": 23,
+     "largo": 2
+    },
+    {
+     "texto": "sol",
+     "t": 1.104,
+     "pos": 26,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo tendió dos trapos al sol."
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "El del río quedó suavecito. El del mar… crujiente.",
+   "hueco": null,
+   "total": 3.96,
+   "inicio": 0.03,
+   "voz": 3.9,
+   "sobra": -3.9,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "del",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "río",
+     "t": 0.3,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "quedó",
+     "t": 0.6,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "suavecito",
+     "t": 0.92,
+     "pos": 17,
+     "largo": 9
+    },
+    {
+     "texto": "El",
+     "t": 1.74,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "del",
+     "t": 2.12,
+     "pos": 31,
+     "largo": 3
+    },
+    {
+     "texto": "mar",
+     "t": 2.3,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "crujiente",
+     "t": 2.6,
+     "pos": 40,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El del río quedó suavecito, el del mar crujiente."
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "El del río quedó suavecito. El del mar… crujiente.",
+   "hueco": null,
+   "total": 3.538,
+   "inicio": 0.005,
+   "voz": 3.515,
+   "sobra": -3.515,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "del",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "río",
+     "t": 0.2679,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "quedó",
+     "t": 0.5357,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "suavecito",
+     "t": 0.8214,
+     "pos": 17,
+     "largo": 9
+    },
+    {
+     "texto": "El",
+     "t": 1.5536,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "del",
+     "t": 1.8929,
+     "pos": 31,
+     "largo": 3
+    },
+    {
+     "texto": "mar",
+     "t": 2.0536,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "crujiente",
+     "t": 2.3214,
+     "pos": 40,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El del río quedó suavecito, el del mar crujiente."
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "El del río quedó suavecito. El del mar… crujiente.",
+   "hueco": null,
+   "total": 3.1761,
+   "inicio": 0.005,
+   "voz": 3.14,
+   "sobra": -3.14,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "del",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "río",
+     "t": 0.24,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "quedó",
+     "t": 0.48,
+     "pos": 11,
+     "largo": 5
+    },
+    {
+     "texto": "suavecito",
+     "t": 0.736,
+     "pos": 17,
+     "largo": 9
+    },
+    {
+     "texto": "El",
+     "t": 1.392,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "del",
+     "t": 1.696,
+     "pos": 31,
+     "largo": 3
+    },
+    {
+     "texto": "mar",
+     "t": 1.84,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "crujiente",
+     "t": 2.08,
+     "pos": 40,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El del río quedó suavecito, el del mar crujiente."
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "Y eso que los ríos terminan en el mar.",
+   "hueco": null,
+   "total": 2.0,
+   "inicio": 0.03,
+   "voz": 1.965,
+   "sobra": -1.965,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "eso",
+     "t": 0.16,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.4,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "los",
+     "t": 0.52,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "ríos",
+     "t": 0.68,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "terminan",
+     "t": 0.96,
+     "pos": 19,
+     "largo": 8
+    },
+    {
+     "texto": "en",
+     "t": 1.44,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 1.62,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 1.76,
+     "pos": 34,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y eso que los ríos terminan en el mar."
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "Y eso que los ríos terminan en el mar.",
+   "hueco": null,
+   "total": 1.7992,
+   "inicio": 0.015,
+   "voz": 1.78,
+   "sobra": -1.78,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "eso",
+     "t": 0.1429,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.3571,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "los",
+     "t": 0.4643,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "ríos",
+     "t": 0.6071,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "terminan",
+     "t": 0.8571,
+     "pos": 19,
+     "largo": 8
+    },
+    {
+     "texto": "en",
+     "t": 1.2857,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 1.4464,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 1.5714,
+     "pos": 34,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y eso que los ríos terminan en el mar."
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "Y eso que los ríos terminan en el mar.",
+   "hueco": null,
+   "total": 1.6127,
+   "inicio": 0.015,
+   "voz": 1.59,
+   "sobra": -1.59,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "eso",
+     "t": 0.128,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 0.32,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "los",
+     "t": 0.416,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "ríos",
+     "t": 0.544,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "terminan",
+     "t": 0.768,
+     "pos": 19,
+     "largo": 8
+    },
+    {
+     "texto": "en",
+     "t": 1.152,
+     "pos": 28,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 1.296,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 1.408,
+     "pos": 34,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y eso que los ríos terminan en el mar."
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "Tilo se asoma al visor del muelle… y el visor lo jala.",
+   "hueco": null,
+   "total": 3.2,
+   "inicio": 0.02,
+   "voz": 3.15,
+   "sobra": -3.15,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 0.26,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "asoma",
+     "t": 0.46,
+     "pos": 8,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 0.72,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "visor",
+     "t": 0.84,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "del",
+     "t": 1.14,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "muelle",
+     "t": 1.3,
+     "pos": 27,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.62,
+     "pos": 35,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 2.04,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "visor",
+     "t": 2.14,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 2.5,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "jala",
+     "t": 2.76,
+     "pos": 49,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo se asoma al visor del muelle y el visor lo jala."
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "Tilo se asoma al visor del muelle… y el visor lo jala.",
+   "hueco": null,
+   "total": 2.8662,
+   "inicio": 0.015,
+   "voz": 2.83,
+   "sobra": -2.83,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 0.2321,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "asoma",
+     "t": 0.4107,
+     "pos": 8,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 0.6429,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "visor",
+     "t": 0.75,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "del",
+     "t": 1.0179,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "muelle",
+     "t": 1.1607,
+     "pos": 27,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.4464,
+     "pos": 35,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 1.8214,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "visor",
+     "t": 1.9107,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 2.2321,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "jala",
+     "t": 2.4643,
+     "pos": 49,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo se asoma al visor del muelle y el visor lo jala."
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "Tilo se asoma al visor del muelle… y el visor lo jala.",
+   "hueco": null,
+   "total": 2.5691,
+   "inicio": 0.015,
+   "voz": 2.53,
+   "sobra": -2.53,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 0.208,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "asoma",
+     "t": 0.368,
+     "pos": 8,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 0.576,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "visor",
+     "t": 0.672,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "del",
+     "t": 0.912,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "muelle",
+     "t": 1.04,
+     "pos": 27,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.296,
+     "pos": 35,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 1.632,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "visor",
+     "t": 1.712,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 2.0,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "jala",
+     "t": 2.208,
+     "pos": 49,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo se asoma al visor del muelle y el visor lo jala."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "Allá arriba llueve. Y la lluvia no es agua pura: atrapa un gas del aire y se vuelve un poquito ácida.",
+   "hueco": null,
+   "total": 6.455,
+   "inicio": 0.03,
+   "voz": 6.365,
+   "sobra": -6.365,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "Allá",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "arriba",
+     "t": 0.36,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "llueve",
+     "t": 0.78,
+     "pos": 12,
+     "largo": 6
+    },
+    {
+     "texto": "Y",
+     "t": 1.64,
+     "pos": 20,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.68,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "lluvia",
+     "t": 1.8,
+     "pos": 25,
+     "largo": 6
+    },
+    {
+     "texto": "no",
+     "t": 2.14,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "es",
+     "t": 2.34,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 2.52,
+     "pos": 38,
+     "largo": 4
+    },
+    {
+     "texto": "pura",
+     "t": 2.74,
+     "pos": 43,
+     "largo": 4
+    },
+    {
+     "texto": "atrapa",
+     "t": 3.72,
+     "pos": 49,
+     "largo": 6
+    },
+    {
+     "texto": "un",
+     "t": 4.06,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 4.16,
+     "pos": 59,
+     "largo": 3
+    },
+    {
+     "texto": "del",
+     "t": 4.32,
+     "pos": 63,
+     "largo": 3
+    },
+    {
+     "texto": "aire",
+     "t": 4.44,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 4.66,
+     "pos": 72,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 4.88,
+     "pos": 74,
+     "largo": 2
+    },
+    {
+     "texto": "vuelve",
+     "t": 5.02,
+     "pos": 77,
+     "largo": 6
+    },
+    {
+     "texto": "un",
+     "t": 5.34,
+     "pos": 84,
+     "largo": 2
+    },
+    {
+     "texto": "poquito",
+     "t": 5.42,
+     "pos": 87,
+     "largo": 7
+    },
+    {
+     "texto": "ácida",
+     "t": 5.72,
+     "pos": 95,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Allá arriba llueve. Y la lluvia no es agua pura. Atrapa un gas del aire y se vuelve un poquito ácida."
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "Allá arriba llueve. Y la lluvia no es agua pura: atrapa un gas del aire y se vuelve un poquito ácida.",
+   "hueco": null,
+   "total": 5.7427,
+   "inicio": 0.015,
+   "voz": 5.7,
+   "sobra": -5.7,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "Allá",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "arriba",
+     "t": 0.3214,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "llueve",
+     "t": 0.6964,
+     "pos": 12,
+     "largo": 6
+    },
+    {
+     "texto": "Y",
+     "t": 1.4643,
+     "pos": 20,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.5,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "lluvia",
+     "t": 1.6071,
+     "pos": 25,
+     "largo": 6
+    },
+    {
+     "texto": "no",
+     "t": 1.9107,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "es",
+     "t": 2.0893,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 2.25,
+     "pos": 38,
+     "largo": 4
+    },
+    {
+     "texto": "pura",
+     "t": 2.4464,
+     "pos": 43,
+     "largo": 4
+    },
+    {
+     "texto": "atrapa",
+     "t": 3.3214,
+     "pos": 49,
+     "largo": 6
+    },
+    {
+     "texto": "un",
+     "t": 3.625,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 3.7143,
+     "pos": 59,
+     "largo": 3
+    },
+    {
+     "texto": "del",
+     "t": 3.8571,
+     "pos": 63,
+     "largo": 3
+    },
+    {
+     "texto": "aire",
+     "t": 3.9643,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 4.1607,
+     "pos": 72,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 4.3571,
+     "pos": 74,
+     "largo": 2
+    },
+    {
+     "texto": "vuelve",
+     "t": 4.4821,
+     "pos": 77,
+     "largo": 6
+    },
+    {
+     "texto": "un",
+     "t": 4.7679,
+     "pos": 84,
+     "largo": 2
+    },
+    {
+     "texto": "poquito",
+     "t": 4.8393,
+     "pos": 87,
+     "largo": 7
+    },
+    {
+     "texto": "ácida",
+     "t": 5.1071,
+     "pos": 95,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Allá arriba llueve. Y la lluvia no es agua pura. Atrapa un gas del aire y se vuelve un poquito ácida."
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "Allá arriba llueve. Y la lluvia no es agua pura: atrapa un gas del aire y se vuelve un poquito ácida.",
+   "hueco": null,
+   "total": 5.1445,
+   "inicio": 0.015,
+   "voz": 5.105,
+   "sobra": -5.105,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "Allá",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "arriba",
+     "t": 0.288,
+     "pos": 5,
+     "largo": 6
+    },
+    {
+     "texto": "llueve",
+     "t": 0.624,
+     "pos": 12,
+     "largo": 6
+    },
+    {
+     "texto": "Y",
+     "t": 1.312,
+     "pos": 20,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.344,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "lluvia",
+     "t": 1.44,
+     "pos": 25,
+     "largo": 6
+    },
+    {
+     "texto": "no",
+     "t": 1.712,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "es",
+     "t": 1.872,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 2.016,
+     "pos": 38,
+     "largo": 4
+    },
+    {
+     "texto": "pura",
+     "t": 2.192,
+     "pos": 43,
+     "largo": 4
+    },
+    {
+     "texto": "atrapa",
+     "t": 2.976,
+     "pos": 49,
+     "largo": 6
+    },
+    {
+     "texto": "un",
+     "t": 3.248,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "gas",
+     "t": 3.328,
+     "pos": 59,
+     "largo": 3
+    },
+    {
+     "texto": "del",
+     "t": 3.456,
+     "pos": 63,
+     "largo": 3
+    },
+    {
+     "texto": "aire",
+     "t": 3.552,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 3.728,
+     "pos": 72,
+     "largo": 1
+    },
+    {
+     "texto": "se",
+     "t": 3.904,
+     "pos": 74,
+     "largo": 2
+    },
+    {
+     "texto": "vuelve",
+     "t": 4.016,
+     "pos": 77,
+     "largo": 6
+    },
+    {
+     "texto": "un",
+     "t": 4.272,
+     "pos": 84,
+     "largo": 2
+    },
+    {
+     "texto": "poquito",
+     "t": 4.336,
+     "pos": 87,
+     "largo": 7
+    },
+    {
+     "texto": "ácida",
+     "t": 4.576,
+     "pos": 95,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Allá arriba llueve. Y la lluvia no es agua pura. Atrapa un gas del aire y se vuelve un poquito ácida."
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "Poquito. Pero gota tras gota, año tras año, le saca a la roca pedacitos que ni se ven: sales.",
+   "hueco": null,
+   "total": 7.2,
+   "inicio": 0.03,
+   "voz": 7.115,
+   "sobra": -7.115,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "Poquito",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "Pero",
+     "t": 0.88,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "gota",
+     "t": 1.4,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "tras",
+     "t": 1.74,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "gota",
+     "t": 1.92,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "año",
+     "t": 2.58,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "tras",
+     "t": 2.84,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "año",
+     "t": 3.04,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "le",
+     "t": 3.6,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "saca",
+     "t": 3.68,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 4.1,
+     "pos": 52,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 4.24,
+     "pos": 54,
+     "largo": 2
+    },
+    {
+     "texto": "roca",
+     "t": 4.32,
+     "pos": 57,
+     "largo": 4
+    },
+    {
+     "texto": "pedacitos",
+     "t": 4.64,
+     "pos": 62,
+     "largo": 9
+    },
+    {
+     "texto": "que",
+     "t": 5.26,
+     "pos": 72,
+     "largo": 3
+    },
+    {
+     "texto": "ni",
+     "t": 5.44,
+     "pos": 76,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 5.58,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "ven",
+     "t": 5.72,
+     "pos": 82,
+     "largo": 3
+    },
+    {
+     "texto": "sales",
+     "t": 6.32,
+     "pos": 87,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Poquito. Pero gota tras gota, año tras año, le saca a la roca pedacitos que ni se ven. Sales."
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "Poquito. Pero gota tras gota, año tras año, le saca a la roca pedacitos que ni se ven: sales.",
+   "hueco": null,
+   "total": 6.4341,
+   "inicio": 0.015,
+   "voz": 6.375,
+   "sobra": -6.375,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "Poquito",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "Pero",
+     "t": 0.7857,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "gota",
+     "t": 1.25,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "tras",
+     "t": 1.5536,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "gota",
+     "t": 1.7143,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "año",
+     "t": 2.3036,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "tras",
+     "t": 2.5357,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "año",
+     "t": 2.7143,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "le",
+     "t": 3.2143,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "saca",
+     "t": 3.2857,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 3.6607,
+     "pos": 52,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 3.7857,
+     "pos": 54,
+     "largo": 2
+    },
+    {
+     "texto": "roca",
+     "t": 3.8571,
+     "pos": 57,
+     "largo": 4
+    },
+    {
+     "texto": "pedacitos",
+     "t": 4.1429,
+     "pos": 62,
+     "largo": 9
+    },
+    {
+     "texto": "que",
+     "t": 4.6964,
+     "pos": 72,
+     "largo": 3
+    },
+    {
+     "texto": "ni",
+     "t": 4.8571,
+     "pos": 76,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 4.9821,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "ven",
+     "t": 5.1071,
+     "pos": 82,
+     "largo": 3
+    },
+    {
+     "texto": "sales",
+     "t": 5.6429,
+     "pos": 87,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Poquito. Pero gota tras gota, año tras año, le saca a la roca pedacitos que ni se ven. Sales."
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "Poquito. Pero gota tras gota, año tras año, le saca a la roca pedacitos que ni se ven: sales.",
+   "hueco": null,
+   "total": 5.7686,
+   "inicio": 0.015,
+   "voz": 5.71,
+   "sobra": -5.71,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "Poquito",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "Pero",
+     "t": 0.704,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "gota",
+     "t": 1.12,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "tras",
+     "t": 1.392,
+     "pos": 19,
+     "largo": 4
+    },
+    {
+     "texto": "gota",
+     "t": 1.536,
+     "pos": 24,
+     "largo": 4
+    },
+    {
+     "texto": "año",
+     "t": 2.064,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "tras",
+     "t": 2.272,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "año",
+     "t": 2.432,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "le",
+     "t": 2.88,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "saca",
+     "t": 2.944,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 3.28,
+     "pos": 52,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 3.392,
+     "pos": 54,
+     "largo": 2
+    },
+    {
+     "texto": "roca",
+     "t": 3.456,
+     "pos": 57,
+     "largo": 4
+    },
+    {
+     "texto": "pedacitos",
+     "t": 3.712,
+     "pos": 62,
+     "largo": 9
+    },
+    {
+     "texto": "que",
+     "t": 4.208,
+     "pos": 72,
+     "largo": 3
+    },
+    {
+     "texto": "ni",
+     "t": 4.352,
+     "pos": 76,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 4.464,
+     "pos": 79,
+     "largo": 2
+    },
+    {
+     "texto": "ven",
+     "t": 4.576,
+     "pos": 82,
+     "largo": 3
+    },
+    {
+     "texto": "sales",
+     "t": 5.056,
+     "pos": 87,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Poquito. Pero gota tras gota, año tras año, le saca a la roca pedacitos que ni se ven. Sales."
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "El río se las lleva de paseo. Todos los ríos juntos cargan unos cuatro mil millones de toneladas al año.",
+   "hueco": null,
+   "total": 5.92,
+   "inicio": 0.025,
+   "voz": 5.825,
+   "sobra": -5.825,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "río",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.38,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 0.54,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "lleva",
+     "t": 0.66,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.86,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "paseo",
+     "t": 0.98,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "Todos",
+     "t": 1.82,
+     "pos": 30,
+     "largo": 5
+    },
+    {
+     "texto": "los",
+     "t": 2.1,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "ríos",
+     "t": 2.3,
+     "pos": 40,
+     "largo": 4
+    },
+    {
+     "texto": "juntos",
+     "t": 2.56,
+     "pos": 45,
+     "largo": 6
+    },
+    {
+     "texto": "cargan",
+     "t": 2.88,
+     "pos": 52,
+     "largo": 6
+    },
+    {
+     "texto": "unos",
+     "t": 3.3,
+     "pos": 59,
+     "largo": 4
+    },
+    {
+     "texto": "cuatro",
+     "t": 3.56,
+     "pos": 64,
+     "largo": 6
+    },
+    {
+     "texto": "mil",
+     "t": 3.94,
+     "pos": 71,
+     "largo": 3
+    },
+    {
+     "texto": "millones",
+     "t": 4.26,
+     "pos": 75,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 4.68,
+     "pos": 84,
+     "largo": 2
+    },
+    {
+     "texto": "toneladas",
+     "t": 4.88,
+     "pos": 87,
+     "largo": 9
+    },
+    {
+     "texto": "al",
+     "t": 5.38,
+     "pos": 97,
+     "largo": 2
+    },
+    {
+     "texto": "año",
+     "t": 5.6,
+     "pos": 100,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El río se las lleva de paseo. Todos los ríos juntos cargan unos 4 mil millones de toneladas al año."
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "El río se las lleva de paseo. Todos los ríos juntos cargan unos cuatro mil millones de toneladas al año.",
+   "hueco": null,
+   "total": 5.2953,
+   "inicio": 0.015,
+   "voz": 5.21,
+   "sobra": -5.21,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "río",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.3393,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 0.4821,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "lleva",
+     "t": 0.5893,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.7679,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "paseo",
+     "t": 0.875,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "Todos",
+     "t": 1.625,
+     "pos": 30,
+     "largo": 5
+    },
+    {
+     "texto": "los",
+     "t": 1.875,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "ríos",
+     "t": 2.0536,
+     "pos": 40,
+     "largo": 4
+    },
+    {
+     "texto": "juntos",
+     "t": 2.2857,
+     "pos": 45,
+     "largo": 6
+    },
+    {
+     "texto": "cargan",
+     "t": 2.5714,
+     "pos": 52,
+     "largo": 6
+    },
+    {
+     "texto": "unos",
+     "t": 2.9464,
+     "pos": 59,
+     "largo": 4
+    },
+    {
+     "texto": "cuatro",
+     "t": 3.1786,
+     "pos": 64,
+     "largo": 6
+    },
+    {
+     "texto": "mil",
+     "t": 3.5179,
+     "pos": 71,
+     "largo": 3
+    },
+    {
+     "texto": "millones",
+     "t": 3.8036,
+     "pos": 75,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 4.1786,
+     "pos": 84,
+     "largo": 2
+    },
+    {
+     "texto": "toneladas",
+     "t": 4.3571,
+     "pos": 87,
+     "largo": 9
+    },
+    {
+     "texto": "al",
+     "t": 4.8036,
+     "pos": 97,
+     "largo": 2
+    },
+    {
+     "texto": "año",
+     "t": 5.0,
+     "pos": 100,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El río se las lleva de paseo. Todos los ríos juntos cargan unos 4 mil millones de toneladas al año."
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "El río se las lleva de paseo. Todos los ríos juntos cargan unos cuatro mil millones de toneladas al año.",
+   "hueco": null,
+   "total": 4.739,
+   "inicio": 0.01,
+   "voz": 4.685,
+   "sobra": -4.685,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "río",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 0.304,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 0.432,
+     "pos": 10,
+     "largo": 3
+    },
+    {
+     "texto": "lleva",
+     "t": 0.528,
+     "pos": 14,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.688,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "paseo",
+     "t": 0.784,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "Todos",
+     "t": 1.456,
+     "pos": 30,
+     "largo": 5
+    },
+    {
+     "texto": "los",
+     "t": 1.68,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "ríos",
+     "t": 1.84,
+     "pos": 40,
+     "largo": 4
+    },
+    {
+     "texto": "juntos",
+     "t": 2.048,
+     "pos": 45,
+     "largo": 6
+    },
+    {
+     "texto": "cargan",
+     "t": 2.304,
+     "pos": 52,
+     "largo": 6
+    },
+    {
+     "texto": "unos",
+     "t": 2.64,
+     "pos": 59,
+     "largo": 4
+    },
+    {
+     "texto": "cuatro",
+     "t": 2.848,
+     "pos": 64,
+     "largo": 6
+    },
+    {
+     "texto": "mil",
+     "t": 3.152,
+     "pos": 71,
+     "largo": 3
+    },
+    {
+     "texto": "millones",
+     "t": 3.408,
+     "pos": 75,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 3.744,
+     "pos": 84,
+     "largo": 2
+    },
+    {
+     "texto": "toneladas",
+     "t": 3.904,
+     "pos": 87,
+     "largo": 9
+    },
+    {
+     "texto": "al",
+     "t": 4.304,
+     "pos": 97,
+     "largo": 2
+    },
+    {
+     "texto": "año",
+     "t": 4.48,
+     "pos": 100,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El río se las lleva de paseo. Todos los ríos juntos cargan unos 4 mil millones de toneladas al año."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "Pero van tan repartidas, y la lluvia lo rellena tanto, que el río sabe dulce.",
+   "hueco": null,
+   "total": 4.88,
+   "inicio": 0.005,
+   "voz": 4.84,
+   "sobra": -4.84,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "van",
+     "t": 0.2,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "tan",
+     "t": 0.54,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "repartidas",
+     "t": 0.82,
+     "pos": 13,
+     "largo": 10
+    },
+    {
+     "texto": "y",
+     "t": 1.6,
+     "pos": 25,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.94,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "lluvia",
+     "t": 2.1,
+     "pos": 30,
+     "largo": 6
+    },
+    {
+     "texto": "lo",
+     "t": 2.52,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "rellena",
+     "t": 2.68,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "tanto",
+     "t": 3.04,
+     "pos": 48,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 3.4,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 3.68,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "río",
+     "t": 3.84,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "sabe",
+     "t": 4.08,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "dulce",
+     "t": 4.36,
+     "pos": 71,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Pero van tan repartidas y la lluvia lo rellena tanto que el río sabe dulce."
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "Pero van tan repartidas, y la lluvia lo rellena tanto, que el río sabe dulce.",
+   "hueco": null,
+   "total": 4.3712,
+   "inicio": 0.005,
+   "voz": 4.335,
+   "sobra": -4.335,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "van",
+     "t": 0.1786,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "tan",
+     "t": 0.4821,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "repartidas",
+     "t": 0.7321,
+     "pos": 13,
+     "largo": 10
+    },
+    {
+     "texto": "y",
+     "t": 1.4286,
+     "pos": 25,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.7321,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "lluvia",
+     "t": 1.875,
+     "pos": 30,
+     "largo": 6
+    },
+    {
+     "texto": "lo",
+     "t": 2.25,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "rellena",
+     "t": 2.3929,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "tanto",
+     "t": 2.7143,
+     "pos": 48,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 3.0357,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 3.2857,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "río",
+     "t": 3.4286,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "sabe",
+     "t": 3.6429,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "dulce",
+     "t": 3.8929,
+     "pos": 71,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Pero van tan repartidas y la lluvia lo rellena tanto que el río sabe dulce."
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "Pero van tan repartidas, y la lluvia lo rellena tanto, que el río sabe dulce.",
+   "hueco": null,
+   "total": 3.9127,
+   "inicio": 0.005,
+   "voz": 3.875,
+   "sobra": -3.875,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "van",
+     "t": 0.16,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "tan",
+     "t": 0.432,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "repartidas",
+     "t": 0.656,
+     "pos": 13,
+     "largo": 10
+    },
+    {
+     "texto": "y",
+     "t": 1.28,
+     "pos": 25,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.552,
+     "pos": 27,
+     "largo": 2
+    },
+    {
+     "texto": "lluvia",
+     "t": 1.68,
+     "pos": 30,
+     "largo": 6
+    },
+    {
+     "texto": "lo",
+     "t": 2.016,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "rellena",
+     "t": 2.144,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "tanto",
+     "t": 2.432,
+     "pos": 48,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 2.72,
+     "pos": 55,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 2.944,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "río",
+     "t": 3.072,
+     "pos": 62,
+     "largo": 3
+    },
+    {
+     "texto": "sabe",
+     "t": 3.264,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "dulce",
+     "t": 3.488,
+     "pos": 71,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Pero van tan repartidas y la lluvia lo rellena tanto que el río sabe dulce."
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "Un litro de agua dulce trae menos de un gramo de sal. Uno de mar, unos treinta y cinco.",
+   "hueco": null,
+   "total": 5.16,
+   "inicio": 0.03,
+   "voz": 5.1,
+   "sobra": -5.1,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "Un",
+     "t": 0.03,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "litro",
+     "t": 0.2079,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.5637,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.7416,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "dulce",
+     "t": 1.0381,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "trae",
+     "t": 1.394,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "menos",
+     "t": 1.6905,
+     "pos": 28,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.0463,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 2.2242,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "gramo",
+     "t": 2.4021,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.7579,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "sal",
+     "t": 2.9358,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "Uno",
+     "t": 3.173,
+     "pos": 54,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 3.4102,
+     "pos": 58,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 3.5881,
+     "pos": 61,
+     "largo": 3
+    },
+    {
+     "texto": "unos",
+     "t": 3.8253,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "treinta",
+     "t": 4.1219,
+     "pos": 71,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 4.5963,
+     "pos": 79,
+     "largo": 1
+    },
+    {
+     "texto": "cinco",
+     "t": 4.7742,
+     "pos": 81,
+     "largo": 5
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "un litro de agua dulce trae menos de un gramo de sal uno de mar unos 35"
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "Un litro de agua dulce trae menos de un gramo de sal. Uno de mar, unos treinta y cinco.",
+   "hueco": null,
+   "total": 4.6065,
+   "inicio": 0.02,
+   "voz": 4.565,
+   "sobra": -4.565,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "Un",
+     "t": 0.0268,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "litro",
+     "t": 0.1856,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.5033,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.6621,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "dulce",
+     "t": 0.9269,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "trae",
+     "t": 1.2446,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "menos",
+     "t": 1.5094,
+     "pos": 28,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.8271,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 1.9859,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "gramo",
+     "t": 2.1447,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.4624,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "sal",
+     "t": 2.6212,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "Uno",
+     "t": 2.833,
+     "pos": 54,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 3.0448,
+     "pos": 58,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 3.2037,
+     "pos": 61,
+     "largo": 3
+    },
+    {
+     "texto": "unos",
+     "t": 3.4154,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "treinta",
+     "t": 3.6803,
+     "pos": 71,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 4.1038,
+     "pos": 79,
+     "largo": 1
+    },
+    {
+     "texto": "cinco",
+     "t": 4.2627,
+     "pos": 81,
+     "largo": 5
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "un litro de agua dulce trae menos de un gramo de sal uno de mar unos 35"
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "Un litro de agua dulce trae menos de un gramo de sal. Uno de mar, unos treinta y cinco.",
+   "hueco": null,
+   "total": 4.1277,
+   "inicio": 0.02,
+   "voz": 4.09,
+   "sobra": -4.09,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "Un",
+     "t": 0.024,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "litro",
+     "t": 0.1663,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.451,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.5933,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "dulce",
+     "t": 0.8305,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "trae",
+     "t": 1.1152,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "menos",
+     "t": 1.3524,
+     "pos": 28,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 1.637,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 1.7794,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "gramo",
+     "t": 1.9217,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.2063,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "sal",
+     "t": 2.3486,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "Uno",
+     "t": 2.5384,
+     "pos": 54,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 2.7282,
+     "pos": 58,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 2.8705,
+     "pos": 61,
+     "largo": 3
+    },
+    {
+     "texto": "unos",
+     "t": 3.0602,
+     "pos": 66,
+     "largo": 4
+    },
+    {
+     "texto": "treinta",
+     "t": 3.2975,
+     "pos": 71,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 3.677,
+     "pos": 79,
+     "largo": 1
+    },
+    {
+     "texto": "cinco",
+     "t": 3.8194,
+     "pos": 81,
+     "largo": 5
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "un litro de agua dulce trae menos de un gramo de sal uno de mar unos 35"
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "Lo bueno pasa al final del camino. En el mar, el sol calienta y el agua se evapora: sube casi pura… y la sal se queda.",
+   "hueco": null,
+   "total": 7.675,
+   "inicio": 0.03,
+   "voz": 7.555,
+   "sobra": -7.555,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "bueno",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "pasa",
+     "t": 0.4,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "al",
+     "t": 0.76,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "final",
+     "t": 0.86,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "del",
+     "t": 1.12,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "camino",
+     "t": 1.28,
+     "pos": 27,
+     "largo": 6
+    },
+    {
+     "texto": "En",
+     "t": 1.96,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 2.28,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 2.4,
+     "pos": 41,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 2.8,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "sol",
+     "t": 3.08,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "calienta",
+     "t": 3.28,
+     "pos": 53,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 3.84,
+     "pos": 62,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 3.98,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 4.12,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 4.34,
+     "pos": 72,
+     "largo": 2
+    },
+    {
+     "texto": "evapora",
+     "t": 4.54,
+     "pos": 75,
+     "largo": 7
+    },
+    {
+     "texto": "sube",
+     "t": 5.38,
+     "pos": 84,
+     "largo": 4
+    },
+    {
+     "texto": "casi",
+     "t": 5.62,
+     "pos": 89,
+     "largo": 4
+    },
+    {
+     "texto": "pura",
+     "t": 5.94,
+     "pos": 94,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 6.4,
+     "pos": 100,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 6.74,
+     "pos": 102,
+     "largo": 2
+    },
+    {
+     "texto": "sal",
+     "t": 6.9,
+     "pos": 105,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 7.12,
+     "pos": 109,
+     "largo": 2
+    },
+    {
+     "texto": "queda",
+     "t": 7.26,
+     "pos": 112,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo bueno pasa al final del camino. En el mar, el sol calienta y el agua se evapora, sube casi pura y la sal se queda."
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "Lo bueno pasa al final del camino. En el mar, el sol calienta y el agua se evapora: sube casi pura… y la sal se queda.",
+   "hueco": null,
+   "total": 6.8319,
+   "inicio": 0.015,
+   "voz": 6.765,
+   "sobra": -6.765,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "bueno",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "pasa",
+     "t": 0.3571,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "al",
+     "t": 0.6786,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "final",
+     "t": 0.7679,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "del",
+     "t": 1.0,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "camino",
+     "t": 1.1429,
+     "pos": 27,
+     "largo": 6
+    },
+    {
+     "texto": "En",
+     "t": 1.75,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 2.0357,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 2.1429,
+     "pos": 41,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 2.5,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "sol",
+     "t": 2.75,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "calienta",
+     "t": 2.9286,
+     "pos": 53,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 3.4286,
+     "pos": 62,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 3.5536,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 3.6786,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 3.875,
+     "pos": 72,
+     "largo": 2
+    },
+    {
+     "texto": "evapora",
+     "t": 4.0536,
+     "pos": 75,
+     "largo": 7
+    },
+    {
+     "texto": "sube",
+     "t": 4.8036,
+     "pos": 84,
+     "largo": 4
+    },
+    {
+     "texto": "casi",
+     "t": 5.0179,
+     "pos": 89,
+     "largo": 4
+    },
+    {
+     "texto": "pura",
+     "t": 5.3036,
+     "pos": 94,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 5.7143,
+     "pos": 100,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 6.0179,
+     "pos": 102,
+     "largo": 2
+    },
+    {
+     "texto": "sal",
+     "t": 6.1607,
+     "pos": 105,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 6.3571,
+     "pos": 109,
+     "largo": 2
+    },
+    {
+     "texto": "queda",
+     "t": 6.4821,
+     "pos": 112,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo bueno pasa al final del camino. En el mar, el sol calienta y el agua se evapora, sube casi pura y la sal se queda."
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "Lo bueno pasa al final del camino. En el mar, el sol calienta y el agua se evapora: sube casi pura… y la sal se queda.",
+   "hueco": null,
+   "total": 6.1188,
+   "inicio": 0.015,
+   "voz": 6.055,
+   "sobra": -6.055,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "bueno",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "pasa",
+     "t": 0.32,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "al",
+     "t": 0.608,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "final",
+     "t": 0.688,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "del",
+     "t": 0.896,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "camino",
+     "t": 1.024,
+     "pos": 27,
+     "largo": 6
+    },
+    {
+     "texto": "En",
+     "t": 1.568,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "el",
+     "t": 1.824,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "mar",
+     "t": 1.92,
+     "pos": 41,
+     "largo": 3
+    },
+    {
+     "texto": "el",
+     "t": 2.24,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "sol",
+     "t": 2.464,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "calienta",
+     "t": 2.624,
+     "pos": 53,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 3.072,
+     "pos": 62,
+     "largo": 1
+    },
+    {
+     "texto": "el",
+     "t": 3.184,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 3.296,
+     "pos": 67,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 3.472,
+     "pos": 72,
+     "largo": 2
+    },
+    {
+     "texto": "evapora",
+     "t": 3.632,
+     "pos": 75,
+     "largo": 7
+    },
+    {
+     "texto": "sube",
+     "t": 4.304,
+     "pos": 84,
+     "largo": 4
+    },
+    {
+     "texto": "casi",
+     "t": 4.496,
+     "pos": 89,
+     "largo": 4
+    },
+    {
+     "texto": "pura",
+     "t": 4.752,
+     "pos": 94,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 5.12,
+     "pos": 100,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 5.392,
+     "pos": 102,
+     "largo": 2
+    },
+    {
+     "texto": "sal",
+     "t": 5.52,
+     "pos": 105,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 5.696,
+     "pos": 109,
+     "largo": 2
+    },
+    {
+     "texto": "queda",
+     "t": 5.808,
+     "pos": 112,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo bueno pasa al final del camino. En el mar, el sol calienta y el agua se evapora, sube casi pura y la sal se queda."
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "El agua vuelve a llover, trae más sal, y la sal se vuelve a quedar. Así, vuelta tras vuelta, se fue juntando.",
+   "hueco": null,
+   "total": 6.96,
+   "inicio": 0.03,
+   "voz": 6.78,
+   "sobra": -6.78,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "vuelve",
+     "t": 0.4,
+     "pos": 8,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 0.78,
+     "pos": 15,
+     "largo": 1
+    },
+    {
+     "texto": "llover",
+     "t": 0.88,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "trae",
+     "t": 1.4,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 1.68,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "sal",
+     "t": 1.92,
+     "pos": 34,
+     "largo": 3
+    },
+    {
+     "texto": "y",
+     "t": 2.18,
+     "pos": 39,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 2.56,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "sal",
+     "t": 2.76,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 3.06,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "vuelve",
+     "t": 3.24,
+     "pos": 51,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 3.52,
+     "pos": 58,
+     "largo": 1
+    },
+    {
+     "texto": "quedar",
+     "t": 3.58,
+     "pos": 60,
+     "largo": 6
+    },
+    {
+     "texto": "Así",
+     "t": 4.3,
+     "pos": 68,
+     "largo": 3
+    },
+    {
+     "texto": "vuelta",
+     "t": 5.0,
+     "pos": 73,
+     "largo": 6
+    },
+    {
+     "texto": "tras",
+     "t": 5.22,
+     "pos": 80,
+     "largo": 4
+    },
+    {
+     "texto": "vuelta",
+     "t": 5.44,
+     "pos": 85,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 6.04,
+     "pos": 93,
+     "largo": 2
+    },
+    {
+     "texto": "fue",
+     "t": 6.12,
+     "pos": 96,
+     "largo": 3
+    },
+    {
+     "texto": "juntando",
+     "t": 6.28,
+     "pos": 100,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El agua vuelve a llover, trae más sal y la sal se vuelve a quedar. Así, vuelta tras vuelta, se fue juntando."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "El agua vuelve a llover, trae más sal, y la sal se vuelve a quedar. Así, vuelta tras vuelta, se fue juntando.",
+   "hueco": null,
+   "total": 6.2173,
+   "inicio": 0.035,
+   "voz": 6.055,
+   "sobra": -6.055,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "vuelve",
+     "t": 0.3571,
+     "pos": 8,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 0.6964,
+     "pos": 15,
+     "largo": 1
+    },
+    {
+     "texto": "llover",
+     "t": 0.7857,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "trae",
+     "t": 1.25,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 1.5,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "sal",
+     "t": 1.7143,
+     "pos": 34,
+     "largo": 3
+    },
+    {
+     "texto": "y",
+     "t": 1.9464,
+     "pos": 39,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 2.2857,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "sal",
+     "t": 2.4643,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 2.7321,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "vuelve",
+     "t": 2.8929,
+     "pos": 51,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 3.1429,
+     "pos": 58,
+     "largo": 1
+    },
+    {
+     "texto": "quedar",
+     "t": 3.1964,
+     "pos": 60,
+     "largo": 6
+    },
+    {
+     "texto": "Así",
+     "t": 3.8393,
+     "pos": 68,
+     "largo": 3
+    },
+    {
+     "texto": "vuelta",
+     "t": 4.4643,
+     "pos": 73,
+     "largo": 6
+    },
+    {
+     "texto": "tras",
+     "t": 4.6607,
+     "pos": 80,
+     "largo": 4
+    },
+    {
+     "texto": "vuelta",
+     "t": 4.8571,
+     "pos": 85,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 5.3929,
+     "pos": 93,
+     "largo": 2
+    },
+    {
+     "texto": "fue",
+     "t": 5.4643,
+     "pos": 96,
+     "largo": 3
+    },
+    {
+     "texto": "juntando",
+     "t": 5.6071,
+     "pos": 100,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El agua vuelve a llover, trae más sal y la sal se vuelve a quedar. Así, vuelta tras vuelta, se fue juntando."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "El agua vuelve a llover, trae más sal, y la sal se vuelve a quedar. Así, vuelta tras vuelta, se fue juntando.",
+   "hueco": null,
+   "total": 5.5785,
+   "inicio": 0.03,
+   "voz": 5.42,
+   "sobra": -5.42,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "El",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "vuelve",
+     "t": 0.32,
+     "pos": 8,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 0.624,
+     "pos": 15,
+     "largo": 1
+    },
+    {
+     "texto": "llover",
+     "t": 0.704,
+     "pos": 17,
+     "largo": 6
+    },
+    {
+     "texto": "trae",
+     "t": 1.12,
+     "pos": 25,
+     "largo": 4
+    },
+    {
+     "texto": "más",
+     "t": 1.344,
+     "pos": 30,
+     "largo": 3
+    },
+    {
+     "texto": "sal",
+     "t": 1.536,
+     "pos": 34,
+     "largo": 3
+    },
+    {
+     "texto": "y",
+     "t": 1.744,
+     "pos": 39,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 2.048,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "sal",
+     "t": 2.208,
+     "pos": 44,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 2.448,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "vuelve",
+     "t": 2.592,
+     "pos": 51,
+     "largo": 6
+    },
+    {
+     "texto": "a",
+     "t": 2.816,
+     "pos": 58,
+     "largo": 1
+    },
+    {
+     "texto": "quedar",
+     "t": 2.864,
+     "pos": 60,
+     "largo": 6
+    },
+    {
+     "texto": "Así",
+     "t": 3.44,
+     "pos": 68,
+     "largo": 3
+    },
+    {
+     "texto": "vuelta",
+     "t": 4.0,
+     "pos": 73,
+     "largo": 6
+    },
+    {
+     "texto": "tras",
+     "t": 4.176,
+     "pos": 80,
+     "largo": 4
+    },
+    {
+     "texto": "vuelta",
+     "t": 4.352,
+     "pos": 85,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 4.832,
+     "pos": 93,
+     "largo": 2
+    },
+    {
+     "texto": "fue",
+     "t": 4.896,
+     "pos": 96,
+     "largo": 3
+    },
+    {
+     "texto": "juntando",
+     "t": 5.024,
+     "pos": 100,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "El agua vuelve a llover, trae más sal y la sal se vuelve a quedar. Así, vuelta tras vuelta, se fue juntando."
+  },
+  {
+   "id": "n12",
+   "rate": 0,
+   "texto": "Y del fondo, unas grietas calientes también le sueltan minerales.",
+   "hueco": null,
+   "total": 3.675,
+   "inicio": 0.03,
+   "voz": 3.6,
+   "sobra": -3.6,
+   "archivo": "rate-0/n12.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "del",
+     "t": 0.12,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "fondo",
+     "t": 0.26,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "unas",
+     "t": 0.78,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "grietas",
+     "t": 1.26,
+     "pos": 18,
+     "largo": 7
+    },
+    {
+     "texto": "calientes",
+     "t": 1.58,
+     "pos": 26,
+     "largo": 9
+    },
+    {
+     "texto": "también",
+     "t": 2.02,
+     "pos": 36,
+     "largo": 7
+    },
+    {
+     "texto": "le",
+     "t": 2.38,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "sueltan",
+     "t": 2.6,
+     "pos": 47,
+     "largo": 7
+    },
+    {
+     "texto": "minerales",
+     "t": 3.02,
+     "pos": 55,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y del fondo, unas grietas calientes también le sueltan minerales."
+  },
+  {
+   "id": "n12",
+   "rate": 1,
+   "texto": "Y del fondo, unas grietas calientes también le sueltan minerales.",
+   "hueco": null,
+   "total": 3.2643,
+   "inicio": 0.01,
+   "voz": 3.24,
+   "sobra": -3.24,
+   "archivo": "rate-1/n12.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "del",
+     "t": 0.1071,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "fondo",
+     "t": 0.2321,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "unas",
+     "t": 0.6964,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "grietas",
+     "t": 1.125,
+     "pos": 18,
+     "largo": 7
+    },
+    {
+     "texto": "calientes",
+     "t": 1.4107,
+     "pos": 26,
+     "largo": 9
+    },
+    {
+     "texto": "también",
+     "t": 1.8036,
+     "pos": 36,
+     "largo": 7
+    },
+    {
+     "texto": "le",
+     "t": 2.125,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "sueltan",
+     "t": 2.3214,
+     "pos": 47,
+     "largo": 7
+    },
+    {
+     "texto": "minerales",
+     "t": 2.6964,
+     "pos": 55,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y del fondo, unas grietas calientes también le sueltan minerales."
+  },
+  {
+   "id": "n12",
+   "rate": 2,
+   "texto": "Y del fondo, unas grietas calientes también le sueltan minerales.",
+   "hueco": null,
+   "total": 2.9295,
+   "inicio": 0.01,
+   "voz": 2.905,
+   "sobra": -2.905,
+   "archivo": "rate-2/n12.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "del",
+     "t": 0.096,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "fondo",
+     "t": 0.208,
+     "pos": 6,
+     "largo": 5
+    },
+    {
+     "texto": "unas",
+     "t": 0.624,
+     "pos": 13,
+     "largo": 4
+    },
+    {
+     "texto": "grietas",
+     "t": 1.008,
+     "pos": 18,
+     "largo": 7
+    },
+    {
+     "texto": "calientes",
+     "t": 1.264,
+     "pos": 26,
+     "largo": 9
+    },
+    {
+     "texto": "también",
+     "t": 1.616,
+     "pos": 36,
+     "largo": 7
+    },
+    {
+     "texto": "le",
+     "t": 1.904,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "sueltan",
+     "t": 2.08,
+     "pos": 47,
+     "largo": 7
+    },
+    {
+     "texto": "minerales",
+     "t": 2.416,
+     "pos": 55,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y del fondo, unas grietas calientes también le sueltan minerales."
+  },
+  {
+   "id": "n13",
+   "rate": 0,
+   "texto": "Casi todo lo disuelto, unos ochenta y cinco de cada cien, es sodio y cloruro: lo mismo que la sal de mesa.",
+   "hueco": null,
+   "total": 6.13,
+   "inicio": 0.03,
+   "voz": 6.035,
+   "sobra": -6.035,
+   "archivo": "rate-0/n13.wav",
+   "palabras": [
+    {
+     "texto": "Casi",
+     "t": 0.03,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "todo",
+     "t": 0.3174,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "lo",
+     "t": 0.6048,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "disuelto",
+     "t": 0.7772,
+     "pos": 13,
+     "largo": 8
+    },
+    {
+     "texto": "unos",
+     "t": 1.2945,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "ochenta",
+     "t": 1.5819,
+     "pos": 28,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 2.0417,
+     "pos": 36,
+     "largo": 1
+    },
+    {
+     "texto": "cinco",
+     "t": 2.2141,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.559,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 2.7314,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 3.0188,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 3.3061,
+     "pos": 58,
+     "largo": 2
+    },
+    {
+     "texto": "sodio",
+     "t": 3.4786,
+     "pos": 61,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 3.8234,
+     "pos": 67,
+     "largo": 1
+    },
+    {
+     "texto": "cloruro",
+     "t": 3.9959,
+     "pos": 69,
+     "largo": 7
+    },
+    {
+     "texto": "lo",
+     "t": 4.4557,
+     "pos": 78,
+     "largo": 2
+    },
+    {
+     "texto": "mismo",
+     "t": 4.6281,
+     "pos": 81,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 4.973,
+     "pos": 87,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 5.2029,
+     "pos": 91,
+     "largo": 2
+    },
+    {
+     "texto": "sal",
+     "t": 5.3753,
+     "pos": 94,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 5.6052,
+     "pos": 98,
+     "largo": 2
+    },
+    {
+     "texto": "mesa",
+     "t": 5.7776,
+     "pos": 101,
+     "largo": 4
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Casi todo lo disuelto, unos 85 de cada 100, es sodio y cloruro, lo mismo que la sal de mesa."
+  },
+  {
+   "id": "n13",
+   "rate": 1,
+   "texto": "Casi todo lo disuelto, unos ochenta y cinco de cada cien, es sodio y cloruro: lo mismo que la sal de mesa.",
+   "hueco": null,
+   "total": 5.4593,
+   "inicio": 0.03,
+   "voz": 5.395,
+   "sobra": -5.395,
+   "archivo": "rate-1/n13.wav",
+   "palabras": [
+    {
+     "texto": "Casi",
+     "t": 0.0268,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "todo",
+     "t": 0.2834,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "lo",
+     "t": 0.54,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "disuelto",
+     "t": 0.6939,
+     "pos": 13,
+     "largo": 8
+    },
+    {
+     "texto": "unos",
+     "t": 1.1558,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "ochenta",
+     "t": 1.4124,
+     "pos": 28,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 1.8229,
+     "pos": 36,
+     "largo": 1
+    },
+    {
+     "texto": "cinco",
+     "t": 1.9769,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.2848,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 2.4387,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 2.6954,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 2.9519,
+     "pos": 58,
+     "largo": 2
+    },
+    {
+     "texto": "sodio",
+     "t": 3.1059,
+     "pos": 61,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 3.4137,
+     "pos": 67,
+     "largo": 1
+    },
+    {
+     "texto": "cloruro",
+     "t": 3.5678,
+     "pos": 69,
+     "largo": 7
+    },
+    {
+     "texto": "lo",
+     "t": 3.9783,
+     "pos": 78,
+     "largo": 2
+    },
+    {
+     "texto": "mismo",
+     "t": 4.1322,
+     "pos": 81,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 4.4402,
+     "pos": 87,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 4.6454,
+     "pos": 91,
+     "largo": 2
+    },
+    {
+     "texto": "sal",
+     "t": 4.7994,
+     "pos": 94,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 5.0046,
+     "pos": 98,
+     "largo": 2
+    },
+    {
+     "texto": "mesa",
+     "t": 5.1586,
+     "pos": 101,
+     "largo": 4
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Casi todo lo disuelto, unos 85 de cada 100, es sodio y cloruro, lo mismo que la sal de mesa."
+  },
+  {
+   "id": "n13",
+   "rate": 2,
+   "texto": "Casi todo lo disuelto, unos ochenta y cinco de cada cien, es sodio y cloruro: lo mismo que la sal de mesa.",
+   "hueco": null,
+   "total": 4.9063,
+   "inicio": 0.03,
+   "voz": 4.825,
+   "sobra": -4.825,
+   "archivo": "rate-2/n13.wav",
+   "palabras": [
+    {
+     "texto": "Casi",
+     "t": 0.024,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "todo",
+     "t": 0.2539,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "lo",
+     "t": 0.4838,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "disuelto",
+     "t": 0.6218,
+     "pos": 13,
+     "largo": 8
+    },
+    {
+     "texto": "unos",
+     "t": 1.0356,
+     "pos": 23,
+     "largo": 4
+    },
+    {
+     "texto": "ochenta",
+     "t": 1.2655,
+     "pos": 28,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 1.6334,
+     "pos": 36,
+     "largo": 1
+    },
+    {
+     "texto": "cinco",
+     "t": 1.7713,
+     "pos": 38,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 2.0472,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 2.1851,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "cien",
+     "t": 2.415,
+     "pos": 52,
+     "largo": 4
+    },
+    {
+     "texto": "es",
+     "t": 2.6449,
+     "pos": 58,
+     "largo": 2
+    },
+    {
+     "texto": "sodio",
+     "t": 2.7829,
+     "pos": 61,
+     "largo": 5
+    },
+    {
+     "texto": "y",
+     "t": 3.0587,
+     "pos": 67,
+     "largo": 1
+    },
+    {
+     "texto": "cloruro",
+     "t": 3.1967,
+     "pos": 69,
+     "largo": 7
+    },
+    {
+     "texto": "lo",
+     "t": 3.5646,
+     "pos": 78,
+     "largo": 2
+    },
+    {
+     "texto": "mismo",
+     "t": 3.7025,
+     "pos": 81,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 3.9784,
+     "pos": 87,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 4.1623,
+     "pos": 91,
+     "largo": 2
+    },
+    {
+     "texto": "sal",
+     "t": 4.3002,
+     "pos": 94,
+     "largo": 3
+    },
+    {
+     "texto": "de",
+     "t": 4.4842,
+     "pos": 98,
+     "largo": 2
+    },
+    {
+     "texto": "mesa",
+     "t": 4.6221,
+     "pos": 101,
+     "largo": 4
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Casi todo lo disuelto, unos 85 de cada 100, es sodio y cloruro, lo mismo que la sal de mesa."
+  },
+  {
+   "id": "n14",
+   "rate": 0,
+   "texto": "Si sacaras toda esa sal y la extendieras sobre la tierra, haría una capa de unos ciento cincuenta metros.",
+   "hueco": null,
+   "total": 5.84,
+   "inicio": 0.015,
+   "voz": 5.815,
+   "sobra": -5.815,
+   "archivo": "rate-0/n14.wav",
+   "palabras": [
+    {
+     "texto": "Si",
+     "t": 0.015,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "sacaras",
+     "t": 0.1811,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "toda",
+     "t": 0.6242,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "esa",
+     "t": 0.9011,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "sal",
+     "t": 1.1226,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "y",
+     "t": 1.3441,
+     "pos": 24,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.5103,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "extendieras",
+     "t": 1.6764,
+     "pos": 29,
+     "largo": 11
+    },
+    {
+     "texto": "sobre",
+     "t": 2.341,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 2.6733,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "tierra",
+     "t": 2.8394,
+     "pos": 50,
+     "largo": 6
+    },
+    {
+     "texto": "haría",
+     "t": 3.2271,
+     "pos": 58,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 3.5594,
+     "pos": 64,
+     "largo": 3
+    },
+    {
+     "texto": "capa",
+     "t": 3.7809,
+     "pos": 68,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 4.0578,
+     "pos": 73,
+     "largo": 2
+    },
+    {
+     "texto": "unos",
+     "t": 4.224,
+     "pos": 76,
+     "largo": 4
+    },
+    {
+     "texto": "ciento",
+     "t": 4.5009,
+     "pos": 81,
+     "largo": 6
+    },
+    {
+     "texto": "cincuenta",
+     "t": 4.8885,
+     "pos": 88,
+     "largo": 9
+    },
+    {
+     "texto": "metros",
+     "t": 5.4423,
+     "pos": 98,
+     "largo": 6
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Si sacaras toda esa sal y la extendieras sobre la tierra, haría una capa de unos 150 metros."
+  },
+  {
+   "id": "n14",
+   "rate": 1,
+   "texto": "Si sacaras toda esa sal y la extendieras sobre la tierra, haría una capa de unos ciento cincuenta metros.",
+   "hueco": null,
+   "total": 5.222,
+   "inicio": 0.015,
+   "voz": 5.2,
+   "sobra": -5.2,
+   "archivo": "rate-1/n14.wav",
+   "palabras": [
+    {
+     "texto": "Si",
+     "t": 0.0134,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "sacaras",
+     "t": 0.1617,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "toda",
+     "t": 0.5573,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "esa",
+     "t": 0.8046,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "sal",
+     "t": 1.0023,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "y",
+     "t": 1.2001,
+     "pos": 24,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.3485,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "extendieras",
+     "t": 1.4968,
+     "pos": 29,
+     "largo": 11
+    },
+    {
+     "texto": "sobre",
+     "t": 2.0902,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 2.3869,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "tierra",
+     "t": 2.5352,
+     "pos": 50,
+     "largo": 6
+    },
+    {
+     "texto": "haría",
+     "t": 2.8813,
+     "pos": 58,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 3.178,
+     "pos": 64,
+     "largo": 3
+    },
+    {
+     "texto": "capa",
+     "t": 3.3758,
+     "pos": 68,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 3.623,
+     "pos": 73,
+     "largo": 2
+    },
+    {
+     "texto": "unos",
+     "t": 3.7714,
+     "pos": 76,
+     "largo": 4
+    },
+    {
+     "texto": "ciento",
+     "t": 4.0187,
+     "pos": 81,
+     "largo": 6
+    },
+    {
+     "texto": "cincuenta",
+     "t": 4.3647,
+     "pos": 88,
+     "largo": 9
+    },
+    {
+     "texto": "metros",
+     "t": 4.8592,
+     "pos": 98,
+     "largo": 6
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Si sacaras toda esa sal y la extendieras sobre la tierra, haría una capa de unos 150 metros."
+  },
+  {
+   "id": "n14",
+   "rate": 2,
+   "texto": "Si sacaras toda esa sal y la extendieras sobre la tierra, haría una capa de unos ciento cincuenta metros.",
+   "hueco": null,
+   "total": 4.6839,
+   "inicio": 0.015,
+   "voz": 4.66,
+   "sobra": -4.66,
+   "archivo": "rate-2/n14.wav",
+   "palabras": [
+    {
+     "texto": "Si",
+     "t": 0.012,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "sacaras",
+     "t": 0.1449,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "toda",
+     "t": 0.4994,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "esa",
+     "t": 0.7209,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "sal",
+     "t": 0.8981,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "y",
+     "t": 1.0753,
+     "pos": 24,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.2082,
+     "pos": 26,
+     "largo": 2
+    },
+    {
+     "texto": "extendieras",
+     "t": 1.3411,
+     "pos": 29,
+     "largo": 11
+    },
+    {
+     "texto": "sobre",
+     "t": 1.8728,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 2.1386,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "tierra",
+     "t": 2.2715,
+     "pos": 50,
+     "largo": 6
+    },
+    {
+     "texto": "haría",
+     "t": 2.5817,
+     "pos": 58,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 2.8475,
+     "pos": 64,
+     "largo": 3
+    },
+    {
+     "texto": "capa",
+     "t": 3.0247,
+     "pos": 68,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 3.2462,
+     "pos": 73,
+     "largo": 2
+    },
+    {
+     "texto": "unos",
+     "t": 3.3792,
+     "pos": 76,
+     "largo": 4
+    },
+    {
+     "texto": "ciento",
+     "t": 3.6007,
+     "pos": 81,
+     "largo": 6
+    },
+    {
+     "texto": "cincuenta",
+     "t": 3.9108,
+     "pos": 88,
+     "largo": 9
+    },
+    {
+     "texto": "metros",
+     "t": 4.3538,
+     "pos": 98,
+     "largo": 6
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "Si sacaras toda esa sal y la extendieras sobre la tierra, haría una capa de unos 150 metros."
+  },
+  {
+   "id": "n15",
+   "rate": 0,
+   "texto": "Ya sabe qué hacer: enjuagarlo en agua de río.",
+   "hueco": null,
+   "total": 2.635,
+   "inicio": 0.03,
+   "voz": 2.59,
+   "sobra": -2.59,
+   "archivo": "rate-0/n15.wav",
+   "palabras": [
+    {
+     "texto": "Ya",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "sabe",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "qué",
+     "t": 0.44,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "hacer",
+     "t": 0.58,
+     "pos": 12,
+     "largo": 5
+    },
+    {
+     "texto": "enjuagarlo",
+     "t": 1.1,
+     "pos": 19,
+     "largo": 10
+    },
+    {
+     "texto": "en",
+     "t": 1.8,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.96,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 2.16,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "río",
+     "t": 2.3,
+     "pos": 41,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ya sabe qué hacer, enjuagarlo en agua de río."
+  },
+  {
+   "id": "n15",
+   "rate": 1,
+   "texto": "Ya sabe qué hacer: enjuagarlo en agua de río.",
+   "hueco": null,
+   "total": 2.3673,
+   "inicio": 0.015,
+   "voz": 2.34,
+   "sobra": -2.34,
+   "archivo": "rate-1/n15.wav",
+   "palabras": [
+    {
+     "texto": "Ya",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "sabe",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "qué",
+     "t": 0.3929,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "hacer",
+     "t": 0.5179,
+     "pos": 12,
+     "largo": 5
+    },
+    {
+     "texto": "enjuagarlo",
+     "t": 0.9821,
+     "pos": 19,
+     "largo": 10
+    },
+    {
+     "texto": "en",
+     "t": 1.6071,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.75,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 1.9286,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "río",
+     "t": 2.0536,
+     "pos": 41,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ya sabe qué hacer, enjuagarlo en agua de río."
+  },
+  {
+   "id": "n15",
+   "rate": 2,
+   "texto": "Ya sabe qué hacer: enjuagarlo en agua de río.",
+   "hueco": null,
+   "total": 2.1177,
+   "inicio": 0.015,
+   "voz": 2.09,
+   "sobra": -2.09,
+   "archivo": "rate-2/n15.wav",
+   "palabras": [
+    {
+     "texto": "Ya",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "sabe",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "qué",
+     "t": 0.352,
+     "pos": 8,
+     "largo": 3
+    },
+    {
+     "texto": "hacer",
+     "t": 0.464,
+     "pos": 12,
+     "largo": 5
+    },
+    {
+     "texto": "enjuagarlo",
+     "t": 0.88,
+     "pos": 19,
+     "largo": 10
+    },
+    {
+     "texto": "en",
+     "t": 1.44,
+     "pos": 30,
+     "largo": 2
+    },
+    {
+     "texto": "agua",
+     "t": 1.568,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 1.728,
+     "pos": 38,
+     "largo": 2
+    },
+    {
+     "texto": "río",
+     "t": 1.84,
+     "pos": 41,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ya sabe qué hacer, enjuagarlo en agua de río."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
   "video": "hielo (prueba, 98.93 s)",
-  "generado": "2026-12-08T02:23:51.397Z",
+  "generado": "2026-12-08T08:17:34.656Z",
   "tiempo": "segundos del video (98.93333333333334 s = 2968 cuadros a 30 fps)",
   "nota": "inicio = Whisper alineado sobre la toma, colocado donde el guion pone el inicio de la frase. cuadro = floor(t × 30).",
   "voz": "plancton, Qwen3-TTS local",

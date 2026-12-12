@@ -1,0 +1,26 @@
+N1      0.35–4.76 (≤ 95.3, sobra 90.54)
+N2      5.60–6.71 (≤ 95.3, sobra 88.59)
+N3      7.60–9.70 (≤ 95.3, sobra 85.60)
+N4      12.50–14.27 (≤ 95.3, sobra 81.03)
+N5      17.00–20.46 (≤ 95.3, sobra 74.84)
+N6      20.92–25.07 (≤ 95.3, sobra 70.23)
+N7      26.00–30.45 (≤ 95.3, sobra 64.85)
+N8      31.40–37.08 (≤ 95.3, sobra 58.22)
+N9      39.00–43.93 (≤ 95.3, sobra 51.37)
+N10     45.10–49.38 (≤ 95.3, sobra 45.92)
+N11     51.00–52.33 (≤ 95.3, sobra 42.97)
+N12     53.20–58.66 (≤ 95.3, sobra 36.64)
+N13     60.50–63.73 (≤ 95.3, sobra 31.57)
+N14     64.19–71.46 (≤ 95.3, sobra 23.84)
+N15     72.00–75.70 (≤ 95.3, sobra 19.60)
+N16     76.30–77.91 (≤ 95.3, sobra 17.39)
+N17     78.80–83.17 (≤ 95.3, sobra 12.13)
+N18     84.20–86.22 (≤ 95.3, sobra 9.08)
+nivel intro musica -36.9 fx -29.3 voz -20.7
+nivel explic musica -44.8 fx -31.7 voz -19.8
+nivel vuelta musica -37.1 fx -31.3 voz -21.5
+nivel remate musica -34.7 fx -32.1 voz -180.0
+Pasada 1: ganancia 2.35 dB, limitador hasta 1.6 dB, propio -14.05 LUFS / -1.30 dBTP, ffmpeg -14.14 LUFS / -1.29 dBTP
+Pasada 2: ganancia 2.49 dB, limitador hasta 1.7 dB, propio -13.93 LUFS / -1.30 dBTP, ffmpeg -14.01 LUFS / -1.29 dBTP
+Listo en 21.4 s → public\audio\dudas\acaros\mezcla.wav (95.300 s)
+DUR 95.3 inicios {"N1":0.35,"N2":5.6,"N3":7.6,"N4":12.5,"N5":17,"N6":20.92,"N7":26,"N8":31.4,"N9":39,"N10":45.1,"N11":51,"N12":53.2,"N13":60.5,"N14":64.185,"N15":72,"N16":76.3,"N17":78.8,"N18":84.2}

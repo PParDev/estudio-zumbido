@@ -52,7 +52,11 @@
     "sonido:cielo": "node scripts/dudas/sonido-cielo.cjs",
     "sonido:caracol": "node scripts/dudas/sonido-caracol.cjs",
     "sonido:hielo": "node scripts/dudas/sonido-hielo.cjs",
-    "sonido:cebolla": "node scripts/dudas/sonido-cebolla.cjs"
+    "sonido:cebolla": "node scripts/dudas/sonido-cebolla.cjs",
+    "sonido:mar-salado": "node scripts/dudas/sonido-mar-salado.cjs",
+    "sonido:aranas": "node scripts/dudas/sonido-aranas.cjs",
+    "sonido:acaros": "node scripts/dudas/sonido-acaros.cjs",
+    "sonido:unas": "node scripts/dudas/sonido-unas.cjs"
   },
   "allowScripts": {
     "esbuild": false

@@ -1,0 +1,67 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|##########| 4/4 [00:00<00:00, 585.69it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 27 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 25 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 33 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 27 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 35 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 44 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 36 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 44 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 38 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 33 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 40 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 39 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 34 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n14 generada en 32 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n15 generada en 31 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n16 generada en 30 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n1 voz 1.11 s (hueco None) [whisper] oído: Ese pelo está muerto.
+  n2 voz 2.10 s (hueco None) [whisper] oído: El que Tilo trae en la cabeza, también.
+  n3 voz 4.46 s (hueco None) [whisper] oído: Todo el pelo que se ve son células muertas y lo que se ve de las uñas igual.
+  n4 voz 2.81 s (hueco None) [whisper] oído: Y hay quien jura que después de morir siguen creciendo.
+  n5 voz 4.75 s (hueco None) [whisper] oído: Abajo de la piel, cada pelo tiene una raíz. Ahí sí hay células vivas.
+  n6 voz 6.35 s (hueco None) [whisper] oído: La raíz fabrica células nuevas y empuja las viejas hacia arriba. Las de arriba se endurecen y se mueren. Eso es.
+  n7 voz 4.71 s (hueco None) [whisper] oído: Crecer es eso, empujar desde abajo, más o menos un centímetro al mes.
+  n8 voz 5.32 s (hueco None) [whisper] oído: Con las uñas, igual, una fábrica escondida bajo la piel las empuja unos 3 milímetros al mes.
+  n9 voz 4.60 s (hueco None) [whisper] oído: Por eso, una uña de la mano tarda por lo menos seis meses en cambiarse entera.
+ n10 voz 3.85 s (hueco None) [whisper] oído: Pero las fábricas solo trabajan si el cuerpo les lleva oxígeno y azúcar.
+ n11 voz 4.57 s (hueco None) [whisper] oído: Cuando el cuerpo se apaga, eso deja de llegar y las fábricas se paran.
+ n12 voz 4.82 s (hueco None) [whisper] oído: Nadie empuja desde abajo. Así que no, ni el pelo ni las uñas siguen creciendo.
+ n13 voz 4.39 s (hueco None) [whisper] oído: Lo que pasa es que la piel se seca y se encoge y deja ver lo que antes tapaba.
+ n14 voz 3.07 s (hueco None) [whisper] oído: Los palillos no crecieron, la uva se hizo pasa.
+ n15 voz 3.99 s (hueco None) [whisper] oído: Si acaso, alguna célula aguanta un rato más. Nada que se note.
+ n16 voz 2.54 s (hueco None) [whisper] oído: Y arriba todavía no vuelve la luz.
+listo en 774 s -> public\audio\dudas\unas\voz-cruda\medidas.json

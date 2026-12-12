@@ -1,0 +1,64 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|##########| 4/4 [00:00<?, ?it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 51 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 66 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 53 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 70 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 101 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 120 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 93 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 79 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 83 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 123 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 109 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 65 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 98 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n14 generada en 94 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n15 generada en 48 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n1 voz 1.55 s (hueco None) [whisper] oído: Tilo tendió dos trapos al sol.
+  n2 voz 3.90 s (hueco None) [whisper] oído: El del río quedó suavecito, el del mar crujiente.
+  n3 voz 1.96 s (hueco None) [whisper] oído: Y eso que los ríos terminan en el mar.
+  n4 voz 3.15 s (hueco None) [whisper] oído: Tilo se asoma al visor del muelle y el visor lo jala.
+  n5 voz 6.36 s (hueco None) [whisper] oído: Allá arriba llueve. Y la lluvia no es agua pura. Atrapa un gas del aire y se vuelve un poquito ácida.
+  n6 voz 7.11 s (hueco None) [whisper] oído: Poquito. Pero gota tras gota, año tras año, le saca a la roca pedacitos que ni se ven. Sales.
+  n7 voz 5.82 s (hueco None) [whisper] oído: El río se las lleva de paseo. Todos los ríos juntos cargan unos 4 mil millones de toneladas al año.
+  n8 voz 4.84 s (hueco None) [whisper] oído: Pero van tan repartidas y la lluvia lo rellena tanto que el río sabe dulce.
+  n9 voz 5.10 s (hueco None) [estimado] oído: un litro de agua dulce trae menos de un gramo de sal uno de mar unos 35
+ n10 voz 7.55 s (hueco None) [whisper] oído: Lo bueno pasa al final del camino. En el mar, el sol calienta y el agua se evapora, sube casi pura y la sal se queda.
+ n11 voz 6.78 s (hueco None) [whisper] oído: El agua vuelve a llover, trae más sal y la sal se vuelve a quedar. Así, vuelta tras vuelta, se fue juntando.
+ n12 voz 3.60 s (hueco None) [whisper] oído: Y del fondo, unas grietas calientes también le sueltan minerales.
+ n13 voz 6.03 s (hueco None) [estimado] oído: Casi todo lo disuelto, unos 85 de cada 100, es sodio y cloruro, lo mismo que la sal de mesa.
+ n14 voz 5.82 s (hueco None) [estimado] oído: Si sacaras toda esa sal y la extendieras sobre la tierra, haría una capa de unos 150 metros.
+ n15 voz 2.59 s (hueco None) [whisper] oído: Ya sabe qué hacer, enjuagarlo en agua de río.
+listo en 1699 s -> ..\..\public\audio\dudas\mar-salado\voz-cruda\medidas.json

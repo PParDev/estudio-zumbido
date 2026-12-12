@@ -1,0 +1,2157 @@
+{
+  "video": "unas (prueba, 94.9 s)",
+  "generado": "2026-12-08T10:48:17.578Z",
+  "tiempo": "segundos del video (94.9 s = 2847 cuadros a 30 fps)",
+  "nota": "inicio = Whisper alineado sobre la toma, colocado donde el guion pone el inicio de la frase. cuadro = floor(t × 30).",
+  "voz": "plancton, Qwen3-TTS local",
+  "frases": [
+    {
+      "id": "N1",
+      "texto": "Ese pelo está muerto.",
+      "renglones": [
+        "Ese pelo está muerto."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 0.366,
+      "fin": 1.505,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "Ese",
+          "renglon": 0,
+          "inicio": 0.366,
+          "fin": 0.696,
+          "cuadroInicio": 10,
+          "cuadroFin": 20,
+          "dice": "Ese"
+        },
+        {
+          "texto": "pelo",
+          "renglon": 0,
+          "inicio": 0.726,
+          "fin": 0.906,
+          "cuadroInicio": 21,
+          "cuadroFin": 27,
+          "dice": "pelo"
+        },
+        {
+          "texto": "está",
+          "renglon": 0,
+          "inicio": 0.906,
+          "fin": 1.086,
+          "cuadroInicio": 27,
+          "cuadroFin": 32,
+          "dice": "está"
+        },
+        {
+          "texto": "muerto.",
+          "renglon": 0,
+          "inicio": 1.086,
+          "fin": 1.505,
+          "cuadroInicio": 32,
+          "cuadroFin": 45,
+          "dice": "muerto"
+        }
+      ]
+    },
+    {
+      "id": "N2",
+      "texto": "El que Tilo trae en la cabeza, también.",
+      "renglones": [
+        "El que Tilo trae en la cabeza, también."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 2.368,
+      "fin": 4.499,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "El",
+          "renglon": 0,
+          "inicio": 2.368,
+          "fin": 2.508,
+          "cuadroInicio": 71,
+          "cuadroFin": 75,
+          "dice": "El"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 2.508,
+          "fin": 2.668,
+          "cuadroInicio": 75,
+          "cuadroFin": 80,
+          "dice": "que"
+        },
+        {
+          "texto": "Tilo",
+          "renglon": 0,
+          "inicio": 2.668,
+          "fin": 2.908,
+          "cuadroInicio": 80,
+          "cuadroFin": 87,
+          "dice": "Tilo"
+        },
+        {
+          "texto": "trae",
+          "renglon": 0,
+          "inicio": 2.908,
+          "fin": 3.228,
+          "cuadroInicio": 87,
+          "cuadroFin": 96,
+          "dice": "trae"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 3.228,
+          "fin": 3.328,
+          "cuadroInicio": 96,
+          "cuadroFin": 99,
+          "dice": "en"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 3.328,
+          "fin": 3.408,
+          "cuadroInicio": 99,
+          "cuadroFin": 102,
+          "dice": "la"
+        },
+        {
+          "texto": "cabeza,",
+          "renglon": 0,
+          "inicio": 3.408,
+          "fin": 3.908,
+          "cuadroInicio": 102,
+          "cuadroFin": 117,
+          "dice": "cabeza"
+        },
+        {
+          "texto": "también.",
+          "renglon": 0,
+          "inicio": 3.968,
+          "fin": 4.499,
+          "cuadroInicio": 119,
+          "cuadroFin": 134,
+          "dice": "también"
+        }
+      ]
+    },
+    {
+      "id": "N3",
+      "texto": "Todo el pelo que se ve son células muertas. Y lo que se ve de las uñas, igual.",
+      "renglones": [
+        "Todo el pelo que se ve son células muertas. Y lo que se ve de las uñas, igual."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 5.366,
+      "fin": 9.86,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "Todo",
+          "renglon": 0,
+          "inicio": 5.366,
+          "fin": 5.566,
+          "cuadroInicio": 160,
+          "cuadroFin": 166,
+          "dice": "Todo"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 5.566,
+          "fin": 5.726,
+          "cuadroInicio": 166,
+          "cuadroFin": 171,
+          "dice": "el"
+        },
+        {
+          "texto": "pelo",
+          "renglon": 0,
+          "inicio": 5.726,
+          "fin": 5.926,
+          "cuadroInicio": 171,
+          "cuadroFin": 177,
+          "dice": "pelo"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 5.926,
+          "fin": 6.066,
+          "cuadroInicio": 177,
+          "cuadroFin": 181,
+          "dice": "que"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 6.066,
+          "fin": 6.186,
+          "cuadroInicio": 181,
+          "cuadroFin": 185,
+          "dice": "se"
+        },
+        {
+          "texto": "ve",
+          "renglon": 0,
+          "inicio": 6.186,
+          "fin": 6.366,
+          "cuadroInicio": 185,
+          "cuadroFin": 190,
+          "dice": "ve"
+        },
+        {
+          "texto": "son",
+          "renglon": 0,
+          "inicio": 6.366,
+          "fin": 6.806,
+          "cuadroInicio": 190,
+          "cuadroFin": 204,
+          "dice": "son"
+        },
+        {
+          "texto": "células",
+          "renglon": 0,
+          "inicio": 6.806,
+          "fin": 7.226,
+          "cuadroInicio": 204,
+          "cuadroFin": 216,
+          "dice": "células"
+        },
+        {
+          "texto": "muertas.",
+          "renglon": 0,
+          "inicio": 7.226,
+          "fin": 7.706,
+          "cuadroInicio": 216,
+          "cuadroFin": 231,
+          "dice": "muertas"
+        },
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 7.706,
+          "fin": 8.186,
+          "cuadroInicio": 231,
+          "cuadroFin": 245,
+          "dice": "Y"
+        },
+        {
+          "texto": "lo",
+          "renglon": 0,
+          "inicio": 8.186,
+          "fin": 8.346,
+          "cuadroInicio": 245,
+          "cuadroFin": 250,
+          "dice": "lo"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 8.346,
+          "fin": 8.446,
+          "cuadroInicio": 250,
+          "cuadroFin": 253,
+          "dice": "que"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 8.446,
+          "fin": 8.606,
+          "cuadroInicio": 253,
+          "cuadroFin": 258,
+          "dice": "se"
+        },
+        {
+          "texto": "ve",
+          "renglon": 0,
+          "inicio": 8.606,
+          "fin": 8.726,
+          "cuadroInicio": 258,
+          "cuadroFin": 261,
+          "dice": "ve"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 8.726,
+          "fin": 8.846,
+          "cuadroInicio": 261,
+          "cuadroFin": 265,
+          "dice": "de"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 8.846,
+          "fin": 9.006,
+          "cuadroInicio": 265,
+          "cuadroFin": 270,
+          "dice": "las"
+        },
+        {
+          "texto": "uñas,",
+          "renglon": 0,
+          "inicio": 9.006,
+          "fin": 9.306,
+          "cuadroInicio": 270,
+          "cuadroFin": 279,
+          "dice": "uñas"
+        },
+        {
+          "texto": "igual.",
+          "renglon": 0,
+          "inicio": 9.306,
+          "fin": 9.86,
+          "cuadroInicio": 279,
+          "cuadroFin": 295,
+          "dice": "igual"
+        }
+      ]
+    },
+    {
+      "id": "N4",
+      "texto": "Y hay quien jura que, después de morir, siguen creciendo.",
+      "renglones": [
+        "Y hay quien jura que, después de morir, siguen creciendo."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 11.67,
+      "fin": 14.509,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 11.67,
+          "fin": 11.79,
+          "cuadroInicio": 350,
+          "cuadroFin": 353,
+          "dice": "Y"
+        },
+        {
+          "texto": "hay",
+          "renglon": 0,
+          "inicio": 11.79,
+          "fin": 11.95,
+          "cuadroInicio": 353,
+          "cuadroFin": 358,
+          "dice": "hay"
+        },
+        {
+          "texto": "quien",
+          "renglon": 0,
+          "inicio": 11.95,
+          "fin": 12.17,
+          "cuadroInicio": 358,
+          "cuadroFin": 365,
+          "dice": "quien"
+        },
+        {
+          "texto": "jura",
+          "renglon": 0,
+          "inicio": 12.17,
+          "fin": 12.47,
+          "cuadroInicio": 365,
+          "cuadroFin": 374,
+          "dice": "jura"
+        },
+        {
+          "texto": "que,",
+          "renglon": 0,
+          "inicio": 12.47,
+          "fin": 12.63,
+          "cuadroInicio": 374,
+          "cuadroFin": 378,
+          "dice": "que"
+        },
+        {
+          "texto": "después",
+          "renglon": 0,
+          "inicio": 12.63,
+          "fin": 12.91,
+          "cuadroInicio": 378,
+          "cuadroFin": 387,
+          "dice": "después"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 12.91,
+          "fin": 13.09,
+          "cuadroInicio": 387,
+          "cuadroFin": 392,
+          "dice": "de"
+        },
+        {
+          "texto": "morir,",
+          "renglon": 0,
+          "inicio": 13.09,
+          "fin": 13.41,
+          "cuadroInicio": 392,
+          "cuadroFin": 402,
+          "dice": "morir"
+        },
+        {
+          "texto": "siguen",
+          "renglon": 0,
+          "inicio": 13.41,
+          "fin": 13.95,
+          "cuadroInicio": 402,
+          "cuadroFin": 418,
+          "dice": "siguen"
+        },
+        {
+          "texto": "creciendo.",
+          "renglon": 0,
+          "inicio": 13.95,
+          "fin": 14.509,
+          "cuadroInicio": 418,
+          "cuadroFin": 435,
+          "dice": "creciendo"
+        }
+      ]
+    },
+    {
+      "id": "N5",
+      "texto": "Abajo de la piel, cada pelo tiene una raíz. Ahí sí hay células vivas.",
+      "renglones": [
+        "Abajo de la piel, cada pelo tiene una raíz. Ahí sí hay células vivas."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 19.969,
+      "fin": 24.748,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "Abajo",
+          "renglon": 0,
+          "inicio": 19.969,
+          "fin": 20.289,
+          "cuadroInicio": 599,
+          "cuadroFin": 608,
+          "dice": "Abajo"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 20.289,
+          "fin": 20.409,
+          "cuadroInicio": 608,
+          "cuadroFin": 612,
+          "dice": "de"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 20.409,
+          "fin": 20.489,
+          "cuadroInicio": 612,
+          "cuadroFin": 614,
+          "dice": "la"
+        },
+        {
+          "texto": "piel,",
+          "renglon": 0,
+          "inicio": 20.489,
+          "fin": 20.849,
+          "cuadroInicio": 614,
+          "cuadroFin": 625,
+          "dice": "piel"
+        },
+        {
+          "texto": "cada",
+          "renglon": 0,
+          "inicio": 20.989,
+          "fin": 21.349,
+          "cuadroInicio": 629,
+          "cuadroFin": 640,
+          "dice": "cada"
+        },
+        {
+          "texto": "pelo",
+          "renglon": 0,
+          "inicio": 21.349,
+          "fin": 21.629,
+          "cuadroInicio": 640,
+          "cuadroFin": 648,
+          "dice": "pelo"
+        },
+        {
+          "texto": "tiene",
+          "renglon": 0,
+          "inicio": 21.629,
+          "fin": 21.889,
+          "cuadroInicio": 648,
+          "cuadroFin": 656,
+          "dice": "tiene"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 21.889,
+          "fin": 22.109,
+          "cuadroInicio": 656,
+          "cuadroFin": 663,
+          "dice": "una"
+        },
+        {
+          "texto": "raíz.",
+          "renglon": 0,
+          "inicio": 22.109,
+          "fin": 22.494,
+          "cuadroInicio": 663,
+          "cuadroFin": 674,
+          "dice": "raíz"
+        },
+        {
+          "texto": "Ahí",
+          "renglon": 0,
+          "inicio": 22.989,
+          "fin": 23.249,
+          "cuadroInicio": 689,
+          "cuadroFin": 697,
+          "dice": "Ahí"
+        },
+        {
+          "texto": "sí",
+          "renglon": 0,
+          "inicio": 23.249,
+          "fin": 23.469,
+          "cuadroInicio": 697,
+          "cuadroFin": 704,
+          "dice": "sí"
+        },
+        {
+          "texto": "hay",
+          "renglon": 0,
+          "inicio": 23.469,
+          "fin": 23.729,
+          "cuadroInicio": 704,
+          "cuadroFin": 711,
+          "dice": "hay"
+        },
+        {
+          "texto": "células",
+          "renglon": 0,
+          "inicio": 23.729,
+          "fin": 24.189,
+          "cuadroInicio": 711,
+          "cuadroFin": 725,
+          "dice": "células"
+        },
+        {
+          "texto": "vivas.",
+          "renglon": 0,
+          "inicio": 24.189,
+          "fin": 24.748,
+          "cuadroInicio": 725,
+          "cuadroFin": 742,
+          "dice": "vivas"
+        }
+      ]
+    },
+    {
+      "id": "N6",
+      "texto": "La raíz fabrica células nuevas y empuja las viejas hacia arriba. Las de arriba se endurecen y se mueren: eso es el pelo.",
+      "renglones": [
+        "La raíz fabrica células nuevas y empuja las viejas hacia arriba. Las de arriba se endurecen y se mueren: eso es el pelo."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 25.299,
+      "fin": 32.426,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "La",
+          "renglon": 0,
+          "inicio": 25.299,
+          "fin": 25.477,
+          "cuadroInicio": 758,
+          "cuadroFin": 764,
+          "dice": "La"
+        },
+        {
+          "texto": "raíz",
+          "renglon": 0,
+          "inicio": 25.477,
+          "fin": 25.774,
+          "cuadroInicio": 764,
+          "cuadroFin": 773,
+          "dice": "raíz"
+        },
+        {
+          "texto": "fabrica",
+          "renglon": 0,
+          "inicio": 25.774,
+          "fin": 26.25,
+          "cuadroInicio": 773,
+          "cuadroFin": 787,
+          "dice": "fabrica"
+        },
+        {
+          "texto": "células",
+          "renglon": 0,
+          "inicio": 26.25,
+          "fin": 26.725,
+          "cuadroInicio": 787,
+          "cuadroFin": 801,
+          "dice": "células"
+        },
+        {
+          "texto": "nuevas",
+          "renglon": 0,
+          "inicio": 26.725,
+          "fin": 27.141,
+          "cuadroInicio": 801,
+          "cuadroFin": 814,
+          "dice": "nuevas"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 27.141,
+          "fin": 27.319,
+          "cuadroInicio": 814,
+          "cuadroFin": 819,
+          "dice": "y"
+        },
+        {
+          "texto": "empuja",
+          "renglon": 0,
+          "inicio": 27.319,
+          "fin": 27.735,
+          "cuadroInicio": 819,
+          "cuadroFin": 832,
+          "dice": "empuja"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 27.735,
+          "fin": 27.973,
+          "cuadroInicio": 832,
+          "cuadroFin": 839,
+          "dice": "las"
+        },
+        {
+          "texto": "viejas",
+          "renglon": 0,
+          "inicio": 27.973,
+          "fin": 28.389,
+          "cuadroInicio": 839,
+          "cuadroFin": 851,
+          "dice": "viejas"
+        },
+        {
+          "texto": "hacia",
+          "renglon": 0,
+          "inicio": 28.389,
+          "fin": 28.745,
+          "cuadroInicio": 851,
+          "cuadroFin": 862,
+          "dice": "hacia"
+        },
+        {
+          "texto": "arriba.",
+          "renglon": 0,
+          "inicio": 28.745,
+          "fin": 28.861,
+          "cuadroInicio": 862,
+          "cuadroFin": 865,
+          "dice": "arriba"
+        },
+        {
+          "texto": "Las",
+          "renglon": 0,
+          "inicio": 29.161,
+          "fin": 29.398,
+          "cuadroInicio": 874,
+          "cuadroFin": 881,
+          "dice": "Las"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 29.399,
+          "fin": 29.577,
+          "cuadroInicio": 881,
+          "cuadroFin": 887,
+          "dice": "de"
+        },
+        {
+          "texto": "arriba",
+          "renglon": 0,
+          "inicio": 29.577,
+          "fin": 29.993,
+          "cuadroInicio": 887,
+          "cuadroFin": 899,
+          "dice": "arriba"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 29.993,
+          "fin": 30.171,
+          "cuadroInicio": 899,
+          "cuadroFin": 905,
+          "dice": "se"
+        },
+        {
+          "texto": "endurecen",
+          "renglon": 0,
+          "inicio": 30.171,
+          "fin": 30.765,
+          "cuadroInicio": 905,
+          "cuadroFin": 922,
+          "dice": "endurecen"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 30.765,
+          "fin": 30.943,
+          "cuadroInicio": 922,
+          "cuadroFin": 928,
+          "dice": "y"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 30.943,
+          "fin": 31.122,
+          "cuadroInicio": 928,
+          "cuadroFin": 933,
+          "dice": "se"
+        },
+        {
+          "texto": "mueren:",
+          "renglon": 0,
+          "inicio": 31.122,
+          "fin": 31.308,
+          "cuadroInicio": 933,
+          "cuadroFin": 939,
+          "dice": "mueren"
+        },
+        {
+          "texto": "eso",
+          "renglon": 0,
+          "inicio": 31.538,
+          "fin": 31.775,
+          "cuadroInicio": 946,
+          "cuadroFin": 953,
+          "dice": "eso"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 31.775,
+          "fin": 31.953,
+          "cuadroInicio": 953,
+          "cuadroFin": 958,
+          "dice": "es"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 31.954,
+          "fin": 32.132,
+          "cuadroInicio": 958,
+          "cuadroFin": 963,
+          "dice": "el"
+        },
+        {
+          "texto": "pelo.",
+          "renglon": 0,
+          "inicio": 32.132,
+          "fin": 32.426,
+          "cuadroInicio": 963,
+          "cuadroFin": 972,
+          "dice": "pelo"
+        }
+      ]
+    },
+    {
+      "id": "N7",
+      "texto": "Crecer es eso: empujar desde abajo. Más o menos un centímetro al mes.",
+      "renglones": [
+        "Crecer es eso: empujar desde abajo. Más o menos un centímetro al mes."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 33.765,
+      "fin": 38.496,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "Crecer",
+          "renglon": 0,
+          "inicio": 33.765,
+          "fin": 34.145,
+          "cuadroInicio": 1012,
+          "cuadroFin": 1024,
+          "dice": "Crecer"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 34.145,
+          "fin": 34.265,
+          "cuadroInicio": 1024,
+          "cuadroFin": 1027,
+          "dice": "es"
+        },
+        {
+          "texto": "eso:",
+          "renglon": 0,
+          "inicio": 34.265,
+          "fin": 34.745,
+          "cuadroInicio": 1027,
+          "cuadroFin": 1042,
+          "dice": "eso"
+        },
+        {
+          "texto": "empujar",
+          "renglon": 0,
+          "inicio": 34.745,
+          "fin": 35.385,
+          "cuadroInicio": 1042,
+          "cuadroFin": 1061,
+          "dice": "empujar"
+        },
+        {
+          "texto": "desde",
+          "renglon": 0,
+          "inicio": 35.385,
+          "fin": 35.545,
+          "cuadroInicio": 1061,
+          "cuadroFin": 1066,
+          "dice": "desde"
+        },
+        {
+          "texto": "abajo.",
+          "renglon": 0,
+          "inicio": 35.545,
+          "fin": 36.245,
+          "cuadroInicio": 1066,
+          "cuadroFin": 1087,
+          "dice": "abajo"
+        },
+        {
+          "texto": "Más",
+          "renglon": 0,
+          "inicio": 36.265,
+          "fin": 36.765,
+          "cuadroInicio": 1087,
+          "cuadroFin": 1102,
+          "dice": "Más"
+        },
+        {
+          "texto": "o",
+          "renglon": 0,
+          "inicio": 36.765,
+          "fin": 36.925,
+          "cuadroInicio": 1102,
+          "cuadroFin": 1107,
+          "dice": "o"
+        },
+        {
+          "texto": "menos",
+          "renglon": 0,
+          "inicio": 36.925,
+          "fin": 37.165,
+          "cuadroInicio": 1107,
+          "cuadroFin": 1114,
+          "dice": "menos"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 37.165,
+          "fin": 37.465,
+          "cuadroInicio": 1114,
+          "cuadroFin": 1123,
+          "dice": "un"
+        },
+        {
+          "texto": "centímetro",
+          "renglon": 0,
+          "inicio": 37.465,
+          "fin": 38.125,
+          "cuadroInicio": 1123,
+          "cuadroFin": 1143,
+          "dice": "centímetro"
+        },
+        {
+          "texto": "al",
+          "renglon": 0,
+          "inicio": 38.125,
+          "fin": 38.245,
+          "cuadroInicio": 1143,
+          "cuadroFin": 1147,
+          "dice": "al"
+        },
+        {
+          "texto": "mes.",
+          "renglon": 0,
+          "inicio": 38.245,
+          "fin": 38.496,
+          "cuadroInicio": 1147,
+          "cuadroFin": 1154,
+          "dice": "mes"
+        }
+      ]
+    },
+    {
+      "id": "N8",
+      "texto": "Con las uñas, igual: una fábrica escondida bajo la piel las empuja unos tres milímetros al mes.",
+      "renglones": [
+        "Con las uñas, igual: una fábrica escondida bajo la piel las empuja unos tres milímetros al mes."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 38.877,
+      "fin": 44.231,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "Con",
+          "renglon": 0,
+          "inicio": 38.877,
+          "fin": 38.997,
+          "cuadroInicio": 1166,
+          "cuadroFin": 1169,
+          "dice": "Con"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 38.997,
+          "fin": 39.157,
+          "cuadroInicio": 1169,
+          "cuadroFin": 1174,
+          "dice": "las"
+        },
+        {
+          "texto": "uñas,",
+          "renglon": 0,
+          "inicio": 39.157,
+          "fin": 39.637,
+          "cuadroInicio": 1174,
+          "cuadroFin": 1189,
+          "dice": "uñas"
+        },
+        {
+          "texto": "igual:",
+          "renglon": 0,
+          "inicio": 39.637,
+          "fin": 40.152,
+          "cuadroInicio": 1189,
+          "cuadroFin": 1204,
+          "dice": "igual"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 40.217,
+          "fin": 40.517,
+          "cuadroInicio": 1206,
+          "cuadroFin": 1215,
+          "dice": "una"
+        },
+        {
+          "texto": "fábrica",
+          "renglon": 0,
+          "inicio": 40.517,
+          "fin": 40.937,
+          "cuadroInicio": 1215,
+          "cuadroFin": 1228,
+          "dice": "fábrica"
+        },
+        {
+          "texto": "escondida",
+          "renglon": 0,
+          "inicio": 40.937,
+          "fin": 41.437,
+          "cuadroInicio": 1228,
+          "cuadroFin": 1243,
+          "dice": "escondida"
+        },
+        {
+          "texto": "bajo",
+          "renglon": 0,
+          "inicio": 41.437,
+          "fin": 41.657,
+          "cuadroInicio": 1243,
+          "cuadroFin": 1249,
+          "dice": "bajo"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 41.657,
+          "fin": 41.817,
+          "cuadroInicio": 1249,
+          "cuadroFin": 1254,
+          "dice": "la"
+        },
+        {
+          "texto": "piel",
+          "renglon": 0,
+          "inicio": 41.817,
+          "fin": 42.057,
+          "cuadroInicio": 1254,
+          "cuadroFin": 1261,
+          "dice": "piel"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 42.057,
+          "fin": 42.337,
+          "cuadroInicio": 1261,
+          "cuadroFin": 1270,
+          "dice": "las"
+        },
+        {
+          "texto": "empuja",
+          "renglon": 0,
+          "inicio": 42.337,
+          "fin": 42.737,
+          "cuadroInicio": 1270,
+          "cuadroFin": 1282,
+          "dice": "empuja"
+        },
+        {
+          "texto": "unos",
+          "renglon": 0,
+          "inicio": 42.737,
+          "fin": 42.977,
+          "cuadroInicio": 1282,
+          "cuadroFin": 1289,
+          "dice": "unos"
+        },
+        {
+          "texto": "tres",
+          "renglon": 0,
+          "inicio": 42.977,
+          "fin": 43.237,
+          "cuadroInicio": 1289,
+          "cuadroFin": 1297,
+          "dice": "tres"
+        },
+        {
+          "texto": "milímetros",
+          "renglon": 0,
+          "inicio": 43.237,
+          "fin": 43.717,
+          "cuadroInicio": 1297,
+          "cuadroFin": 1311,
+          "dice": "milímetros"
+        },
+        {
+          "texto": "al",
+          "renglon": 0,
+          "inicio": 43.717,
+          "fin": 43.937,
+          "cuadroInicio": 1311,
+          "cuadroFin": 1318,
+          "dice": "al"
+        },
+        {
+          "texto": "mes.",
+          "renglon": 0,
+          "inicio": 43.937,
+          "fin": 44.231,
+          "cuadroInicio": 1318,
+          "cuadroFin": 1326,
+          "dice": "mes"
+        }
+      ]
+    },
+    {
+      "id": "N9",
+      "texto": "Por eso una uña de la mano tarda por lo menos seis meses en cambiarse entera.",
+      "renglones": [
+        "Por eso una uña de la mano tarda por lo menos seis meses en cambiarse entera."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 45.167,
+      "fin": 49.8,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "Por",
+          "renglon": 0,
+          "inicio": 45.167,
+          "fin": 45.847,
+          "cuadroInicio": 1355,
+          "cuadroFin": 1375,
+          "dice": "Por"
+        },
+        {
+          "texto": "eso",
+          "renglon": 0,
+          "inicio": 45.847,
+          "fin": 46.347,
+          "cuadroInicio": 1375,
+          "cuadroFin": 1390,
+          "dice": "eso"
+        },
+        {
+          "texto": "una",
+          "renglon": 0,
+          "inicio": 46.347,
+          "fin": 46.447,
+          "cuadroInicio": 1390,
+          "cuadroFin": 1393,
+          "dice": "una"
+        },
+        {
+          "texto": "uña",
+          "renglon": 0,
+          "inicio": 46.447,
+          "fin": 46.687,
+          "cuadroInicio": 1393,
+          "cuadroFin": 1400,
+          "dice": "uña"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 46.687,
+          "fin": 46.807,
+          "cuadroInicio": 1400,
+          "cuadroFin": 1404,
+          "dice": "de"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 46.807,
+          "fin": 46.947,
+          "cuadroInicio": 1404,
+          "cuadroFin": 1408,
+          "dice": "la"
+        },
+        {
+          "texto": "mano",
+          "renglon": 0,
+          "inicio": 46.947,
+          "fin": 47.127,
+          "cuadroInicio": 1408,
+          "cuadroFin": 1413,
+          "dice": "mano"
+        },
+        {
+          "texto": "tarda",
+          "renglon": 0,
+          "inicio": 47.127,
+          "fin": 47.467,
+          "cuadroInicio": 1413,
+          "cuadroFin": 1424,
+          "dice": "tarda"
+        },
+        {
+          "texto": "por",
+          "renglon": 0,
+          "inicio": 47.467,
+          "fin": 47.647,
+          "cuadroInicio": 1424,
+          "cuadroFin": 1429,
+          "dice": "por"
+        },
+        {
+          "texto": "lo",
+          "renglon": 0,
+          "inicio": 47.647,
+          "fin": 47.827,
+          "cuadroInicio": 1429,
+          "cuadroFin": 1434,
+          "dice": "lo"
+        },
+        {
+          "texto": "menos",
+          "renglon": 0,
+          "inicio": 47.827,
+          "fin": 48.047,
+          "cuadroInicio": 1434,
+          "cuadroFin": 1441,
+          "dice": "menos"
+        },
+        {
+          "texto": "seis",
+          "renglon": 0,
+          "inicio": 48.047,
+          "fin": 48.287,
+          "cuadroInicio": 1441,
+          "cuadroFin": 1448,
+          "dice": "seis"
+        },
+        {
+          "texto": "meses",
+          "renglon": 0,
+          "inicio": 48.287,
+          "fin": 48.647,
+          "cuadroInicio": 1448,
+          "cuadroFin": 1459,
+          "dice": "meses"
+        },
+        {
+          "texto": "en",
+          "renglon": 0,
+          "inicio": 48.647,
+          "fin": 48.907,
+          "cuadroInicio": 1459,
+          "cuadroFin": 1467,
+          "dice": "en"
+        },
+        {
+          "texto": "cambiarse",
+          "renglon": 0,
+          "inicio": 48.907,
+          "fin": 49.387,
+          "cuadroInicio": 1467,
+          "cuadroFin": 1481,
+          "dice": "cambiarse"
+        },
+        {
+          "texto": "entera.",
+          "renglon": 0,
+          "inicio": 49.387,
+          "fin": 49.8,
+          "cuadroInicio": 1481,
+          "cuadroFin": 1494,
+          "dice": "entera"
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "texto": "Pero las fábricas solo trabajan si el cuerpo les lleva oxígeno y azúcar.",
+      "renglones": [
+        "Pero las fábricas solo trabajan si el cuerpo les lleva oxígeno y azúcar."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 50.766,
+      "fin": 54.645,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "Pero",
+          "renglon": 0,
+          "inicio": 50.766,
+          "fin": 50.946,
+          "cuadroInicio": 1522,
+          "cuadroFin": 1528,
+          "dice": "Pero"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 50.946,
+          "fin": 51.146,
+          "cuadroInicio": 1528,
+          "cuadroFin": 1534,
+          "dice": "las"
+        },
+        {
+          "texto": "fábricas",
+          "renglon": 0,
+          "inicio": 51.146,
+          "fin": 51.626,
+          "cuadroInicio": 1534,
+          "cuadroFin": 1548,
+          "dice": "fábricas"
+        },
+        {
+          "texto": "solo",
+          "renglon": 0,
+          "inicio": 51.626,
+          "fin": 51.826,
+          "cuadroInicio": 1548,
+          "cuadroFin": 1554,
+          "dice": "solo"
+        },
+        {
+          "texto": "trabajan",
+          "renglon": 0,
+          "inicio": 51.826,
+          "fin": 52.306,
+          "cuadroInicio": 1554,
+          "cuadroFin": 1569,
+          "dice": "trabajan"
+        },
+        {
+          "texto": "si",
+          "renglon": 0,
+          "inicio": 52.306,
+          "fin": 52.426,
+          "cuadroInicio": 1569,
+          "cuadroFin": 1572,
+          "dice": "si"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 52.426,
+          "fin": 52.546,
+          "cuadroInicio": 1572,
+          "cuadroFin": 1576,
+          "dice": "el"
+        },
+        {
+          "texto": "cuerpo",
+          "renglon": 0,
+          "inicio": 52.546,
+          "fin": 52.866,
+          "cuadroInicio": 1576,
+          "cuadroFin": 1585,
+          "dice": "cuerpo"
+        },
+        {
+          "texto": "les",
+          "renglon": 0,
+          "inicio": 52.866,
+          "fin": 53.066,
+          "cuadroInicio": 1585,
+          "cuadroFin": 1591,
+          "dice": "les"
+        },
+        {
+          "texto": "lleva",
+          "renglon": 0,
+          "inicio": 53.066,
+          "fin": 53.306,
+          "cuadroInicio": 1591,
+          "cuadroFin": 1599,
+          "dice": "lleva"
+        },
+        {
+          "texto": "oxígeno",
+          "renglon": 0,
+          "inicio": 53.306,
+          "fin": 53.946,
+          "cuadroInicio": 1599,
+          "cuadroFin": 1618,
+          "dice": "oxígeno"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 53.946,
+          "fin": 54.166,
+          "cuadroInicio": 1618,
+          "cuadroFin": 1624,
+          "dice": "y"
+        },
+        {
+          "texto": "azúcar.",
+          "renglon": 0,
+          "inicio": 54.166,
+          "fin": 54.645,
+          "cuadroInicio": 1624,
+          "cuadroFin": 1639,
+          "dice": "azúcar"
+        }
+      ]
+    },
+    {
+      "id": "N11",
+      "texto": "Cuando el cuerpo se apaga, eso deja de llegar… y las fábricas se paran.",
+      "renglones": [
+        "Cuando el cuerpo se apaga, eso deja de llegar… y las fábricas se paran."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 55.97,
+      "fin": 60.568,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "Cuando",
+          "renglon": 0,
+          "inicio": 55.97,
+          "fin": 56.49,
+          "cuadroInicio": 1679,
+          "cuadroFin": 1694,
+          "dice": "Cuando"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 56.49,
+          "fin": 56.61,
+          "cuadroInicio": 1694,
+          "cuadroFin": 1698,
+          "dice": "el"
+        },
+        {
+          "texto": "cuerpo",
+          "renglon": 0,
+          "inicio": 56.61,
+          "fin": 56.85,
+          "cuadroInicio": 1698,
+          "cuadroFin": 1705,
+          "dice": "cuerpo"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 56.85,
+          "fin": 57.01,
+          "cuadroInicio": 1705,
+          "cuadroFin": 1710,
+          "dice": "se"
+        },
+        {
+          "texto": "apaga,",
+          "renglon": 0,
+          "inicio": 57.01,
+          "fin": 57.53,
+          "cuadroInicio": 1710,
+          "cuadroFin": 1725,
+          "dice": "apaga"
+        },
+        {
+          "texto": "eso",
+          "renglon": 0,
+          "inicio": 57.53,
+          "fin": 57.75,
+          "cuadroInicio": 1725,
+          "cuadroFin": 1732,
+          "dice": "eso"
+        },
+        {
+          "texto": "deja",
+          "renglon": 0,
+          "inicio": 57.75,
+          "fin": 57.99,
+          "cuadroInicio": 1732,
+          "cuadroFin": 1739,
+          "dice": "deja"
+        },
+        {
+          "texto": "de",
+          "renglon": 0,
+          "inicio": 57.99,
+          "fin": 58.13,
+          "cuadroInicio": 1739,
+          "cuadroFin": 1743,
+          "dice": "de"
+        },
+        {
+          "texto": "llegar…",
+          "renglon": 0,
+          "inicio": 58.13,
+          "fin": 58.43,
+          "cuadroInicio": 1743,
+          "cuadroFin": 1752,
+          "dice": "llegar"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 58.43,
+          "fin": 58.93,
+          "cuadroInicio": 1752,
+          "cuadroFin": 1767,
+          "dice": "y"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 58.93,
+          "fin": 59.13,
+          "cuadroInicio": 1767,
+          "cuadroFin": 1773,
+          "dice": "las"
+        },
+        {
+          "texto": "fábricas",
+          "renglon": 0,
+          "inicio": 59.13,
+          "fin": 59.69,
+          "cuadroInicio": 1773,
+          "cuadroFin": 1790,
+          "dice": "fábricas"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 59.69,
+          "fin": 60.065,
+          "cuadroInicio": 1790,
+          "cuadroFin": 1801,
+          "dice": "se"
+        },
+        {
+          "texto": "paran.",
+          "renglon": 0,
+          "inicio": 60.15,
+          "fin": 60.568,
+          "cuadroInicio": 1804,
+          "cuadroFin": 1817,
+          "dice": "paran"
+        }
+      ]
+    },
+    {
+      "id": "N12",
+      "texto": "Nadie empuja desde abajo. Así que no: ni el pelo ni las uñas siguen creciendo.",
+      "renglones": [
+        "Nadie empuja desde abajo. Así que no: ni el pelo ni las uñas siguen creciendo."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 61.77,
+      "fin": 66.619,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "Nadie",
+          "renglon": 0,
+          "inicio": 61.77,
+          "fin": 62.21,
+          "cuadroInicio": 1853,
+          "cuadroFin": 1866,
+          "dice": "Nadie"
+        },
+        {
+          "texto": "empuja",
+          "renglon": 0,
+          "inicio": 62.21,
+          "fin": 62.65,
+          "cuadroInicio": 1866,
+          "cuadroFin": 1879,
+          "dice": "empuja"
+        },
+        {
+          "texto": "desde",
+          "renglon": 0,
+          "inicio": 62.65,
+          "fin": 62.83,
+          "cuadroInicio": 1879,
+          "cuadroFin": 1884,
+          "dice": "desde"
+        },
+        {
+          "texto": "abajo.",
+          "renglon": 0,
+          "inicio": 62.83,
+          "fin": 63.32,
+          "cuadroInicio": 1884,
+          "cuadroFin": 1899,
+          "dice": "abajo"
+        },
+        {
+          "texto": "Así",
+          "renglon": 0,
+          "inicio": 63.41,
+          "fin": 63.75,
+          "cuadroInicio": 1902,
+          "cuadroFin": 1912,
+          "dice": "Así"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 63.75,
+          "fin": 63.89,
+          "cuadroInicio": 1912,
+          "cuadroFin": 1916,
+          "dice": "que"
+        },
+        {
+          "texto": "no:",
+          "renglon": 0,
+          "inicio": 63.89,
+          "fin": 64.15,
+          "cuadroInicio": 1916,
+          "cuadroFin": 1924,
+          "dice": "no"
+        },
+        {
+          "texto": "ni",
+          "renglon": 0,
+          "inicio": 64.39,
+          "fin": 64.61,
+          "cuadroInicio": 1931,
+          "cuadroFin": 1938,
+          "dice": "ni"
+        },
+        {
+          "texto": "el",
+          "renglon": 0,
+          "inicio": 64.61,
+          "fin": 64.77,
+          "cuadroInicio": 1938,
+          "cuadroFin": 1943,
+          "dice": "el"
+        },
+        {
+          "texto": "pelo",
+          "renglon": 0,
+          "inicio": 64.81,
+          "fin": 65.03,
+          "cuadroInicio": 1944,
+          "cuadroFin": 1950,
+          "dice": "pelo"
+        },
+        {
+          "texto": "ni",
+          "renglon": 0,
+          "inicio": 65.03,
+          "fin": 65.17,
+          "cuadroInicio": 1950,
+          "cuadroFin": 1955,
+          "dice": "ni"
+        },
+        {
+          "texto": "las",
+          "renglon": 0,
+          "inicio": 65.17,
+          "fin": 65.37,
+          "cuadroInicio": 1955,
+          "cuadroFin": 1961,
+          "dice": "las"
+        },
+        {
+          "texto": "uñas",
+          "renglon": 0,
+          "inicio": 65.37,
+          "fin": 65.65,
+          "cuadroInicio": 1961,
+          "cuadroFin": 1969,
+          "dice": "uñas"
+        },
+        {
+          "texto": "siguen",
+          "renglon": 0,
+          "inicio": 65.65,
+          "fin": 66.03,
+          "cuadroInicio": 1969,
+          "cuadroFin": 1980,
+          "dice": "siguen"
+        },
+        {
+          "texto": "creciendo.",
+          "renglon": 0,
+          "inicio": 66.03,
+          "fin": 66.619,
+          "cuadroInicio": 1980,
+          "cuadroFin": 1998,
+          "dice": "creciendo"
+        }
+      ]
+    },
+    {
+      "id": "N13",
+      "texto": "Lo que pasa es que la piel se seca y se encoge… y deja ver lo que antes tapaba.",
+      "renglones": [
+        "Lo que pasa es que la piel se seca y se encoge… y deja ver lo que antes tapaba."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 67.467,
+      "fin": 71.89,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "Lo",
+          "renglon": 0,
+          "inicio": 67.467,
+          "fin": 67.587,
+          "cuadroInicio": 2024,
+          "cuadroFin": 2027,
+          "dice": "Lo"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 67.587,
+          "fin": 67.707,
+          "cuadroInicio": 2027,
+          "cuadroFin": 2031,
+          "dice": "que"
+        },
+        {
+          "texto": "pasa",
+          "renglon": 0,
+          "inicio": 67.707,
+          "fin": 67.947,
+          "cuadroInicio": 2031,
+          "cuadroFin": 2038,
+          "dice": "pasa"
+        },
+        {
+          "texto": "es",
+          "renglon": 0,
+          "inicio": 67.947,
+          "fin": 68.087,
+          "cuadroInicio": 2038,
+          "cuadroFin": 2042,
+          "dice": "es"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 68.087,
+          "fin": 68.167,
+          "cuadroInicio": 2042,
+          "cuadroFin": 2045,
+          "dice": "que"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 68.167,
+          "fin": 68.287,
+          "cuadroInicio": 2045,
+          "cuadroFin": 2048,
+          "dice": "la"
+        },
+        {
+          "texto": "piel",
+          "renglon": 0,
+          "inicio": 68.287,
+          "fin": 68.607,
+          "cuadroInicio": 2048,
+          "cuadroFin": 2058,
+          "dice": "piel"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 68.607,
+          "fin": 68.827,
+          "cuadroInicio": 2058,
+          "cuadroFin": 2064,
+          "dice": "se"
+        },
+        {
+          "texto": "seca",
+          "renglon": 0,
+          "inicio": 68.827,
+          "fin": 69.227,
+          "cuadroInicio": 2064,
+          "cuadroFin": 2076,
+          "dice": "seca"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 69.227,
+          "fin": 69.327,
+          "cuadroInicio": 2076,
+          "cuadroFin": 2079,
+          "dice": "y"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 69.327,
+          "fin": 69.447,
+          "cuadroInicio": 2079,
+          "cuadroFin": 2083,
+          "dice": "se"
+        },
+        {
+          "texto": "encoge…",
+          "renglon": 0,
+          "inicio": 69.447,
+          "fin": 69.847,
+          "cuadroInicio": 2083,
+          "cuadroFin": 2095,
+          "dice": "encoge"
+        },
+        {
+          "texto": "y",
+          "renglon": 0,
+          "inicio": 69.847,
+          "fin": 70.327,
+          "cuadroInicio": 2095,
+          "cuadroFin": 2109,
+          "dice": "y"
+        },
+        {
+          "texto": "deja",
+          "renglon": 0,
+          "inicio": 70.327,
+          "fin": 70.587,
+          "cuadroInicio": 2109,
+          "cuadroFin": 2117,
+          "dice": "deja"
+        },
+        {
+          "texto": "ver",
+          "renglon": 0,
+          "inicio": 70.587,
+          "fin": 70.807,
+          "cuadroInicio": 2117,
+          "cuadroFin": 2124,
+          "dice": "ver"
+        },
+        {
+          "texto": "lo",
+          "renglon": 0,
+          "inicio": 70.807,
+          "fin": 70.982,
+          "cuadroInicio": 2124,
+          "cuadroFin": 2129,
+          "dice": "lo"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 70.987,
+          "fin": 71.087,
+          "cuadroInicio": 2129,
+          "cuadroFin": 2132,
+          "dice": "que"
+        },
+        {
+          "texto": "antes",
+          "renglon": 0,
+          "inicio": 71.087,
+          "fin": 71.367,
+          "cuadroInicio": 2132,
+          "cuadroFin": 2141,
+          "dice": "antes"
+        },
+        {
+          "texto": "tapaba.",
+          "renglon": 0,
+          "inicio": 71.367,
+          "fin": 71.89,
+          "cuadroInicio": 2141,
+          "cuadroFin": 2156,
+          "dice": "tapaba"
+        }
+      ]
+    },
+    {
+      "id": "N14",
+      "texto": "Los palillos no crecieron. La uva se hizo pasa.",
+      "renglones": [
+        "Los palillos no crecieron. La uva se hizo pasa."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 74.27,
+      "fin": 77.367,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "Los",
+          "renglon": 0,
+          "inicio": 74.27,
+          "fin": 74.45,
+          "cuadroInicio": 2228,
+          "cuadroFin": 2233,
+          "dice": "Los"
+        },
+        {
+          "texto": "palillos",
+          "renglon": 0,
+          "inicio": 74.45,
+          "fin": 74.87,
+          "cuadroInicio": 2233,
+          "cuadroFin": 2246,
+          "dice": "palillos"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 74.87,
+          "fin": 75.09,
+          "cuadroInicio": 2246,
+          "cuadroFin": 2252,
+          "dice": "no"
+        },
+        {
+          "texto": "crecieron.",
+          "renglon": 0,
+          "inicio": 75.09,
+          "fin": 75.805,
+          "cuadroInicio": 2252,
+          "cuadroFin": 2274,
+          "dice": "crecieron"
+        },
+        {
+          "texto": "La",
+          "renglon": 0,
+          "inicio": 75.85,
+          "fin": 76.19,
+          "cuadroInicio": 2275,
+          "cuadroFin": 2285,
+          "dice": "La"
+        },
+        {
+          "texto": "uva",
+          "renglon": 0,
+          "inicio": 76.19,
+          "fin": 76.51,
+          "cuadroInicio": 2285,
+          "cuadroFin": 2295,
+          "dice": "uva"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 76.51,
+          "fin": 76.79,
+          "cuadroInicio": 2295,
+          "cuadroFin": 2303,
+          "dice": "se"
+        },
+        {
+          "texto": "hizo",
+          "renglon": 0,
+          "inicio": 76.79,
+          "fin": 77.01,
+          "cuadroInicio": 2303,
+          "cuadroFin": 2310,
+          "dice": "hizo"
+        },
+        {
+          "texto": "pasa.",
+          "renglon": 0,
+          "inicio": 77.01,
+          "fin": 77.367,
+          "cuadroInicio": 2310,
+          "cuadroFin": 2321,
+          "dice": "pasa"
+        }
+      ]
+    },
+    {
+      "id": "N15",
+      "texto": "Si acaso, alguna célula aguanta un rato más. Nada que se note.",
+      "renglones": [
+        "Si acaso, alguna célula aguanta un rato más. Nada que se note."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 77.973,
+      "fin": 81.991,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "Si",
+          "renglon": 0,
+          "inicio": 77.973,
+          "fin": 78.153,
+          "cuadroInicio": 2339,
+          "cuadroFin": 2344,
+          "dice": "Si"
+        },
+        {
+          "texto": "acaso,",
+          "renglon": 0,
+          "inicio": 78.153,
+          "fin": 78.723,
+          "cuadroInicio": 2344,
+          "cuadroFin": 2361,
+          "dice": "acaso"
+        },
+        {
+          "texto": "alguna",
+          "renglon": 0,
+          "inicio": 78.733,
+          "fin": 79.093,
+          "cuadroInicio": 2361,
+          "cuadroFin": 2372,
+          "dice": "alguna"
+        },
+        {
+          "texto": "célula",
+          "renglon": 0,
+          "inicio": 79.093,
+          "fin": 79.493,
+          "cuadroInicio": 2372,
+          "cuadroFin": 2384,
+          "dice": "célula"
+        },
+        {
+          "texto": "aguanta",
+          "renglon": 0,
+          "inicio": 79.493,
+          "fin": 79.873,
+          "cuadroInicio": 2384,
+          "cuadroFin": 2396,
+          "dice": "aguanta"
+        },
+        {
+          "texto": "un",
+          "renglon": 0,
+          "inicio": 79.873,
+          "fin": 80.013,
+          "cuadroInicio": 2396,
+          "cuadroFin": 2400,
+          "dice": "un"
+        },
+        {
+          "texto": "rato",
+          "renglon": 0,
+          "inicio": 80.013,
+          "fin": 80.293,
+          "cuadroInicio": 2400,
+          "cuadroFin": 2408,
+          "dice": "rato"
+        },
+        {
+          "texto": "más.",
+          "renglon": 0,
+          "inicio": 80.293,
+          "fin": 80.653,
+          "cuadroInicio": 2408,
+          "cuadroFin": 2419,
+          "dice": "más"
+        },
+        {
+          "texto": "Nada",
+          "renglon": 0,
+          "inicio": 81.033,
+          "fin": 81.353,
+          "cuadroInicio": 2430,
+          "cuadroFin": 2440,
+          "dice": "Nada"
+        },
+        {
+          "texto": "que",
+          "renglon": 0,
+          "inicio": 81.353,
+          "fin": 81.513,
+          "cuadroInicio": 2440,
+          "cuadroFin": 2445,
+          "dice": "que"
+        },
+        {
+          "texto": "se",
+          "renglon": 0,
+          "inicio": 81.513,
+          "fin": 81.693,
+          "cuadroInicio": 2445,
+          "cuadroFin": 2450,
+          "dice": "se"
+        },
+        {
+          "texto": "note.",
+          "renglon": 0,
+          "inicio": 81.693,
+          "fin": 81.991,
+          "cuadroInicio": 2450,
+          "cuadroFin": 2459,
+          "dice": "note"
+        }
+      ]
+    },
+    {
+      "id": "N16",
+      "texto": "Y arriba, todavía no vuelve la luz.",
+      "renglones": [
+        "Y arriba, todavía no vuelve la luz."
+      ],
+      "rate": 0,
+      "pausaRecortada": 0,
+      "recorrida": 0,
+      "inicio": 82.969,
+      "fin": 85.543,
+      "tope": 94.9,
+      "palabras": [
+        {
+          "texto": "Y",
+          "renglon": 0,
+          "inicio": 82.969,
+          "fin": 83.129,
+          "cuadroInicio": 2489,
+          "cuadroFin": 2493,
+          "dice": "Y"
+        },
+        {
+          "texto": "arriba,",
+          "renglon": 0,
+          "inicio": 83.129,
+          "fin": 83.509,
+          "cuadroInicio": 2493,
+          "cuadroFin": 2505,
+          "dice": "arriba"
+        },
+        {
+          "texto": "todavía",
+          "renglon": 0,
+          "inicio": 83.509,
+          "fin": 84.109,
+          "cuadroInicio": 2505,
+          "cuadroFin": 2523,
+          "dice": "todavía"
+        },
+        {
+          "texto": "no",
+          "renglon": 0,
+          "inicio": 84.109,
+          "fin": 84.609,
+          "cuadroInicio": 2523,
+          "cuadroFin": 2538,
+          "dice": "no"
+        },
+        {
+          "texto": "vuelve",
+          "renglon": 0,
+          "inicio": 84.609,
+          "fin": 85.029,
+          "cuadroInicio": 2538,
+          "cuadroFin": 2550,
+          "dice": "vuelve"
+        },
+        {
+          "texto": "la",
+          "renglon": 0,
+          "inicio": 85.029,
+          "fin": 85.149,
+          "cuadroInicio": 2550,
+          "cuadroFin": 2554,
+          "dice": "la"
+        },
+        {
+          "texto": "luz.",
+          "renglon": 0,
+          "inicio": 85.149,
+          "fin": 85.543,
+          "cuadroInicio": 2554,
+          "cuadroFin": 2566,
+          "dice": "luz"
+        }
+      ]
+    }
+  ]
+}

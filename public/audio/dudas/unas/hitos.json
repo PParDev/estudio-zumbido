@@ -1,0 +1,209 @@
+{
+  "video": "unas",
+  "nota": "segundos del video; mandan palabras.json para la voz y estos hitos para los efectos",
+  "duracion": 94.9,
+  "congelado": 16,
+  "descongelado": 82.3,
+  "apagado": 55.7,
+  "silencioTotal": 60.63,
+  "inicios": {
+    "N1": 0.4,
+    "N2": 2.4,
+    "N3": 5.4,
+    "N4": 11.7,
+    "N5": 20,
+    "N6": 25.3,
+    "N7": 33.8,
+    "N8": 38.91,
+    "N9": 45.2,
+    "N10": 50.8,
+    "N11": 56,
+    "N12": 61.8,
+    "N13": 67.5,
+    "N14": 74.3,
+    "N15": 78,
+    "N16": 83
+  },
+  "sellos": {
+    "S1": 37.465,
+    "S2": 42.977,
+    "S3": 48.047,
+    "S4": 63.89,
+    "exclamacion": 71.59
+  },
+  "remate": {
+    "sombraCrece": 87.1,
+    "sombraSeEncoge": 88.7,
+    "focoRegresa": 90.5,
+    "cadena": 91.9,
+    "sonrisa": 92.7,
+    "notasFinales": 93.7
+  },
+  "hitos": [
+    {
+      "id": "pregunta",
+      "t": 3,
+      "que": "pregunta"
+    },
+    {
+      "id": "boing-?",
+      "t": 3.5,
+      "que": "boing-?"
+    },
+    {
+      "id": "Tilo T1",
+      "t": 4,
+      "que": "sonido de Tilo T1"
+    },
+    {
+      "id": "Tilo T2",
+      "t": 8.306,
+      "que": "sonido de Tilo T2"
+    },
+    {
+      "id": "bisagra",
+      "t": 15.4,
+      "que": "bisagra"
+    },
+    {
+      "id": "congelado",
+      "t": 16,
+      "que": "congelado"
+    },
+    {
+      "id": "silencio-de-golpe",
+      "t": 16,
+      "que": "se corta la musica, el reloj y la lluvia"
+    },
+    {
+      "id": "musica-corta",
+      "t": 16,
+      "que": "silencio de golpe, reloj incluido"
+    },
+    {
+      "id": "Tilo T3",
+      "t": 16.5,
+      "que": "sonido de Tilo T3"
+    },
+    {
+      "id": "pasos-eco",
+      "t": 17.5,
+      "que": "pasos-eco"
+    },
+    {
+      "id": "Tilo T5",
+      "t": 32.532,
+      "que": "sonido de Tilo T5"
+    },
+    {
+      "id": "S1",
+      "t": 37.465,
+      "que": "S1"
+    },
+    {
+      "id": "S2",
+      "t": 42.977,
+      "que": "S2"
+    },
+    {
+      "id": "S3",
+      "t": 48.047,
+      "que": "S3"
+    },
+    {
+      "id": "Tilo T6",
+      "t": 50.4,
+      "que": "sonido de Tilo T6"
+    },
+    {
+      "id": "clac-interruptor",
+      "t": 55.7,
+      "que": "clac-interruptor"
+    },
+    {
+      "id": "frenado",
+      "t": 55.85,
+      "que": "frenado"
+    },
+    {
+      "id": "silencio-total",
+      "t": 60.63,
+      "que": "un segundo de silencio total, solo el zumbido de congelado"
+    },
+    {
+      "id": "S4",
+      "t": 63.89,
+      "que": "S4"
+    },
+    {
+      "id": "boing-!",
+      "t": 71.59,
+      "que": "boing-!"
+    },
+    {
+      "id": "Tilo T7",
+      "t": 71.59,
+      "que": "sonido de Tilo T7"
+    },
+    {
+      "id": "Tilo T8",
+      "t": 77.567,
+      "que": "sonido de Tilo T8"
+    },
+    {
+      "id": "descongelado",
+      "t": 82,
+      "que": "descongelado"
+    },
+    {
+      "id": "musica-vuelve",
+      "t": 82.6,
+      "que": "vuelve el armonio con el tic-tac"
+    },
+    {
+      "id": "tapa-baul",
+      "t": 83.5,
+      "que": "tapa-baul"
+    },
+    {
+      "id": "tremolo-sombra",
+      "t": 87.1,
+      "que": "tremolo-sombra"
+    },
+    {
+      "id": "Tilo T9",
+      "t": 87.2,
+      "que": "sonido de Tilo T9"
+    },
+    {
+      "id": "Tilo T10",
+      "t": 89.2,
+      "que": "sonido de Tilo T10"
+    },
+    {
+      "id": "tremolo-sombra-2",
+      "t": 89.4,
+      "que": "tremolo-sombra-2"
+    },
+    {
+      "id": "foco-regresa",
+      "t": 90.5,
+      "que": "foco-regresa"
+    },
+    {
+      "id": "clic-cadena",
+      "t": 91.9,
+      "que": "clic-cadena"
+    },
+    {
+      "id": "Tilo T11",
+      "t": 92.6,
+      "que": "sonido de Tilo T11"
+    },
+    {
+      "id": "musica-cierre",
+      "t": 93.7,
+      "que": "dos notas Mi-La en la sonrisa"
+    }
+  ]
+}

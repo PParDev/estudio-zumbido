@@ -276,12 +276,12 @@ const tN16 = ini[15], BL = 0.62;
 { let b = 0; for (const [nt, d] of MOTIVO.slice(0, 5)) { ocarina(mus, tN16 + b * BL, nt, 0.8, Math.min(d, 1.4) * BL * 0.95); b += d; }
   ocarina(mus, tN16 + b * BL, 74, 0.8, DUR - 0.2 - (tN16 + b * BL)); ocarina(mus, tN16, 50, 0.5, DUR - 0.2 - tN16, { grave: true }); }
 const musBus = s.busMusica(mus, [
-  [0, tF, 0.02, 20],
-  [tM2, tH - 0.05, 0.15, 26],
-  [tH - 0.02, tD - 0.05, 0.5, 18],
-  [tD, tOla, 0.08, 20],
-  [tCast - 0.05, tCast + 1.4, 0.4, 21],
-  [tN16 - 0.02, DUR - 0.02, 1.2, 20],
+  [0, tF, 0.02, -20],
+  [tM2, tH - 0.05, 0.15, -26],
+  [tH - 0.02, tD - 0.05, 0.5, -18],
+  [tD, tOla, 0.08, -20],
+  [tCast - 0.05, tCast + 1.4, 0.4, -21],
+  [tN16 - 0.02, DUR - 0.02, 1.2, -20],
 ]);
 
 // ── Colocación de efectos y voces de Tilo ───────────────────────────────────────────────────────────────────────

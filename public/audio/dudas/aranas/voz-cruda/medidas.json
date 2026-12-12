@@ -1,0 +1,4374 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de plancton_ref.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-08T02:59:48",
+ "medidas": [
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "En un estudio revisaron cincuenta casas. Todas tenían arañas.",
+   "hueco": null,
+   "total": 4.05,
+   "inicio": 0.03,
+   "voz": 3.96,
+   "sobra": -3.96,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "estudio",
+     "t": 0.28,
+     "pos": 6,
+     "largo": 7
+    },
+    {
+     "texto": "revisaron",
+     "t": 0.64,
+     "pos": 14,
+     "largo": 9
+    },
+    {
+     "texto": "cincuenta",
+     "t": 1.14,
+     "pos": 24,
+     "largo": 9
+    },
+    {
+     "texto": "casas",
+     "t": 1.56,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "Todas",
+     "t": 2.68,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "tenían",
+     "t": 3.08,
+     "pos": 47,
+     "largo": 6
+    },
+    {
+     "texto": "arañas",
+     "t": 3.36,
+     "pos": 54,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "En un estudio revisaron 50 casas. Todas tenían arañas."
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "En un estudio revisaron cincuenta casas. Todas tenían arañas.",
+   "hueco": null,
+   "total": 3.6022,
+   "inicio": 0.03,
+   "voz": 3.54,
+   "sobra": -3.54,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "estudio",
+     "t": 0.25,
+     "pos": 6,
+     "largo": 7
+    },
+    {
+     "texto": "revisaron",
+     "t": 0.5714,
+     "pos": 14,
+     "largo": 9
+    },
+    {
+     "texto": "cincuenta",
+     "t": 1.0179,
+     "pos": 24,
+     "largo": 9
+    },
+    {
+     "texto": "casas",
+     "t": 1.3929,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "Todas",
+     "t": 2.3929,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "tenían",
+     "t": 2.75,
+     "pos": 47,
+     "largo": 6
+    },
+    {
+     "texto": "arañas",
+     "t": 3.0,
+     "pos": 54,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "En un estudio revisaron 50 casas. Todas tenían arañas."
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "En un estudio revisaron cincuenta casas. Todas tenían arañas.",
+   "hueco": null,
+   "total": 3.2231,
+   "inicio": 0.03,
+   "voz": 3.175,
+   "sobra": -3.175,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "estudio",
+     "t": 0.224,
+     "pos": 6,
+     "largo": 7
+    },
+    {
+     "texto": "revisaron",
+     "t": 0.512,
+     "pos": 14,
+     "largo": 9
+    },
+    {
+     "texto": "cincuenta",
+     "t": 0.912,
+     "pos": 24,
+     "largo": 9
+    },
+    {
+     "texto": "casas",
+     "t": 1.248,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "Todas",
+     "t": 2.144,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "tenían",
+     "t": 2.464,
+     "pos": 47,
+     "largo": 6
+    },
+    {
+     "texto": "arañas",
+     "t": 2.688,
+     "pos": 54,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "En un estudio revisaron 50 casas. Todas tenían arañas."
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "Y Tilo duerme con la boca abierta.",
+   "hueco": null,
+   "total": 1.8,
+   "inicio": 0.03,
+   "voz": 1.745,
+   "sobra": -1.745,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.18,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "duerme",
+     "t": 0.38,
+     "pos": 7,
+     "largo": 6
+    },
+    {
+     "texto": "con",
+     "t": 0.74,
+     "pos": 14,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.9,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "boca",
+     "t": 1.0,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "abierta",
+     "t": 1.24,
+     "pos": 26,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "y Tilo duerme con la boca abierta."
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "Y Tilo duerme con la boca abierta.",
+   "hueco": null,
+   "total": 1.62,
+   "inicio": 0.01,
+   "voz": 1.585,
+   "sobra": -1.585,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.1607,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "duerme",
+     "t": 0.3393,
+     "pos": 7,
+     "largo": 6
+    },
+    {
+     "texto": "con",
+     "t": 0.6607,
+     "pos": 14,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.8036,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "boca",
+     "t": 0.8929,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "abierta",
+     "t": 1.1071,
+     "pos": 26,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "y Tilo duerme con la boca abierta."
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "Y Tilo duerme con la boca abierta.",
+   "hueco": null,
+   "total": 1.4328,
+   "inicio": 0.01,
+   "voz": 1.415,
+   "sobra": -1.415,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.144,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "duerme",
+     "t": 0.304,
+     "pos": 7,
+     "largo": 6
+    },
+    {
+     "texto": "con",
+     "t": 0.592,
+     "pos": 14,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 0.72,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "boca",
+     "t": 0.8,
+     "pos": 21,
+     "largo": 4
+    },
+    {
+     "texto": "abierta",
+     "t": 0.992,
+     "pos": 26,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "y Tilo duerme con la boca abierta."
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "Dicen que, dormido, uno se traga ocho arañas al año.",
+   "hueco": null,
+   "total": 3.2,
+   "inicio": 0.03,
+   "voz": 3.125,
+   "sobra": -3.125,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "Dicen",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 0.32,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "dormido",
+     "t": 0.6,
+     "pos": 11,
+     "largo": 7
+    },
+    {
+     "texto": "uno",
+     "t": 1.28,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 1.46,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "traga",
+     "t": 1.7,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "ocho",
+     "t": 1.94,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "arañas",
+     "t": 2.32,
+     "pos": 38,
+     "largo": 6
+    },
+    {
+     "texto": "al",
+     "t": 2.64,
+     "pos": 45,
+     "largo": 2
+    },
+    {
+     "texto": "año",
+     "t": 2.86,
+     "pos": 48,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Dicen que, dormido, uno se traga ocho arañas al año."
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "Dicen que, dormido, uno se traga ocho arañas al año.",
+   "hueco": null,
+   "total": 2.8687,
+   "inicio": 0.025,
+   "voz": 2.8,
+   "sobra": -2.8,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "Dicen",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 0.2857,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "dormido",
+     "t": 0.5357,
+     "pos": 11,
+     "largo": 7
+    },
+    {
+     "texto": "uno",
+     "t": 1.1429,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 1.3036,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "traga",
+     "t": 1.5179,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "ocho",
+     "t": 1.7321,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "arañas",
+     "t": 2.0714,
+     "pos": 38,
+     "largo": 6
+    },
+    {
+     "texto": "al",
+     "t": 2.3571,
+     "pos": 45,
+     "largo": 2
+    },
+    {
+     "texto": "año",
+     "t": 2.5536,
+     "pos": 48,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Dicen que, dormido, uno se traga ocho arañas al año."
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "Dicen que, dormido, uno se traga ocho arañas al año.",
+   "hueco": null,
+   "total": 2.5732,
+   "inicio": 0.015,
+   "voz": 2.51,
+   "sobra": -2.51,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "Dicen",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 0.256,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "dormido",
+     "t": 0.48,
+     "pos": 11,
+     "largo": 7
+    },
+    {
+     "texto": "uno",
+     "t": 1.024,
+     "pos": 20,
+     "largo": 3
+    },
+    {
+     "texto": "se",
+     "t": 1.168,
+     "pos": 24,
+     "largo": 2
+    },
+    {
+     "texto": "traga",
+     "t": 1.36,
+     "pos": 27,
+     "largo": 5
+    },
+    {
+     "texto": "ocho",
+     "t": 1.552,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "arañas",
+     "t": 1.856,
+     "pos": 38,
+     "largo": 6
+    },
+    {
+     "texto": "al",
+     "t": 2.112,
+     "pos": 45,
+     "largo": 2
+    },
+    {
+     "texto": "año",
+     "t": 2.288,
+     "pos": 48,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Dicen que, dormido, uno se traga ocho arañas al año."
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "Tilo ya no piensa dormir. Nunca.",
+   "hueco": null,
+   "total": 2.16,
+   "inicio": 0.025,
+   "voz": 2.11,
+   "sobra": -2.11,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "ya",
+     "t": 0.28,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "no",
+     "t": 0.5,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "piensa",
+     "t": 0.64,
+     "pos": 11,
+     "largo": 6
+    },
+    {
+     "texto": "dormir",
+     "t": 0.94,
+     "pos": 18,
+     "largo": 6
+    },
+    {
+     "texto": "Nunca",
+     "t": 1.54,
+     "pos": 26,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo ya no piensa dormir. Nunca."
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "Tilo ya no piensa dormir. Nunca.",
+   "hueco": null,
+   "total": 1.9329,
+   "inicio": 0.015,
+   "voz": 1.91,
+   "sobra": -1.91,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "ya",
+     "t": 0.25,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "no",
+     "t": 0.4464,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "piensa",
+     "t": 0.5714,
+     "pos": 11,
+     "largo": 6
+    },
+    {
+     "texto": "dormir",
+     "t": 0.8393,
+     "pos": 18,
+     "largo": 6
+    },
+    {
+     "texto": "Nunca",
+     "t": 1.375,
+     "pos": 26,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo ya no piensa dormir. Nunca."
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "Tilo ya no piensa dormir. Nunca.",
+   "hueco": null,
+   "total": 1.7354,
+   "inicio": 0.015,
+   "voz": 1.705,
+   "sobra": -1.705,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "ya",
+     "t": 0.224,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "no",
+     "t": 0.4,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "piensa",
+     "t": 0.512,
+     "pos": 11,
+     "largo": 6
+    },
+    {
+     "texto": "dormir",
+     "t": 0.752,
+     "pos": 18,
+     "largo": 6
+    },
+    {
+     "texto": "Nunca",
+     "t": 1.232,
+     "pos": 26,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo ya no piensa dormir. Nunca."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "Mejor que lo vea desde donde lo ve ella.",
+   "hueco": null,
+   "total": 2.08,
+   "inicio": 0.02,
+   "voz": 2.035,
+   "sobra": -2.035,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "Mejor",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 0.4,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "lo",
+     "t": 0.56,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "vea",
+     "t": 0.68,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "desde",
+     "t": 0.96,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "donde",
+     "t": 1.22,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 1.5,
+     "pos": 29,
+     "largo": 2
+    },
+    {
+     "texto": "ve",
+     "t": 1.66,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "ella",
+     "t": 1.78,
+     "pos": 35,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Mejor que lo vea desde donde lo ve ella."
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "Mejor que lo vea desde donde lo ve ella.",
+   "hueco": null,
+   "total": 1.8701,
+   "inicio": 0.01,
+   "voz": 1.835,
+   "sobra": -1.835,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "Mejor",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 0.3571,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "lo",
+     "t": 0.5,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "vea",
+     "t": 0.6071,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "desde",
+     "t": 0.8571,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "donde",
+     "t": 1.0893,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 1.3393,
+     "pos": 29,
+     "largo": 2
+    },
+    {
+     "texto": "ve",
+     "t": 1.4821,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "ella",
+     "t": 1.5893,
+     "pos": 35,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Mejor que lo vea desde donde lo ve ella."
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "Mejor que lo vea desde donde lo ve ella.",
+   "hueco": null,
+   "total": 1.6798,
+   "inicio": 0.01,
+   "voz": 1.65,
+   "sobra": -1.65,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "Mejor",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 0.32,
+     "pos": 6,
+     "largo": 3
+    },
+    {
+     "texto": "lo",
+     "t": 0.448,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "vea",
+     "t": 0.544,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "desde",
+     "t": 0.768,
+     "pos": 17,
+     "largo": 5
+    },
+    {
+     "texto": "donde",
+     "t": 0.976,
+     "pos": 23,
+     "largo": 5
+    },
+    {
+     "texto": "lo",
+     "t": 1.2,
+     "pos": 29,
+     "largo": 2
+    },
+    {
+     "texto": "ve",
+     "t": 1.328,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "ella",
+     "t": 1.424,
+     "pos": 35,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Mejor que lo vea desde donde lo ve ella."
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "Desde aquí arriba, alguien dormido no parece comida. Parece un cerro.",
+   "hueco": null,
+   "total": 3.675,
+   "inicio": 0.03,
+   "voz": 3.615,
+   "sobra": -3.615,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "Desde",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "aquí",
+     "t": 0.22,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "arriba",
+     "t": 0.42,
+     "pos": 11,
+     "largo": 6
+    },
+    {
+     "texto": "alguien",
+     "t": 0.9,
+     "pos": 19,
+     "largo": 7
+    },
+    {
+     "texto": "dormido",
+     "t": 1.2,
+     "pos": 27,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 1.66,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "parece",
+     "t": 1.9,
+     "pos": 38,
+     "largo": 6
+    },
+    {
+     "texto": "comida",
+     "t": 2.2,
+     "pos": 45,
+     "largo": 6
+    },
+    {
+     "texto": "Parece",
+     "t": 2.82,
+     "pos": 53,
+     "largo": 6
+    },
+    {
+     "texto": "un",
+     "t": 3.14,
+     "pos": 60,
+     "largo": 2
+    },
+    {
+     "texto": "cerro",
+     "t": 3.28,
+     "pos": 63,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Desde aquí arriba, alguien dormido no parece comida, parece un cerro."
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "Desde aquí arriba, alguien dormido no parece comida. Parece un cerro.",
+   "hueco": null,
+   "total": 3.2905,
+   "inicio": 0.015,
+   "voz": 3.25,
+   "sobra": -3.25,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "Desde",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "aquí",
+     "t": 0.1964,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "arriba",
+     "t": 0.375,
+     "pos": 11,
+     "largo": 6
+    },
+    {
+     "texto": "alguien",
+     "t": 0.8036,
+     "pos": 19,
+     "largo": 7
+    },
+    {
+     "texto": "dormido",
+     "t": 1.0714,
+     "pos": 27,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 1.4821,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "parece",
+     "t": 1.6964,
+     "pos": 38,
+     "largo": 6
+    },
+    {
+     "texto": "comida",
+     "t": 1.9643,
+     "pos": 45,
+     "largo": 6
+    },
+    {
+     "texto": "Parece",
+     "t": 2.5179,
+     "pos": 53,
+     "largo": 6
+    },
+    {
+     "texto": "un",
+     "t": 2.8036,
+     "pos": 60,
+     "largo": 2
+    },
+    {
+     "texto": "cerro",
+     "t": 2.9286,
+     "pos": 63,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Desde aquí arriba, alguien dormido no parece comida, parece un cerro."
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "Desde aquí arriba, alguien dormido no parece comida. Parece un cerro.",
+   "hueco": null,
+   "total": 2.9346,
+   "inicio": 0.015,
+   "voz": 2.905,
+   "sobra": -2.905,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "Desde",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "aquí",
+     "t": 0.176,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "arriba",
+     "t": 0.336,
+     "pos": 11,
+     "largo": 6
+    },
+    {
+     "texto": "alguien",
+     "t": 0.72,
+     "pos": 19,
+     "largo": 7
+    },
+    {
+     "texto": "dormido",
+     "t": 0.96,
+     "pos": 27,
+     "largo": 7
+    },
+    {
+     "texto": "no",
+     "t": 1.328,
+     "pos": 35,
+     "largo": 2
+    },
+    {
+     "texto": "parece",
+     "t": 1.52,
+     "pos": 38,
+     "largo": 6
+    },
+    {
+     "texto": "comida",
+     "t": 1.76,
+     "pos": 45,
+     "largo": 6
+    },
+    {
+     "texto": "Parece",
+     "t": 2.256,
+     "pos": 53,
+     "largo": 6
+    },
+    {
+     "texto": "un",
+     "t": 2.512,
+     "pos": 60,
+     "largo": 2
+    },
+    {
+     "texto": "cerro",
+     "t": 2.624,
+     "pos": 63,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Desde aquí arriba, alguien dormido no parece comida, parece un cerro."
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "Un cerro que tiembla: el corazón late, el pecho sube y baja… y si ronca, más.",
+   "hueco": null,
+   "total": 5.64,
+   "inicio": 0.03,
+   "voz": 5.525,
+   "sobra": -5.525,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "Un",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cerro",
+     "t": 0.18,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 0.52,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "tiembla",
+     "t": 0.72,
+     "pos": 13,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 1.2,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "corazón",
+     "t": 1.58,
+     "pos": 25,
+     "largo": 7
+    },
+    {
+     "texto": "late",
+     "t": 1.98,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 2.54,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "pecho",
+     "t": 2.66,
+     "pos": 42,
+     "largo": 5
+    },
+    {
+     "texto": "sube",
+     "t": 2.98,
+     "pos": 48,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 3.28,
+     "pos": 53,
+     "largo": 1
+    },
+    {
+     "texto": "baja",
+     "t": 3.42,
+     "pos": 55,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 3.84,
+     "pos": 61,
+     "largo": 1
+    },
+    {
+     "texto": "si",
+     "t": 4.24,
+     "pos": 63,
+     "largo": 2
+    },
+    {
+     "texto": "ronca",
+     "t": 4.4,
+     "pos": 66,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 4.98,
+     "pos": 73,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Un cerro que tiembla, el corazón late, el pecho sube y baja, y si ronca, más."
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "Un cerro que tiembla: el corazón late, el pecho sube y baja… y si ronca, más.",
+   "hueco": null,
+   "total": 5.0024,
+   "inicio": 0.015,
+   "voz": 4.96,
+   "sobra": -4.96,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "Un",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cerro",
+     "t": 0.1607,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 0.4643,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "tiembla",
+     "t": 0.6429,
+     "pos": 13,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 1.0714,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "corazón",
+     "t": 1.4107,
+     "pos": 25,
+     "largo": 7
+    },
+    {
+     "texto": "late",
+     "t": 1.7679,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 2.2679,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "pecho",
+     "t": 2.375,
+     "pos": 42,
+     "largo": 5
+    },
+    {
+     "texto": "sube",
+     "t": 2.6607,
+     "pos": 48,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 2.9286,
+     "pos": 53,
+     "largo": 1
+    },
+    {
+     "texto": "baja",
+     "t": 3.0536,
+     "pos": 55,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 3.4286,
+     "pos": 61,
+     "largo": 1
+    },
+    {
+     "texto": "si",
+     "t": 3.7857,
+     "pos": 63,
+     "largo": 2
+    },
+    {
+     "texto": "ronca",
+     "t": 3.9286,
+     "pos": 66,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 4.4464,
+     "pos": 73,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Un cerro que tiembla, el corazón late, el pecho sube y baja, y si ronca, más."
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "Un cerro que tiembla: el corazón late, el pecho sube y baja… y si ronca, más.",
+   "hueco": null,
+   "total": 4.4973,
+   "inicio": 0.01,
+   "voz": 4.445,
+   "sobra": -4.445,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "Un",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "cerro",
+     "t": 0.144,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 0.416,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "tiembla",
+     "t": 0.576,
+     "pos": 13,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 0.96,
+     "pos": 22,
+     "largo": 2
+    },
+    {
+     "texto": "corazón",
+     "t": 1.264,
+     "pos": 25,
+     "largo": 7
+    },
+    {
+     "texto": "late",
+     "t": 1.584,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "el",
+     "t": 2.032,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "pecho",
+     "t": 2.128,
+     "pos": 42,
+     "largo": 5
+    },
+    {
+     "texto": "sube",
+     "t": 2.384,
+     "pos": 48,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 2.624,
+     "pos": 53,
+     "largo": 1
+    },
+    {
+     "texto": "baja",
+     "t": 2.736,
+     "pos": 55,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 3.072,
+     "pos": 61,
+     "largo": 1
+    },
+    {
+     "texto": "si",
+     "t": 3.392,
+     "pos": 63,
+     "largo": 2
+    },
+    {
+     "texto": "ronca",
+     "t": 3.52,
+     "pos": 66,
+     "largo": 5
+    },
+    {
+     "texto": "más",
+     "t": 3.984,
+     "pos": 73,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Un cerro que tiembla, el corazón late, el pecho sube y baja, y si ronca, más."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "Y las arañas sienten los temblores con las patas: en cada coyuntura tienen unas ranuras que los detectan.",
+   "hueco": null,
+   "total": 5.44,
+   "inicio": 0.025,
+   "voz": 5.37,
+   "sobra": -5.37,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "las",
+     "t": 0.1,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "arañas",
+     "t": 0.26,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "sienten",
+     "t": 0.58,
+     "pos": 13,
+     "largo": 7
+    },
+    {
+     "texto": "los",
+     "t": 0.96,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "temblores",
+     "t": 1.1,
+     "pos": 25,
+     "largo": 9
+    },
+    {
+     "texto": "con",
+     "t": 1.56,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 1.72,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "patas",
+     "t": 1.9,
+     "pos": 43,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 2.6,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 2.62,
+     "pos": 53,
+     "largo": 4
+    },
+    {
+     "texto": "coyuntura",
+     "t": 2.88,
+     "pos": 58,
+     "largo": 9
+    },
+    {
+     "texto": "tienen",
+     "t": 3.48,
+     "pos": 68,
+     "largo": 6
+    },
+    {
+     "texto": "unas",
+     "t": 3.84,
+     "pos": 75,
+     "largo": 4
+    },
+    {
+     "texto": "ranuras",
+     "t": 4.14,
+     "pos": 80,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 4.56,
+     "pos": 88,
+     "largo": 3
+    },
+    {
+     "texto": "los",
+     "t": 4.7,
+     "pos": 92,
+     "largo": 3
+    },
+    {
+     "texto": "detectan",
+     "t": 4.84,
+     "pos": 96,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y las arañas sienten los temblores con las patas. En cada coyuntura tienen unas ranuras que los detectan."
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "Y las arañas sienten los temblores con las patas: en cada coyuntura tienen unas ranuras que los detectan.",
+   "hueco": null,
+   "total": 4.8551,
+   "inicio": 0.015,
+   "voz": 4.81,
+   "sobra": -4.81,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "las",
+     "t": 0.0893,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "arañas",
+     "t": 0.2321,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "sienten",
+     "t": 0.5179,
+     "pos": 13,
+     "largo": 7
+    },
+    {
+     "texto": "los",
+     "t": 0.8571,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "temblores",
+     "t": 0.9821,
+     "pos": 25,
+     "largo": 9
+    },
+    {
+     "texto": "con",
+     "t": 1.3929,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 1.5357,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "patas",
+     "t": 1.6964,
+     "pos": 43,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 2.3214,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 2.3393,
+     "pos": 53,
+     "largo": 4
+    },
+    {
+     "texto": "coyuntura",
+     "t": 2.5714,
+     "pos": 58,
+     "largo": 9
+    },
+    {
+     "texto": "tienen",
+     "t": 3.1071,
+     "pos": 68,
+     "largo": 6
+    },
+    {
+     "texto": "unas",
+     "t": 3.4286,
+     "pos": 75,
+     "largo": 4
+    },
+    {
+     "texto": "ranuras",
+     "t": 3.6964,
+     "pos": 80,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 4.0714,
+     "pos": 88,
+     "largo": 3
+    },
+    {
+     "texto": "los",
+     "t": 4.1964,
+     "pos": 92,
+     "largo": 3
+    },
+    {
+     "texto": "detectan",
+     "t": 4.3214,
+     "pos": 96,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y las arañas sienten los temblores con las patas. En cada coyuntura tienen unas ranuras que los detectan."
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "Y las arañas sienten los temblores con las patas: en cada coyuntura tienen unas ranuras que los detectan.",
+   "hueco": null,
+   "total": 4.3316,
+   "inicio": 0.015,
+   "voz": 4.305,
+   "sobra": -4.305,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "las",
+     "t": 0.08,
+     "pos": 2,
+     "largo": 3
+    },
+    {
+     "texto": "arañas",
+     "t": 0.208,
+     "pos": 6,
+     "largo": 6
+    },
+    {
+     "texto": "sienten",
+     "t": 0.464,
+     "pos": 13,
+     "largo": 7
+    },
+    {
+     "texto": "los",
+     "t": 0.768,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "temblores",
+     "t": 0.88,
+     "pos": 25,
+     "largo": 9
+    },
+    {
+     "texto": "con",
+     "t": 1.248,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "las",
+     "t": 1.376,
+     "pos": 39,
+     "largo": 3
+    },
+    {
+     "texto": "patas",
+     "t": 1.52,
+     "pos": 43,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 2.08,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 2.096,
+     "pos": 53,
+     "largo": 4
+    },
+    {
+     "texto": "coyuntura",
+     "t": 2.304,
+     "pos": 58,
+     "largo": 9
+    },
+    {
+     "texto": "tienen",
+     "t": 2.784,
+     "pos": 68,
+     "largo": 6
+    },
+    {
+     "texto": "unas",
+     "t": 3.072,
+     "pos": 75,
+     "largo": 4
+    },
+    {
+     "texto": "ranuras",
+     "t": 3.312,
+     "pos": 80,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 3.648,
+     "pos": 88,
+     "largo": 3
+    },
+    {
+     "texto": "los",
+     "t": 3.76,
+     "pos": 92,
+     "largo": 3
+    },
+    {
+     "texto": "detectan",
+     "t": 3.872,
+     "pos": 96,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y las arañas sienten los temblores con las patas. En cada coyuntura tienen unas ranuras que los detectan."
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "Para ella, todo ese temblor dice una cosa: peligro.",
+   "hueco": null,
+   "total": 3.48,
+   "inicio": 0.03,
+   "voz": 3.315,
+   "sobra": -3.315,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "Para",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "ella",
+     "t": 0.4,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "todo",
+     "t": 0.9,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "ese",
+     "t": 1.06,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "temblor",
+     "t": 1.28,
+     "pos": 20,
+     "largo": 7
+    },
+    {
+     "texto": "dice",
+     "t": 1.74,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "una",
+     "t": 2.02,
+     "pos": 33,
+     "largo": 3
+    },
+    {
+     "texto": "cosa",
+     "t": 2.18,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "peligro",
+     "t": 2.7,
+     "pos": 43,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Para ella, todo ese temblor dice una cosa, peligro."
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "Para ella, todo ese temblor dice una cosa: peligro.",
+   "hueco": null,
+   "total": 3.1082,
+   "inicio": 0.015,
+   "voz": 2.985,
+   "sobra": -2.985,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "Para",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "ella",
+     "t": 0.3571,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "todo",
+     "t": 0.8036,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "ese",
+     "t": 0.9464,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "temblor",
+     "t": 1.1429,
+     "pos": 20,
+     "largo": 7
+    },
+    {
+     "texto": "dice",
+     "t": 1.5536,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "una",
+     "t": 1.8036,
+     "pos": 33,
+     "largo": 3
+    },
+    {
+     "texto": "cosa",
+     "t": 1.9464,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "peligro",
+     "t": 2.4107,
+     "pos": 43,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Para ella, todo ese temblor dice una cosa, peligro."
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "Para ella, todo ese temblor dice una cosa: peligro.",
+   "hueco": null,
+   "total": 2.7875,
+   "inicio": 0.015,
+   "voz": 2.67,
+   "sobra": -2.67,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "Para",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "ella",
+     "t": 0.32,
+     "pos": 5,
+     "largo": 4
+    },
+    {
+     "texto": "todo",
+     "t": 0.72,
+     "pos": 11,
+     "largo": 4
+    },
+    {
+     "texto": "ese",
+     "t": 0.848,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "temblor",
+     "t": 1.024,
+     "pos": 20,
+     "largo": 7
+    },
+    {
+     "texto": "dice",
+     "t": 1.392,
+     "pos": 28,
+     "largo": 4
+    },
+    {
+     "texto": "una",
+     "t": 1.616,
+     "pos": 33,
+     "largo": 3
+    },
+    {
+     "texto": "cosa",
+     "t": 1.744,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "peligro",
+     "t": 2.16,
+     "pos": 43,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Para ella, todo ese temblor dice una cosa, peligro."
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "Además, en una cama no hay nada que cazar. Las arañas se quedan en sus rincones, junto a su telaraña.",
+   "hueco": null,
+   "total": 5.76,
+   "inicio": 0.01,
+   "voz": 5.69,
+   "sobra": -5.69,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "Además",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 0.58,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 0.8,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "cama",
+     "t": 0.96,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 1.18,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 1.4,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "nada",
+     "t": 1.56,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 1.86,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "cazar",
+     "t": 2.02,
+     "pos": 36,
+     "largo": 5
+    },
+    {
+     "texto": "Las",
+     "t": 2.88,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "arañas",
+     "t": 3.08,
+     "pos": 47,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 3.38,
+     "pos": 54,
+     "largo": 2
+    },
+    {
+     "texto": "quedan",
+     "t": 3.54,
+     "pos": 57,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 3.78,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "sus",
+     "t": 3.86,
+     "pos": 67,
+     "largo": 3
+    },
+    {
+     "texto": "rincones",
+     "t": 4.0,
+     "pos": 71,
+     "largo": 8
+    },
+    {
+     "texto": "junto",
+     "t": 4.52,
+     "pos": 81,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 4.96,
+     "pos": 87,
+     "largo": 1
+    },
+    {
+     "texto": "su",
+     "t": 5.08,
+     "pos": 89,
+     "largo": 2
+    },
+    {
+     "texto": "telaraña",
+     "t": 5.18,
+     "pos": 92,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Además, en una cama no hay nada que cazar. Las arañas se quedan en sus rincones junto a su telaraña."
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "Además, en una cama no hay nada que cazar. Las arañas se quedan en sus rincones, junto a su telaraña.",
+   "hueco": null,
+   "total": 5.1435,
+   "inicio": 0.01,
+   "voz": 5.085,
+   "sobra": -5.085,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "Además",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 0.5179,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 0.7143,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "cama",
+     "t": 0.8571,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 1.0536,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 1.25,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "nada",
+     "t": 1.3929,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 1.6607,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "cazar",
+     "t": 1.8036,
+     "pos": 36,
+     "largo": 5
+    },
+    {
+     "texto": "Las",
+     "t": 2.5714,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "arañas",
+     "t": 2.75,
+     "pos": 47,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 3.0179,
+     "pos": 54,
+     "largo": 2
+    },
+    {
+     "texto": "quedan",
+     "t": 3.1607,
+     "pos": 57,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 3.375,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "sus",
+     "t": 3.4464,
+     "pos": 67,
+     "largo": 3
+    },
+    {
+     "texto": "rincones",
+     "t": 3.5714,
+     "pos": 71,
+     "largo": 8
+    },
+    {
+     "texto": "junto",
+     "t": 4.0357,
+     "pos": 81,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 4.4286,
+     "pos": 87,
+     "largo": 1
+    },
+    {
+     "texto": "su",
+     "t": 4.5357,
+     "pos": 89,
+     "largo": 2
+    },
+    {
+     "texto": "telaraña",
+     "t": 4.625,
+     "pos": 92,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Además, en una cama no hay nada que cazar. Las arañas se quedan en sus rincones junto a su telaraña."
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "Además, en una cama no hay nada que cazar. Las arañas se quedan en sus rincones, junto a su telaraña.",
+   "hueco": null,
+   "total": 4.6142,
+   "inicio": 0.005,
+   "voz": 4.565,
+   "sobra": -4.565,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "Además",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 0.464,
+     "pos": 8,
+     "largo": 2
+    },
+    {
+     "texto": "una",
+     "t": 0.64,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "cama",
+     "t": 0.768,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "no",
+     "t": 0.944,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "hay",
+     "t": 1.12,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "nada",
+     "t": 1.248,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 1.488,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "cazar",
+     "t": 1.616,
+     "pos": 36,
+     "largo": 5
+    },
+    {
+     "texto": "Las",
+     "t": 2.304,
+     "pos": 43,
+     "largo": 3
+    },
+    {
+     "texto": "arañas",
+     "t": 2.464,
+     "pos": 47,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 2.704,
+     "pos": 54,
+     "largo": 2
+    },
+    {
+     "texto": "quedan",
+     "t": 2.832,
+     "pos": 57,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 3.024,
+     "pos": 64,
+     "largo": 2
+    },
+    {
+     "texto": "sus",
+     "t": 3.088,
+     "pos": 67,
+     "largo": 3
+    },
+    {
+     "texto": "rincones",
+     "t": 3.2,
+     "pos": 71,
+     "largo": 8
+    },
+    {
+     "texto": "junto",
+     "t": 3.616,
+     "pos": 81,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 3.968,
+     "pos": 87,
+     "largo": 1
+    },
+    {
+     "texto": "su",
+     "t": 4.064,
+     "pos": 89,
+     "largo": 2
+    },
+    {
+     "texto": "telaraña",
+     "t": 4.144,
+     "pos": 92,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Además, en una cama no hay nada que cazar. Las arañas se quedan en sus rincones junto a su telaraña."
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "Un experto calcula que por una cama pasan, si acaso, una o dos al año.",
+   "hueco": null,
+   "total": 4.06,
+   "inicio": 0.03,
+   "voz": 3.99,
+   "sobra": -3.99,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "Un",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "experto",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "calcula",
+     "t": 0.62,
+     "pos": 11,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 1.06,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "por",
+     "t": 1.16,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "una",
+     "t": 1.32,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "cama",
+     "t": 1.5,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "pasan",
+     "t": 1.72,
+     "pos": 36,
+     "largo": 5
+    },
+    {
+     "texto": "si",
+     "t": 2.26,
+     "pos": 43,
+     "largo": 2
+    },
+    {
+     "texto": "acaso",
+     "t": 2.5,
+     "pos": 46,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 3.06,
+     "pos": 53,
+     "largo": 3
+    },
+    {
+     "texto": "o",
+     "t": 3.28,
+     "pos": 57,
+     "largo": 1
+    },
+    {
+     "texto": "dos",
+     "t": 3.42,
+     "pos": 59,
+     "largo": 3
+    },
+    {
+     "texto": "al",
+     "t": 3.58,
+     "pos": 63,
+     "largo": 2
+    },
+    {
+     "texto": "año",
+     "t": 3.74,
+     "pos": 66,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Un experto calcula que por una cama pasan, si acaso, una o dos al año."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "Un experto calcula que por una cama pasan, si acaso, una o dos al año.",
+   "hueco": null,
+   "total": 3.6087,
+   "inicio": 0.03,
+   "voz": 3.565,
+   "sobra": -3.565,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "Un",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "experto",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "calcula",
+     "t": 0.5536,
+     "pos": 11,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 0.9464,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "por",
+     "t": 1.0357,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "una",
+     "t": 1.1786,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "cama",
+     "t": 1.3393,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "pasan",
+     "t": 1.5357,
+     "pos": 36,
+     "largo": 5
+    },
+    {
+     "texto": "si",
+     "t": 2.0179,
+     "pos": 43,
+     "largo": 2
+    },
+    {
+     "texto": "acaso",
+     "t": 2.2321,
+     "pos": 46,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 2.7321,
+     "pos": 53,
+     "largo": 3
+    },
+    {
+     "texto": "o",
+     "t": 2.9286,
+     "pos": 57,
+     "largo": 1
+    },
+    {
+     "texto": "dos",
+     "t": 3.0536,
+     "pos": 59,
+     "largo": 3
+    },
+    {
+     "texto": "al",
+     "t": 3.1964,
+     "pos": 63,
+     "largo": 2
+    },
+    {
+     "texto": "año",
+     "t": 3.3393,
+     "pos": 66,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Un experto calcula que por una cama pasan, si acaso, una o dos al año."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "Un experto calcula que por una cama pasan, si acaso, una o dos al año.",
+   "hueco": null,
+   "total": 3.2517,
+   "inicio": 0.015,
+   "voz": 3.205,
+   "sobra": -3.205,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "Un",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "experto",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 7
+    },
+    {
+     "texto": "calcula",
+     "t": 0.496,
+     "pos": 11,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 0.848,
+     "pos": 19,
+     "largo": 3
+    },
+    {
+     "texto": "por",
+     "t": 0.928,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "una",
+     "t": 1.056,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "cama",
+     "t": 1.2,
+     "pos": 31,
+     "largo": 4
+    },
+    {
+     "texto": "pasan",
+     "t": 1.376,
+     "pos": 36,
+     "largo": 5
+    },
+    {
+     "texto": "si",
+     "t": 1.808,
+     "pos": 43,
+     "largo": 2
+    },
+    {
+     "texto": "acaso",
+     "t": 2.0,
+     "pos": 46,
+     "largo": 5
+    },
+    {
+     "texto": "una",
+     "t": 2.448,
+     "pos": 53,
+     "largo": 3
+    },
+    {
+     "texto": "o",
+     "t": 2.624,
+     "pos": 57,
+     "largo": 1
+    },
+    {
+     "texto": "dos",
+     "t": 2.736,
+     "pos": 59,
+     "largo": 3
+    },
+    {
+     "texto": "al",
+     "t": 2.864,
+     "pos": 63,
+     "largo": 2
+    },
+    {
+     "texto": "año",
+     "t": 2.992,
+     "pos": 66,
+     "largo": 3
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Un experto calcula que por una cama pasan, si acaso, una o dos al año."
+  },
+  {
+   "id": "n12",
+   "rate": 0,
+   "texto": "Y la que pase tendría que meterse a una cueva que sopla aire caliente.",
+   "hueco": null,
+   "total": 3.36,
+   "inicio": 0.03,
+   "voz": 3.26,
+   "sobra": -3.26,
+   "archivo": "rate-0/n12.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 0.1,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.24,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "pase",
+     "t": 0.4,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "tendría",
+     "t": 0.64,
+     "pos": 14,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 1.02,
+     "pos": 22,
+     "largo": 3
+    },
+    {
+     "texto": "meterse",
+     "t": 1.16,
+     "pos": 26,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 1.52,
+     "pos": 34,
+     "largo": 1
+    },
+    {
+     "texto": "una",
+     "t": 1.6,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "cueva",
+     "t": 1.72,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 2.0,
+     "pos": 46,
+     "largo": 3
+    },
+    {
+     "texto": "sopla",
+     "t": 2.16,
+     "pos": 50,
+     "largo": 5
+    },
+    {
+     "texto": "aire",
+     "t": 2.56,
+     "pos": 56,
+     "largo": 4
+    },
+    {
+     "texto": "caliente",
+     "t": 2.76,
+     "pos": 61,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y la que pase tendría que meterse a una cueva que sopla aire caliente."
+  },
+  {
+   "id": "n12",
+   "rate": 1,
+   "texto": "Y la que pase tendría que meterse a una cueva que sopla aire caliente.",
+   "hueco": null,
+   "total": 2.9802,
+   "inicio": 0.015,
+   "voz": 2.93,
+   "sobra": -2.93,
+   "archivo": "rate-1/n12.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 0.0893,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.2143,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "pase",
+     "t": 0.3571,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "tendría",
+     "t": 0.5714,
+     "pos": 14,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 0.9107,
+     "pos": 22,
+     "largo": 3
+    },
+    {
+     "texto": "meterse",
+     "t": 1.0357,
+     "pos": 26,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 1.3571,
+     "pos": 34,
+     "largo": 1
+    },
+    {
+     "texto": "una",
+     "t": 1.4286,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "cueva",
+     "t": 1.5357,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 1.7857,
+     "pos": 46,
+     "largo": 3
+    },
+    {
+     "texto": "sopla",
+     "t": 1.9286,
+     "pos": 50,
+     "largo": 5
+    },
+    {
+     "texto": "aire",
+     "t": 2.2857,
+     "pos": 56,
+     "largo": 4
+    },
+    {
+     "texto": "caliente",
+     "t": 2.4643,
+     "pos": 61,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y la que pase tendría que meterse a una cueva que sopla aire caliente."
+  },
+  {
+   "id": "n12",
+   "rate": 2,
+   "texto": "Y la que pase tendría que meterse a una cueva que sopla aire caliente.",
+   "hueco": null,
+   "total": 2.6667,
+   "inicio": 0.015,
+   "voz": 2.625,
+   "sobra": -2.625,
+   "archivo": "rate-2/n12.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 0.08,
+     "pos": 2,
+     "largo": 2
+    },
+    {
+     "texto": "que",
+     "t": 0.192,
+     "pos": 5,
+     "largo": 3
+    },
+    {
+     "texto": "pase",
+     "t": 0.32,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "tendría",
+     "t": 0.512,
+     "pos": 14,
+     "largo": 7
+    },
+    {
+     "texto": "que",
+     "t": 0.816,
+     "pos": 22,
+     "largo": 3
+    },
+    {
+     "texto": "meterse",
+     "t": 0.928,
+     "pos": 26,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 1.216,
+     "pos": 34,
+     "largo": 1
+    },
+    {
+     "texto": "una",
+     "t": 1.28,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "cueva",
+     "t": 1.376,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 1.6,
+     "pos": 46,
+     "largo": 3
+    },
+    {
+     "texto": "sopla",
+     "t": 1.728,
+     "pos": 50,
+     "largo": 5
+    },
+    {
+     "texto": "aire",
+     "t": 2.048,
+     "pos": 56,
+     "largo": 4
+    },
+    {
+     "texto": "caliente",
+     "t": 2.208,
+     "pos": 61,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y la que pase tendría que meterse a una cueva que sopla aire caliente."
+  },
+  {
+   "id": "n13",
+   "rate": 0,
+   "texto": "Y casi cualquiera se despierta si algo le camina por la cara.",
+   "hueco": null,
+   "total": 3.125,
+   "inicio": 0.03,
+   "voz": 3.065,
+   "sobra": -3.065,
+   "archivo": "rate-0/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "casi",
+     "t": 0.12,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "cualquiera",
+     "t": 0.38,
+     "pos": 7,
+     "largo": 10
+    },
+    {
+     "texto": "se",
+     "t": 0.8,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "despierta",
+     "t": 0.94,
+     "pos": 21,
+     "largo": 9
+    },
+    {
+     "texto": "si",
+     "t": 1.44,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "algo",
+     "t": 1.6,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "le",
+     "t": 1.8,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "camina",
+     "t": 1.92,
+     "pos": 42,
+     "largo": 6
+    },
+    {
+     "texto": "por",
+     "t": 2.24,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 2.4,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "cara",
+     "t": 2.52,
+     "pos": 56,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y casi cualquiera se despierta si algo le camina por la cara."
+  },
+  {
+   "id": "n13",
+   "rate": 1,
+   "texto": "Y casi cualquiera se despierta si algo le camina por la cara.",
+   "hueco": null,
+   "total": 2.7931,
+   "inicio": 0.015,
+   "voz": 2.76,
+   "sobra": -2.76,
+   "archivo": "rate-1/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "casi",
+     "t": 0.1071,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "cualquiera",
+     "t": 0.3393,
+     "pos": 7,
+     "largo": 10
+    },
+    {
+     "texto": "se",
+     "t": 0.7143,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "despierta",
+     "t": 0.8393,
+     "pos": 21,
+     "largo": 9
+    },
+    {
+     "texto": "si",
+     "t": 1.2857,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "algo",
+     "t": 1.4286,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "le",
+     "t": 1.6071,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "camina",
+     "t": 1.7143,
+     "pos": 42,
+     "largo": 6
+    },
+    {
+     "texto": "por",
+     "t": 2.0,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 2.1429,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "cara",
+     "t": 2.25,
+     "pos": 56,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y casi cualquiera se despierta si algo le camina por la cara."
+  },
+  {
+   "id": "n13",
+   "rate": 2,
+   "texto": "Y casi cualquiera se despierta si algo le camina por la cara.",
+   "hueco": null,
+   "total": 2.5088,
+   "inicio": 0.015,
+   "voz": 2.465,
+   "sobra": -2.465,
+   "archivo": "rate-2/n13.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "casi",
+     "t": 0.096,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "cualquiera",
+     "t": 0.304,
+     "pos": 7,
+     "largo": 10
+    },
+    {
+     "texto": "se",
+     "t": 0.64,
+     "pos": 18,
+     "largo": 2
+    },
+    {
+     "texto": "despierta",
+     "t": 0.752,
+     "pos": 21,
+     "largo": 9
+    },
+    {
+     "texto": "si",
+     "t": 1.152,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "algo",
+     "t": 1.28,
+     "pos": 34,
+     "largo": 4
+    },
+    {
+     "texto": "le",
+     "t": 1.44,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "camina",
+     "t": 1.536,
+     "pos": 42,
+     "largo": 6
+    },
+    {
+     "texto": "por",
+     "t": 1.792,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "la",
+     "t": 1.92,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "cara",
+     "t": 2.016,
+     "pos": 56,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y casi cualquiera se despierta si algo le camina por la cara."
+  },
+  {
+   "id": "n14",
+   "rate": 0,
+   "texto": "¿Ocho al año? Es un mito. Nadie ha documentado un solo caso.",
+   "hueco": null,
+   "total": 3.96,
+   "inicio": 0.03,
+   "voz": 3.88,
+   "sobra": -3.88,
+   "archivo": "rate-0/n14.wav",
+   "palabras": [
+    {
+     "texto": "Ocho",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "al",
+     "t": 0.22,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "año",
+     "t": 0.38,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "Es",
+     "t": 0.7,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 1.14,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "mito",
+     "t": 1.28,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "Nadie",
+     "t": 1.98,
+     "pos": 26,
+     "largo": 5
+    },
+    {
+     "texto": "ha",
+     "t": 2.34,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "documentado",
+     "t": 2.46,
+     "pos": 35,
+     "largo": 11
+    },
+    {
+     "texto": "un",
+     "t": 3.08,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "solo",
+     "t": 3.26,
+     "pos": 50,
+     "largo": 4
+    },
+    {
+     "texto": "caso",
+     "t": 3.52,
+     "pos": 55,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Ocho al año? Es un mito. Nadie ha documentado un solo caso."
+  },
+  {
+   "id": "n14",
+   "rate": 1,
+   "texto": "¿Ocho al año? Es un mito. Nadie ha documentado un solo caso.",
+   "hueco": null,
+   "total": 3.5135,
+   "inicio": 0.01,
+   "voz": 3.485,
+   "sobra": -3.485,
+   "archivo": "rate-1/n14.wav",
+   "palabras": [
+    {
+     "texto": "Ocho",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "al",
+     "t": 0.1964,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "año",
+     "t": 0.3393,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "Es",
+     "t": 0.625,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 1.0179,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "mito",
+     "t": 1.1429,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "Nadie",
+     "t": 1.7679,
+     "pos": 26,
+     "largo": 5
+    },
+    {
+     "texto": "ha",
+     "t": 2.0893,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "documentado",
+     "t": 2.1964,
+     "pos": 35,
+     "largo": 11
+    },
+    {
+     "texto": "un",
+     "t": 2.75,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "solo",
+     "t": 2.9107,
+     "pos": 50,
+     "largo": 4
+    },
+    {
+     "texto": "caso",
+     "t": 3.1429,
+     "pos": 55,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Ocho al año? Es un mito. Nadie ha documentado un solo caso."
+  },
+  {
+   "id": "n14",
+   "rate": 2,
+   "texto": "¿Ocho al año? Es un mito. Nadie ha documentado un solo caso.",
+   "hueco": null,
+   "total": 3.1495,
+   "inicio": 0.01,
+   "voz": 3.12,
+   "sobra": -3.12,
+   "archivo": "rate-2/n14.wav",
+   "palabras": [
+    {
+     "texto": "Ocho",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "al",
+     "t": 0.176,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "año",
+     "t": 0.304,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "Es",
+     "t": 0.56,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 0.912,
+     "pos": 17,
+     "largo": 2
+    },
+    {
+     "texto": "mito",
+     "t": 1.024,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "Nadie",
+     "t": 1.584,
+     "pos": 26,
+     "largo": 5
+    },
+    {
+     "texto": "ha",
+     "t": 1.872,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "documentado",
+     "t": 1.968,
+     "pos": 35,
+     "largo": 11
+    },
+    {
+     "texto": "un",
+     "t": 2.464,
+     "pos": 47,
+     "largo": 2
+    },
+    {
+     "texto": "solo",
+     "t": 2.608,
+     "pos": 50,
+     "largo": 4
+    },
+    {
+     "texto": "caso",
+     "t": 2.816,
+     "pos": 55,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Ocho al año? Es un mito. Nadie ha documentado un solo caso."
+  },
+  {
+   "id": "n15",
+   "rate": 0,
+   "texto": "¿Imposible? No. Pero sería pura casualidad, no algo de cada noche.",
+   "hueco": null,
+   "total": 5.44,
+   "inicio": 0.005,
+   "voz": 5.41,
+   "sobra": -5.41,
+   "archivo": "rate-0/n15.wav",
+   "palabras": [
+    {
+     "texto": "Imposible",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 9
+    },
+    {
+     "texto": "No",
+     "t": 1.0,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "Pero",
+     "t": 1.88,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "sería",
+     "t": 2.4,
+     "pos": 21,
+     "largo": 5
+    },
+    {
+     "texto": "pura",
+     "t": 2.74,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "casualidad",
+     "t": 3.14,
+     "pos": 32,
+     "largo": 10
+    },
+    {
+     "texto": "no",
+     "t": 3.94,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "algo",
+     "t": 4.28,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 4.6,
+     "pos": 52,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 4.76,
+     "pos": 55,
+     "largo": 4
+    },
+    {
+     "texto": "noche",
+     "t": 5.0,
+     "pos": 60,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Imposible? ¡No! Pero sería pura casualidad, no algo de cada noche."
+  },
+  {
+   "id": "n15",
+   "rate": 1,
+   "texto": "¿Imposible? No. Pero sería pura casualidad, no algo de cada noche.",
+   "hueco": null,
+   "total": 4.8585,
+   "inicio": 0.005,
+   "voz": 4.84,
+   "sobra": -4.84,
+   "archivo": "rate-1/n15.wav",
+   "palabras": [
+    {
+     "texto": "Imposible",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 9
+    },
+    {
+     "texto": "No",
+     "t": 0.8929,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "Pero",
+     "t": 1.6786,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "sería",
+     "t": 2.1429,
+     "pos": 21,
+     "largo": 5
+    },
+    {
+     "texto": "pura",
+     "t": 2.4464,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "casualidad",
+     "t": 2.8036,
+     "pos": 32,
+     "largo": 10
+    },
+    {
+     "texto": "no",
+     "t": 3.5179,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "algo",
+     "t": 3.8214,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 4.1071,
+     "pos": 52,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 4.25,
+     "pos": 55,
+     "largo": 4
+    },
+    {
+     "texto": "noche",
+     "t": 4.4643,
+     "pos": 60,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Imposible? ¡No! Pero sería pura casualidad, no algo de cada noche."
+  },
+  {
+   "id": "n15",
+   "rate": 2,
+   "texto": "¿Imposible? No. Pero sería pura casualidad, no algo de cada noche.",
+   "hueco": null,
+   "total": 4.3518,
+   "inicio": 0.005,
+   "voz": 4.33,
+   "sobra": -4.33,
+   "archivo": "rate-2/n15.wav",
+   "palabras": [
+    {
+     "texto": "Imposible",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 9
+    },
+    {
+     "texto": "No",
+     "t": 0.8,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "Pero",
+     "t": 1.504,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "sería",
+     "t": 1.92,
+     "pos": 21,
+     "largo": 5
+    },
+    {
+     "texto": "pura",
+     "t": 2.192,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "casualidad",
+     "t": 2.512,
+     "pos": 32,
+     "largo": 10
+    },
+    {
+     "texto": "no",
+     "t": 3.152,
+     "pos": 44,
+     "largo": 2
+    },
+    {
+     "texto": "algo",
+     "t": 3.424,
+     "pos": 47,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 3.68,
+     "pos": 52,
+     "largo": 2
+    },
+    {
+     "texto": "cada",
+     "t": 3.808,
+     "pos": 55,
+     "largo": 4
+    },
+    {
+     "texto": "noche",
+     "t": 4.0,
+     "pos": 60,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Imposible? ¡No! Pero sería pura casualidad, no algo de cada noche."
+  },
+  {
+   "id": "n16",
+   "rate": 0,
+   "texto": "Lo más raro: hasta la historia de quién inventó el mito… parece inventada.",
+   "hueco": null,
+   "total": 4.35,
+   "inicio": 0.03,
+   "voz": 4.29,
+   "sobra": -4.29,
+   "archivo": "rate-0/n16.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "más",
+     "t": 0.24,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "raro",
+     "t": 0.5,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "hasta",
+     "t": 1.06,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 1.42,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "historia",
+     "t": 1.58,
+     "pos": 22,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 1.9,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "quién",
+     "t": 2.06,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "inventó",
+     "t": 2.24,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 2.66,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "mito",
+     "t": 2.78,
+     "pos": 51,
+     "largo": 4
+    },
+    {
+     "texto": "parece",
+     "t": 3.1,
+     "pos": 57,
+     "largo": 6
+    },
+    {
+     "texto": "inventada",
+     "t": 3.66,
+     "pos": 64,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo más raro. Hasta la historia de quien inventó el mito parece inventada."
+  },
+  {
+   "id": "n16",
+   "rate": 1,
+   "texto": "Lo más raro: hasta la historia de quién inventó el mito… parece inventada.",
+   "hueco": null,
+   "total": 3.8928,
+   "inicio": 0.03,
+   "voz": 3.84,
+   "sobra": -3.84,
+   "archivo": "rate-1/n16.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "más",
+     "t": 0.2143,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "raro",
+     "t": 0.4464,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "hasta",
+     "t": 0.9464,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 1.2679,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "historia",
+     "t": 1.4107,
+     "pos": 22,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 1.6964,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "quién",
+     "t": 1.8393,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "inventó",
+     "t": 2.0,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 2.375,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "mito",
+     "t": 2.4821,
+     "pos": 51,
+     "largo": 4
+    },
+    {
+     "texto": "parece",
+     "t": 2.7679,
+     "pos": 57,
+     "largo": 6
+    },
+    {
+     "texto": "inventada",
+     "t": 3.2679,
+     "pos": 64,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo más raro. Hasta la historia de quien inventó el mito parece inventada."
+  },
+  {
+   "id": "n16",
+   "rate": 2,
+   "texto": "Lo más raro: hasta la historia de quién inventó el mito… parece inventada.",
+   "hueco": null,
+   "total": 3.4898,
+   "inicio": 0.03,
+   "voz": 3.435,
+   "sobra": -3.435,
+   "archivo": "rate-2/n16.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "más",
+     "t": 0.192,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "raro",
+     "t": 0.4,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "hasta",
+     "t": 0.848,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 1.136,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "historia",
+     "t": 1.264,
+     "pos": 22,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 1.52,
+     "pos": 31,
+     "largo": 2
+    },
+    {
+     "texto": "quién",
+     "t": 1.648,
+     "pos": 34,
+     "largo": 5
+    },
+    {
+     "texto": "inventó",
+     "t": 1.792,
+     "pos": 40,
+     "largo": 7
+    },
+    {
+     "texto": "el",
+     "t": 2.128,
+     "pos": 48,
+     "largo": 2
+    },
+    {
+     "texto": "mito",
+     "t": 2.224,
+     "pos": 51,
+     "largo": 4
+    },
+    {
+     "texto": "parece",
+     "t": 2.48,
+     "pos": 57,
+     "largo": 6
+    },
+    {
+     "texto": "inventada",
+     "t": 2.928,
+     "pos": 64,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo más raro. Hasta la historia de quien inventó el mito parece inventada."
+  },
+  {
+   "id": "n17",
+   "rate": 0,
+   "texto": "Tilo ya sabe qué espanta a una araña.",
+   "hueco": null,
+   "total": 2.04,
+   "inicio": 0.03,
+   "voz": 1.95,
+   "sobra": -1.95,
+   "archivo": "rate-0/n17.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "ya",
+     "t": 0.2,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "sabe",
+     "t": 0.34,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "qué",
+     "t": 0.58,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "espanta",
+     "t": 0.74,
+     "pos": 17,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 1.16,
+     "pos": 25,
+     "largo": 1
+    },
+    {
+     "texto": "una",
+     "t": 1.4,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "araña",
+     "t": 1.56,
+     "pos": 31,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo ya sabe que espanta a una araña."
+  },
+  {
+   "id": "n17",
+   "rate": 1,
+   "texto": "Tilo ya sabe qué espanta a una araña.",
+   "hueco": null,
+   "total": 1.8283,
+   "inicio": 0.015,
+   "voz": 1.76,
+   "sobra": -1.76,
+   "archivo": "rate-1/n17.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "ya",
+     "t": 0.1786,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "sabe",
+     "t": 0.3036,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "qué",
+     "t": 0.5179,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "espanta",
+     "t": 0.6607,
+     "pos": 17,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 1.0357,
+     "pos": 25,
+     "largo": 1
+    },
+    {
+     "texto": "una",
+     "t": 1.25,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "araña",
+     "t": 1.3929,
+     "pos": 31,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo ya sabe que espanta a una araña."
+  },
+  {
+   "id": "n17",
+   "rate": 2,
+   "texto": "Tilo ya sabe qué espanta a una araña.",
+   "hueco": null,
+   "total": 1.62,
+   "inicio": 0.015,
+   "voz": 1.575,
+   "sobra": -1.575,
+   "archivo": "rate-2/n17.wav",
+   "palabras": [
+    {
+     "texto": "Tilo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "ya",
+     "t": 0.16,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "sabe",
+     "t": 0.272,
+     "pos": 8,
+     "largo": 4
+    },
+    {
+     "texto": "qué",
+     "t": 0.464,
+     "pos": 13,
+     "largo": 3
+    },
+    {
+     "texto": "espanta",
+     "t": 0.592,
+     "pos": 17,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 0.928,
+     "pos": 25,
+     "largo": 1
+    },
+    {
+     "texto": "una",
+     "t": 1.12,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "araña",
+     "t": 1.248,
+     "pos": 31,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Tilo ya sabe que espanta a una araña."
+  }
+ ]
+}

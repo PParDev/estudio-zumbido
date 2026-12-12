@@ -1,0 +1,259 @@
+{
+  "video": "acaros",
+  "nota": "segundos del video; mandan palabras.json para la voz y estos hitos para los efectos",
+  "duracion": 95.3,
+  "congelado": 11.6,
+  "descongelado": 83.2,
+  "inicios": {
+    "N1": 0.35,
+    "N2": 5.6,
+    "N3": 7.6,
+    "N4": 12.5,
+    "N5": 17,
+    "N6": 20.92,
+    "N7": 26,
+    "N8": 31.4,
+    "N9": 39,
+    "N10": 45.1,
+    "N11": 51,
+    "N12": 53.2,
+    "N13": 60.5,
+    "N14": 64.185,
+    "N15": 72,
+    "N16": 76.3,
+    "N17": 78.8,
+    "N18": 84.2
+  },
+  "sellos": {
+    "S1": 21.289,
+    "S2": 27.93,
+    "S3": 51.551,
+    "S4": 63.287,
+    "S5": 70.835,
+    "exclamacion": 71.735
+  },
+  "remate": {
+    "primeraRascada": 86.78,
+    "telon": 93.005,
+    "reflector": 92.905,
+    "aplauso": 93.205,
+    "caravana": 94.405
+  },
+  "hitos": [
+    {
+      "id": "squish",
+      "t": 2.3,
+      "que": "squish"
+    },
+    {
+      "id": "pregunta",
+      "t": 3,
+      "que": "pregunta"
+    },
+    {
+      "id": "boing-?",
+      "t": 4,
+      "que": "boing-?"
+    },
+    {
+      "id": "Tilo T1",
+      "t": 4.2,
+      "que": "sonido de Tilo T1"
+    },
+    {
+      "id": "Tilo T2",
+      "t": 10,
+      "que": "sonido de Tilo T2"
+    },
+    {
+      "id": "puf-borla",
+      "t": 10.8,
+      "que": "puf-borla"
+    },
+    {
+      "id": "congelado",
+      "t": 11.6,
+      "que": "congelado"
+    },
+    {
+      "id": "silencio-de-golpe",
+      "t": 11.6,
+      "que": "se corta la musica y el fondo"
+    },
+    {
+      "id": "musica-corta",
+      "t": 11.6,
+      "que": "silencio de golpe"
+    },
+    {
+      "id": "Tilo T3",
+      "t": 13.4,
+      "que": "sonido de Tilo T3"
+    },
+    {
+      "id": "Tilo T4",
+      "t": 20,
+      "que": "sonido de Tilo T4"
+    },
+    {
+      "id": "S1",
+      "t": 21.289,
+      "que": "S1"
+    },
+    {
+      "id": "S2",
+      "t": 27.93,
+      "que": "S2"
+    },
+    {
+      "id": "Tilo T5",
+      "t": 30.748,
+      "que": "sonido de Tilo T5"
+    },
+    {
+      "id": "Tilo T6",
+      "t": 37.176,
+      "que": "sonido de Tilo T6"
+    },
+    {
+      "id": "plop-nubecita",
+      "t": 43.647,
+      "que": "plop-nubecita"
+    },
+    {
+      "id": "Tilo T7",
+      "t": 44.531,
+      "que": "sonido de Tilo T7"
+    },
+    {
+      "id": "S3",
+      "t": 51.551,
+      "que": "S3"
+    },
+    {
+      "id": "Tilo T8",
+      "t": 59.163,
+      "que": "sonido de Tilo T8"
+    },
+    {
+      "id": "pfff",
+      "t": 60.4,
+      "que": "pfff"
+    },
+    {
+      "id": "S4",
+      "t": 63.287,
+      "que": "S4"
+    },
+    {
+      "id": "S5",
+      "t": 70.835,
+      "que": "S5"
+    },
+    {
+      "id": "boing-!",
+      "t": 71.735,
+      "que": "boing-!"
+    },
+    {
+      "id": "Tilo T9",
+      "t": 71.735,
+      "que": "sonido de Tilo T9"
+    },
+    {
+      "id": "arrullo",
+      "t": 72.6,
+      "que": "arrullo de dos notas"
+    },
+    {
+      "id": "Tilo T10",
+      "t": 75.996,
+      "que": "sonido de Tilo T10"
+    },
+    {
+      "id": "Tilo T11",
+      "t": 77.7,
+      "que": "sonido de Tilo T11"
+    },
+    {
+      "id": "descongelado",
+      "t": 82.9,
+      "que": "descongelado"
+    },
+    {
+      "id": "Tilo T12",
+      "t": 83.4,
+      "que": "sonido de Tilo T12"
+    },
+    {
+      "id": "musica-vuelve",
+      "t": 83.5,
+      "que": "vuelve el motivo"
+    },
+    {
+      "id": "rascada",
+      "t": 86.78,
+      "que": "rascada guiro"
+    },
+    {
+      "id": "rascada",
+      "t": 87.53,
+      "que": "rascada lija"
+    },
+    {
+      "id": "rascada",
+      "t": 88.28,
+      "que": "rascada escobilla"
+    },
+    {
+      "id": "rascada",
+      "t": 89.405,
+      "que": "rascada guiro"
+    },
+    {
+      "id": "rascada",
+      "t": 90.155,
+      "que": "rascada lija"
+    },
+    {
+      "id": "rascada",
+      "t": 90.905,
+      "que": "rascada escobilla"
+    },
+    {
+      "id": "rascada",
+      "t": 92.03,
+      "que": "rascada guiro"
+    },
+    {
+      "id": "telon",
+      "t": 92.305,
+      "que": "telon"
+    },
+    {
+      "id": "rascada",
+      "t": 92.78,
+      "que": "rascada lija"
+    },
+    {
+      "id": "clank",
+      "t": 92.905,
+      "que": "clank"
+    },
+    {
+      "id": "Tilo T13",
+      "t": 93.105,
+      "que": "sonido de Tilo T13"
+    },
+    {
+      "id": "aplauso",
+      "t": 93.205,
+      "que": "aplauso"
+    },
+    {
+      "id": "musica-cierre",
+      "t": 94.005,
+      "que": "dos notas Sol#-Do# en la caravana"
+    }
+  ]
+}

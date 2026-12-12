@@ -1,0 +1,22 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|##########| 4/4 [00:00<00:00, 189.56it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n14 generada en 148 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+ n14 voz 7.27 s (hueco None) [whisper] oído: ¿Y quién los tiene? ¡Casi todos! Un estudio buscó su rastro en 19 adultos y lo encontró en los 19.
+listo en 225 s -> public\audio\dudas\acaros\voz-cruda\medidas.json

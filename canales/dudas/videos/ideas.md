@@ -14,3 +14,7 @@ Preguntas tontas que se puedan **ver**. Cada una necesita fuentes antes de volve
 | ¿Por qué flota el hielo? | El agua se hace más grande al congelarse (casi nada más hace eso); Tilo y su vaso | prueba (`videos/hielo/`, 2026-12-06) |
 | ¿Por qué la cebolla te hace llorar? | Al cortarla se arma un gas que pica los ojos; el ojo se defiende con lágrimas | prueba (`videos/cebolla/`, 2026-12-06) |
 | ¿Se oye el mar en un caracol? | Es mito: es el ruido de alrededor que el caracol hace sonar | prueba (`videos/caracol/`, 2026-12-06) |
+| ¿Por qué el mar es salado y los ríos no? | La lluvia lava sal de las rocas, los ríos la llevan y el sol se lleva solo el agua; la sal se queda | en curso (`videos/mar-salado/`, 2026-12-07) |
+| ¿De verdad te tragas arañas dormido? | Mito; prueba de morbo nivel 1 (un toque) | prueba (`videos/aranas/`, 2026-12-08) |
+| ¿Qué vive en tu cara? | Ácaros de la piel, casi todos los tenemos; prueba de morbo nivel 2 (asco) | prueba (`videos/acaros/`, 2026-12-08) |
+| ¿Siguen creciendo el pelo y las uñas después de morir? | Mito; la piel se seca y se retrae; prueba de morbo nivel 3 (macabro sin sangre) | prueba (`videos/unas/`, 2026-12-08) |

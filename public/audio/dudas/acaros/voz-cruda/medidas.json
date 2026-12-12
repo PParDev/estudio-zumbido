@@ -1,0 +1,4563 @@
+{
+ "voz": "Qwen3-TTS Base 1.7B (local), clon ICL de plancton_ref.wav",
+ "nota": "palabras[].t de Whisper large-v3-turbo cuando coincide con el guion ('tiempos': 'whisper'); si no, estimado",
+ "sampleRate": 24000,
+ "umbralDb": -40.0,
+ "generado": "2026-12-08T03:52:05",
+ "medidas": [
+  {
+   "id": "n1",
+   "rate": 0,
+   "texto": "Ahorita, en tu cara, hay animales de ocho patas metidos de cabeza en los poros.",
+   "hueco": null,
+   "total": 4.48,
+   "inicio": 0.005,
+   "voz": 4.415,
+   "sobra": -4.415,
+   "archivo": "rate-0/n1.wav",
+   "palabras": [
+    {
+     "texto": "Ahorita",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "en",
+     "t": 0.6,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "tu",
+     "t": 0.74,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "cara",
+     "t": 0.88,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "hay",
+     "t": 1.32,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "animales",
+     "t": 1.66,
+     "pos": 25,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 2.06,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "ocho",
+     "t": 2.26,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "patas",
+     "t": 2.56,
+     "pos": 42,
+     "largo": 5
+    },
+    {
+     "texto": "metidos",
+     "t": 2.88,
+     "pos": 48,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 3.3,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "cabeza",
+     "t": 3.42,
+     "pos": 59,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 3.76,
+     "pos": 66,
+     "largo": 2
+    },
+    {
+     "texto": "los",
+     "t": 3.88,
+     "pos": 69,
+     "largo": 3
+    },
+    {
+     "texto": "poros",
+     "t": 4.0,
+     "pos": 73,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ahorita, en tu cara, hay animales de ocho patas metidos de cabeza en los poros."
+  },
+  {
+   "id": "n1",
+   "rate": 1,
+   "texto": "Ahorita, en tu cara, hay animales de ocho patas metidos de cabeza en los poros.",
+   "hueco": null,
+   "total": 3.9726,
+   "inicio": 0.005,
+   "voz": 3.955,
+   "sobra": -3.955,
+   "archivo": "rate-1/n1.wav",
+   "palabras": [
+    {
+     "texto": "Ahorita",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "en",
+     "t": 0.5357,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "tu",
+     "t": 0.6607,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "cara",
+     "t": 0.7857,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "hay",
+     "t": 1.1786,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "animales",
+     "t": 1.4821,
+     "pos": 25,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 1.8393,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "ocho",
+     "t": 2.0179,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "patas",
+     "t": 2.2857,
+     "pos": 42,
+     "largo": 5
+    },
+    {
+     "texto": "metidos",
+     "t": 2.5714,
+     "pos": 48,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 2.9464,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "cabeza",
+     "t": 3.0536,
+     "pos": 59,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 3.3571,
+     "pos": 66,
+     "largo": 2
+    },
+    {
+     "texto": "los",
+     "t": 3.4643,
+     "pos": 69,
+     "largo": 3
+    },
+    {
+     "texto": "poros",
+     "t": 3.5714,
+     "pos": 73,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ahorita, en tu cara, hay animales de ocho patas metidos de cabeza en los poros."
+  },
+  {
+   "id": "n1",
+   "rate": 2,
+   "texto": "Ahorita, en tu cara, hay animales de ocho patas metidos de cabeza en los poros.",
+   "hueco": null,
+   "total": 3.5627,
+   "inicio": 0.005,
+   "voz": 3.54,
+   "sobra": -3.54,
+   "archivo": "rate-2/n1.wav",
+   "palabras": [
+    {
+     "texto": "Ahorita",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "en",
+     "t": 0.48,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "tu",
+     "t": 0.592,
+     "pos": 12,
+     "largo": 2
+    },
+    {
+     "texto": "cara",
+     "t": 0.704,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "hay",
+     "t": 1.056,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "animales",
+     "t": 1.328,
+     "pos": 25,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 1.648,
+     "pos": 34,
+     "largo": 2
+    },
+    {
+     "texto": "ocho",
+     "t": 1.808,
+     "pos": 37,
+     "largo": 4
+    },
+    {
+     "texto": "patas",
+     "t": 2.048,
+     "pos": 42,
+     "largo": 5
+    },
+    {
+     "texto": "metidos",
+     "t": 2.304,
+     "pos": 48,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 2.64,
+     "pos": 56,
+     "largo": 2
+    },
+    {
+     "texto": "cabeza",
+     "t": 2.736,
+     "pos": 59,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 3.008,
+     "pos": 66,
+     "largo": 2
+    },
+    {
+     "texto": "los",
+     "t": 3.104,
+     "pos": 69,
+     "largo": 3
+    },
+    {
+     "texto": "poros",
+     "t": 3.2,
+     "pos": 73,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Ahorita, en tu cara, hay animales de ocho patas metidos de cabeza en los poros."
+  },
+  {
+   "id": "n2",
+   "rate": 0,
+   "texto": "En la de Tilo también.",
+   "hueco": null,
+   "total": 1.16,
+   "inicio": 0.03,
+   "voz": 1.11,
+   "sobra": -1.11,
+   "archivo": "rate-0/n2.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.14,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 0.24,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.44,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "también",
+     "t": 0.66,
+     "pos": 14,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "En la de Tilo también."
+  },
+  {
+   "id": "n2",
+   "rate": 1,
+   "texto": "En la de Tilo también.",
+   "hueco": null,
+   "total": 1.0423,
+   "inicio": 0.015,
+   "voz": 1.01,
+   "sobra": -1.01,
+   "archivo": "rate-1/n2.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.125,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 0.2143,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.3929,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "también",
+     "t": 0.5893,
+     "pos": 14,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "En la de Tilo también."
+  },
+  {
+   "id": "n2",
+   "rate": 2,
+   "texto": "En la de Tilo también.",
+   "hueco": null,
+   "total": 0.9245,
+   "inicio": 0.015,
+   "voz": 0.905,
+   "sobra": -0.905,
+   "archivo": "rate-2/n2.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 0.112,
+     "pos": 3,
+     "largo": 2
+    },
+    {
+     "texto": "de",
+     "t": 0.192,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.352,
+     "pos": 9,
+     "largo": 4
+    },
+    {
+     "texto": "también",
+     "t": 0.528,
+     "pos": 14,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "En la de Tilo también."
+  },
+  {
+   "id": "n3",
+   "rate": 0,
+   "texto": "Y Tilo sale a escena en cinco minutos.",
+   "hueco": null,
+   "total": 2.16,
+   "inicio": 0.025,
+   "voz": 2.1,
+   "sobra": -2.1,
+   "archivo": "rate-0/n3.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.22,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "sale",
+     "t": 0.46,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 0.76,
+     "pos": 12,
+     "largo": 1
+    },
+    {
+     "texto": "escena",
+     "t": 0.88,
+     "pos": 14,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 1.18,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "cinco",
+     "t": 1.34,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "minutos",
+     "t": 1.6,
+     "pos": 30,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y Tilo sale a escena en 5 minutos."
+  },
+  {
+   "id": "n3",
+   "rate": 1,
+   "texto": "Y Tilo sale a escena en cinco minutos.",
+   "hueco": null,
+   "total": 1.9245,
+   "inicio": 0.015,
+   "voz": 1.895,
+   "sobra": -1.895,
+   "archivo": "rate-1/n3.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.1964,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "sale",
+     "t": 0.4107,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 0.6786,
+     "pos": 12,
+     "largo": 1
+    },
+    {
+     "texto": "escena",
+     "t": 0.7857,
+     "pos": 14,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 1.0536,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "cinco",
+     "t": 1.1964,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "minutos",
+     "t": 1.4286,
+     "pos": 30,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y Tilo sale a escena en 5 minutos."
+  },
+  {
+   "id": "n3",
+   "rate": 2,
+   "texto": "Y Tilo sale a escena en cinco minutos.",
+   "hueco": null,
+   "total": 1.7285,
+   "inicio": 0.015,
+   "voz": 1.695,
+   "sobra": -1.695,
+   "archivo": "rate-2/n3.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.176,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "sale",
+     "t": 0.368,
+     "pos": 7,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 0.608,
+     "pos": 12,
+     "largo": 1
+    },
+    {
+     "texto": "escena",
+     "t": 0.704,
+     "pos": 14,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 0.944,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "cinco",
+     "t": 1.072,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "minutos",
+     "t": 1.28,
+     "pos": 30,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y Tilo sale a escena en 5 minutos."
+  },
+  {
+   "id": "n4",
+   "rate": 0,
+   "texto": "Hora de conocer a los vecinos.",
+   "hueco": null,
+   "total": 1.81,
+   "inicio": 0.03,
+   "voz": 1.77,
+   "sobra": -1.77,
+   "archivo": "rate-0/n4.wav",
+   "palabras": [
+    {
+     "texto": "Hora",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 0.4,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "conocer",
+     "t": 0.58,
+     "pos": 8,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 0.94,
+     "pos": 16,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 1.08,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "vecinos",
+     "t": 1.2,
+     "pos": 22,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Hora de conocer a los vecinos."
+  },
+  {
+   "id": "n4",
+   "rate": 1,
+   "texto": "Hora de conocer a los vecinos.",
+   "hueco": null,
+   "total": 1.6332,
+   "inicio": 0.02,
+   "voz": 1.605,
+   "sobra": -1.605,
+   "archivo": "rate-1/n4.wav",
+   "palabras": [
+    {
+     "texto": "Hora",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 0.3571,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "conocer",
+     "t": 0.5179,
+     "pos": 8,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 0.8393,
+     "pos": 16,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 0.9643,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "vecinos",
+     "t": 1.0714,
+     "pos": 22,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Hora de conocer a los vecinos."
+  },
+  {
+   "id": "n4",
+   "rate": 2,
+   "texto": "Hora de conocer a los vecinos.",
+   "hueco": null,
+   "total": 1.4617,
+   "inicio": 0.02,
+   "voz": 1.435,
+   "sobra": -1.435,
+   "archivo": "rate-2/n4.wav",
+   "palabras": [
+    {
+     "texto": "Hora",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 0.32,
+     "pos": 5,
+     "largo": 2
+    },
+    {
+     "texto": "conocer",
+     "t": 0.464,
+     "pos": 8,
+     "largo": 7
+    },
+    {
+     "texto": "a",
+     "t": 0.752,
+     "pos": 16,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 0.864,
+     "pos": 18,
+     "largo": 3
+    },
+    {
+     "texto": "vecinos",
+     "t": 0.96,
+     "pos": 22,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Hora de conocer a los vecinos."
+  },
+  {
+   "id": "n5",
+   "rate": 0,
+   "texto": "Se llaman ácaros Demodex. Son primos de las arañas.",
+   "hueco": null,
+   "total": 3.57,
+   "inicio": 0.03,
+   "voz": 3.465,
+   "sobra": -3.465,
+   "archivo": "rate-0/n5.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "llaman",
+     "t": 0.2,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "ácaros",
+     "t": 0.52,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "Demodex",
+     "t": 1.1,
+     "pos": 17,
+     "largo": 7
+    },
+    {
+     "texto": "Son",
+     "t": 1.98,
+     "pos": 26,
+     "largo": 3
+    },
+    {
+     "texto": "primos",
+     "t": 2.28,
+     "pos": 30,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 2.72,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 2.82,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "arañas",
+     "t": 3.02,
+     "pos": 44,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se llaman ácaros Demodex. Son primos de las arañas."
+  },
+  {
+   "id": "n5",
+   "rate": 1,
+   "texto": "Se llaman ácaros Demodex. Son primos de las arañas.",
+   "hueco": null,
+   "total": 3.1736,
+   "inicio": 0.015,
+   "voz": 3.12,
+   "sobra": -3.12,
+   "archivo": "rate-1/n5.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "llaman",
+     "t": 0.1786,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "ácaros",
+     "t": 0.4643,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "Demodex",
+     "t": 0.9821,
+     "pos": 17,
+     "largo": 7
+    },
+    {
+     "texto": "Son",
+     "t": 1.7679,
+     "pos": 26,
+     "largo": 3
+    },
+    {
+     "texto": "primos",
+     "t": 2.0357,
+     "pos": 30,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 2.4286,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 2.5179,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "arañas",
+     "t": 2.6964,
+     "pos": 44,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se llaman ácaros Demodex. Son primos de las arañas."
+  },
+  {
+   "id": "n5",
+   "rate": 2,
+   "texto": "Se llaman ácaros Demodex. Son primos de las arañas.",
+   "hueco": null,
+   "total": 2.8382,
+   "inicio": 0.015,
+   "voz": 2.79,
+   "sobra": -2.79,
+   "archivo": "rate-2/n5.wav",
+   "palabras": [
+    {
+     "texto": "Se",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "llaman",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 6
+    },
+    {
+     "texto": "ácaros",
+     "t": 0.416,
+     "pos": 10,
+     "largo": 6
+    },
+    {
+     "texto": "Demodex",
+     "t": 0.88,
+     "pos": 17,
+     "largo": 7
+    },
+    {
+     "texto": "Son",
+     "t": 1.584,
+     "pos": 26,
+     "largo": 3
+    },
+    {
+     "texto": "primos",
+     "t": 1.824,
+     "pos": 30,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 2.176,
+     "pos": 37,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 2.256,
+     "pos": 40,
+     "largo": 3
+    },
+    {
+     "texto": "arañas",
+     "t": 2.416,
+     "pos": 44,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Se llaman ácaros Demodex. Son primos de las arañas."
+  },
+  {
+   "id": "n6",
+   "rate": 0,
+   "texto": "Miden tres décimas de milímetro: varios caben en la cabeza de un alfiler.",
+   "hueco": null,
+   "total": 4.31,
+   "inicio": 0.01,
+   "voz": 4.15,
+   "sobra": -4.15,
+   "archivo": "rate-0/n6.wav",
+   "palabras": [
+    {
+     "texto": "Miden",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "tres",
+     "t": 0.38,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "décimas",
+     "t": 0.68,
+     "pos": 11,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 1.16,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "milímetro",
+     "t": 1.26,
+     "pos": 22,
+     "largo": 9
+    },
+    {
+     "texto": "varios",
+     "t": 2.24,
+     "pos": 33,
+     "largo": 6
+    },
+    {
+     "texto": "caben",
+     "t": 2.46,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 2.76,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 2.86,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "cabeza",
+     "t": 2.94,
+     "pos": 52,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 3.26,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 3.44,
+     "pos": 62,
+     "largo": 2
+    },
+    {
+     "texto": "alfiler",
+     "t": 3.62,
+     "pos": 65,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "miden tres décimas de milímetro. Varios caben en la cabeza de un alfiler."
+  },
+  {
+   "id": "n6",
+   "rate": 1,
+   "texto": "Miden tres décimas de milímetro: varios caben en la cabeza de un alfiler.",
+   "hueco": null,
+   "total": 3.8279,
+   "inicio": 0.01,
+   "voz": 3.72,
+   "sobra": -3.72,
+   "archivo": "rate-1/n6.wav",
+   "palabras": [
+    {
+     "texto": "Miden",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "tres",
+     "t": 0.3393,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "décimas",
+     "t": 0.6071,
+     "pos": 11,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 1.0357,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "milímetro",
+     "t": 1.125,
+     "pos": 22,
+     "largo": 9
+    },
+    {
+     "texto": "varios",
+     "t": 2.0,
+     "pos": 33,
+     "largo": 6
+    },
+    {
+     "texto": "caben",
+     "t": 2.1964,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 2.4643,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 2.5536,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "cabeza",
+     "t": 2.625,
+     "pos": 52,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 2.9107,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 3.0714,
+     "pos": 62,
+     "largo": 2
+    },
+    {
+     "texto": "alfiler",
+     "t": 3.2321,
+     "pos": 65,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "miden tres décimas de milímetro. Varios caben en la cabeza de un alfiler."
+  },
+  {
+   "id": "n6",
+   "rate": 2,
+   "texto": "Miden tres décimas de milímetro: varios caben en la cabeza de un alfiler.",
+   "hueco": null,
+   "total": 3.4173,
+   "inicio": 0.01,
+   "voz": 3.32,
+   "sobra": -3.32,
+   "archivo": "rate-2/n6.wav",
+   "palabras": [
+    {
+     "texto": "Miden",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "tres",
+     "t": 0.304,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "décimas",
+     "t": 0.544,
+     "pos": 11,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 0.928,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "milímetro",
+     "t": 1.008,
+     "pos": 22,
+     "largo": 9
+    },
+    {
+     "texto": "varios",
+     "t": 1.792,
+     "pos": 33,
+     "largo": 6
+    },
+    {
+     "texto": "caben",
+     "t": 1.968,
+     "pos": 40,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 2.208,
+     "pos": 46,
+     "largo": 2
+    },
+    {
+     "texto": "la",
+     "t": 2.288,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "cabeza",
+     "t": 2.352,
+     "pos": 52,
+     "largo": 6
+    },
+    {
+     "texto": "de",
+     "t": 2.608,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "un",
+     "t": 2.752,
+     "pos": 62,
+     "largo": 2
+    },
+    {
+     "texto": "alfiler",
+     "t": 2.896,
+     "pos": 65,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "miden tres décimas de milímetro. Varios caben en la cabeza de un alfiler."
+  },
+  {
+   "id": "n7",
+   "rate": 0,
+   "texto": "Cuerpo largo, como de gusano, y las ocho patas juntas adelante, muy cortas.",
+   "hueco": null,
+   "total": 4.54,
+   "inicio": 0.03,
+   "voz": 4.45,
+   "sobra": -4.45,
+   "archivo": "rate-0/n7.wav",
+   "palabras": [
+    {
+     "texto": "Cuerpo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "largo",
+     "t": 0.3,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "como",
+     "t": 0.56,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 0.76,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "gusano",
+     "t": 0.88,
+     "pos": 22,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.3,
+     "pos": 30,
+     "largo": 1
+    },
+    {
+     "texto": "las",
+     "t": 1.74,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "ocho",
+     "t": 1.96,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "patas",
+     "t": 2.44,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "juntas",
+     "t": 2.74,
+     "pos": 47,
+     "largo": 6
+    },
+    {
+     "texto": "adelante",
+     "t": 3.12,
+     "pos": 54,
+     "largo": 8
+    },
+    {
+     "texto": "muy",
+     "t": 3.44,
+     "pos": 64,
+     "largo": 3
+    },
+    {
+     "texto": "cortas",
+     "t": 3.96,
+     "pos": 68,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Cuerpo largo como de gusano y las ocho patas juntas adelante muy cortas."
+  },
+  {
+   "id": "n7",
+   "rate": 1,
+   "texto": "Cuerpo largo, como de gusano, y las ocho patas juntas adelante, muy cortas.",
+   "hueco": null,
+   "total": 4.0667,
+   "inicio": 0.015,
+   "voz": 3.995,
+   "sobra": -3.995,
+   "archivo": "rate-1/n7.wav",
+   "palabras": [
+    {
+     "texto": "Cuerpo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "largo",
+     "t": 0.2679,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "como",
+     "t": 0.5,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 0.6786,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "gusano",
+     "t": 0.7857,
+     "pos": 22,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.1607,
+     "pos": 30,
+     "largo": 1
+    },
+    {
+     "texto": "las",
+     "t": 1.5536,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "ocho",
+     "t": 1.75,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "patas",
+     "t": 2.1786,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "juntas",
+     "t": 2.4464,
+     "pos": 47,
+     "largo": 6
+    },
+    {
+     "texto": "adelante",
+     "t": 2.7857,
+     "pos": 54,
+     "largo": 8
+    },
+    {
+     "texto": "muy",
+     "t": 3.0714,
+     "pos": 64,
+     "largo": 3
+    },
+    {
+     "texto": "cortas",
+     "t": 3.5357,
+     "pos": 68,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Cuerpo largo como de gusano y las ocho patas juntas adelante muy cortas."
+  },
+  {
+   "id": "n7",
+   "rate": 2,
+   "texto": "Cuerpo largo, como de gusano, y las ocho patas juntas adelante, muy cortas.",
+   "hueco": null,
+   "total": 3.6369,
+   "inicio": 0.015,
+   "voz": 3.575,
+   "sobra": -3.575,
+   "archivo": "rate-2/n7.wav",
+   "palabras": [
+    {
+     "texto": "Cuerpo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 6
+    },
+    {
+     "texto": "largo",
+     "t": 0.24,
+     "pos": 7,
+     "largo": 5
+    },
+    {
+     "texto": "como",
+     "t": 0.448,
+     "pos": 14,
+     "largo": 4
+    },
+    {
+     "texto": "de",
+     "t": 0.608,
+     "pos": 19,
+     "largo": 2
+    },
+    {
+     "texto": "gusano",
+     "t": 0.704,
+     "pos": 22,
+     "largo": 6
+    },
+    {
+     "texto": "y",
+     "t": 1.04,
+     "pos": 30,
+     "largo": 1
+    },
+    {
+     "texto": "las",
+     "t": 1.392,
+     "pos": 32,
+     "largo": 3
+    },
+    {
+     "texto": "ocho",
+     "t": 1.568,
+     "pos": 36,
+     "largo": 4
+    },
+    {
+     "texto": "patas",
+     "t": 1.952,
+     "pos": 41,
+     "largo": 5
+    },
+    {
+     "texto": "juntas",
+     "t": 2.192,
+     "pos": 47,
+     "largo": 6
+    },
+    {
+     "texto": "adelante",
+     "t": 2.496,
+     "pos": 54,
+     "largo": 8
+    },
+    {
+     "texto": "muy",
+     "t": 2.752,
+     "pos": 64,
+     "largo": 3
+    },
+    {
+     "texto": "cortas",
+     "t": 3.168,
+     "pos": 68,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Cuerpo largo como de gusano y las ocho patas juntas adelante muy cortas."
+  },
+  {
+   "id": "n8",
+   "rate": 0,
+   "texto": "Viven de cabeza dentro del poro, junto a la raíz del pelo… y comen la grasa que suelta tu piel.",
+   "hueco": null,
+   "total": 5.76,
+   "inicio": 0.015,
+   "voz": 5.68,
+   "sobra": -5.68,
+   "archivo": "rate-0/n8.wav",
+   "palabras": [
+    {
+     "texto": "Viven",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.3,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "cabeza",
+     "t": 0.4,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "dentro",
+     "t": 0.76,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "del",
+     "t": 1.08,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "poro",
+     "t": 1.32,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "junto",
+     "t": 1.7,
+     "pos": 33,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 2.2,
+     "pos": 39,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 2.36,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "raíz",
+     "t": 2.44,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "del",
+     "t": 2.74,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "pelo",
+     "t": 2.9,
+     "pos": 53,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 3.22,
+     "pos": 59,
+     "largo": 1
+    },
+    {
+     "texto": "comen",
+     "t": 3.78,
+     "pos": 61,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 4.08,
+     "pos": 67,
+     "largo": 2
+    },
+    {
+     "texto": "grasa",
+     "t": 4.24,
+     "pos": 70,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 4.56,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "suelta",
+     "t": 4.76,
+     "pos": 80,
+     "largo": 6
+    },
+    {
+     "texto": "tu",
+     "t": 5.18,
+     "pos": 87,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 5.36,
+     "pos": 90,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Viven de cabeza dentro del poro junto a la raíz del pelo y comen la grasa que suelta tu piel."
+  },
+  {
+   "id": "n8",
+   "rate": 1,
+   "texto": "Viven de cabeza dentro del poro, junto a la raíz del pelo… y comen la grasa que suelta tu piel.",
+   "hueco": null,
+   "total": 5.1515,
+   "inicio": 0.01,
+   "voz": 5.08,
+   "sobra": -5.08,
+   "archivo": "rate-1/n8.wav",
+   "palabras": [
+    {
+     "texto": "Viven",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.2679,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "cabeza",
+     "t": 0.3571,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "dentro",
+     "t": 0.6786,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "del",
+     "t": 0.9643,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "poro",
+     "t": 1.1786,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "junto",
+     "t": 1.5179,
+     "pos": 33,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 1.9643,
+     "pos": 39,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 2.1071,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "raíz",
+     "t": 2.1786,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "del",
+     "t": 2.4464,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "pelo",
+     "t": 2.5893,
+     "pos": 53,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 2.875,
+     "pos": 59,
+     "largo": 1
+    },
+    {
+     "texto": "comen",
+     "t": 3.375,
+     "pos": 61,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 3.6429,
+     "pos": 67,
+     "largo": 2
+    },
+    {
+     "texto": "grasa",
+     "t": 3.7857,
+     "pos": 70,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 4.0714,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "suelta",
+     "t": 4.25,
+     "pos": 80,
+     "largo": 6
+    },
+    {
+     "texto": "tu",
+     "t": 4.625,
+     "pos": 87,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 4.7857,
+     "pos": 90,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Viven de cabeza dentro del poro junto a la raíz del pelo y comen la grasa que suelta tu piel."
+  },
+  {
+   "id": "n8",
+   "rate": 2,
+   "texto": "Viven de cabeza dentro del poro, junto a la raíz del pelo… y comen la grasa que suelta tu piel.",
+   "hueco": null,
+   "total": 4.6165,
+   "inicio": 0.01,
+   "voz": 4.545,
+   "sobra": -4.545,
+   "archivo": "rate-2/n8.wav",
+   "palabras": [
+    {
+     "texto": "Viven",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "de",
+     "t": 0.24,
+     "pos": 6,
+     "largo": 2
+    },
+    {
+     "texto": "cabeza",
+     "t": 0.32,
+     "pos": 9,
+     "largo": 6
+    },
+    {
+     "texto": "dentro",
+     "t": 0.608,
+     "pos": 16,
+     "largo": 6
+    },
+    {
+     "texto": "del",
+     "t": 0.864,
+     "pos": 23,
+     "largo": 3
+    },
+    {
+     "texto": "poro",
+     "t": 1.056,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "junto",
+     "t": 1.36,
+     "pos": 33,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 1.76,
+     "pos": 39,
+     "largo": 1
+    },
+    {
+     "texto": "la",
+     "t": 1.888,
+     "pos": 41,
+     "largo": 2
+    },
+    {
+     "texto": "raíz",
+     "t": 1.952,
+     "pos": 44,
+     "largo": 4
+    },
+    {
+     "texto": "del",
+     "t": 2.192,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "pelo",
+     "t": 2.32,
+     "pos": 53,
+     "largo": 4
+    },
+    {
+     "texto": "y",
+     "t": 2.576,
+     "pos": 59,
+     "largo": 1
+    },
+    {
+     "texto": "comen",
+     "t": 3.024,
+     "pos": 61,
+     "largo": 5
+    },
+    {
+     "texto": "la",
+     "t": 3.264,
+     "pos": 67,
+     "largo": 2
+    },
+    {
+     "texto": "grasa",
+     "t": 3.392,
+     "pos": 70,
+     "largo": 5
+    },
+    {
+     "texto": "que",
+     "t": 3.648,
+     "pos": 76,
+     "largo": 3
+    },
+    {
+     "texto": "suelta",
+     "t": 3.808,
+     "pos": 80,
+     "largo": 6
+    },
+    {
+     "texto": "tu",
+     "t": 4.144,
+     "pos": 87,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 4.288,
+     "pos": 90,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Viven de cabeza dentro del poro junto a la raíz del pelo y comen la grasa que suelta tu piel."
+  },
+  {
+   "id": "n9",
+   "rate": 0,
+   "texto": "De día no se mueven. De noche salen a caminar por tu cara, a buscar pareja.",
+   "hueco": null,
+   "total": 4.985,
+   "inicio": 0.03,
+   "voz": 4.935,
+   "sobra": -4.935,
+   "archivo": "rate-0/n9.wav",
+   "palabras": [
+    {
+     "texto": "De",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "día",
+     "t": 0.36,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 0.62,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.98,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "mueven",
+     "t": 1.14,
+     "pos": 13,
+     "largo": 6
+    },
+    {
+     "texto": "De",
+     "t": 1.8,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "noche",
+     "t": 2.18,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "salen",
+     "t": 2.48,
+     "pos": 30,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 2.86,
+     "pos": 36,
+     "largo": 1
+    },
+    {
+     "texto": "caminar",
+     "t": 2.94,
+     "pos": 38,
+     "largo": 7
+    },
+    {
+     "texto": "por",
+     "t": 3.3,
+     "pos": 46,
+     "largo": 3
+    },
+    {
+     "texto": "tu",
+     "t": 3.48,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "cara",
+     "t": 3.62,
+     "pos": 53,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 3.84,
+     "pos": 59,
+     "largo": 1
+    },
+    {
+     "texto": "buscar",
+     "t": 4.16,
+     "pos": 61,
+     "largo": 6
+    },
+    {
+     "texto": "pareja",
+     "t": 4.48,
+     "pos": 68,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "De día no se mueven, de noche salen a caminar por tu cara a buscar pareja."
+  },
+  {
+   "id": "n9",
+   "rate": 1,
+   "texto": "De día no se mueven. De noche salen a caminar por tu cara, a buscar pareja.",
+   "hueco": null,
+   "total": 4.4508,
+   "inicio": 0.03,
+   "voz": 4.415,
+   "sobra": -4.415,
+   "archivo": "rate-1/n9.wav",
+   "palabras": [
+    {
+     "texto": "De",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "día",
+     "t": 0.3214,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 0.5536,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.875,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "mueven",
+     "t": 1.0179,
+     "pos": 13,
+     "largo": 6
+    },
+    {
+     "texto": "De",
+     "t": 1.6071,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "noche",
+     "t": 1.9464,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "salen",
+     "t": 2.2143,
+     "pos": 30,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 2.5536,
+     "pos": 36,
+     "largo": 1
+    },
+    {
+     "texto": "caminar",
+     "t": 2.625,
+     "pos": 38,
+     "largo": 7
+    },
+    {
+     "texto": "por",
+     "t": 2.9464,
+     "pos": 46,
+     "largo": 3
+    },
+    {
+     "texto": "tu",
+     "t": 3.1071,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "cara",
+     "t": 3.2321,
+     "pos": 53,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 3.4286,
+     "pos": 59,
+     "largo": 1
+    },
+    {
+     "texto": "buscar",
+     "t": 3.7143,
+     "pos": 61,
+     "largo": 6
+    },
+    {
+     "texto": "pareja",
+     "t": 4.0,
+     "pos": 68,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "De día no se mueven, de noche salen a caminar por tu cara a buscar pareja."
+  },
+  {
+   "id": "n9",
+   "rate": 2,
+   "texto": "De día no se mueven. De noche salen a caminar por tu cara, a buscar pareja.",
+   "hueco": null,
+   "total": 3.9935,
+   "inicio": 0.03,
+   "voz": 3.95,
+   "sobra": -3.95,
+   "archivo": "rate-2/n9.wav",
+   "palabras": [
+    {
+     "texto": "De",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "día",
+     "t": 0.288,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 0.496,
+     "pos": 7,
+     "largo": 2
+    },
+    {
+     "texto": "se",
+     "t": 0.784,
+     "pos": 10,
+     "largo": 2
+    },
+    {
+     "texto": "mueven",
+     "t": 0.912,
+     "pos": 13,
+     "largo": 6
+    },
+    {
+     "texto": "De",
+     "t": 1.44,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "noche",
+     "t": 1.744,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "salen",
+     "t": 1.984,
+     "pos": 30,
+     "largo": 5
+    },
+    {
+     "texto": "a",
+     "t": 2.288,
+     "pos": 36,
+     "largo": 1
+    },
+    {
+     "texto": "caminar",
+     "t": 2.352,
+     "pos": 38,
+     "largo": 7
+    },
+    {
+     "texto": "por",
+     "t": 2.64,
+     "pos": 46,
+     "largo": 3
+    },
+    {
+     "texto": "tu",
+     "t": 2.784,
+     "pos": 50,
+     "largo": 2
+    },
+    {
+     "texto": "cara",
+     "t": 2.896,
+     "pos": 53,
+     "largo": 4
+    },
+    {
+     "texto": "a",
+     "t": 3.072,
+     "pos": 59,
+     "largo": 1
+    },
+    {
+     "texto": "buscar",
+     "t": 3.328,
+     "pos": 61,
+     "largo": 6
+    },
+    {
+     "texto": "pareja",
+     "t": 3.584,
+     "pos": 68,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "De día no se mueven, de noche salen a caminar por tu cara a buscar pareja."
+  },
+  {
+   "id": "n10",
+   "rate": 0,
+   "texto": "Y para aguantar toda la noche usan una sustancia que tu piel suelta al oscurecer.",
+   "hueco": null,
+   "total": 4.465,
+   "inicio": 0.03,
+   "voz": 4.285,
+   "sobra": -4.285,
+   "archivo": "rate-0/n10.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "para",
+     "t": 0.12,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "aguantar",
+     "t": 0.32,
+     "pos": 7,
+     "largo": 8
+    },
+    {
+     "texto": "toda",
+     "t": 0.84,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 1.06,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "noche",
+     "t": 1.24,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "usan",
+     "t": 1.52,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "una",
+     "t": 1.88,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "sustancia",
+     "t": 2.06,
+     "pos": 39,
+     "largo": 9
+    },
+    {
+     "texto": "que",
+     "t": 2.56,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "tu",
+     "t": 2.72,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 2.86,
+     "pos": 56,
+     "largo": 4
+    },
+    {
+     "texto": "suelta",
+     "t": 3.08,
+     "pos": 61,
+     "largo": 6
+    },
+    {
+     "texto": "al",
+     "t": 3.56,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "oscurecer",
+     "t": 3.7,
+     "pos": 71,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y para aguantar toda la noche usan una sustancia que tu piel suelta al oscurecer."
+  },
+  {
+   "id": "n10",
+   "rate": 1,
+   "texto": "Y para aguantar toda la noche usan una sustancia que tu piel suelta al oscurecer.",
+   "hueco": null,
+   "total": 3.9908,
+   "inicio": 0.015,
+   "voz": 3.85,
+   "sobra": -3.85,
+   "archivo": "rate-1/n10.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "para",
+     "t": 0.1071,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "aguantar",
+     "t": 0.2857,
+     "pos": 7,
+     "largo": 8
+    },
+    {
+     "texto": "toda",
+     "t": 0.75,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 0.9464,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "noche",
+     "t": 1.1071,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "usan",
+     "t": 1.3571,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "una",
+     "t": 1.6786,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "sustancia",
+     "t": 1.8393,
+     "pos": 39,
+     "largo": 9
+    },
+    {
+     "texto": "que",
+     "t": 2.2857,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "tu",
+     "t": 2.4286,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 2.5536,
+     "pos": 56,
+     "largo": 4
+    },
+    {
+     "texto": "suelta",
+     "t": 2.75,
+     "pos": 61,
+     "largo": 6
+    },
+    {
+     "texto": "al",
+     "t": 3.1786,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "oscurecer",
+     "t": 3.3036,
+     "pos": 71,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y para aguantar toda la noche usan una sustancia que tu piel suelta al oscurecer."
+  },
+  {
+   "id": "n10",
+   "rate": 2,
+   "texto": "Y para aguantar toda la noche usan una sustancia que tu piel suelta al oscurecer.",
+   "hueco": null,
+   "total": 3.5742,
+   "inicio": 0.015,
+   "voz": 3.45,
+   "sobra": -3.45,
+   "archivo": "rate-2/n10.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "para",
+     "t": 0.096,
+     "pos": 2,
+     "largo": 4
+    },
+    {
+     "texto": "aguantar",
+     "t": 0.256,
+     "pos": 7,
+     "largo": 8
+    },
+    {
+     "texto": "toda",
+     "t": 0.672,
+     "pos": 16,
+     "largo": 4
+    },
+    {
+     "texto": "la",
+     "t": 0.848,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "noche",
+     "t": 0.992,
+     "pos": 24,
+     "largo": 5
+    },
+    {
+     "texto": "usan",
+     "t": 1.216,
+     "pos": 30,
+     "largo": 4
+    },
+    {
+     "texto": "una",
+     "t": 1.504,
+     "pos": 35,
+     "largo": 3
+    },
+    {
+     "texto": "sustancia",
+     "t": 1.648,
+     "pos": 39,
+     "largo": 9
+    },
+    {
+     "texto": "que",
+     "t": 2.048,
+     "pos": 49,
+     "largo": 3
+    },
+    {
+     "texto": "tu",
+     "t": 2.176,
+     "pos": 53,
+     "largo": 2
+    },
+    {
+     "texto": "piel",
+     "t": 2.288,
+     "pos": 56,
+     "largo": 4
+    },
+    {
+     "texto": "suelta",
+     "t": 2.464,
+     "pos": 61,
+     "largo": 6
+    },
+    {
+     "texto": "al",
+     "t": 2.848,
+     "pos": 68,
+     "largo": 2
+    },
+    {
+     "texto": "oscurecer",
+     "t": 2.96,
+     "pos": 71,
+     "largo": 9
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Y para aguantar toda la noche usan una sustancia que tu piel suelta al oscurecer."
+  },
+  {
+   "id": "n11",
+   "rate": 0,
+   "texto": "Viven unas dos semanas.",
+   "hueco": null,
+   "total": 1.44,
+   "inicio": 0.025,
+   "voz": 1.34,
+   "sobra": -1.34,
+   "archivo": "rate-0/n11.wav",
+   "palabras": [
+    {
+     "texto": "Viven",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "unas",
+     "t": 0.34,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "dos",
+     "t": 0.58,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "semanas",
+     "t": 0.78,
+     "pos": 15,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Viven unas dos semanas."
+  },
+  {
+   "id": "n11",
+   "rate": 1,
+   "texto": "Viven unas dos semanas.",
+   "hueco": null,
+   "total": 1.2651,
+   "inicio": 0.015,
+   "voz": 1.215,
+   "sobra": -1.215,
+   "archivo": "rate-1/n11.wav",
+   "palabras": [
+    {
+     "texto": "Viven",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "unas",
+     "t": 0.3036,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "dos",
+     "t": 0.5179,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "semanas",
+     "t": 0.6964,
+     "pos": 15,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Viven unas dos semanas."
+  },
+  {
+   "id": "n11",
+   "rate": 2,
+   "texto": "Viven unas dos semanas.",
+   "hueco": null,
+   "total": 1.1404,
+   "inicio": 0.01,
+   "voz": 1.095,
+   "sobra": -1.095,
+   "archivo": "rate-2/n11.wav",
+   "palabras": [
+    {
+     "texto": "Viven",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 5
+    },
+    {
+     "texto": "unas",
+     "t": 0.272,
+     "pos": 6,
+     "largo": 4
+    },
+    {
+     "texto": "dos",
+     "t": 0.464,
+     "pos": 11,
+     "largo": 3
+    },
+    {
+     "texto": "semanas",
+     "t": 0.624,
+     "pos": 15,
+     "largo": 7
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Viven unas dos semanas."
+  },
+  {
+   "id": "n12",
+   "rate": 0,
+   "texto": "Por años se dijo que no tenían ano: que guardaban todos sus desechos y los soltaban de golpe al morir.",
+   "hueco": null,
+   "total": 5.645,
+   "inicio": 0.03,
+   "voz": 5.465,
+   "sobra": -5.465,
+   "archivo": "rate-0/n12.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "años",
+     "t": 0.14,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 0.36,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "dijo",
+     "t": 0.5,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.7,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 0.86,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "tenían",
+     "t": 1.0,
+     "pos": 24,
+     "largo": 6
+    },
+    {
+     "texto": "ano",
+     "t": 1.3,
+     "pos": 31,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.76,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "guardaban",
+     "t": 2.16,
+     "pos": 40,
+     "largo": 9
+    },
+    {
+     "texto": "todos",
+     "t": 2.64,
+     "pos": 50,
+     "largo": 5
+    },
+    {
+     "texto": "sus",
+     "t": 2.92,
+     "pos": 56,
+     "largo": 3
+    },
+    {
+     "texto": "desechos",
+     "t": 3.16,
+     "pos": 60,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 3.7,
+     "pos": 69,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 3.9,
+     "pos": 71,
+     "largo": 3
+    },
+    {
+     "texto": "soltaban",
+     "t": 4.08,
+     "pos": 75,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 4.56,
+     "pos": 84,
+     "largo": 2
+    },
+    {
+     "texto": "golpe",
+     "t": 4.68,
+     "pos": 87,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 4.96,
+     "pos": 93,
+     "largo": 2
+    },
+    {
+     "texto": "morir",
+     "t": 5.12,
+     "pos": 96,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Por años se dijo que no tenían anón, que guardaban todos sus desechos y los soltaban de golpe al morir."
+  },
+  {
+   "id": "n12",
+   "rate": 1,
+   "texto": "Por años se dijo que no tenían ano: que guardaban todos sus desechos y los soltaban de golpe al morir.",
+   "hueco": null,
+   "total": 5.04,
+   "inicio": 0.01,
+   "voz": 4.91,
+   "sobra": -4.91,
+   "archivo": "rate-1/n12.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "años",
+     "t": 0.125,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 0.3214,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "dijo",
+     "t": 0.4464,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.625,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 0.7679,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "tenían",
+     "t": 0.8929,
+     "pos": 24,
+     "largo": 6
+    },
+    {
+     "texto": "ano",
+     "t": 1.1607,
+     "pos": 31,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.5714,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "guardaban",
+     "t": 1.9286,
+     "pos": 40,
+     "largo": 9
+    },
+    {
+     "texto": "todos",
+     "t": 2.3571,
+     "pos": 50,
+     "largo": 5
+    },
+    {
+     "texto": "sus",
+     "t": 2.6071,
+     "pos": 56,
+     "largo": 3
+    },
+    {
+     "texto": "desechos",
+     "t": 2.8214,
+     "pos": 60,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 3.3036,
+     "pos": 69,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 3.4821,
+     "pos": 71,
+     "largo": 3
+    },
+    {
+     "texto": "soltaban",
+     "t": 3.6429,
+     "pos": 75,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 4.0714,
+     "pos": 84,
+     "largo": 2
+    },
+    {
+     "texto": "golpe",
+     "t": 4.1786,
+     "pos": 87,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 4.4286,
+     "pos": 93,
+     "largo": 2
+    },
+    {
+     "texto": "morir",
+     "t": 4.5714,
+     "pos": 96,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Por años se dijo que no tenían anón, que guardaban todos sus desechos y los soltaban de golpe al morir."
+  },
+  {
+   "id": "n12",
+   "rate": 2,
+   "texto": "Por años se dijo que no tenían ano: que guardaban todos sus desechos y los soltaban de golpe al morir.",
+   "hueco": null,
+   "total": 4.5026,
+   "inicio": 0.01,
+   "voz": 4.39,
+   "sobra": -4.39,
+   "archivo": "rate-2/n12.wav",
+   "palabras": [
+    {
+     "texto": "Por",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "años",
+     "t": 0.112,
+     "pos": 4,
+     "largo": 4
+    },
+    {
+     "texto": "se",
+     "t": 0.288,
+     "pos": 9,
+     "largo": 2
+    },
+    {
+     "texto": "dijo",
+     "t": 0.4,
+     "pos": 12,
+     "largo": 4
+    },
+    {
+     "texto": "que",
+     "t": 0.56,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "no",
+     "t": 0.688,
+     "pos": 21,
+     "largo": 2
+    },
+    {
+     "texto": "tenían",
+     "t": 0.8,
+     "pos": 24,
+     "largo": 6
+    },
+    {
+     "texto": "ano",
+     "t": 1.04,
+     "pos": 31,
+     "largo": 3
+    },
+    {
+     "texto": "que",
+     "t": 1.408,
+     "pos": 36,
+     "largo": 3
+    },
+    {
+     "texto": "guardaban",
+     "t": 1.728,
+     "pos": 40,
+     "largo": 9
+    },
+    {
+     "texto": "todos",
+     "t": 2.112,
+     "pos": 50,
+     "largo": 5
+    },
+    {
+     "texto": "sus",
+     "t": 2.336,
+     "pos": 56,
+     "largo": 3
+    },
+    {
+     "texto": "desechos",
+     "t": 2.528,
+     "pos": 60,
+     "largo": 8
+    },
+    {
+     "texto": "y",
+     "t": 2.96,
+     "pos": 69,
+     "largo": 1
+    },
+    {
+     "texto": "los",
+     "t": 3.12,
+     "pos": 71,
+     "largo": 3
+    },
+    {
+     "texto": "soltaban",
+     "t": 3.264,
+     "pos": 75,
+     "largo": 8
+    },
+    {
+     "texto": "de",
+     "t": 3.648,
+     "pos": 84,
+     "largo": 2
+    },
+    {
+     "texto": "golpe",
+     "t": 3.744,
+     "pos": 87,
+     "largo": 5
+    },
+    {
+     "texto": "al",
+     "t": 3.968,
+     "pos": 93,
+     "largo": 2
+    },
+    {
+     "texto": "morir",
+     "t": 4.096,
+     "pos": 96,
+     "largo": 5
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Por años se dijo que no tenían anón, que guardaban todos sus desechos y los soltaban de golpe al morir."
+  },
+  {
+   "id": "n13",
+   "rate": 0,
+   "texto": "En dos mil veintidós los revisaron mejor. Sí tienen.",
+   "hueco": null,
+   "total": 3.335,
+   "inicio": 0.03,
+   "voz": 3.235,
+   "sobra": -3.235,
+   "archivo": "rate-0/n13.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.03,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "dos",
+     "t": 0.2203,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "mil",
+     "t": 0.474,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "veintidós",
+     "t": 0.7277,
+     "pos": 11,
+     "largo": 9
+    },
+    {
+     "texto": "los",
+     "t": 1.3621,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "revisaron",
+     "t": 1.6158,
+     "pos": 25,
+     "largo": 9
+    },
+    {
+     "texto": "mejor",
+     "t": 2.2501,
+     "pos": 35,
+     "largo": 5
+    },
+    {
+     "texto": "Sí",
+     "t": 2.6307,
+     "pos": 42,
+     "largo": 2
+    },
+    {
+     "texto": "tienen",
+     "t": 2.821,
+     "pos": 45,
+     "largo": 6
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "En 2022 los revisaron mejor. Sí tienen."
+  },
+  {
+   "id": "n13",
+   "rate": 1,
+   "texto": "En dos mil veintidós los revisaron mejor. Sí tienen.",
+   "hueco": null,
+   "total": 2.9578,
+   "inicio": 0.015,
+   "voz": 2.905,
+   "sobra": -2.905,
+   "archivo": "rate-1/n13.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.0268,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "dos",
+     "t": 0.1967,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "mil",
+     "t": 0.4232,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "veintidós",
+     "t": 0.6497,
+     "pos": 11,
+     "largo": 9
+    },
+    {
+     "texto": "los",
+     "t": 1.2162,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "revisaron",
+     "t": 1.4427,
+     "pos": 25,
+     "largo": 9
+    },
+    {
+     "texto": "mejor",
+     "t": 2.009,
+     "pos": 35,
+     "largo": 5
+    },
+    {
+     "texto": "Sí",
+     "t": 2.3488,
+     "pos": 42,
+     "largo": 2
+    },
+    {
+     "texto": "tienen",
+     "t": 2.5187,
+     "pos": 45,
+     "largo": 6
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "En 2022 los revisaron mejor. Sí tienen."
+  },
+  {
+   "id": "n13",
+   "rate": 2,
+   "texto": "En dos mil veintidós los revisaron mejor. Sí tienen.",
+   "hueco": null,
+   "total": 2.6418,
+   "inicio": 0.015,
+   "voz": 2.6,
+   "sobra": -2.6,
+   "archivo": "rate-2/n13.wav",
+   "palabras": [
+    {
+     "texto": "En",
+     "t": 0.024,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "dos",
+     "t": 0.1762,
+     "pos": 3,
+     "largo": 3
+    },
+    {
+     "texto": "mil",
+     "t": 0.3792,
+     "pos": 7,
+     "largo": 3
+    },
+    {
+     "texto": "veintidós",
+     "t": 0.5822,
+     "pos": 11,
+     "largo": 9
+    },
+    {
+     "texto": "los",
+     "t": 1.0897,
+     "pos": 21,
+     "largo": 3
+    },
+    {
+     "texto": "revisaron",
+     "t": 1.2926,
+     "pos": 25,
+     "largo": 9
+    },
+    {
+     "texto": "mejor",
+     "t": 1.8001,
+     "pos": 35,
+     "largo": 5
+    },
+    {
+     "texto": "Sí",
+     "t": 2.1046,
+     "pos": 42,
+     "largo": 2
+    },
+    {
+     "texto": "tienen",
+     "t": 2.2568,
+     "pos": 45,
+     "largo": 6
+    }
+   ],
+   "tiempos": "estimado",
+   "oido": "En 2022 los revisaron mejor. Sí tienen."
+  },
+  {
+   "id": "n14",
+   "rate": 0,
+   "texto": "¿Y quién los tiene? Casi todos. Un estudio buscó su rastro en diecinueve adultos… y lo encontró en los diecinueve.",
+   "hueco": null,
+   "total": 7.355,
+   "inicio": 0.03,
+   "voz": 7.275,
+   "sobra": -7.275,
+   "archivo": "rate-0/n14.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "quién",
+     "t": 0.14,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "los",
+     "t": 0.32,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "tiene",
+     "t": 0.48,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "Casi",
+     "t": 1.04,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "todos",
+     "t": 1.6,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "Un",
+     "t": 2.8,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "estudio",
+     "t": 2.92,
+     "pos": 35,
+     "largo": 7
+    },
+    {
+     "texto": "buscó",
+     "t": 3.24,
+     "pos": 43,
+     "largo": 5
+    },
+    {
+     "texto": "su",
+     "t": 3.54,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "rastro",
+     "t": 3.7,
+     "pos": 52,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 4.04,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "diecinueve",
+     "t": 4.2,
+     "pos": 62,
+     "largo": 10
+    },
+    {
+     "texto": "adultos",
+     "t": 4.62,
+     "pos": 73,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 5.32,
+     "pos": 82,
+     "largo": 1
+    },
+    {
+     "texto": "lo",
+     "t": 5.78,
+     "pos": 84,
+     "largo": 2
+    },
+    {
+     "texto": "encontró",
+     "t": 5.92,
+     "pos": 87,
+     "largo": 8
+    },
+    {
+     "texto": "en",
+     "t": 6.36,
+     "pos": 96,
+     "largo": 2
+    },
+    {
+     "texto": "los",
+     "t": 6.52,
+     "pos": 99,
+     "largo": 3
+    },
+    {
+     "texto": "diecinueve",
+     "t": 6.68,
+     "pos": 103,
+     "largo": 10
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Y quién los tiene? ¡Casi todos! Un estudio buscó su rastro en 19 adultos y lo encontró en los 19."
+  },
+  {
+   "id": "n14",
+   "rate": 1,
+   "texto": "¿Y quién los tiene? Casi todos. Un estudio buscó su rastro en diecinueve adultos… y lo encontró en los diecinueve.",
+   "hueco": null,
+   "total": 6.5516,
+   "inicio": 0.015,
+   "voz": 6.52,
+   "sobra": -6.52,
+   "archivo": "rate-1/n14.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "quién",
+     "t": 0.125,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "los",
+     "t": 0.2857,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "tiene",
+     "t": 0.4286,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "Casi",
+     "t": 0.9286,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "todos",
+     "t": 1.4286,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "Un",
+     "t": 2.5,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "estudio",
+     "t": 2.6071,
+     "pos": 35,
+     "largo": 7
+    },
+    {
+     "texto": "buscó",
+     "t": 2.8929,
+     "pos": 43,
+     "largo": 5
+    },
+    {
+     "texto": "su",
+     "t": 3.1607,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "rastro",
+     "t": 3.3036,
+     "pos": 52,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 3.6071,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "diecinueve",
+     "t": 3.75,
+     "pos": 62,
+     "largo": 10
+    },
+    {
+     "texto": "adultos",
+     "t": 4.125,
+     "pos": 73,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 4.75,
+     "pos": 82,
+     "largo": 1
+    },
+    {
+     "texto": "lo",
+     "t": 5.1607,
+     "pos": 84,
+     "largo": 2
+    },
+    {
+     "texto": "encontró",
+     "t": 5.2857,
+     "pos": 87,
+     "largo": 8
+    },
+    {
+     "texto": "en",
+     "t": 5.6786,
+     "pos": 96,
+     "largo": 2
+    },
+    {
+     "texto": "los",
+     "t": 5.8214,
+     "pos": 99,
+     "largo": 3
+    },
+    {
+     "texto": "diecinueve",
+     "t": 5.9643,
+     "pos": 103,
+     "largo": 10
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Y quién los tiene? ¡Casi todos! Un estudio buscó su rastro en 19 adultos y lo encontró en los 19."
+  },
+  {
+   "id": "n14",
+   "rate": 2,
+   "texto": "¿Y quién los tiene? Casi todos. Un estudio buscó su rastro en diecinueve adultos… y lo encontró en los diecinueve.",
+   "hueco": null,
+   "total": 5.868,
+   "inicio": 0.01,
+   "voz": 5.845,
+   "sobra": -5.845,
+   "archivo": "rate-2/n14.wav",
+   "palabras": [
+    {
+     "texto": "Y",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 1
+    },
+    {
+     "texto": "quién",
+     "t": 0.112,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "los",
+     "t": 0.256,
+     "pos": 9,
+     "largo": 3
+    },
+    {
+     "texto": "tiene",
+     "t": 0.384,
+     "pos": 13,
+     "largo": 5
+    },
+    {
+     "texto": "Casi",
+     "t": 0.832,
+     "pos": 20,
+     "largo": 4
+    },
+    {
+     "texto": "todos",
+     "t": 1.28,
+     "pos": 25,
+     "largo": 5
+    },
+    {
+     "texto": "Un",
+     "t": 2.24,
+     "pos": 32,
+     "largo": 2
+    },
+    {
+     "texto": "estudio",
+     "t": 2.336,
+     "pos": 35,
+     "largo": 7
+    },
+    {
+     "texto": "buscó",
+     "t": 2.592,
+     "pos": 43,
+     "largo": 5
+    },
+    {
+     "texto": "su",
+     "t": 2.832,
+     "pos": 49,
+     "largo": 2
+    },
+    {
+     "texto": "rastro",
+     "t": 2.96,
+     "pos": 52,
+     "largo": 6
+    },
+    {
+     "texto": "en",
+     "t": 3.232,
+     "pos": 59,
+     "largo": 2
+    },
+    {
+     "texto": "diecinueve",
+     "t": 3.36,
+     "pos": 62,
+     "largo": 10
+    },
+    {
+     "texto": "adultos",
+     "t": 3.696,
+     "pos": 73,
+     "largo": 7
+    },
+    {
+     "texto": "y",
+     "t": 4.256,
+     "pos": 82,
+     "largo": 1
+    },
+    {
+     "texto": "lo",
+     "t": 4.624,
+     "pos": 84,
+     "largo": 2
+    },
+    {
+     "texto": "encontró",
+     "t": 4.736,
+     "pos": 87,
+     "largo": 8
+    },
+    {
+     "texto": "en",
+     "t": 5.088,
+     "pos": 96,
+     "largo": 2
+    },
+    {
+     "texto": "los",
+     "t": 5.216,
+     "pos": 99,
+     "largo": 3
+    },
+    {
+     "texto": "diecinueve",
+     "t": 5.344,
+     "pos": 103,
+     "largo": 10
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "¿Y quién los tiene? ¡Casi todos! Un estudio buscó su rastro en 19 adultos y lo encontró en los 19."
+  },
+  {
+   "id": "n15",
+   "rate": 0,
+   "texto": "Los bebés nacen sin ellos. Los agarran de quien los abraza.",
+   "hueco": null,
+   "total": 3.755,
+   "inicio": 0.03,
+   "voz": 3.7,
+   "sobra": -3.7,
+   "archivo": "rate-0/n15.wav",
+   "palabras": [
+    {
+     "texto": "Los",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "bebés",
+     "t": 0.2,
+     "pos": 4,
+     "largo": 5
+    },
+    {
+     "texto": "nacen",
+     "t": 0.54,
+     "pos": 10,
+     "largo": 5
+    },
+    {
+     "texto": "sin",
+     "t": 1.04,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "ellos",
+     "t": 1.22,
+     "pos": 20,
+     "largo": 5
+    },
+    {
+     "texto": "Los",
+     "t": 1.78,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "agarran",
+     "t": 2.24,
+     "pos": 31,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 2.7,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "quien",
+     "t": 2.84,
+     "pos": 42,
+     "largo": 5
+    },
+    {
+     "texto": "los",
+     "t": 3.02,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "abraza",
+     "t": 3.26,
+     "pos": 52,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Los bebés nacen sin ellos, los agarran de quien los abraza."
+  },
+  {
+   "id": "n15",
+   "rate": 1,
+   "texto": "Los bebés nacen sin ellos. Los agarran de quien los abraza.",
+   "hueco": null,
+   "total": 3.3638,
+   "inicio": 0.015,
+   "voz": 3.325,
+   "sobra": -3.325,
+   "archivo": "rate-1/n15.wav",
+   "palabras": [
+    {
+     "texto": "Los",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "bebés",
+     "t": 0.1786,
+     "pos": 4,
+     "largo": 5
+    },
+    {
+     "texto": "nacen",
+     "t": 0.4821,
+     "pos": 10,
+     "largo": 5
+    },
+    {
+     "texto": "sin",
+     "t": 0.9286,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "ellos",
+     "t": 1.0893,
+     "pos": 20,
+     "largo": 5
+    },
+    {
+     "texto": "Los",
+     "t": 1.5893,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "agarran",
+     "t": 2.0,
+     "pos": 31,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 2.4107,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "quien",
+     "t": 2.5357,
+     "pos": 42,
+     "largo": 5
+    },
+    {
+     "texto": "los",
+     "t": 2.6964,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "abraza",
+     "t": 2.9107,
+     "pos": 52,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Los bebés nacen sin ellos, los agarran de quien los abraza."
+  },
+  {
+   "id": "n15",
+   "rate": 2,
+   "texto": "Los bebés nacen sin ellos. Los agarran de quien los abraza.",
+   "hueco": null,
+   "total": 3.0091,
+   "inicio": 0.015,
+   "voz": 2.985,
+   "sobra": -2.985,
+   "archivo": "rate-2/n15.wav",
+   "palabras": [
+    {
+     "texto": "Los",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 3
+    },
+    {
+     "texto": "bebés",
+     "t": 0.16,
+     "pos": 4,
+     "largo": 5
+    },
+    {
+     "texto": "nacen",
+     "t": 0.432,
+     "pos": 10,
+     "largo": 5
+    },
+    {
+     "texto": "sin",
+     "t": 0.832,
+     "pos": 16,
+     "largo": 3
+    },
+    {
+     "texto": "ellos",
+     "t": 0.976,
+     "pos": 20,
+     "largo": 5
+    },
+    {
+     "texto": "Los",
+     "t": 1.424,
+     "pos": 27,
+     "largo": 3
+    },
+    {
+     "texto": "agarran",
+     "t": 1.792,
+     "pos": 31,
+     "largo": 7
+    },
+    {
+     "texto": "de",
+     "t": 2.16,
+     "pos": 39,
+     "largo": 2
+    },
+    {
+     "texto": "quien",
+     "t": 2.272,
+     "pos": 42,
+     "largo": 5
+    },
+    {
+     "texto": "los",
+     "t": 2.416,
+     "pos": 48,
+     "largo": 3
+    },
+    {
+     "texto": "abraza",
+     "t": 2.608,
+     "pos": 52,
+     "largo": 6
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Los bebés nacen sin ellos, los agarran de quien los abraza."
+  },
+  {
+   "id": "n16",
+   "rate": 0,
+   "texto": "También viven en las pestañas.",
+   "hueco": null,
+   "total": 1.68,
+   "inicio": 0.03,
+   "voz": 1.62,
+   "sobra": -1.62,
+   "archivo": "rate-0/n16.wav",
+   "palabras": [
+    {
+     "texto": "También",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "viven",
+     "t": 0.36,
+     "pos": 8,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 0.78,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 0.9,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "pestañas",
+     "t": 1.0,
+     "pos": 21,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "También viven en las pestañas."
+  },
+  {
+   "id": "n16",
+   "rate": 1,
+   "texto": "También viven en las pestañas.",
+   "hueco": null,
+   "total": 1.5112,
+   "inicio": 0.03,
+   "voz": 1.45,
+   "sobra": -1.45,
+   "archivo": "rate-1/n16.wav",
+   "palabras": [
+    {
+     "texto": "También",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "viven",
+     "t": 0.3214,
+     "pos": 8,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 0.6964,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 0.8036,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "pestañas",
+     "t": 0.8929,
+     "pos": 21,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "También viven en las pestañas."
+  },
+  {
+   "id": "n16",
+   "rate": 2,
+   "texto": "También viven en las pestañas.",
+   "hueco": null,
+   "total": 1.3482,
+   "inicio": 0.025,
+   "voz": 1.305,
+   "sobra": -1.305,
+   "archivo": "rate-2/n16.wav",
+   "palabras": [
+    {
+     "texto": "También",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 7
+    },
+    {
+     "texto": "viven",
+     "t": 0.288,
+     "pos": 8,
+     "largo": 5
+    },
+    {
+     "texto": "en",
+     "t": 0.624,
+     "pos": 14,
+     "largo": 2
+    },
+    {
+     "texto": "las",
+     "t": 0.72,
+     "pos": 17,
+     "largo": 3
+    },
+    {
+     "texto": "pestañas",
+     "t": 0.8,
+     "pos": 21,
+     "largo": 8
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "También viven en las pestañas."
+  },
+  {
+   "id": "n17",
+   "rate": 0,
+   "texto": "Lo bueno: casi nunca hacen nada. Solo dan lata cuando se juntan demasiados.",
+   "hueco": null,
+   "total": 4.44,
+   "inicio": 0.03,
+   "voz": 4.37,
+   "sobra": -4.37,
+   "archivo": "rate-0/n17.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "bueno",
+     "t": 0.16,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "casi",
+     "t": 0.7,
+     "pos": 10,
+     "largo": 4
+    },
+    {
+     "texto": "nunca",
+     "t": 1.1,
+     "pos": 15,
+     "largo": 5
+    },
+    {
+     "texto": "hacen",
+     "t": 1.44,
+     "pos": 21,
+     "largo": 5
+    },
+    {
+     "texto": "nada",
+     "t": 1.78,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "Solo",
+     "t": 2.3,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "dan",
+     "t": 2.52,
+     "pos": 38,
+     "largo": 3
+    },
+    {
+     "texto": "lata",
+     "t": 2.74,
+     "pos": 42,
+     "largo": 4
+    },
+    {
+     "texto": "cuando",
+     "t": 3.02,
+     "pos": 47,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 3.28,
+     "pos": 54,
+     "largo": 2
+    },
+    {
+     "texto": "juntan",
+     "t": 3.42,
+     "pos": 57,
+     "largo": 6
+    },
+    {
+     "texto": "demasiados",
+     "t": 3.74,
+     "pos": 64,
+     "largo": 10
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo bueno, casi nunca hacen nada, solo dan lata cuando se juntan demasiados."
+  },
+  {
+   "id": "n17",
+   "rate": 1,
+   "texto": "Lo bueno: casi nunca hacen nada. Solo dan lata cuando se juntan demasiados.",
+   "hueco": null,
+   "total": 3.9547,
+   "inicio": 0.015,
+   "voz": 3.925,
+   "sobra": -3.925,
+   "archivo": "rate-1/n17.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "bueno",
+     "t": 0.1429,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "casi",
+     "t": 0.625,
+     "pos": 10,
+     "largo": 4
+    },
+    {
+     "texto": "nunca",
+     "t": 0.9821,
+     "pos": 15,
+     "largo": 5
+    },
+    {
+     "texto": "hacen",
+     "t": 1.2857,
+     "pos": 21,
+     "largo": 5
+    },
+    {
+     "texto": "nada",
+     "t": 1.5893,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "Solo",
+     "t": 2.0536,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "dan",
+     "t": 2.25,
+     "pos": 38,
+     "largo": 3
+    },
+    {
+     "texto": "lata",
+     "t": 2.4464,
+     "pos": 42,
+     "largo": 4
+    },
+    {
+     "texto": "cuando",
+     "t": 2.6964,
+     "pos": 47,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 2.9286,
+     "pos": 54,
+     "largo": 2
+    },
+    {
+     "texto": "juntan",
+     "t": 3.0536,
+     "pos": 57,
+     "largo": 6
+    },
+    {
+     "texto": "demasiados",
+     "t": 3.3393,
+     "pos": 64,
+     "largo": 10
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo bueno, casi nunca hacen nada, solo dan lata cuando se juntan demasiados."
+  },
+  {
+   "id": "n17",
+   "rate": 2,
+   "texto": "Lo bueno: casi nunca hacen nada. Solo dan lata cuando se juntan demasiados.",
+   "hueco": null,
+   "total": 3.543,
+   "inicio": 0.01,
+   "voz": 3.52,
+   "sobra": -3.52,
+   "archivo": "rate-2/n17.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "bueno",
+     "t": 0.128,
+     "pos": 3,
+     "largo": 5
+    },
+    {
+     "texto": "casi",
+     "t": 0.56,
+     "pos": 10,
+     "largo": 4
+    },
+    {
+     "texto": "nunca",
+     "t": 0.88,
+     "pos": 15,
+     "largo": 5
+    },
+    {
+     "texto": "hacen",
+     "t": 1.152,
+     "pos": 21,
+     "largo": 5
+    },
+    {
+     "texto": "nada",
+     "t": 1.424,
+     "pos": 27,
+     "largo": 4
+    },
+    {
+     "texto": "Solo",
+     "t": 1.84,
+     "pos": 33,
+     "largo": 4
+    },
+    {
+     "texto": "dan",
+     "t": 2.016,
+     "pos": 38,
+     "largo": 3
+    },
+    {
+     "texto": "lata",
+     "t": 2.192,
+     "pos": 42,
+     "largo": 4
+    },
+    {
+     "texto": "cuando",
+     "t": 2.416,
+     "pos": 47,
+     "largo": 6
+    },
+    {
+     "texto": "se",
+     "t": 2.624,
+     "pos": 54,
+     "largo": 2
+    },
+    {
+     "texto": "juntan",
+     "t": 2.736,
+     "pos": 57,
+     "largo": 6
+    },
+    {
+     "texto": "demasiados",
+     "t": 2.992,
+     "pos": 64,
+     "largo": 10
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo bueno, casi nunca hacen nada, solo dan lata cuando se juntan demasiados."
+  },
+  {
+   "id": "n18",
+   "rate": 0,
+   "texto": "Lo malo: ahora Tilo lo sabe.",
+   "hueco": null,
+   "total": 2.08,
+   "inicio": 0.03,
+   "voz": 2.02,
+   "sobra": -2.02,
+   "archivo": "rate-0/n18.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "malo",
+     "t": 0.14,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "ahora",
+     "t": 0.68,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "Tilo",
+     "t": 1.12,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "lo",
+     "t": 1.44,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "sabe",
+     "t": 1.58,
+     "pos": 23,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo malo, ahora Tilo lo sabe."
+  },
+  {
+   "id": "n18",
+   "rate": 1,
+   "texto": "Lo malo: ahora Tilo lo sabe.",
+   "hueco": null,
+   "total": 1.8593,
+   "inicio": 0.03,
+   "voz": 1.805,
+   "sobra": -1.805,
+   "archivo": "rate-1/n18.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "malo",
+     "t": 0.125,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "ahora",
+     "t": 0.6071,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "Tilo",
+     "t": 1.0,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "lo",
+     "t": 1.2857,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "sabe",
+     "t": 1.4107,
+     "pos": 23,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo malo, ahora Tilo lo sabe."
+  },
+  {
+   "id": "n18",
+   "rate": 2,
+   "texto": "Lo malo: ahora Tilo lo sabe.",
+   "hueco": null,
+   "total": 1.6643,
+   "inicio": 0.015,
+   "voz": 1.63,
+   "sobra": -1.63,
+   "archivo": "rate-2/n18.wav",
+   "palabras": [
+    {
+     "texto": "Lo",
+     "t": 0.0,
+     "pos": 0,
+     "largo": 2
+    },
+    {
+     "texto": "malo",
+     "t": 0.112,
+     "pos": 3,
+     "largo": 4
+    },
+    {
+     "texto": "ahora",
+     "t": 0.544,
+     "pos": 9,
+     "largo": 5
+    },
+    {
+     "texto": "Tilo",
+     "t": 0.896,
+     "pos": 15,
+     "largo": 4
+    },
+    {
+     "texto": "lo",
+     "t": 1.152,
+     "pos": 20,
+     "largo": 2
+    },
+    {
+     "texto": "sabe",
+     "t": 1.264,
+     "pos": 23,
+     "largo": 4
+    }
+   ],
+   "tiempos": "whisper",
+   "oido": "Lo malo, ahora Tilo lo sabe."
+  }
+ ]
+}

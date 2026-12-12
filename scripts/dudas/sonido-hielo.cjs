@@ -125,33 +125,33 @@ const musica = (build, segs) => capas.push(capa(build, segs));
 
 // 1. Entra el motivo (0 -> congelado 11.0, corte de golpe)
 const tCong = m.pw(2, /^pausa$/);
-musica((y) => { for (let t = 0; t < tCong; t += 8 * BEAT) motivo(y, t); }, [[0, tCong, 0.012, 17]]);
+musica((y) => { for (let t = 0; t < tCong; t += 8 * BEAT) motivo(y, t); }, [[0, tCong, 0.012, -17]]);
 // 2. En la explicacion: solo un tin muy bajito en el 2 y el 4, como hielos que chocan
 const tExpl = inicios[3];
-musica((y) => { for (let k = 1; k < 400; k += 2) { const t = k * BEAT; if (t > tDesc - 0.2) break; if (t >= tExpl) instr.celesta(y, t, k % 4 === 1 ? 88 : 93, 0.4, 0.5); } }, [[tExpl, tDesc - 0.2, 0.15, 33]]);
+musica((y) => { for (let k = 1; k < 400; k += 2) { const t = k * BEAT; if (t > tDesc - 0.2) break; if (t >= tExpl) instr.celesta(y, t, k % 4 === 1 ? 88 : 93, 0.4, 0.5); } }, [[tExpl, tDesc - 0.2, 0.15, -33]]);
 // 3. N8: las seis notas del anillo (la-do#-mi-la-mi-do#), una por molecula
 const tAnillo = m.pw(7, /^anillos$/) + 0.15;
-musica((y) => { [69, 73, 76, 81, 76, 73].forEach((n, i) => { instr.celesta(y, tAnillo + i * 0.26, n, 0.5, 1.2); instr.celesta(y, tAnillo + i * 0.26 + 0.005, n + 12, 0.15, 0.8); }); }, [[tAnillo - 0.05, tAnillo + 2.9, 0.4, 20]]);
+musica((y) => { [69, 73, 76, 81, 76, 73].forEach((n, i) => { instr.celesta(y, tAnillo + i * 0.26, n, 0.5, 1.2); instr.celesta(y, tAnillo + i * 0.26 + 0.005, n + 12, 0.15, 0.8); }); }, [[tAnillo - 0.05, tAnillo + 2.9, 0.4, -20]]);
 // 4. La respuesta: acorde de La mayor con sexta (La, Do#, Mi, Fa#)
 const tS4 = m.pw(8, /^nueve$/);
-musica((y) => { [57, 61, 64, 66, 69, 73].forEach((n, i) => instr.celesta(y, tS4 + i * 0.012, n, 0.45, 2.6)); }, [[tS4 - 0.05, tS4 + 3.0, 0.5, 13]]);
+musica((y) => { [57, 61, 64, 66, 69, 73].forEach((n, i) => instr.celesta(y, tS4 + i * 0.012, n, 0.45, 2.6)); }, [[tS4 - 0.05, tS4 + 3.0, 0.5, -13]]);
 // 5. Remate: regresa el motivo, mas juguetón
 const tCam = rel(84.6), tFest = rel(87.6), tDer = rel(90.0), tFinal = rel(91.8);
-musica((y) => { for (let t = tDesc + 0.15; t < tCam - 0.01; t += 8 * BEAT) motivo(y, t, 1, 1, true); }, [[tDesc + 0.15, tCam, 0.05, 17]]);
+musica((y) => { for (let t = tDesc + 0.15; t < tCam - 0.01; t += 8 * BEAT) motivo(y, t, 1, 1, true); }, [[tDesc + 0.15, tCam, 0.05, -17]]);
 // 6. Camara rapida: el motivo al doble de rapido, como reloj
-musica((y) => { for (let t = tCam; t < tFest; t += 4 * BEAT) motivo(y, t, 2, 1, false); }, [[tCam, tFest, 0.05, 17]]);
+musica((y) => { for (let t = tCam; t < tFest; t += 4 * BEAT) motivo(y, t, 2, 1, false); }, [[tCam, tFest, 0.05, -17]]);
 // 7. Festejo: la nota de arriba, fuerte; sigue el motivo normal bajito
-musica((y) => { instr.celesta(y, tFest, 93, 0.6, 1.6); instr.celesta(y, tFest, 81, 0.45, 1.6); instr.celesta(y, tFest, 57, 0.4, 1.6); }, [[tFest - 0.02, tFest + 1.6, 0.4, 10]]);
-musica((y) => { for (let t = tFest + 1.0; t < tDer - 0.05; t += 8 * BEAT) motivo(y, t, 1, 0.8, true); }, [[tFest + 1.0, tDer - 0.05, 0.05, 20]]);
+musica((y) => { instr.celesta(y, tFest, 93, 0.6, 1.6); instr.celesta(y, tFest, 81, 0.45, 1.6); instr.celesta(y, tFest, 57, 0.4, 1.6); }, [[tFest - 0.02, tFest + 1.6, 0.4, -10]]);
+musica((y) => { for (let t = tFest + 1.0; t < tDer - 0.05; t += 8 * BEAT) motivo(y, t, 1, 0.8, true); }, [[tFest + 1.0, tDer - 0.05, 0.05, -20]]);
 // 8. Derrame: el salto final se cae (glissando hacia abajo)
-musica((y) => { for (let i = 0; i < 14; i++) instr.celesta(y, tDer + i * 0.065, 93 - i * 1.7, 0.45, 0.35); }, [[tDer - 0.02, tDer + 1.3, 0.3, 14]]);
+musica((y) => { for (let i = 0; i < 14; i++) instr.celesta(y, tDer + i * 0.065, 93 - i * 1.7, 0.45, 0.35); }, [[tDer - 0.02, tDer + 1.3, 0.3, -14]]);
 // 9. Cierre: el motivo una vez, lento, y termina en La
 const L = [0, 0.5, 1.05, 1.65, 2.4];
 musica((y) => {
   [76, 74, 73, 71].forEach((n, i) => instr.celesta(y, tFinal + L[i], n, 0.5, 1.0));
   instr.celesta(y, tFinal + L[4], 69, 0.55, 2.6); instr.celesta(y, tFinal + L[4], 57, 0.45, 2.6); instr.celesta(y, tFinal + L[4], 45, 0.5, 2.6); instr.celesta(y, tFinal + L[4], 64, 0.2, 2.6);
   instr.celesta(y, tFinal, 45, 0.45, 1.0); instr.celesta(y, tFinal + 1.05, 50, 0.4, 1.0);
-}, [[tFinal - 0.02, DUR, 1.2, 17]]);
+}, [[tFinal - 0.02, DUR, 1.2, -17]]);
 hito('musica-entra', 0.0, 'entra el motivo de celesta');
 hito('congelado', tCong, 'silencio de golpe: se corta la musica y las chicharras');
 hito('acorde-respuesta', tS4, 'acorde de La mayor con sexta en +9 %');

@@ -22,6 +22,10 @@ import { DudasCielo, CUADROS as CUADROS_DCI, FPS as FPS_DCI, ANCHO as ANCHO_DCI,
 import { DudasCaracol, CUADROS as CUADROS_DCA, FPS as FPS_DCA, ANCHO as ANCHO_DCA, ALTO as ALTO_DCA } from './dudas/caracol/DudasCaracol';
 import { DudasCebolla, CUADROS as CUADROS_DCE, FPS as FPS_DCE, ANCHO as ANCHO_DCE, ALTO as ALTO_DCE } from './dudas/cebolla/DudasCebolla';
 import { DudasHielo, CUADROS as CUADROS_DHI, FPS as FPS_DHI, ANCHO as ANCHO_DHI, ALTO as ALTO_DHI } from './dudas/hielo/DudasHielo';
+import { DudasMarSalado, CUADROS as CUADROS_DMS, FPS as FPS_DMS, ANCHO as ANCHO_DMS, ALTO as ALTO_DMS } from './dudas/mar-salado/DudasMarSalado';
+import { DudasAranas, CUADROS as CUADROS_DAR, FPS as FPS_DAR, ANCHO as ANCHO_DAR, ALTO as ALTO_DAR } from './dudas/aranas/DudasAranas';
+import { DudasUnas, CUADROS as CUADROS_DUN, FPS as FPS_DUN, ANCHO as ANCHO_DUN, ALTO as ALTO_DUN } from './dudas/unas/DudasUnas';
+import { DudasAcaros, CUADROS as CUADROS_DAC, FPS as FPS_DAC, ANCHO as ANCHO_DAC, ALTO as ALTO_DAC } from './dudas/acaros/DudasAcaros';
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -45,5 +49,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="DudasCaracol" component={DudasCaracol} durationInFrames={CUADROS_DCA} fps={FPS_DCA} width={ANCHO_DCA} height={ALTO_DCA} />
     <Composition id="DudasCebolla" component={DudasCebolla} durationInFrames={CUADROS_DCE} fps={FPS_DCE} width={ANCHO_DCE} height={ALTO_DCE} />
     <Composition id="DudasHielo" component={DudasHielo} durationInFrames={CUADROS_DHI} fps={FPS_DHI} width={ANCHO_DHI} height={ALTO_DHI} />
+    <Composition id="DudasMarSalado" component={DudasMarSalado} durationInFrames={CUADROS_DMS} fps={FPS_DMS} width={ANCHO_DMS} height={ALTO_DMS} />
+    <Composition id="DudasAranas" component={DudasAranas} durationInFrames={CUADROS_DAR} fps={FPS_DAR} width={ANCHO_DAR} height={ALTO_DAR} />
+    <Composition id="DudasUnas" component={DudasUnas} durationInFrames={CUADROS_DUN} fps={FPS_DUN} width={ANCHO_DUN} height={ALTO_DUN} />
+    <Composition id="DudasAcaros" component={DudasAcaros} durationInFrames={CUADROS_DAC} fps={FPS_DAC} width={ANCHO_DAC} height={ALTO_DAC} />
   </>
 );

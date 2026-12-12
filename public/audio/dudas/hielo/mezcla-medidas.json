@@ -1,22 +1,22 @@
 {
-  "generado": "2026-12-08T02:23:51.426Z",
+  "generado": "2026-12-08T08:17:34.667Z",
   "archivo": "mezcla.wav",
   "segundos": 98.93333333333334,
   "propio": {
-    "lufs": -14,
-    "dbtp": -5.525
+    "lufs": -13.938,
+    "dbtp": -1.3
   },
   "ffmpeg": {
     "lufs": -14.02,
-    "dbtp": -5.53,
-    "lra": 19.6
+    "dbtp": -1.3,
+    "lra": 3.2
   },
   "limitador": {
-    "maxDb": 0,
+    "maxDb": 2.242,
     "porcentajeMasDe3dB": 0,
     "techoDbtp": -1.3
   },
-  "gananciaMaster": -35.44,
+  "gananciaMaster": 2.228,
   "narrador": [
     {
       "id": "N1",

@@ -1,0 +1,73 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|##########| 4/4 [00:00<00:00, 50.62it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 117 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 48 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 51 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 69 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 84 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 110 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 147 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 157 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 88 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 95 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 38 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 125 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 97 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n14 generada en 119 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n15 generada en 88 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n16 generada en 64 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n17 generada en 38 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n18 generada en 21 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n1 voz 4.42 s (hueco None) [whisper] oído: Ahorita, en tu cara, hay animales de ocho patas metidos de cabeza en los poros.
+  n2 voz 1.11 s (hueco None) [whisper] oído: En la de Tilo también.
+  n3 voz 2.10 s (hueco None) [whisper] oído: Y Tilo sale a escena en 5 minutos.
+  n4 voz 1.77 s (hueco None) [whisper] oído: Hora de conocer a los vecinos.
+  n5 voz 3.47 s (hueco None) [whisper] oído: Se llaman ácaros Demodex. Son primos de las arañas.
+  n6 voz 4.15 s (hueco None) [whisper] oído: miden tres décimas de milímetro. Varios caben en la cabeza de un alfiler.
+  n7 voz 4.45 s (hueco None) [whisper] oído: Cuerpo largo como de gusano y las ocho patas juntas adelante muy cortas.
+  n8 voz 5.68 s (hueco None) [whisper] oído: Viven de cabeza dentro del poro junto a la raíz del pelo y comen la grasa que suelta tu piel.
+  n9 voz 4.93 s (hueco None) [whisper] oído: De día no se mueven, de noche salen a caminar por tu cara a buscar pareja.
+ n10 voz 4.28 s (hueco None) [whisper] oído: Y para aguantar toda la noche usan una sustancia que tu piel suelta al oscurecer.
+ n11 voz 1.34 s (hueco None) [whisper] oído: Viven unas dos semanas.
+ n12 voz 5.46 s (hueco None) [whisper] oído: Por años se dijo que no tenían anón, que guardaban todos sus desechos y los soltaban de golpe al morir.
+ n13 voz 3.23 s (hueco None) [estimado] oído: En 2022 los revisaron mejor. Sí tienen.
+ n14 voz 5.88 s (hueco None) [whisper] oído: ¿Y quién los tiene? Casi todos. Un estudio buscó su rastro en 19 adultos y lo encontró en los
+ n15 voz 3.70 s (hueco None) [whisper] oído: Los bebés nacen sin ellos, los agarran de quien los abraza.
+ n16 voz 1.62 s (hueco None) [whisper] oído: También viven en las pestañas.
+ n17 voz 4.37 s (hueco None) [whisper] oído: Lo bueno, casi nunca hacen nada, solo dan lata cuando se juntan demasiados.
+ n18 voz 2.02 s (hueco None) [whisper] oído: Lo malo, ahora Tilo lo sabe.
+listo en 1951 s -> public\audio\dudas\acaros\voz-cruda\medidas.json

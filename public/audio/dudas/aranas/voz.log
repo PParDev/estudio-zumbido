@@ -1,0 +1,70 @@
+"sox" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|##5       | 1/4 [00:00<00:00,  5.60it/s]Fetching 4 files: 100%|##########| 4/4 [00:00<00:00, 21.70it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n1 generada en 93 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n2 generada en 47 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n3 generada en 62 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n4 generada en 46 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n5 generada en 28 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n6 generada en 64 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n7 generada en 80 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n8 generada en 89 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  n9 generada en 58 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n10 generada en 95 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n11 generada en 65 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n12 generada en 67 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n13 generada en 48 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n14 generada en 84 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n15 generada en 108 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n16 generada en 78 s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+ n17 generada en 73 s
+Device set to use cpu
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+  n1 voz 3.96 s (hueco None) [whisper] oído: En un estudio revisaron 50 casas. Todas tenían arañas.
+  n2 voz 1.74 s (hueco None) [whisper] oído: y Tilo duerme con la boca abierta.
+  n3 voz 3.12 s (hueco None) [whisper] oído: Dicen que, dormido, uno se traga ocho arañas al año.
+  n4 voz 2.11 s (hueco None) [whisper] oído: Tilo ya no piensa dormir. Nunca.
+  n5 voz 2.03 s (hueco None) [whisper] oído: Mejor que lo vea desde donde lo ve ella.
+  n6 voz 3.62 s (hueco None) [whisper] oído: Desde aquí arriba, alguien dormido no parece comida, parece un cerro.
+  n7 voz 5.52 s (hueco None) [whisper] oído: Un cerro que tiembla, el corazón late, el pecho sube y baja, y si ronca, más.
+  n8 voz 5.37 s (hueco None) [whisper] oído: Y las arañas sienten los temblores con las patas. En cada coyuntura tienen unas ranuras que los detectan.
+  n9 voz 3.31 s (hueco None) [whisper] oído: Para ella, todo ese temblor dice una cosa, peligro.
+ n10 voz 5.69 s (hueco None) [whisper] oído: Además, en una cama no hay nada que cazar. Las arañas se quedan en sus rincones junto a su telaraña.
+ n11 voz 3.99 s (hueco None) [whisper] oído: Un experto calcula que por una cama pasan, si acaso, una o dos al año.
+ n12 voz 3.26 s (hueco None) [whisper] oído: Y la que pase tendría que meterse a una cueva que sopla aire caliente.
+ n13 voz 3.06 s (hueco None) [whisper] oído: Y casi cualquiera se despierta si algo le camina por la cara.
+ n14 voz 3.88 s (hueco None) [whisper] oído: ¿Ocho al año? Es un mito. Nadie ha documentado un solo caso.
+ n15 voz 5.41 s (hueco None) [whisper] oído: ¿Imposible? ¡No! Pero sería pura casualidad, no algo de cada noche.
+ n16 voz 4.29 s (hueco None) [whisper] oído: Lo más raro. Hasta la historia de quien inventó el mito parece inventada.
+ n17 voz 1.95 s (hueco None) [whisper] oído: Tilo ya sabe que espanta a una araña.
+listo en 1901 s -> public\audio\dudas\aranas\voz-cruda\medidas.json

@@ -1,0 +1,186 @@
+{
+  "video": "aranas",
+  "nota": "segundos del video; mandan palabras.json para la voz y estos hitos para los efectos",
+  "duracion": 92.1,
+  "congelado": 13.6,
+  "descongelado": 78.1,
+  "inicios": {
+    "N1": 0.35,
+    "N2": 4.75,
+    "N3": 6.9,
+    "N4": 10.6,
+    "N5": 15,
+    "N6": 18.8,
+    "N7": 23,
+    "N8": 29.2,
+    "N9": 36.2,
+    "N10": 40.03,
+    "N11": 47.5,
+    "N12": 53.4,
+    "N13": 58,
+    "N14": 63,
+    "N15": 68.2,
+    "N16": 73.99,
+    "N17": 79
+  },
+  "sellos": {
+    "S1": 33.31,
+    "S2": 48.786,
+    "S3": 64.247,
+    "exclamacion": 65.147
+  },
+  "remate": {
+    "ronquidoFalso": 81.69,
+    "mosquito": 84.59,
+    "hiloBaja": 86.59,
+    "pulgar": 89.19,
+    "notasFinales": 91.19
+  },
+  "hitos": [
+    {
+      "id": "pregunta",
+      "t": 2.8,
+      "que": "pregunta"
+    },
+    {
+      "id": "Tilo T1",
+      "t": 6.8,
+      "que": "sonido de Tilo T1"
+    },
+    {
+      "id": "boing-?",
+      "t": 6.9,
+      "que": "boing-?"
+    },
+    {
+      "id": "Tilo T2",
+      "t": 9.005,
+      "que": "sonido de Tilo T2"
+    },
+    {
+      "id": "Tilo T3",
+      "t": 10.713,
+      "que": "sonido de Tilo T3"
+    },
+    {
+      "id": "tiing",
+      "t": 13.2,
+      "que": "tiing"
+    },
+    {
+      "id": "congelado",
+      "t": 13.6,
+      "que": "congelado"
+    },
+    {
+      "id": "silencio-de-golpe",
+      "t": 13.6,
+      "que": "se corta la musica y el fondo"
+    },
+    {
+      "id": "musica-corta",
+      "t": 13.6,
+      "que": "silencio de golpe"
+    },
+    {
+      "id": "whoosh-sube",
+      "t": 14.5,
+      "que": "whoosh-sube"
+    },
+    {
+      "id": "Tilo T4",
+      "t": 14.7,
+      "que": "sonido de Tilo T4"
+    },
+    {
+      "id": "Tilo T5",
+      "t": 27.3,
+      "que": "sonido de Tilo T5"
+    },
+    {
+      "id": "S1",
+      "t": 33.31,
+      "que": "S1"
+    },
+    {
+      "id": "Tilo T6",
+      "t": 44.515,
+      "que": "sonido de Tilo T6"
+    },
+    {
+      "id": "S2",
+      "t": 48.786,
+      "que": "S2"
+    },
+    {
+      "id": "Tilo T7",
+      "t": 57.057,
+      "que": "sonido de Tilo T7"
+    },
+    {
+      "id": "S3",
+      "t": 64.247,
+      "que": "S3"
+    },
+    {
+      "id": "boing-!",
+      "t": 65.147,
+      "que": "boing-!"
+    },
+    {
+      "id": "Tilo T8",
+      "t": 65.147,
+      "que": "sonido de Tilo T8"
+    },
+    {
+      "id": "moneda",
+      "t": 69,
+      "que": "moneda"
+    },
+    {
+      "id": "descongelado",
+      "t": 77.8,
+      "que": "descongelado"
+    },
+    {
+      "id": "Tilo T10",
+      "t": 78.3,
+      "que": "sonido de Tilo T10"
+    },
+    {
+      "id": "musica-vuelve",
+      "t": 78.4,
+      "que": "vuelve el vals en Re mayor"
+    },
+    {
+      "id": "Tilo T9",
+      "t": 78.671,
+      "que": "sonido de Tilo T9"
+    },
+    {
+      "id": "ronquido-falso",
+      "t": 81.69,
+      "que": "ronquido-falso"
+    },
+    {
+      "id": "Tilo T11",
+      "t": 81.69,
+      "que": "ronquido falso de Tilo (T11)"
+    },
+    {
+      "id": "Tilo T12",
+      "t": 84.59,
+      "que": "sonido de Tilo T12"
+    },
+    {
+      "id": "Tilo T13",
+      "t": 89.19,
+      "que": "sonido de Tilo T13"
+    },
+    {
+      "id": "musica-cierre",
+      "t": 91.19,
+      "que": "dos notas La-Re en la pata levantada"
+    }
+  ]
+}
