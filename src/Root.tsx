@@ -8,6 +8,8 @@ import { TurnoSiguienteNarrado, CUADROS as CUADROS_N, FPS as FPS_N, ANCHO as ANC
 import { ClienteDetras, CUADROS as CUADROS_CD, FPS as FPS_CD, ANCHO as ANCHO_CD, ALTO as ALTO_CD } from './liminal/cliente-detras/ClienteDetras';
 import { NivelMenos4, CUADROS as CUADROS_NM4, FPS as FPS_NM4, ANCHO as ANCHO_NM4, ALTO as ALTO_NM4 } from './liminal/nivel-menos-4/NivelMenos4';
 import { Sobrepeso, CUADROS as CUADROS_SP, FPS as FPS_SP, ANCHO as ANCHO_SP, ALTO as ALTO_SP } from './liminal/sobrepeso/Sobrepeso';
+import { TunelLavado1, CUADROS as CUADROS_TL1, FPS as FPS_TL1, ANCHO as ANCHO_TL1, ALTO as ALTO_TL1 } from './liminal/tunel-lavado-1/TunelLavado1';
+import { TunelLavado2, CUADROS as CUADROS_TL2, FPS as FPS_TL2, ANCHO as ANCHO_TL2, ALTO as ALTO_TL2 } from './liminal/tunel-lavado-2/TunelLavado2';
 import { PocosAerogenerador, CUADROS as CUADROS_PA, FPS as FPS_PA, ANCHO as ANCHO_PA, ALTO as ALTO_PA } from './pocos/aerogenerador/PocosAerogenerador';
 import { PocosSaturacion, CUADROS as CUADROS_PS, FPS as FPS_PS, ANCHO as ANCHO_PS, ALTO as ALTO_PS } from './pocos/saturacion/PocosSaturacion';
 import { PocosMina, CUADROS as CUADROS_PM, FPS as FPS_PM, ANCHO as ANCHO_PM, ALTO as ALTO_PM } from './pocos/mina/PocosMina';
@@ -35,6 +37,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ClienteDetras" component={ClienteDetras} durationInFrames={CUADROS_CD} fps={FPS_CD} width={ANCHO_CD} height={ALTO_CD} />
     <Composition id="NivelMenos4" component={NivelMenos4} durationInFrames={CUADROS_NM4} fps={FPS_NM4} width={ANCHO_NM4} height={ALTO_NM4} />
     <Composition id="Sobrepeso" component={Sobrepeso} durationInFrames={CUADROS_SP} fps={FPS_SP} width={ANCHO_SP} height={ALTO_SP} />
+    <Composition id="TunelLavado1" component={TunelLavado1} durationInFrames={CUADROS_TL1} fps={FPS_TL1} width={ANCHO_TL1} height={ALTO_TL1} />
+    <Composition id="TunelLavado2" component={TunelLavado2} durationInFrames={CUADROS_TL2} fps={FPS_TL2} width={ANCHO_TL2} height={ALTO_TL2} />
     <Composition id="PocosAerogenerador" component={PocosAerogenerador} durationInFrames={CUADROS_PA} fps={FPS_PA} width={ANCHO_PA} height={ALTO_PA} />
     <Composition id="PocosSaturacion" component={PocosSaturacion} durationInFrames={CUADROS_PS} fps={FPS_PS} width={ANCHO_PS} height={ALTO_PS} />
     <Composition id="PocosMina" component={PocosMina} durationInFrames={CUADROS_PM} fps={FPS_PM} width={ANCHO_PM} height={ALTO_PM} />

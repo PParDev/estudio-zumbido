@@ -1,0 +1,37 @@
+// genera voz-tunel-lavado-1.json desde el texto con ** del guion
+const fs=require('fs');
+const L=[
+[0,0.3,2.6,'**Cuarenta** kilómetros. Y no has salido.'],
+[1,4.4,2.0,'Son las dos **diecisiete**.'],
+[2,6.6,1.9,'Llevas seis horas **manejando**.'],
+[3,8.6,1.7,'El coche es pura **tierra**.'],
+[4,10.4,1.7,'**Cuatro** minutos, dice el ticket.'],
+[5,15.8,2.2,'**Neutral**. Sueltas el volante.'],
+[6,18.2,2.6,'La banda te **jala**.'],
+[7,21.0,1.9,'Pones el parcial en **cero**.'],
+[8,23.0,2.0,'Costumbre de **carretera**.'],
+[9,25.2,2.1,'Afuera, todo es **espuma**.'],
+[10,28.4,2.2,'El túnel mide **treinta** metros.'],
+[11,30.8,2.0,'Lo viste desde **afuera**.'],
+[12,33.0,2.8,'El parcial marca **trescientos**.'],
+[13,36.0,2.8,'Se acaba el **enjuague**.'],
+[14,39.0,2.2,'Y vuelve el **jabón**.'],
+[15,41.4,1.5,'Dos **kilómetros**.'],
+[16,46.2,2.2,'Algo bajó al **techo**.'],
+[17,48.6,1.2,'**Camina**.'],
+[18,50.0,2.6,'Hacia el **frente**.'],
+[19,53.0,2.4,'Se detiene arriba de **ti**.'],
+[20,55.6,2.0,'El parcial no **para**.'],
+[21,57.8,2.4,'**Diez** kilómetros.'],
+[22,60.5,2.1,'Bajas los **seguros**.'],
+[23,62.8,2.4,'El letrero pedía una sola **cosa**.'],
+[24,65.4,2.4,'No abras las **puertas**.'],
+[25,69.5,1.9,'Todo se **detiene**.'],
+[26,71.6,1.4,'Hasta los **cepillos**.'],
+[27,77.8,2.0,'Tocan. **Tres** veces.'],
+[28,80.0,1.8,'Con **educación**.'],
+[29,82.0,2.4,'El letrero ya dice **otra** cosa.'],
+[30,84.6,2.8,'Y tu seguro se está **subiendo**.'],
+];
+const lineas=L.map(([n,inicio,hueco,t])=>({id:'n'+n,inicio,texto:t.replace(/\*\*/g,''),hueco,fuerte:t.split(/\s+/).findIndex(w=>w.includes('**'))}));
+fs.writeFileSync(process.argv[2],'{"voz":"Mem con Qwen3-TTS","lineas":[\n'+lineas.map(l=>JSON.stringify(l)).join(',\n')+'\n]}\n');

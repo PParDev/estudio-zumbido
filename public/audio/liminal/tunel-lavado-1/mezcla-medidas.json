@@ -1,0 +1,448 @@
+{
+  "generado": "2026-12-12T09:19:53.192Z",
+  "archivo": "mezcla.wav",
+  "segundos": 88.5,
+  "propio": {
+    "lufs": -13.9,
+    "dbtp": -1.546
+  },
+  "ffmpeg": {
+    "lufs": -14,
+    "dbtp": -1.55,
+    "lra": 6.5
+  },
+  "limitador": {
+    "maxDb": 0,
+    "porcentajeMasDe3dB": 0,
+    "techoDbtp": -1.3
+  },
+  "gananciaMaster": 3.782,
+  "ceros": [
+    {
+      "desde": 3.94,
+      "hasta": 4,
+      "dura": 0.06,
+      "muestras": 2880,
+      "noCero": 0,
+      "totalArchivo": 4248000
+    },
+    {
+      "desde": 87.8,
+      "hasta": 88.5,
+      "dura": 0.7,
+      "muestras": 33600,
+      "noCero": 0,
+      "totalArchivo": 4248000
+    }
+  ],
+  "estimados": [
+    "N1",
+    "N21"
+  ],
+  "choques": [],
+  "narrador": [
+    {
+      "id": "N0",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 0.3,
+      "finHabla": 2.548,
+      "tope": 2.9,
+      "sobra": 0.352,
+      "compuerta": [
+        0.288,
+        2.588
+      ]
+    },
+    {
+      "id": "N1",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 4.4,
+      "finHabla": 5.62,
+      "tope": 6.4,
+      "sobra": 0.78,
+      "compuerta": [
+        4.388,
+        5.651
+      ]
+    },
+    {
+      "id": "N2",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 6.6,
+      "finHabla": 7.986,
+      "tope": 8.5,
+      "sobra": 0.514,
+      "compuerta": [
+        6.588,
+        8.046
+      ]
+    },
+    {
+      "id": "N3",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 8.6,
+      "finHabla": 9.872,
+      "tope": 10.3,
+      "sobra": 0.428,
+      "compuerta": [
+        8.588,
+        9.932
+      ]
+    },
+    {
+      "id": "N4",
+      "rate": 1,
+      "cabe": true,
+      "inicioHabla": 10.4,
+      "finHabla": 12.07,
+      "tope": 12.1,
+      "sobra": 0.03,
+      "compuerta": [
+        10.388,
+        12.109
+      ]
+    },
+    {
+      "id": "N5",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 15.8,
+      "finHabla": 17.976,
+      "tope": 18,
+      "sobra": 0.024,
+      "compuerta": [
+        15.788,
+        18.036
+      ]
+    },
+    {
+      "id": "N6",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 18.2,
+      "finHabla": 19.036,
+      "tope": 20.8,
+      "sobra": 1.764,
+      "compuerta": [
+        18.188,
+        19.096
+      ]
+    },
+    {
+      "id": "N7",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 21,
+      "finHabla": 22.179,
+      "tope": 22.9,
+      "sobra": 0.721,
+      "compuerta": [
+        20.988,
+        22.239
+      ]
+    },
+    {
+      "id": "N8",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 23,
+      "finHabla": 24.157,
+      "tope": 25,
+      "sobra": 0.843,
+      "compuerta": [
+        22.988,
+        24.217
+      ]
+    },
+    {
+      "id": "N9",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 25.2,
+      "finHabla": 26.845,
+      "tope": 27.3,
+      "sobra": 0.455,
+      "compuerta": [
+        25.188,
+        26.859
+      ]
+    },
+    {
+      "id": "N10",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 28.4,
+      "finHabla": 30.088,
+      "tope": 30.6,
+      "sobra": 0.512,
+      "compuerta": [
+        28.388,
+        30.124
+      ]
+    },
+    {
+      "id": "N11",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 30.8,
+      "finHabla": 31.94,
+      "tope": 32.8,
+      "sobra": 0.86,
+      "compuerta": [
+        30.788,
+        32
+      ]
+    },
+    {
+      "id": "N12",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 33,
+      "finHabla": 34.504,
+      "tope": 35.8,
+      "sobra": 1.296,
+      "compuerta": [
+        32.988,
+        34.542
+      ]
+    },
+    {
+      "id": "N13",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 36,
+      "finHabla": 36.946,
+      "tope": 38.8,
+      "sobra": 1.854,
+      "compuerta": [
+        35.988,
+        37.006
+      ]
+    },
+    {
+      "id": "N14",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 39,
+      "finHabla": 39.714,
+      "tope": 41.2,
+      "sobra": 1.486,
+      "compuerta": [
+        38.988,
+        39.774
+      ]
+    },
+    {
+      "id": "N15",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 41.4,
+      "finHabla": 42.518,
+      "tope": 42.9,
+      "sobra": 0.382,
+      "compuerta": [
+        41.388,
+        42.578
+      ]
+    },
+    {
+      "id": "N16",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 46.2,
+      "finHabla": 47.195,
+      "tope": 48.4,
+      "sobra": 1.205,
+      "compuerta": [
+        46.188,
+        47.255
+      ]
+    },
+    {
+      "id": "N17",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 48.6,
+      "finHabla": 49.047,
+      "tope": 49.8,
+      "sobra": 0.753,
+      "compuerta": [
+        48.588,
+        49.107
+      ]
+    },
+    {
+      "id": "N18",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 50,
+      "finHabla": 50.711,
+      "tope": 52.6,
+      "sobra": 1.889,
+      "compuerta": [
+        49.988,
+        50.733
+      ]
+    },
+    {
+      "id": "N19",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 53,
+      "finHabla": 54.306,
+      "tope": 55.4,
+      "sobra": 1.094,
+      "compuerta": [
+        52.988,
+        54.366
+      ]
+    },
+    {
+      "id": "N20",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 55.6,
+      "finHabla": 56.626,
+      "tope": 57.6,
+      "sobra": 0.974,
+      "compuerta": [
+        55.588,
+        56.686
+      ]
+    },
+    {
+      "id": "N21",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 57.8,
+      "finHabla": 58.843,
+      "tope": 60.2,
+      "sobra": 1.357,
+      "compuerta": [
+        57.788,
+        58.873
+      ]
+    },
+    {
+      "id": "N22",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 60.5,
+      "finHabla": 61.412,
+      "tope": 62.6,
+      "sobra": 1.188,
+      "compuerta": [
+        60.488,
+        61.437
+      ]
+    },
+    {
+      "id": "N23",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 62.8,
+      "finHabla": 65.142,
+      "tope": 65.2,
+      "sobra": 0.058,
+      "compuerta": [
+        62.788,
+        65.161
+      ]
+    },
+    {
+      "id": "N24",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 65.4,
+      "finHabla": 66.513,
+      "tope": 67.8,
+      "sobra": 1.287,
+      "compuerta": [
+        65.388,
+        66.559
+      ]
+    },
+    {
+      "id": "N25",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 69.5,
+      "finHabla": 70.414,
+      "tope": 71.4,
+      "sobra": 0.986,
+      "compuerta": [
+        69.488,
+        70.454
+      ]
+    },
+    {
+      "id": "N26",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 71.6,
+      "finHabla": 72.571,
+      "tope": 73,
+      "sobra": 0.429,
+      "compuerta": [
+        71.588,
+        72.631
+      ]
+    },
+    {
+      "id": "N27",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 77.8,
+      "finHabla": 79.464,
+      "tope": 79.8,
+      "sobra": 0.336,
+      "compuerta": [
+        77.788,
+        79.524
+      ]
+    },
+    {
+      "id": "N28",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 80,
+      "finHabla": 80.782,
+      "tope": 81.8,
+      "sobra": 1.018,
+      "compuerta": [
+        79.988,
+        80.842
+      ]
+    },
+    {
+      "id": "N29",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 82,
+      "finHabla": 83.391,
+      "tope": 84.4,
+      "sobra": 1.009,
+      "compuerta": [
+        81.988,
+        83.408
+      ]
+    },
+    {
+      "id": "N30",
+      "rate": 0,
+      "cabe": true,
+      "inicioHabla": 84.6,
+      "finHabla": 85.982,
+      "tope": 87.4,
+      "sobra": 1.418,
+      "compuerta": [
+        84.588,
+        86.039
+      ]
+    }
+  ]
+}

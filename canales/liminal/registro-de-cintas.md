@@ -24,3 +24,6 @@ el que termina cada agente) y hojas que miró cada uno. Empezó el 2026-12-03; l
 | Video | Fecha | Sesión principal | `guion` | `sonido` | `animacion` | `revision` | Hojas (cuadros) | Nota |
 |---|---|---|---|---|---|---|---|---|
 | Sobrepeso (liminal) | 2026-12-03 | no medido (idea y guion los escribió la sesión principal) | — | 114 652 | 194 843 | — | `animacion` 4 hojas (32 cuadros); principal 1 hoja (6) | La voz Qwen tardó ~2 h en CPU |
+| Túnel de lavado 1/3 (liminal) | 2026-12-10 | no medido (análisis de otro canal, decisiones y guion) | — | 127 017 | 311 258 | — | `animacion` 4 hojas (32 cuadros); principal 1 hoja (22) | Voz en el laptop con la tarjeta; render en el laptop con `--gl=swangle` (CPU, ~64 min) porque la tarjeta la ocupaba otro chat |
+| Túnel de lavado 2/3 + pulido de la 1/3 (liminal) | 2026-12-12 | no medido (guion de la Parte 2 y lore de la Administración) | — | 113 277 | 346 564 | — | `animacion` 4 hojas (32 cuadros); principal 2 hojas (44) | Render en el laptop con la tarjeta (`--gl=angle-egl --concurrency=4 --crf=20`): ~1.5 min por parte |
+| Túnel de lavado 2/3, correcciones (liminal) | 2026-12-12 | no medido (también escribió el guion de la 3/3) | — | — | 101 374 | — | `animacion` 3 hojas (22 cuadros); principal 1 hoja (12) | Se volvieron a renderizar las partes 1 y 2 porque la escena es compartida |

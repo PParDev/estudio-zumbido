@@ -1,0 +1,36 @@
+// genera voz-tunel-lavado-2.json desde el texto con ** del guion
+const fs=require('fs');
+const L=[
+[0,0.3,2.5,'Ese coche abrió sus **puertas**.'],
+[1,4.4,1.7,'Sigues en el **túnel**.'],
+[2,6.2,1.9,'Tu seguro quiere **subir**.'],
+[3,8.2,2.4,'Lo detienes con el **pulgar**.'],
+[4,11.6,1.7,'Deja de **empujar**.'],
+[5,13.4,3,'Arriba, los pasos van a la **orilla**.'],
+[6,17.4,1.4,'Se **bajó**.'],
+[7,19.6,1.8,'Rodea el **coche**.'],
+[8,21.6,2.4,'Se apoya en cada **vidrio**.'],
+[9,24.2,2.4,'Despacio. Como quien **busca**.'],
+[10,26.8,2.3,'Una puerta sin **seguro**.'],
+[11,29.6,1.8,'La del **copiloto**.'],
+[12,31.6,2,'Nunca tuvo **botón**.'],
+[13,35,2.2,'La banda vuelve a **andar**.'],
+[14,37.4,2,'Y el parcial con **ella**.'],
+[15,39.6,1.6,'Cuarenta y **uno**.'],
+[16,43.5,2.3,'Adelante hay otro **coche**.'],
+[17,46,1.9,'Parado en el otro **carril**.'],
+[18,48,2.7,'Con las cuatro puertas **abiertas**.'],
+[19,53,1.8,'Pasas a su **lado**.'],
+[20,55,2,'Por dentro está **mojado**.'],
+[21,57.2,2.2,'Los asientos. El **techo**.'],
+[22,59.6,2.4,'En el tablero, una **videocámara**.'],
+[23,62.2,1.6,'Sigue **grabando**.'],
+[24,65,2,'Lo dejas **atrás**.'],
+[25,67.6,2.2,'Su luz de adentro se **apaga**.'],
+[26,75,2.8,'Un golpe en el vidrio del **copiloto**.'],
+[27,78,1.2,'Junto a la **manija**.'],
+[28,82.8,1.6,'Se abre un **dedo**.'],
+[29,84.6,2.8,'Y se prende la luz de **adentro**.'],
+];
+const lineas=L.map(([n,inicio,hueco,t])=>({id:'n'+n,inicio,texto:t.replace(/\*\*/g,''),hueco,fuerte:t.split(/\s+/).findIndex(w=>w.includes('**'))}));
+fs.writeFileSync(process.argv[2],'{"voz":"Mem con Qwen3-TTS","lineas":[\n'+lineas.map(l=>JSON.stringify(l)).join(',\n')+'\n]}\n');

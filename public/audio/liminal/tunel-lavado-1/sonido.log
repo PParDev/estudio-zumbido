@@ -1,0 +1,35 @@
+N0      0.30–2.548 (≤ 2.9, sobra 0.352) Rate 0
+N1      4.40–5.620 (≤ 6.4, sobra 0.780) Rate 0
+N2      6.60–7.986 (≤ 8.5, sobra 0.514) Rate 0
+N3      8.60–9.872 (≤ 10.3, sobra 0.428) Rate 0
+N4      10.40–12.070 (≤ 12.1, sobra 0.030) Rate 1
+N5      15.80–17.976 (≤ 18, sobra 0.024) Rate 0
+N6      18.20–19.036 (≤ 20.8, sobra 1.764) Rate 0
+N7      21.00–22.179 (≤ 22.9, sobra 0.721) Rate 0
+N8      23.00–24.157 (≤ 25, sobra 0.843) Rate 0
+N9      25.20–26.845 (≤ 27.3, sobra 0.455) Rate 0
+N10     28.40–30.088 (≤ 30.6, sobra 0.512) Rate 0
+N11     30.80–31.940 (≤ 32.8, sobra 0.860) Rate 0
+N12     33.00–34.504 (≤ 35.8, sobra 1.296) Rate 0
+N13     36.00–36.946 (≤ 38.8, sobra 1.854) Rate 0
+N14     39.00–39.714 (≤ 41.2, sobra 1.486) Rate 0
+N15     41.40–42.518 (≤ 42.9, sobra 0.382) Rate 0
+N16     46.20–47.195 (≤ 48.4, sobra 1.205) Rate 0
+N17     48.60–49.047 (≤ 49.8, sobra 0.753) Rate 0
+N18     50.00–50.711 (≤ 52.6, sobra 1.889) Rate 0
+N19     53.00–54.306 (≤ 55.4, sobra 1.094) Rate 0
+N20     55.60–56.626 (≤ 57.6, sobra 0.974) Rate 0
+N21     57.80–58.843 (≤ 60.2, sobra 1.357) Rate 0
+N22     60.50–61.412 (≤ 62.6, sobra 1.188) Rate 0
+N23     62.80–65.142 (≤ 65.2, sobra 0.058) Rate 0
+N24     65.40–66.513 (≤ 67.8, sobra 1.287) Rate 0
+N25     69.50–70.414 (≤ 71.4, sobra 0.986) Rate 0
+N26     71.60–72.571 (≤ 73, sobra 0.429) Rate 0
+N27     77.80–79.464 (≤ 79.8, sobra 0.336) Rate 0
+N28     80.00–80.782 (≤ 81.8, sobra 1.018) Rate 0
+N29     82.00–83.391 (≤ 84.4, sobra 1.009) Rate 0
+N30     84.60–85.982 (≤ 87.4, sobra 1.418) Rate 0
+Pasada 1: ganancia 3.69 dB, limitador hasta 0.0 dB, propio -14.00 LUFS / -1.64 dBTP, ffmpeg -14.10 LUFS / -1.64 dBTP
+Pasada 2: ganancia 3.79 dB, limitador hasta 0.0 dB, propio -13.90 LUFS / -1.54 dBTP, ffmpeg -14.00 LUFS / -1.54 dBTP
+Ceros: 3.94–4 (0 no cero) · 87.8–88.5 (0 no cero)
+Listo en 113.9 s → public\audio\liminal\tunel-lavado-1\mezcla.wav (88.500 s)
